@@ -1,0 +1,483 @@
+{
+ "country": "Japan",
+ "city": "Sapporo",
+ "bbox": [
+  42.95,
+  141.25,
+  43.1,
+  141.45
+ ],
+ "stations": [
+  {
+   "name": "Bus Center-Mae",
+   "lines": [
+    "Tōzai Line"
+   ],
+   "exits": [
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ]
+  },
+  {
+   "name": "Fukuzumi",
+   "lines": [
+    "Toho Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Gakuen-Mae",
+   "lines": [
+    "Toho Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Hassamu-Minami",
+   "lines": [
+    "Tōzai Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Higashi kuyakusho mae",
+   "lines": [
+    "Toho Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "/ exit"
+   ]
+  },
+  {
+   "name": "Higashi Sapporo",
+   "lines": [
+    "Tōzai Line"
+   ],
+   "exits": [
+    "2",
+    "/ exit 1"
+   ]
+  },
+  {
+   "name": "Hiragishi",
+   "lines": [
+    "Namboku Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Horohira-Bashi",
+   "lines": [
+    "Namboku Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Hosui Susukino",
+   "lines": [
+    "Toho Line"
+   ],
+   "exits": [
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Jieitai-Mae",
+   "lines": [
+    "Namboku Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kanjo dori higashi",
+   "lines": [
+    "Toho Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Kikusui",
+   "lines": [
+    "Tōzai Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Kita juhachi jo",
+   "lines": [
+    "Namboku Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "/ exit 1",
+    "/ exit 2"
+   ]
+  },
+  {
+   "name": "Kita juni jo",
+   "lines": [
+    "Namboku Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Kita nijuyo jo",
+   "lines": [
+    "Namboku Line"
+   ],
+   "exits": [
+    "2",
+    "/ exit 1",
+    "/ exit 3",
+    "/ exit 4"
+   ]
+  },
+  {
+   "name": "Kita-13-Jo-Higashi",
+   "lines": [
+    "Toho Line"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "Kotoni",
+   "lines": [
+    "Tōzai Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Makomanai",
+   "lines": [
+    "Namboku Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Maruyama koen",
+   "lines": [
+    "Tōzai Line"
+   ],
+   "exits": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Minami-Hiragishi",
+   "lines": [
+    "Namboku Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Misono",
+   "lines": [
+    "Toho Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Miyanosawa",
+   "lines": [
+    "Tōzai Line"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Motomachi",
+   "lines": [
+    "Toho Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Nakajima-Koen",
+   "lines": [
+    "Namboku Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Nakanoshima",
+   "lines": [
+    "Namboku Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Nango nanachome",
+   "lines": [
+    "Tōzai Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Nango-13-Chome",
+   "lines": [
+    "Tōzai Line"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "Nango-18-Chome",
+   "lines": [
+    "Tōzai Line"
+   ],
+   "exits": [
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Nijuyonken",
+   "lines": [
+    "Tōzai Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Nishi juhatchome",
+   "lines": [
+    "Tōzai Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Nishi juitchome",
+   "lines": [
+    "Tōzai Line"
+   ],
+   "exits": [
+    "Nishi 11 Chome Station 1",
+    "Nishi 11 Chome Station 3",
+    "Nishi 11 Chome Station 4"
+   ]
+  },
+  {
+   "name": "Nishi nijuhatchome",
+   "lines": [
+    "Tōzai Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Odori",
+   "lines": [
+    "Toho Line",
+    "Tōzai Line",
+    "Namboku Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4",
+    "5",
+    "6",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "15",
+    "17",
+    "18",
+    "19",
+    "20",
+    "22",
+    "23",
+    "24",
+    "26",
+    "27",
+    "31",
+    "32",
+    "33",
+    "34",
+    "36",
+    "37",
+    "Odori Station 13",
+    "Odori Station 14"
+   ]
+  },
+  {
+   "name": "Sapporo",
+   "lines": [
+    "Toho Line",
+    "Namboku Line"
+   ],
+   "exits": [
+    "13",
+    "18"
+   ]
+  },
+  {
+   "name": "Shiroishi",
+   "lines": [
+    "Tōzai Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Sumikawa",
+   "lines": [
+    "Namboku Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Susukino",
+   "lines": [
+    "Namboku Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Toyohira koen",
+   "lines": [
+    "Toho Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Tsukisamu-Chuo",
+   "lines": [
+    "Toho Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 39,
+  "stations_with_exits": 34,
+  "exits": 153,
+  "lines": 3,
+  "routes": 5,
+  "entrance_candidates": 175
+ }
+}

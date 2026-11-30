@@ -1,0 +1,226 @@
+{
+ "country": "Uzbekistan",
+ "city": "Tashkent",
+ "bbox": [
+  41.25,
+  69.15,
+  41.35,
+  69.3
+ ],
+ "stations": [
+  {
+   "name": "Abdulla Qodirii",
+   "lines": [
+    "Yunusobod Line: Turkiston - Ming Orik",
+    "Yunusobod Line: Ming O‘rik - Turkiston"
+   ],
+   "exits": [
+    "Абдулла Кадыри",
+    "Абдулла Кодирий"
+   ]
+  },
+  {
+   "name": "Alisher Navoiy",
+   "lines": [
+    "Chilanzor Line",
+    "Yunusabad Line: Dustlik - Beruniy",
+    "Oʻzbekiston Line: Beruniy - Dustlik"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Almazar",
+   "lines": [
+    "Chilanzor Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Amir Timur Square",
+   "lines": [
+    "Chilanzor Line",
+    "Yunusobod Line: Turkiston - Ming Orik"
+   ],
+   "exits": [
+    "Yunus Rajabiy"
+   ]
+  },
+  {
+   "name": "Aybek",
+   "lines": [
+    "Yunusabad Line: Dustlik - Beruniy",
+    "Oʻzbekiston Line: Beruniy - Dustlik"
+   ],
+   "exits": [
+    "Ming Urik"
+   ]
+  },
+  {
+   "name": "Badamzar",
+   "lines": [
+    "Yunusobod Line: Turkiston - Ming Orik",
+    "Yunusobod Line: Ming O‘rik - Turkiston"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Beruniy",
+   "lines": [
+    "Oʻzbekiston Line: Beruniy - Dustlik"
+   ],
+   "exits": [
+    "Беруни"
+   ]
+  },
+  {
+   "name": "Chilanzar",
+   "lines": [
+    "Chilanzor Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Chorsu",
+   "lines": [
+    "Yunusabad Line: Dustlik - Beruniy",
+    "Oʻzbekiston Line: Beruniy - Dustlik"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Cosmonauts",
+   "lines": [
+    "Yunusabad Line: Dustlik - Beruniy",
+    "Oʻzbekiston Line: Beruniy - Dustlik"
+   ],
+   "exits": [
+    "Kosmonavtlar"
+   ]
+  },
+  {
+   "name": "Drujba Narodov",
+   "lines": [
+    "Chilanzor Line"
+   ],
+   "exits": [
+    "Xalqlar Dustligi"
+   ]
+  },
+  {
+   "name": "Gafur Gulyam",
+   "lines": [
+    "Yunusabad Line: Dustlik - Beruniy",
+    "Oʻzbekiston Line: Beruniy - Dustlik"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hamid Alimjan",
+   "lines": [
+    "Chilanzor Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Milliy Bog",
+   "lines": [
+    "Chilanzor Line"
+   ],
+   "exits": [
+    "Milliy bogʻ"
+   ]
+  },
+  {
+   "name": "Ming Urik",
+   "lines": [
+    "Yunusobod Line: Turkiston - Ming Orik",
+    "Yunusobod Line: Ming O‘rik - Turkiston"
+   ],
+   "exits": [
+    "Aybek"
+   ]
+  },
+  {
+   "name": "Minor",
+   "lines": [
+    "Yunusobod Line: Turkiston - Ming Orik",
+    "Yunusobod Line: Ming O‘rik - Turkiston"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mirzo Ulugbek",
+   "lines": [
+    "Chilanzor Line"
+   ],
+   "exits": [
+    "Mirzo Ulugʻbek"
+   ]
+  },
+  {
+   "name": "Mustaqillik maydoni",
+   "lines": [
+    "Chilanzor Line"
+   ],
+   "exits": [
+    "Independence Square",
+    "Mustaqilik maydoni"
+   ]
+  },
+  {
+   "name": "Novza",
+   "lines": [
+    "Chilanzor Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pakhtakor",
+   "lines": [
+    "Chilanzor Line",
+    "Oʻzbekiston Line: Beruniy - Dustlik"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tashkent",
+   "lines": [
+    "Yunusabad Line: Dustlik - Beruniy",
+    "Oʻzbekiston Line: Beruniy - Dustlik"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tinchlik",
+   "lines": [
+    "Yunusabad Line: Dustlik - Beruniy",
+    "Oʻzbekiston Line: Beruniy - Dustlik"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Uzbekistan",
+   "lines": [
+    "Yunusabad Line: Dustlik - Beruniy",
+    "Oʻzbekiston Line: Beruniy - Dustlik"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yunus Rajabiy",
+   "lines": [
+    "Yunusobod Line: Turkiston - Ming Orik",
+    "Yunusobod Line: Ming O‘rik - Turkiston"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 24,
+  "stations_with_exits": 10,
+  "exits": 12,
+  "lines": 5,
+  "routes": 5,
+  "entrance_candidates": 90
+ }
+}

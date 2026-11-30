@@ -1,0 +1,71 @@
+{
+ "country": "Armenia",
+ "city": "Yerevan",
+ "bbox": [
+  40.15,
+  44.45,
+  40.2,
+  44.55
+ ],
+ "stations": [
+  {
+   "name": "Barekamutyun",
+   "lines": [
+    "Yerevan Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Garegin Nzhdeh Square",
+   "lines": [
+    "Yerevan Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "General Andranik",
+   "lines": [
+    "Yerevan Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Marshal Baghramyan",
+   "lines": [
+    "Yerevan Metro Line 1"
+   ],
+   "exits": [
+    "Մարշալ Բաղրամյան"
+   ]
+  },
+  {
+   "name": "Republic Square",
+   "lines": [
+    "Yerevan Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sasuntsi David",
+   "lines": [
+    "Yerevan Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yeritasardakan",
+   "lines": [
+    "Yerevan Metro Line 1"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 7,
+  "stations_with_exits": 1,
+  "exits": 1,
+  "lines": 1,
+  "routes": 1,
+  "entrance_candidates": 2
+ }
+}

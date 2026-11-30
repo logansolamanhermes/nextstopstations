@@ -1,0 +1,427 @@
+{
+ "country": "South Korea",
+ "city": "Incheon",
+ "bbox": [
+  37.4,
+  126.65,
+  37.5,
+  126.75
+ ],
+ "stations": [
+  {
+   "name": "Arts Center",
+   "lines": [
+    "Incheon Subway Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ]
+  },
+  {
+   "name": "Baegun",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Gyeongin Line System",
+    "Seoul Metropolitan Subway Line 1 Gyeongbu-Gyeongin System",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System Rapid"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Bugae",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Gyeongin Line System",
+    "Seoul Metropolitan Subway Line 1 Gyeongbu-Gyeongin System",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System Rapid"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Bupyeong",
+   "lines": [
+    "Incheon Subway Line 1",
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Gyeongin Line System",
+    "Seoul Metropolitan Subway Line 1 Gyeongbu-Gyeongin System",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System",
+    "Seoul Metropolitan Subway Line 1 Gyeongin Iine System Rapid",
+    "Seoul Metropolitan Subway Line 1 Gyeongin Line System Rapid",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongbu System Rapid",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System Rapid",
+    "Seoul Metropolitan Subway Line 1 Limited Express Gyeongin-Gyeongbu Syste"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Bupyeong Market",
+   "lines": [
+    "Incheon Subway Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Bupyeongsamgeori",
+   "lines": [
+    "Incheon Subway Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Citizens Park (Culture Creation Zone)",
+   "lines": [
+    "Incheon Subway Line 2"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Dohwa",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Gyeongin Line System",
+    "Seoul Metropolitan Subway Line 1 Gyeongbu-Gyeongin System",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System Rapid"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Dongam",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Gyeongin Line System",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System",
+    "Seoul Metropolitan Subway Line 1 Gyeongin Line System Rapid",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongbu System Rapid"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Dongchun",
+   "lines": [
+    "Incheon Subway Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Dongsu",
+   "lines": [
+    "Incheon Subway Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Gajaeul",
+   "lines": [
+    "Incheon Subway Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Ganseogogeori",
+   "lines": [
+    "Incheon Subway Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ]
+  },
+  {
+   "name": "Ganseok",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Gyeongin Line System",
+    "Seoul Metropolitan Subway Line 1 Gyeongbu-Gyeongin System",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System Rapid"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Incheon Bus Terminal",
+   "lines": [
+    "Incheon Subway Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Incheon City Hall",
+   "lines": [
+    "Incheon Subway Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ]
+  },
+  {
+   "name": "Incheon Gajwa",
+   "lines": [
+    "Incheon Subway Line 2"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Jemulpo",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Gyeongin Line System",
+    "Seoul Metropolitan Subway Line 1 Gyeongbu-Gyeongin System",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System",
+    "Seoul Metropolitan Subway Line 1 Gyeongin Line System Rapid",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongbu System Rapid",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System Rapid"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Juan",
+   "lines": [
+    "Incheon Subway Line 2",
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Gyeongin Line System",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System",
+    "Seoul Metropolitan Subway Line 1 Gyeongin Line System Rapid",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongbu System Rapid",
+    "Seoul Metropolitan Subway Line 1 Limited Express Gyeongin-Gyeongbu System"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Juan National Industrial Complex",
+   "lines": [
+    "Incheon Subway Line 2"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Mansu",
+   "lines": [
+    "Incheon Subway Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Moraenae Market",
+   "lines": [
+    "Incheon Subway Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Munhak Sports Complex",
+   "lines": [
+    "Incheon Subway Line 1"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Namdong-gu Office",
+   "lines": [
+    "Incheon Subway Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Seokbawi Market",
+   "lines": [
+    "Incheon Subway Line 2"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Seokcheon Sageori",
+   "lines": [
+    "Incheon Subway Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Seonhak",
+   "lines": [
+    "Incheon Subway Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Sinyeonsu",
+   "lines": [
+    "Incheon Subway Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "West Woman's Community Center",
+   "lines": [
+    "Incheon Subway Line 2"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Woninjae",
+   "lines": [
+    "Incheon Subway Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 30,
+  "stations_with_exits": 30,
+  "exits": 126,
+  "lines": 12,
+  "routes": 13,
+  "entrance_candidates": 146
+ }
+}

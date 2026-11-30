@@ -1,0 +1,100 @@
+{
+ "country": "Kazakhstan",
+ "city": "Astana",
+ "bbox": [
+  51.1,
+  71.35,
+  51.2,
+  71.55
+ ],
+ "stations": [
+  {
+   "name": "Astana Arena",
+   "lines": [
+    "Astana LRT",
+    "Tarlan Astana"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Baiterek",
+   "lines": [
+    "Astana LRT",
+    "Tarlan Astana"
+   ],
+   "exits": []
+  },
+  {
+   "name": "House of Ministries",
+   "lines": [
+    "Astana LRT",
+    "Tarlan Astana"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Martial Arts Centre",
+   "lines": [
+    "Astana LRT",
+    "Tarlan Astana"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mynjyldyk Alley",
+   "lines": [
+    "Astana LRT",
+    "Tarlan Astana"
+   ],
+   "exits": []
+  },
+  {
+   "name": "National Museum",
+   "lines": [
+    "Astana LRT",
+    "Tarlan Astana"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nurly Zhol",
+   "lines": [
+    "Astana LRT",
+    "Tarlan Astana"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Syganak",
+   "lines": [
+    "Astana LRT",
+    "Tarlan Astana"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Theatre",
+   "lines": [
+    "Astana LRT",
+    "Tarlan Astana"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhibek Zholy",
+   "lines": [
+    "Astana LRT",
+    "Tarlan Astana"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 10,
+  "stations_with_exits": 0,
+  "exits": 0,
+  "lines": 2,
+  "routes": 2,
+  "entrance_candidates": 0
+ }
+}

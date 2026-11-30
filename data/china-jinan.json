@@ -1,0 +1,498 @@
+{
+ "country": "China",
+ "city": "Jinan",
+ "bbox": [
+  36.5,
+  116.8,
+  36.8,
+  117.2
+ ],
+ "stations": [
+  {
+   "name": "Anchengjie",
+   "lines": [
+    "Line 3",
+    "Line 6"
+   ],
+   "exits": [
+    "D"
+   ]
+  },
+  {
+   "name": "Bajianpu",
+   "lines": [
+    "Line 2",
+    "Line 3"
+   ],
+   "exits": [
+    "C",
+    "D",
+    "E",
+    "F"
+   ]
+  },
+  {
+   "name": "Baliqiao",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "F"
+   ]
+  },
+  {
+   "name": "Beiyuan",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Chuanliu",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Dingjiazhuang",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Erhuanxilu",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Fangte",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Huayuandonglu",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Jiluolu",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "F"
+   ]
+  },
+  {
+   "name": "Jinan Railway Station North",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D",
+    "E1"
+   ]
+  },
+  {
+   "name": "Jinandong Railway Station",
+   "lines": [
+    "Line 3",
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Laotun",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Lashan",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Lashannan",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "A（未开通）",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Lishanlu",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "B",
+    "G"
+   ]
+  },
+  {
+   "name": "Longao Building",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Longdong",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Mengjiazhuang",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Peijiaying",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Qujiazhuang",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Tantou",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Wangfuzhuang",
+   "lines": [
+    "Line 1",
+    "Line 2"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ]
+  },
+  {
+   "name": "Wangsheren",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Yikanglu",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Zhangmatun",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Zhuanshan Xilu",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "中央公园（在建）",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "二环北路（在建）",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "于家庄（在建）",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "会展中心（在建）",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "位里庄（在建）",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "八一立交桥（在建）",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "凤凰南路（在建）",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "北坦(在建)",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "华能路（在建）",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "历山路（在建）",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "F"
+   ]
+  },
+  {
+   "name": "商埠区西（在建）",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "奥体东路（在建）",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "孟王庄（在建）",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "山大路（在建）",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "文化中心（在建）",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "文旅城",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "林家庄（在建）",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "梁王东(在建)",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "气象局（在建）",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "水屯北路（在建）",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "洪家楼（在建）",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "洪楼广场（在建）",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "济南站（在建）",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "济南西站（在建）",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "清河北路（在建）",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "牧牛山公园（在建）",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "生产路",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "经一纬六（在建）",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "翻译学院（在建）",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "老屯（在建）",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "花园东路（在建）",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "软件园(在建)",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "都市阳台",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "黄河南岸（在建）",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "龙奥大厦（在建）",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "B"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 62,
+  "stations_with_exits": 27,
+  "exits": 65,
+  "lines": 5,
+  "routes": 7,
+  "entrance_candidates": 118
+ }
+}

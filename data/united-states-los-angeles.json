@@ -1,0 +1,434 @@
+{
+ "country": "United States",
+ "city": "Los Angeles",
+ "bbox": [
+  33.98,
+  -118.55,
+  34.1,
+  -118.15
+ ],
+ "stations": [
+  {
+   "name": "7th Street/Metro Center",
+   "lines": [
+    "A",
+    "B",
+    "D",
+    "E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "17th Street/SMC",
+   "lines": [
+    "E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "26th Street/Bergamot",
+   "lines": [
+    "E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Atlantic",
+   "lines": [
+    "E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Chinatown",
+   "lines": [
+    "A"
+   ],
+   "exits": [
+    "Chinatown Station"
+   ]
+  },
+  {
+   "name": "Civic Center/Grand Park",
+   "lines": [
+    "B",
+    "D"
+   ],
+   "exits": [
+    "Civic Center/Grand Park Station"
+   ]
+  },
+  {
+   "name": "Culver City",
+   "lines": [
+    "E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Downtown Santa Monica",
+   "lines": [
+    "E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "East LA Civic Center",
+   "lines": [
+    "E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Expo Park/USC",
+   "lines": [
+    "E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Expo/Bundy",
+   "lines": [
+    "E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Expo/Crenshaw",
+   "lines": [
+    "E",
+    "K"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Expo/La Brea",
+   "lines": [
+    "E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Expo/Sepulveda",
+   "lines": [
+    "E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Expo/Vermont",
+   "lines": [
+    "E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Expo/Western",
+   "lines": [
+    "E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Farmdale",
+   "lines": [
+    "E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Grand Avenue Arts/Bunker Hill",
+   "lines": [
+    "A",
+    "E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Grand/LATTC",
+   "lines": [
+    "A"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Heritage Square",
+   "lines": [
+    "A"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Historic Broadway",
+   "lines": [
+    "A",
+    "E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hyde Park",
+   "lines": [
+    "K"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Indiana",
+   "lines": [
+    "E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jefferson/USC",
+   "lines": [
+    "E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "La Cienega/Jefferson",
+   "lines": [
+    "E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "LATTC/Ortho Institute",
+   "lines": [
+    "E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Leimert Park",
+   "lines": [
+    "K"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Lincoln/Cypress",
+   "lines": [
+    "A"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Little Tokyo/Arts District",
+   "lines": [
+    "A",
+    "E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Maravilla",
+   "lines": [
+    "E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mariachi Plaza",
+   "lines": [
+    "E"
+   ],
+   "exits": [
+    "Mariachi Plaza Metro Station Entrance"
+   ]
+  },
+  {
+   "name": "Martin Luther King Jr.",
+   "lines": [
+    "K"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Palms",
+   "lines": [
+    "E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pershing Square",
+   "lines": [
+    "B",
+    "D"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pico",
+   "lines": [
+    "A",
+    "E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pico/Aliso",
+   "lines": [
+    "E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "San Pedro Street",
+   "lines": [
+    "A"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Slauson",
+   "lines": [
+    "A"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Soto",
+   "lines": [
+    "E"
+   ],
+   "exits": [
+    "Soto Station"
+   ]
+  },
+  {
+   "name": "Southwest Museum",
+   "lines": [
+    "A"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Union Station",
+   "lines": [
+    "A",
+    "B",
+    "D",
+    "Metrolink Orange County Line",
+    "Metrolink Ventura County Line",
+    "Metrolink Antelope Valley Line",
+    "Metrolink 91/Perris Valley Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Vermont/Beverly",
+   "lines": [
+    "B"
+   ],
+   "exits": [
+    "Vermont/Beverly Station"
+   ]
+  },
+  {
+   "name": "Vermont/Santa Monica",
+   "lines": [
+    "B"
+   ],
+   "exits": [
+    "Vermont/Santa Monica North Entrance",
+    "Vermont/Santa Monica South Entrance"
+   ]
+  },
+  {
+   "name": "Vermont/Sunset",
+   "lines": [
+    "B"
+   ],
+   "exits": [
+    "Vermont/Sunset Entrance",
+    "Vermont/Sunset Station"
+   ]
+  },
+  {
+   "name": "Vernon",
+   "lines": [
+    "A"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Washington",
+   "lines": [
+    "A"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Westlake/MacArthur Park",
+   "lines": [
+    "B",
+    "D"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Westwood/Rancho Park",
+   "lines": [
+    "E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wilshire/Fairfax",
+   "lines": [
+    "D"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wilshire/La Brea",
+   "lines": [
+    "D"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wilshire/La Cienega",
+   "lines": [
+    "D"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wilshire/Normandie",
+   "lines": [
+    "D"
+   ],
+   "exits": [
+    "Wilshire/Normandie Station"
+   ]
+  },
+  {
+   "name": "Wilshire/Vermont",
+   "lines": [
+    "B",
+    "D"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wilshire/Western",
+   "lines": [
+    "D"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 54,
+  "stations_with_exits": 8,
+  "exits": 10,
+  "lines": 9,
+  "routes": 11,
+  "entrance_candidates": 27
+ }
+}

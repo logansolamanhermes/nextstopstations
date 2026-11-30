@@ -1,0 +1,146 @@
+{
+ "country": "Georgia",
+ "city": "Tbilisi",
+ "bbox": [
+  41.68,
+  44.75,
+  41.8,
+  44.85
+ ],
+ "stations": [
+  {
+   "name": "300 Aragveli",
+   "lines": [
+    "Akhmeteli-Varketili Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Akhmeteli Theatre",
+   "lines": [
+    "Akhmeteli-Varketili Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Avlabari",
+   "lines": [
+    "Akhmeteli-Varketili Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Didube",
+   "lines": [
+    "Akhmeteli-Varketili Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ghrmaghele",
+   "lines": [
+    "Akhmeteli-Varketili Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gotsiridze",
+   "lines": [
+    "Akhmeteli-Varketili Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Guramishvili",
+   "lines": [
+    "Akhmeteli-Varketili Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Isani",
+   "lines": [
+    "Akhmeteli-Varketili Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Liberty Square",
+   "lines": [
+    "Akhmeteli-Varketili Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Marjanishvili",
+   "lines": [
+    "Akhmeteli-Varketili Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Medical University",
+   "lines": [
+    "Saburtalo Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nadzaledevi",
+   "lines": [
+    "Akhmeteli-Varketili Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rustaveli",
+   "lines": [
+    "Akhmeteli-Varketili Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sarajishvili",
+   "lines": [
+    "Akhmeteli-Varketili Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Station Square-1",
+   "lines": [
+    "Akhmeteli-Varketili Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Station Square-2",
+   "lines": [
+    "Saburtalo Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Technical University",
+   "lines": [
+    "Saburtalo Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tsereteli",
+   "lines": [
+    "Saburtalo Line"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 18,
+  "stations_with_exits": 0,
+  "exits": 0,
+  "lines": 2,
+  "routes": 2,
+  "entrance_candidates": 0
+ }
+}

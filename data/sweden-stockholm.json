@@ -1,0 +1,600 @@
+{
+ "country": "Sweden",
+ "city": "Stockholm",
+ "bbox": [
+  59.28,
+  17.95,
+  59.38,
+  18.1
+ ],
+ "stations": [
+  {
+   "name": "Abrahamsberg",
+   "lines": [
+    "Tunnelbana 19: Hagsätra - Hässelby strand",
+    "Tunnelbana 19: Hässelby strand - Hagsätra",
+    "Tunnelbana 17: Hässelby strand - Skarpnäck",
+    "Tunnelbana 17: Skarpnäck - Hässelby strand",
+    "Tunnelbana 18: Farsta strand - Hässelby strand",
+    "Tunnelbana 18: Hässelby strand - Farsta strand"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Alvik",
+   "lines": [
+    "Tunnelbana 19: Hagsätra - Hässelby strand",
+    "Tunnelbana 19: Hässelby strand - Hagsätra",
+    "Tunnelbana 17: Hässelby strand - Skarpnäck",
+    "Tunnelbana 17: Skarpnäck - Hässelby strand",
+    "Tunnelbana 18: Farsta strand - Hässelby strand",
+    "Tunnelbana 18: Hässelby strand - Farsta strand"
+   ],
+   "exits": [
+    "Alviks torg;Vidängsvägen",
+    "Tranebergsvägen"
+   ]
+  },
+  {
+   "name": "Aspudden",
+   "lines": [
+    "Tunnelbana 13: Norsborg - Ropsten",
+    "Tunnelbana 13: Ropsten - Norsborg"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Axelsberg",
+   "lines": [
+    "Tunnelbana 13: Norsborg - Ropsten",
+    "Tunnelbana 13: Ropsten - Norsborg"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Blåsut",
+   "lines": [
+    "Tunnelbana 18: Farsta strand - Hässelby strand",
+    "Tunnelbana 18: Hässelby strand - Farsta strand"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Duvbo",
+   "lines": [
+    "Tunnelbana 10: Hjulsta - Kungsträdgården",
+    "Tunnelbana 10: Kungsträdgården - Hjulsta"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Enskede gård",
+   "lines": [
+    "Tunnelbana 19: Hagsätra - Hässelby strand",
+    "Tunnelbana 19: Hässelby strand - Hagsätra"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fridhemsplan",
+   "lines": [
+    "Tunnelbana 19: Hagsätra - Hässelby strand",
+    "Tunnelbana 19: Hässelby strand - Hagsätra",
+    "Tunnelbana 17: Hässelby strand - Skarpnäck",
+    "Tunnelbana 17: Skarpnäck - Hässelby strand",
+    "Tunnelbana 18: Farsta strand - Hässelby strand",
+    "Tunnelbana 18: Hässelby strand - Farsta strand"
+   ],
+   "exits": [
+    "Drottningholmsvägen",
+    "Fleminggatan",
+    "Fridhemsgatan",
+    "Sankt Eriksgatan"
+   ]
+  },
+  {
+   "name": "Fruängen",
+   "lines": [
+    "Tunnelbana 14: Fruängen - Mörby centrum",
+    "Tunnelbana 14: Mörby centrum - Fruängen"
+   ],
+   "exits": [
+    "Fruängsplan",
+    "Fruängstorget"
+   ]
+  },
+  {
+   "name": "Gamla stan",
+   "lines": [
+    "Tunnelbana 13: Norsborg - Ropsten",
+    "Tunnelbana 13: Ropsten - Norsborg",
+    "Tunnelbana 14: Fruängen - Mörby centrum",
+    "Tunnelbana 14: Mörby centrum - Fruängen",
+    "Tunnelbana 19: Hagsätra - Hässelby strand",
+    "Tunnelbana 19: Hässelby strand - Hagsätra",
+    "Tunnelbana 17: Hässelby strand - Skarpnäck",
+    "Tunnelbana 17: Skarpnäck - Hässelby strand",
+    "Tunnelbana 18: Farsta strand - Hässelby strand",
+    "Tunnelbana 18: Hässelby strand - Farsta strand"
+   ],
+   "exits": [
+    "Munkbroleden",
+    "Mälartorget",
+    "Riddarholmen"
+   ]
+  },
+  {
+   "name": "Globen",
+   "lines": [
+    "Tvärbanan 30: Sickla - Solna station",
+    "Tvärbanan 30: Solna station - Sickla",
+    "Tunnelbana 19: Hagsätra - Hässelby strand",
+    "Tunnelbana 19: Hässelby strand - Hagsätra"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gullmarsplan",
+   "lines": [
+    "Tvärbanan 30: Sickla - Solna station",
+    "Tvärbanan 30: Solna station - Sickla",
+    "Tunnelbana 19: Hagsätra - Hässelby strand",
+    "Tunnelbana 19: Hässelby strand - Hagsätra",
+    "Tunnelbana 17: Hässelby strand - Skarpnäck",
+    "Tunnelbana 17: Skarpnäck - Hässelby strand",
+    "Tunnelbana 18: Farsta strand - Hässelby strand",
+    "Tunnelbana 18: Hässelby strand - Farsta strand"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gärdet",
+   "lines": [
+    "Tunnelbana 13: Norsborg - Ropsten",
+    "Tunnelbana 13: Ropsten - Norsborg"
+   ],
+   "exits": [
+    "Brantingsgatan;Askrikegatan"
+   ]
+  },
+  {
+   "name": "Hallonbergen",
+   "lines": [
+    "Tunnelbana 11: Akalla - Kungsträdgården",
+    "Tunnelbana 11: Kungsträdgården - Akalla"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hornstull",
+   "lines": [
+    "Tunnelbana 13: Norsborg - Ropsten",
+    "Tunnelbana 13: Ropsten - Norsborg",
+    "Tunnelbana 14: Fruängen - Mörby centrum",
+    "Tunnelbana 14: Mörby centrum - Fruängen"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Huvudsta",
+   "lines": [
+    "Tunnelbana 10: Hjulsta - Kungsträdgården",
+    "Tunnelbana 10: Kungsträdgården - Hjulsta"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hägerstensåsen",
+   "lines": [
+    "Tunnelbana 14: Fruängen - Mörby centrum",
+    "Tunnelbana 14: Mörby centrum - Fruängen"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hötorget",
+   "lines": [
+    "Tunnelbana 19: Hagsätra - Hässelby strand",
+    "Tunnelbana 19: Hässelby strand - Hagsätra",
+    "Tunnelbana 17: Hässelby strand - Skarpnäck",
+    "Tunnelbana 17: Skarpnäck - Hässelby strand",
+    "Tunnelbana 18: Farsta strand - Hässelby strand",
+    "Tunnelbana 18: Hässelby strand - Farsta strand"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Karlaplan",
+   "lines": [
+    "Tunnelbana 13: Norsborg - Ropsten",
+    "Tunnelbana 13: Ropsten - Norsborg"
+   ],
+   "exits": [
+    "Valhallavägen"
+   ]
+  },
+  {
+   "name": "Kristineberg",
+   "lines": [
+    "Tunnelbana 19: Hagsätra - Hässelby strand",
+    "Tunnelbana 19: Hässelby strand - Hagsätra",
+    "Tunnelbana 17: Hässelby strand - Skarpnäck",
+    "Tunnelbana 17: Skarpnäck - Hässelby strand",
+    "Tunnelbana 18: Farsta strand - Hässelby strand",
+    "Tunnelbana 18: Hässelby strand - Farsta strand"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kungsträdgården",
+   "lines": [
+    "Tunnelbana 11: Akalla - Kungsträdgården",
+    "Tunnelbana 11: Kungsträdgården - Akalla",
+    "Tunnelbana 10: Hjulsta - Kungsträdgården",
+    "Tunnelbana 10: Kungsträdgården - Hjulsta"
+   ],
+   "exits": [
+    "Jakobsgatan"
+   ]
+  },
+  {
+   "name": "Liljeholmen",
+   "lines": [
+    "Tunnelbana 13: Norsborg - Ropsten",
+    "Tunnelbana 13: Ropsten - Norsborg",
+    "Tvärbanan 30: Sickla - Solna station",
+    "Tunnelbana 14: Fruängen - Mörby centrum",
+    "Tunnelbana 14: Mörby centrum - Fruängen"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mariatorget",
+   "lines": [
+    "Tunnelbana 13: Norsborg - Ropsten",
+    "Tunnelbana 13: Ropsten - Norsborg",
+    "Tunnelbana 14: Fruängen - Mörby centrum",
+    "Tunnelbana 14: Mörby centrum - Fruängen"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Medborgarplatsen",
+   "lines": [
+    "Tunnelbana 19: Hagsätra - Hässelby strand",
+    "Tunnelbana 19: Hässelby strand - Hagsätra",
+    "Tunnelbana 17: Hässelby strand - Skarpnäck",
+    "Tunnelbana 17: Skarpnäck - Hässelby strand",
+    "Tunnelbana 18: Farsta strand - Hässelby strand",
+    "Tunnelbana 18: Hässelby strand - Farsta strand"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Midsommarkransen",
+   "lines": [
+    "Tunnelbana 14: Fruängen - Mörby centrum",
+    "Tunnelbana 14: Mörby centrum - Fruängen"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mälarhöjden",
+   "lines": [
+    "Tunnelbana 13: Norsborg - Ropsten",
+    "Tunnelbana 13: Ropsten - Norsborg"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Näckrosen",
+   "lines": [
+    "Tunnelbana 11: Akalla - Kungsträdgården",
+    "Tunnelbana 11: Kungsträdgården - Akalla"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Odenplan",
+   "lines": [
+    "Tunnelbana 19: Hagsätra - Hässelby strand",
+    "Tunnelbana 19: Hässelby strand - Hagsätra",
+    "Tunnelbana 17: Hässelby strand - Skarpnäck",
+    "Tunnelbana 17: Skarpnäck - Hässelby strand",
+    "Tunnelbana 18: Farsta strand - Hässelby strand",
+    "Tunnelbana 18: Hässelby strand - Farsta strand"
+   ],
+   "exits": [
+    "Norrtullsgatan/Karlsbergsvägen",
+    "Upplandsgatan/Karlsbergsvägen",
+    "Västmannagatan/Karlbergsvägen"
+   ]
+  },
+  {
+   "name": "Rådhuset",
+   "lines": [
+    "Tunnelbana 11: Akalla - Kungsträdgården",
+    "Tunnelbana 11: Kungsträdgården - Akalla",
+    "Tunnelbana 10: Hjulsta - Kungsträdgården",
+    "Tunnelbana 10: Kungsträdgården - Hjulsta"
+   ],
+   "exits": [
+    "Hantverkargatan",
+    "Kungsholmsgatan",
+    "Kungsklippan",
+    "Polhelmsgatan;Bergsgatan"
+   ]
+  },
+  {
+   "name": "Rådmansgatan",
+   "lines": [
+    "Tunnelbana 19: Hagsätra - Hässelby strand",
+    "Tunnelbana 19: Hässelby strand - Hagsätra",
+    "Tunnelbana 17: Hässelby strand - Skarpnäck",
+    "Tunnelbana 17: Skarpnäck - Hässelby strand",
+    "Tunnelbana 18: Farsta strand - Hässelby strand",
+    "Tunnelbana 18: Hässelby strand - Farsta strand"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sandsborg",
+   "lines": [
+    "Tunnelbana 18: Farsta strand - Hässelby strand",
+    "Tunnelbana 18: Hässelby strand - Farsta strand"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sankt Eriksplan",
+   "lines": [
+    "Tunnelbana 19: Hagsätra - Hässelby strand",
+    "Tunnelbana 19: Hässelby strand - Hagsätra",
+    "Tunnelbana 17: Hässelby strand - Skarpnäck",
+    "Tunnelbana 17: Skarpnäck - Hässelby strand",
+    "Tunnelbana 18: Farsta strand - Hässelby strand",
+    "Tunnelbana 18: Hässelby strand - Farsta strand"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Skanstull",
+   "lines": [
+    "Tunnelbana 19: Hagsätra - Hässelby strand",
+    "Tunnelbana 19: Hässelby strand - Hagsätra",
+    "Tunnelbana 17: Hässelby strand - Skarpnäck",
+    "Tunnelbana 17: Skarpnäck - Hässelby strand",
+    "Tunnelbana 18: Farsta strand - Hässelby strand",
+    "Tunnelbana 18: Hässelby strand - Farsta strand"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Skärmarbrink",
+   "lines": [
+    "Tunnelbana 17: Hässelby strand - Skarpnäck",
+    "Tunnelbana 17: Skarpnäck - Hässelby strand",
+    "Tunnelbana 18: Farsta strand - Hässelby strand",
+    "Tunnelbana 18: Hässelby strand - Farsta strand"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Slussen",
+   "lines": [
+    "Tunnelbana 13: Norsborg - Ropsten",
+    "Tunnelbana 13: Ropsten - Norsborg",
+    "Tunnelbana 14: Fruängen - Mörby centrum",
+    "Tunnelbana 14: Mörby centrum - Fruängen",
+    "Tunnelbana 19: Hagsätra - Hässelby strand",
+    "Tunnelbana 19: Hässelby strand - Hagsätra",
+    "Tunnelbana 17: Hässelby strand - Skarpnäck",
+    "Tunnelbana 17: Skarpnäck - Hässelby strand",
+    "Tunnelbana 18: Farsta strand - Hässelby strand",
+    "Tunnelbana 18: Hässelby strand - Farsta strand"
+   ],
+   "exits": [
+    "Götgatan"
+   ]
+  },
+  {
+   "name": "Sockenplan",
+   "lines": [
+    "Tunnelbana 19: Hagsätra - Hässelby strand",
+    "Tunnelbana 19: Hässelby strand - Hagsätra"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Solna centrum",
+   "lines": [
+    "Tunnelbana 11: Akalla - Kungsträdgården",
+    "Tunnelbana 11: Kungsträdgården - Akalla"
+   ],
+   "exits": [
+    "Bussterminal",
+    "Solnahallen;Skytteholms IP;Bussterminal"
+   ]
+  },
+  {
+   "name": "Solna strand",
+   "lines": [
+    "Tunnelbana 10: Hjulsta - Kungsträdgården",
+    "Tunnelbana 10: Kungsträdgården - Hjulsta"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Stadion",
+   "lines": [
+    "Tunnelbana 14: Fruängen - Mörby centrum",
+    "Tunnelbana 14: Mörby centrum - Fruängen"
+   ],
+   "exits": [
+    "Musikhögskolan;Idrottshögskolan;Stadion",
+    "Valhallavägen;Grev Turegatan",
+    "Valhallavägens mitt"
+   ]
+  },
+  {
+   "name": "Stadshagen",
+   "lines": [
+    "Tunnelbana 11: Akalla - Kungsträdgården",
+    "Tunnelbana 11: Kungsträdgården - Akalla",
+    "Tunnelbana 10: Hjulsta - Kungsträdgården",
+    "Tunnelbana 10: Kungsträdgården - Hjulsta"
+   ],
+   "exits": [
+    "31662",
+    "Mariedalsvägen",
+    "Stadshagen;Idrottsplats",
+    "Trafikförvaltningen/Kellgrensgatan"
+   ]
+  },
+  {
+   "name": "Stora mossen",
+   "lines": [
+    "Tunnelbana 19: Hagsätra - Hässelby strand",
+    "Tunnelbana 19: Hässelby strand - Hagsätra",
+    "Tunnelbana 17: Hässelby strand - Skarpnäck",
+    "Tunnelbana 17: Skarpnäck - Hässelby strand",
+    "Tunnelbana 18: Farsta strand - Hässelby strand",
+    "Tunnelbana 18: Hässelby strand - Farsta strand"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sundbybergs centrum",
+   "lines": [
+    "Tvärbanan 30: Sickla - Solna station",
+    "Tunnelbana 10: Hjulsta - Kungsträdgården",
+    "Tunnelbana 10: Kungsträdgården - Hjulsta"
+   ],
+   "exits": []
+  },
+  {
+   "name": "T-Centralen",
+   "lines": [
+    "Tunnelbana 13: Norsborg - Ropsten",
+    "Tunnelbana 13: Ropsten - Norsborg",
+    "Tunnelbana 11: Akalla - Kungsträdgården",
+    "Tunnelbana 11: Kungsträdgården - Akalla",
+    "Tunnelbana 14: Fruängen - Mörby centrum",
+    "Tunnelbana 14: Mörby centrum - Fruängen",
+    "Tunnelbana 10: Hjulsta - Kungsträdgården",
+    "Tunnelbana 10: Kungsträdgården - Hjulsta",
+    "Tunnelbana 19: Hagsätra - Hässelby strand",
+    "Tunnelbana 19: Hässelby strand - Hagsätra",
+    "Tunnelbana 17: Hässelby strand - Skarpnäck",
+    "Tunnelbana 17: Skarpnäck - Hässelby strand",
+    "Tunnelbana 18: Farsta strand - Hässelby strand",
+    "Tunnelbana 18: Hässelby strand - Farsta strand"
+   ],
+   "exits": [
+    "Drottninggatan",
+    "Klarabergsgatan",
+    "Sergels torg",
+    "Vasagatan",
+    "Vasagatan Centralstationen"
+   ]
+  },
+  {
+   "name": "Tekniska högskolan",
+   "lines": [
+    "Tunnelbana 14: Fruängen - Mörby centrum",
+    "Tunnelbana 14: Mörby centrum - Fruängen"
+   ],
+   "exits": [
+    "Bussterminal/Valhallavägen",
+    "Danderydsgatan",
+    "Tekniska högskolan/Roslagsbanan"
+   ]
+  },
+  {
+   "name": "Telefonplan",
+   "lines": [
+    "Tunnelbana 14: Fruängen - Mörby centrum",
+    "Tunnelbana 14: Mörby centrum - Fruängen"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Thorildsplan",
+   "lines": [
+    "Tunnelbana 19: Hagsätra - Hässelby strand",
+    "Tunnelbana 19: Hässelby strand - Hagsätra",
+    "Tunnelbana 17: Hässelby strand - Skarpnäck",
+    "Tunnelbana 17: Skarpnäck - Hässelby strand",
+    "Tunnelbana 18: Farsta strand - Hässelby strand",
+    "Tunnelbana 18: Hässelby strand - Farsta strand"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Universitetet",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Västertorp",
+   "lines": [
+    "Tunnelbana 14: Fruängen - Mörby centrum",
+    "Tunnelbana 14: Mörby centrum - Fruängen"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Västra skogen",
+   "lines": [
+    "Tunnelbana 11: Akalla - Kungsträdgården",
+    "Tunnelbana 11: Kungsträdgården - Akalla",
+    "Tunnelbana 10: Hjulsta - Kungsträdgården",
+    "Tunnelbana 10: Kungsträdgården - Hjulsta"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zinkensdamm",
+   "lines": [
+    "Tunnelbana 13: Norsborg - Ropsten",
+    "Tunnelbana 13: Ropsten - Norsborg",
+    "Tunnelbana 14: Fruängen - Mörby centrum",
+    "Tunnelbana 14: Mörby centrum - Fruängen"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Örnsberg",
+   "lines": [
+    "Tunnelbana 13: Norsborg - Ropsten",
+    "Tunnelbana 13: Ropsten - Norsborg"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Östermalmstorg",
+   "lines": [
+    "Tunnelbana 13: Norsborg - Ropsten",
+    "Tunnelbana 13: Ropsten - Norsborg",
+    "Tunnelbana 14: Fruängen - Mörby centrum",
+    "Tunnelbana 14: Mörby centrum - Fruängen"
+   ],
+   "exits": [
+    "Grev Turegatan 6",
+    "Norrmalmstorg",
+    "Nybrogatan",
+    "Sibyllegatan 27",
+    "Stureplan;Biblioteksgatan;Kungsgatan",
+    "Stureplan;Birger Jarlsgatan"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 52,
+  "stations_with_exits": 16,
+  "exits": 45,
+  "lines": 16,
+  "routes": 18,
+  "entrance_candidates": 156
+ }
+}

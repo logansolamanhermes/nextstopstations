@@ -1,0 +1,63 @@
+{
+ "country": "Italy",
+ "city": "Catania",
+ "bbox": [
+  37.5,
+  15.05,
+  37.52,
+  15.1
+ ],
+ "stations": [
+  {
+   "name": "Cibali",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Giovanni XXIII",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Italia",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Porto",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "San Nullo",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Stesicoro",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "Corso Sicilia - Piazza della Repubblica",
+    "Stesicoro (Metro FCE)"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 6,
+  "stations_with_exits": 1,
+  "exits": 2,
+  "lines": 1,
+  "routes": 1,
+  "entrance_candidates": 3
+ }
+}

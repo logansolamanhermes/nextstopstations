@@ -1,0 +1,275 @@
+{
+ "country": "Japan",
+ "city": "Yokohama",
+ "bbox": [
+  35.4,
+  139.55,
+  35.55,
+  139.7
+ ],
+ "stations": [
+  {
+   "name": "Bandobashi",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Center Minami",
+   "lines": [
+    "Blue Line",
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gumyoji",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Higashi-hakuraku",
+   "lines": [
+    "Toyoko Bypass Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Isezaki-chojamachi",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kaminagaya",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kamiooka",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "B"
+   ]
+  },
+  {
+   "name": "Kannai",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "Subway Kannai Station Elevator",
+    "出入口6",
+    "出入口7"
+   ]
+  },
+  {
+   "name": "Katakuracho",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Kishine-koen",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kita-shin-yokohama",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Konan-chuo",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "Maioka",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Maita",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mitsuzawa-kamicho",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mitsuzawa-shimocho",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Nakamachidai",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nippa",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sakuragicho",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "北2",
+    "北3",
+    "南1",
+    "南2A",
+    "南2B"
+   ]
+  },
+  {
+   "name": "Shimonagaya",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Shin-yokohama",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "3",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Takashimacho",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Takata",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Tsuzuki-fureainooka",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yokohama",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "2",
+    "5",
+    "6",
+    "7",
+    "9",
+    "北4",
+    "北6",
+    "北7",
+    "南1",
+    "南2",
+    "南4",
+    "南5",
+    "南6",
+    "南7",
+    "南8",
+    "南9"
+   ]
+  },
+  {
+   "name": "Yoshinocho",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "2",
+    "4"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 26,
+  "stations_with_exits": 15,
+  "exits": 57,
+  "lines": 3,
+  "routes": 7,
+  "entrance_candidates": 99
+ }
+}

@@ -1,0 +1,263 @@
+{
+ "country": "United States",
+ "city": "Boston",
+ "bbox": [
+  42.32,
+  -71.12,
+  42.4,
+  -71.04
+ ],
+ "stations": [
+  {
+   "name": "Andrew",
+   "lines": [
+    "MBTA Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Aquarium",
+   "lines": [
+    "MBTA Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Arlington",
+   "lines": [
+    "MBTA Green Line (B)",
+    "MBTA Green Line (C)",
+    "MBTA Green Line (D)",
+    "MBTA Green Line (E)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bowdoin",
+   "lines": [
+    "MBTA Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Boylston",
+   "lines": [
+    "MBTA Green Line (B)",
+    "MBTA Green Line (C)",
+    "MBTA Green Line (D)",
+    "MBTA Green Line (E)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Broadway",
+   "lines": [
+    "MBTA Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Central",
+   "lines": [
+    "MBTA Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Chinatown",
+   "lines": [
+    "MBTA Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Copley",
+   "lines": [
+    "MBTA Green Line (B)",
+    "MBTA Green Line (C)",
+    "MBTA Green Line (D)",
+    "MBTA Green Line (E)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Downtown Crossing",
+   "lines": [
+    "MBTA Red Line",
+    "MBTA Orange Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Government Center",
+   "lines": [
+    "MBTA Blue Line",
+    "MBTA Green Line (B)",
+    "MBTA Green Line (C)",
+    "MBTA Green Line (D)",
+    "MBTA Green Line (E)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Harvard",
+   "lines": [
+    "MBTA Red Line"
+   ],
+   "exits": [
+    "Church Street - Johnston Gate",
+    "Church Street - West"
+   ]
+  },
+  {
+   "name": "Haymarket",
+   "lines": [
+    "MBTA Orange Line",
+    "MBTA Green Line (D)",
+    "MBTA Green Line (E)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Heath Street",
+   "lines": [
+    "MBTA Green Line (E)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hynes Convention Center",
+   "lines": [
+    "MBTA Green Line (B)",
+    "MBTA Green Line (C)",
+    "MBTA Green Line (D)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kendall/MIT",
+   "lines": [
+    "MBTA Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kenmore",
+   "lines": [
+    "MBTA Green Line (B)",
+    "MBTA Green Line (C)",
+    "MBTA Green Line (D)"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Lechmere",
+   "lines": [
+    "MBTA Green Line (D)",
+    "MBTA Green Line (E)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "North Station",
+   "lines": [
+    "MBTA Orange Line",
+    "MBTA Green Line (D)",
+    "MBTA Green Line (E)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Park Street",
+   "lines": [
+    "MBTA Red Line",
+    "MBTA Green Line (B)",
+    "MBTA Green Line (C)",
+    "MBTA Green Line (D)",
+    "MBTA Green Line (E)"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "8"
+   ]
+  },
+  {
+   "name": "Porter",
+   "lines": [
+    "MBTA Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Prudential",
+   "lines": [
+    "MBTA Green Line (E)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "State",
+   "lines": [
+    "MBTA Blue Line",
+    "MBTA Orange Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Symphony",
+   "lines": [
+    "MBTA Green Line (E)"
+   ],
+   "exits": [
+    "Massachusetts Avenue",
+    "Southwest Corridor Park"
+   ]
+  },
+  {
+   "name": "Tufts Medical Center",
+   "lines": [
+    "MBTA Orange Line"
+   ],
+   "exits": [
+    "Tufts Medical Center Washington Street Entrance"
+   ]
+  },
+  {
+   "name": "Union Square",
+   "lines": [
+    "MBTA Green Line (D)"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 26,
+  "stations_with_exits": 7,
+  "exits": 26,
+  "lines": 7,
+  "routes": 7,
+  "entrance_candidates": 54
+ }
+}

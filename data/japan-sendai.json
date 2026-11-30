@@ -1,0 +1,297 @@
+{
+ "country": "Japan",
+ "city": "Sendai",
+ "bbox": [
+  38.2,
+  140.8,
+  38.35,
+  141.0
+ ],
+ "stations": [
+  {
+   "name": "Aoba-dori Ichibancho",
+   "lines": [
+    "Tozai Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Aobayama",
+   "lines": [
+    "Tozai Line"
+   ],
+   "exits": [
+    "北1出口",
+    "南1出口"
+   ]
+  },
+  {
+   "name": "Arai",
+   "lines": [
+    "Tozai Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Asahigaoka",
+   "lines": [
+    "Namboku Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Atagobashi",
+   "lines": [
+    "Namboku Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dainohara",
+   "lines": [
+    "Namboku Line"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Hirose-dori",
+   "lines": [
+    "Namboku Line"
+   ],
+   "exits": [
+    "Hirose-dori Sta. East Exit No.1",
+    "Hirose-dori Sta. East Exit No.2",
+    "Hirose-dori Sta. West Exit No.1",
+    "Hirose-dori Sta. West Exit No.2",
+    "Hirose-dori Sta. West Exit No.3",
+    "Hirose-dori Sta. West Exit No.4",
+    "Hirose-dori Sta. West Exit No.5",
+    "Hirose-dori Sta. West Exit No.6"
+   ]
+  },
+  {
+   "name": "International Center",
+   "lines": [
+    "Tozai Line"
+   ],
+   "exits": [
+    "北1出口",
+    "南1出口(展示棟口)",
+    "東1出口(広瀬川口)",
+    "西1出口"
+   ]
+  },
+  {
+   "name": "Itsutsubashi",
+   "lines": [
+    "Namboku Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "Itsutsubashi Sta. South Exit No.1",
+    "Itsutsubashi Sta. South Exit No.2"
+   ]
+  },
+  {
+   "name": "Izumi-Chuo",
+   "lines": [
+    "Namboku Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kawaramachi",
+   "lines": [
+    "Namboku Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kawauchi",
+   "lines": [
+    "Tozai Line"
+   ],
+   "exits": [
+    "北1出口",
+    "南1出口",
+    "南2出口"
+   ]
+  },
+  {
+   "name": "Kita-Sendai",
+   "lines": [
+    "Namboku Line"
+   ],
+   "exits": [
+    "North 1 Exit",
+    "North 1 Exit (Elevator)",
+    "South 1 Exit"
+   ]
+  },
+  {
+   "name": "Kita-Yobancho",
+   "lines": [
+    "Namboku Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kotodai-Koen",
+   "lines": [
+    "Namboku Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "Kotodai Park Sta. Elevator Exit",
+    "Kotodai Park Sta. North Exit No.1",
+    "Kotodai Park Sta. North Exit No.2",
+    "Kotodai Park Sta. South Exit No.1",
+    "Kotodai Park Sta. South Exit No.2",
+    "Kotodai Park Sta. South Exit No.3",
+    "Kotodai Park Sta. South Exit No.4"
+   ]
+  },
+  {
+   "name": "Kuromatsu",
+   "lines": [
+    "Namboku Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Miyagino-dori",
+   "lines": [
+    "Tozai Line"
+   ],
+   "exits": [
+    "Miyagino-dori Sta. North 1 Exit",
+    "Miyagino-dori Sta. North 2 Exit",
+    "Miyagino-dori Sta. South 1 Exit"
+   ]
+  },
+  {
+   "name": "Nagamachi",
+   "lines": [
+    "Namboku Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nagamachi-Itchome",
+   "lines": [
+    "Namboku Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nagamachi-Minami",
+   "lines": [
+    "Namboku Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Omachi Nishi-koen",
+   "lines": [
+    "Tozai Line"
+   ],
+   "exits": [
+    "東1出口",
+    "西1出口"
+   ]
+  },
+  {
+   "name": "Oroshimachi",
+   "lines": [
+    "Tozai Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rembo",
+   "lines": [
+    "Tozai Line"
+   ],
+   "exits": [
+    "Rembo Sta. East 1 Exit",
+    "Rembo Sta. West 1 Exit"
+   ]
+  },
+  {
+   "name": "Rokuchonome",
+   "lines": [
+    "Tozai Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sendai",
+   "lines": [
+    "Tozai Line",
+    "Namboku Line"
+   ],
+   "exits": [
+    "Aoba-dori Sta. Elevator Exit",
+    "Aobadori Sta. Exit No.2",
+    "Subway Sendai Sta. South 1 Exit",
+    "Subway Sendai Sta. West 1 Exit",
+    "南3a",
+    "南3b",
+    "南4",
+    "南5",
+    "南6"
+   ]
+  },
+  {
+   "name": "Tomizawa",
+   "lines": [
+    "Namboku Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yagiyama Zoological Park",
+   "lines": [
+    "Tozai Line"
+   ],
+   "exits": [
+    "中央1出口",
+    "中央2出口",
+    "東1出口",
+    "東2出口",
+    "西1出口"
+   ]
+  },
+  {
+   "name": "Yakushido",
+   "lines": [
+    "Tozai Line"
+   ],
+   "exits": [
+    "Subway Yakushido Sta. North 1 Exit",
+    "Subway Yakushido Sta. South 1 Exit"
+   ]
+  },
+  {
+   "name": "Yaotome",
+   "lines": [
+    "Namboku Line"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 29,
+  "stations_with_exits": 14,
+  "exits": 59,
+  "lines": 2,
+  "routes": 2,
+  "entrance_candidates": 68
+ }
+}

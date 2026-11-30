@@ -1,0 +1,98 @@
+{
+ "country": "India",
+ "city": "Jaipur",
+ "bbox": [
+  26.8,
+  75.7,
+  27.0,
+  75.9
+ ],
+ "stations": [
+  {
+   "name": "Ambabadi Metro (u/c)",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Badi Chaupar",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "Metro Station Gate (Entry & Exit)",
+    "Metro Station Gate No.4 (Entry & Exit)"
+   ]
+  },
+  {
+   "name": "Chandpole",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Choti Chaupar",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Civil Lines",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Manasarovar",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "New Aatish Market",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Railway Station",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shyam Nagar",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sindhi Camp",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Vivek Vihar",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 11,
+  "stations_with_exits": 1,
+  "exits": 2,
+  "lines": 1,
+  "routes": 2,
+  "entrance_candidates": 4
+ }
+}

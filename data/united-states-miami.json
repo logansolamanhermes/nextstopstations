@@ -1,0 +1,87 @@
+{
+ "country": "United States",
+ "city": "Miami",
+ "bbox": [
+  25.75,
+  -80.25,
+  25.82,
+  -80.18
+ ],
+ "stations": [
+  {
+   "name": "Allapattah",
+   "lines": [
+    "Green Line",
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Brickell",
+   "lines": [
+    "Green Line",
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Culmer",
+   "lines": [
+    "Green Line",
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Earlington Heights",
+   "lines": [
+    "Green Line",
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Government Center",
+   "lines": [
+    "Green Line",
+    "Orange Line",
+    "MDT Omni Loop",
+    "MDT Inner Loop",
+    "MDT Brickell Loop"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Historic Overtown/Lyric Theatre",
+   "lines": [
+    "Green Line",
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Santa Clara",
+   "lines": [
+    "Green Line",
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "UHealth | Jackson",
+   "lines": [
+    "Green Line",
+    "Orange Line"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 8,
+  "stations_with_exits": 0,
+  "exits": 0,
+  "lines": 5,
+  "routes": 5,
+  "entrance_candidates": 0
+ }
+}

@@ -1,0 +1,288 @@
+{
+ "country": "Germany",
+ "city": "Nuremberg",
+ "bbox": [
+  49.4,
+  11.05,
+  49.48,
+  11.12
+ ],
+ "stations": [
+  {
+   "name": "Aufseßplatz",
+   "lines": [
+    "U1"
+   ],
+   "exits": [
+    "Aufseßplatz, Breitscheidstraße, Wiesenstraße",
+    "Kopernikusplatz, Landgrabenstraße",
+    "Wölckernstraße, Pillenreutherstraße"
+   ]
+  },
+  {
+   "name": "Bauernfeindstraße",
+   "lines": [
+    "U1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bärenschanze",
+   "lines": [
+    "U1"
+   ],
+   "exits": [
+    "Glockendonstraße",
+    "Troststraße"
+   ]
+  },
+  {
+   "name": "Frankenstraße",
+   "lines": [
+    "U1"
+   ],
+   "exits": [
+    "Frankenstraße, Huldstraße",
+    "Frankenstraße, Katzwanger Straße",
+    "Lothringer Straße",
+    "Pillenreuther Straße, Sperberstraße"
+   ]
+  },
+  {
+   "name": "Friedrich-Ebert-Platz",
+   "lines": [],
+   "exits": [
+    "Bucher Straße, Archivstraße",
+    "Bucher Straße, Pirkheimerstraße",
+    "Kirchenweg, Rückertstraße"
+   ]
+  },
+  {
+   "name": "Gostenhof",
+   "lines": [
+    "U1"
+   ],
+   "exits": [
+    "Dilherrstraße, Versorgungsamt",
+    "Eberhardshofstraße, Obere Kanalstraße",
+    "Kernstraße",
+    "Willstraße, Saldorferstraße"
+   ]
+  },
+  {
+   "name": "Hasenbuck",
+   "lines": [
+    "U1"
+   ],
+   "exits": [
+    "Ingolstädter Straße, DB Werk Nürnberg Süd"
+   ]
+  },
+  {
+   "name": "Herrnhütte",
+   "lines": [],
+   "exits": [
+    "Äußere Bayreuther Straße, Jungermannstraße",
+    "Äußere Bayreuther Straße, Pirnaer Straße"
+   ]
+  },
+  {
+   "name": "Kaulbachplatz",
+   "lines": [],
+   "exits": [
+    "Rollnerstraße, Friedrichstraße",
+    "Uhlandstraße, Kaulbachstraße"
+   ]
+  },
+  {
+   "name": "Klinikum Nord",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Lorenzkirche",
+   "lines": [
+    "U1"
+   ],
+   "exits": [
+    "Kaiserstraße Hauptmarkt",
+    "Karolinenstraße"
+   ]
+  },
+  {
+   "name": "Maffeiplatz",
+   "lines": [],
+   "exits": [
+    "Gudrunstraße",
+    "Gudrunstraße, Lutherplatz",
+    "Maffeiplatz, Halskestraße",
+    "Siemensstraße, Halskestraße",
+    "Zwinglistraße, Lutherplatz"
+   ]
+  },
+  {
+   "name": "Maxfeld",
+   "lines": [],
+   "exits": [
+    "Parkstraße, Löbleinstraße",
+    "Rollnerstraße, Schlüsselfelderstraße"
+   ]
+  },
+  {
+   "name": "Messe",
+   "lines": [
+    "U1"
+   ],
+   "exits": [
+    "Centrum",
+    "Langwasser"
+   ]
+  },
+  {
+   "name": "Nordostbahnhof",
+   "lines": [
+    "U2"
+   ],
+   "exits": [
+    "Bessemerstraße Kieslingstraße",
+    "Elbinger Straße",
+    "Leipziger Platz",
+    "Mommsenstraße"
+   ]
+  },
+  {
+   "name": "Nordwestring",
+   "lines": [
+    "U3"
+   ],
+   "exits": [
+    "Bielefelder Straße",
+    "Heimerichstraße"
+   ]
+  },
+  {
+   "name": "Nürnberg Hauptbahnhof",
+   "lines": [
+    "U1",
+    "U2",
+    "U3"
+   ],
+   "exits": [
+    "Bahnhofsstraße Gleißbühlstraße",
+    "Eilgutstraße Frauentorgraben",
+    "Mittelhalle"
+   ]
+  },
+  {
+   "name": "Opernhaus",
+   "lines": [
+    "U2",
+    "U3"
+   ],
+   "exits": [
+    "Germanisches Nationalmuseum",
+    "Opernhaus Schauspielhaus",
+    "Staatstheater Nürnberg",
+    "Verkehrsmuseum"
+   ]
+  },
+  {
+   "name": "Plärrer",
+   "lines": [
+    "U1",
+    "U2",
+    "U3"
+   ],
+   "exits": [
+    "Dennerstraße Nördliche Fürther Straße",
+    "Fürther Tor",
+    "Gostenhofer Hauptstraße",
+    "Rothenburger Straße Elsnerstraße",
+    "Rothenburger Straße Südliche Fürther Straße",
+    "Spittlertorgraben",
+    "Zufuhrstraße Frauentorgraben"
+   ]
+  },
+  {
+   "name": "Rathenauplatz",
+   "lines": [
+    "U2",
+    "U3"
+   ],
+   "exits": [
+    "Altstadt Innere Cramer-Klett-Straße",
+    "Bayreuther Straße",
+    "Laufertorgraben Äußere Cramer-Klett-Straße",
+    "Rathenauplatz Nunnenbeckstraße",
+    "Sulzbacher Straße",
+    "Universität Maxtorgraben",
+    "Äußere Laufer Gasse Altstadt"
+   ]
+  },
+  {
+   "name": "Rennweg",
+   "lines": [
+    "U2"
+   ],
+   "exits": [
+    "Bayreuther Straße Ludwig-Feuerbach-Straße",
+    "Rennweg Martin-Richter-Straße"
+   ]
+  },
+  {
+   "name": "Rothenburger Straße",
+   "lines": [
+    "U2",
+    "U3"
+   ],
+   "exits": [
+    "Holzschuherstraße",
+    "Knauerstraße, Spenglerstraße",
+    "Villa Leon, Schlachthofstraße"
+   ]
+  },
+  {
+   "name": "Schoppershof",
+   "lines": [
+    "U2"
+   ],
+   "exits": [
+    "Am Messehaus Welserstraße",
+    "Am Messehaus Wieselerstraße",
+    "Welserstraße Elbinger Straße"
+   ]
+  },
+  {
+   "name": "Weißer Turm",
+   "lines": [
+    "U1"
+   ],
+   "exits": [
+    "Breite Gasse",
+    "Ludwigsplatz",
+    "Ludwigstraße"
+   ]
+  },
+  {
+   "name": "Wöhrder Wiese",
+   "lines": [
+    "U2",
+    "U3"
+   ],
+   "exits": [
+    "Altstadt Hübner Tor",
+    "Laufertorgraben",
+    "Marientorgraben Gleisbühlstraße",
+    "Technische Hochschule Prinzregentenufer"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 25,
+  "stations_with_exits": 23,
+  "exits": 74,
+  "lines": 3,
+  "routes": 3,
+  "entrance_candidates": 150
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "country": "Brazil",
+ "city": "Salvador",
+ "bbox": [
+  -12.99,
+  -38.48,
+  -12.97,
+  -38.45
+ ],
+ "stations": [
+  {
+   "name": "Detran",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 1,
+  "stations_with_exits": 0,
+  "exits": 0,
+  "lines": 1,
+  "routes": 3,
+  "entrance_candidates": 5
+ }
+}

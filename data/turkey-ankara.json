@@ -1,0 +1,453 @@
+{
+ "country": "Turkey",
+ "city": "Ankara",
+ "bbox": [
+  39.9,
+  32.75,
+  40.0,
+  32.9
+ ],
+ "stations": [
+  {
+   "name": "15 Temmuz Kızılay Millî İrade",
+   "lines": [
+    "Ankaray AŞTİ→Dikimevi track 1",
+    "Ankaray Dikimevi→AŞTİ track 2",
+    "M2 Kızılay→Koru Metro track 2",
+    "M2 Koru→Kızılay subway track 1",
+    "M1 Batıkent→Kızılay Metro track 2",
+    "M1 Kızılay→Batıkent Metro track 1"
+   ],
+   "exits": [
+    "Bakanlıklar çıkışı",
+    "GMK bulvarı çıkışı",
+    "Güvenpark çıkışı",
+    "Karanfil Caddesi",
+    "Meşrutiyet çıkışı",
+    "Millî Müdafaa cad. çıkışı",
+    "Sakarya cad. çıkışı",
+    "Yüksel cad. çıkışı",
+    "Ziya Gökalp cad. çıkışı"
+   ]
+  },
+  {
+   "name": "Abidin Paşa",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Adliye",
+   "lines": [
+    "M4 Kızılay→Şehitler/Gazino subway track 1",
+    "M4 Şehitler/Gazino→Kızılay subway track 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Akköprü",
+   "lines": [
+    "M1 Batıkent→Kızılay Metro track 2",
+    "M1 Kızılay→Batıkent Metro track 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Anadolu/Anıtkabir",
+   "lines": [
+    "Ankaray AŞTİ→Dikimevi track 1",
+    "Ankaray Dikimevi→AŞTİ track 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ankamall",
+   "lines": [
+    "M1 Batıkent→Kızılay Metro track 2",
+    "M1 Kızılay→Batıkent Metro track 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ankara Büyükşehir Belediyesi",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Antares",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "ASKİ",
+   "lines": [
+    "M4 Kızılay→Şehitler/Gazino subway track 1",
+    "M4 Şehitler/Gazino→Kızılay subway track 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Atatürk Kültür Merkezi",
+   "lines": [
+    "M1 Batıkent→Kızılay Metro track 2",
+    "M1 Kızılay→Batıkent Metro track 1",
+    "M4 Kızılay→Şehitler/Gazino subway track 1",
+    "M4 Şehitler/Gazino→Kızılay subway track 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ayvalı",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "AŞTİ",
+   "lines": [
+    "Ankaray AŞTİ→Dikimevi track 1",
+    "Ankaray Dikimevi→AŞTİ track 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Aşık Veysel",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Bahçelievler",
+   "lines": [
+    "Ankaray AŞTİ→Dikimevi track 1",
+    "Ankaray Dikimevi→AŞTİ track 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Belediye",
+   "lines": [
+    "M4 Kızılay→Şehitler/Gazino subway track 1",
+    "M4 Şehitler/Gazino→Kızılay subway track 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Beşevler",
+   "lines": [
+    "Ankaray AŞTİ→Dikimevi track 1",
+    "Ankaray Dikimevi→AŞTİ track 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bilkent",
+   "lines": [
+    "M2 Kızılay→Koru Metro track 2",
+    "M2 Koru→Kızılay subway track 1"
+   ],
+   "exits": [
+    "A"
+   ]
+  },
+  {
+   "name": "Demetevler",
+   "lines": [
+    "M1 Batıkent→Kızılay Metro track 2",
+    "M1 Kızılay→Batıkent Metro track 1"
+   ],
+   "exits": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "name": "Demirlibahçe",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Demirtepe",
+   "lines": [
+    "Ankaray AŞTİ→Dikimevi track 1",
+    "Ankaray Dikimevi→AŞTİ track 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dikimevi",
+   "lines": [
+    "Ankaray AŞTİ→Dikimevi track 1",
+    "Ankaray Dikimevi→AŞTİ track 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dutluk",
+   "lines": [
+    "M4 Kızılay→Şehitler/Gazino subway track 1",
+    "M4 Şehitler/Gazino→Kızılay subway track 2"
+   ],
+   "exits": [
+    "Dutluk Metro"
+   ]
+  },
+  {
+   "name": "Dışkapı",
+   "lines": [
+    "M4 Kızılay→Şehitler/Gazino subway track 1",
+    "M4 Şehitler/Gazino→Kızılay subway track 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Emek",
+   "lines": [
+    "Ankaray AŞTİ→Dikimevi track 1",
+    "Ankaray Dikimevi→AŞTİ track 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Esat",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Etlik",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Etlik Şehir Hastanesi",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Gar",
+   "lines": [
+    "M4 Kızılay→Şehitler/Gazino subway track 1",
+    "M4 Şehitler/Gazino→Kızılay subway track 2"
+   ],
+   "exits": [
+    "C"
+   ]
+  },
+  {
+   "name": "Güneşevler-Solfasol",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Hastane",
+   "lines": [
+    "M1 Batıkent→Kızılay Metro track 2",
+    "M1 Kızılay→Batıkent Metro track 1"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Hastaneler",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "İvedik",
+   "lines": [
+    "M1 Batıkent→Kızılay Metro track 2",
+    "M1 Kızılay→Batıkent Metro track 1"
+   ],
+   "exits": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "name": "Kolej",
+   "lines": [
+    "Ankaray AŞTİ→Dikimevi track 1",
+    "Ankaray Dikimevi→AŞTİ track 2"
+   ],
+   "exits": [
+    "Kurtuluş Parkı",
+    "Sağlık Sokak 1",
+    "Sağlık Sokak 2",
+    "TED"
+   ]
+  },
+  {
+   "name": "Kurtuluş",
+   "lines": [
+    "Ankaray AŞTİ→Dikimevi track 1",
+    "Ankaray Dikimevi→AŞTİ track 2"
+   ],
+   "exits": [
+    "Kurtuluş Metro İstasyonu"
+   ]
+  },
+  {
+   "name": "Kuyubaşı",
+   "lines": [
+    "M4 Kızılay→Şehitler/Gazino subway track 1",
+    "M4 Şehitler/Gazino→Kızılay subway track 2"
+   ],
+   "exits": [
+    "Kuyubaşı Metro"
+   ]
+  },
+  {
+   "name": "Kuğulu",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Macunköy",
+   "lines": [
+    "M1 Batıkent→Kızılay Metro track 2",
+    "M1 Kızılay→Batıkent Metro track 1"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Maltepe",
+   "lines": [
+    "Ankaray AŞTİ→Dikimevi track 1",
+    "Ankaray Dikimevi→AŞTİ track 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mecidiye",
+   "lines": [
+    "M4 Kızılay→Şehitler/Gazino subway track 1",
+    "M4 Şehitler/Gazino→Kızılay subway track 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Meteoroloji",
+   "lines": [
+    "M4 Kızılay→Şehitler/Gazino subway track 1",
+    "M4 Şehitler/Gazino→Kızılay subway track 2"
+   ],
+   "exits": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "name": "MTA",
+   "lines": [
+    "M2 Kızılay→Koru Metro track 2",
+    "M2 Koru→Kızılay subway track 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "National Library",
+   "lines": [
+    "M2 Kızılay→Koru Metro track 2",
+    "M2 Koru→Kızılay subway track 1"
+   ],
+   "exits": [
+    "D"
+   ]
+  },
+  {
+   "name": "Necatibey",
+   "lines": [
+    "M2 Kızılay→Koru Metro track 2",
+    "M2 Koru→Kızılay subway track 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "ODTÜ",
+   "lines": [
+    "M2 Kızılay→Koru Metro track 2",
+    "M2 Koru→Kızılay subway track 1"
+   ],
+   "exits": [
+    "A"
+   ]
+  },
+  {
+   "name": "Siteler",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Söğütözü",
+   "lines": [
+    "M2 Kızılay→Koru Metro track 2",
+    "M2 Koru→Kızılay subway track 1"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Sıhhiye",
+   "lines": [
+    "M1 Batıkent→Kızılay Metro track 2",
+    "M1 Kızılay→Batıkent Metro track 1"
+   ],
+   "exits": [
+    "A",
+    "C"
+   ]
+  },
+  {
+   "name": "Tarım Bakanlığı-Danıştay",
+   "lines": [
+    "M2 Kızılay→Koru Metro track 2",
+    "M2 Koru→Kızılay subway track 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ulus",
+   "lines": [
+    "M1 Batıkent→Kızılay Metro track 2",
+    "M1 Kızılay→Batıkent Metro track 1"
+   ],
+   "exits": [
+    "A",
+    "C",
+    "D",
+    "E",
+    "İstiklal Caddesi"
+   ]
+  },
+  {
+   "name": "Yenimahalle",
+   "lines": [
+    "M1 Batıkent→Kızılay Metro track 2",
+    "M1 Kızılay→Batıkent Metro track 1"
+   ],
+   "exits": [
+    "Ahmet Hikmet Sokak",
+    "İvedik Caddesi"
+   ]
+  },
+  {
+   "name": "Şehitler",
+   "lines": [
+    "M4 Kızılay→Şehitler/Gazino subway track 1",
+    "M4 Şehitler/Gazino→Kızılay subway track 2"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 51,
+  "stations_with_exits": 18,
+  "exits": 40,
+  "lines": 8,
+  "routes": 9,
+  "entrance_candidates": 54
+ }
+}

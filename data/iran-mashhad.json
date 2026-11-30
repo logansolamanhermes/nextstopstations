@@ -1,0 +1,388 @@
+{
+ "country": "Iran",
+ "city": "Mashhad",
+ "bbox": [
+  36.2,
+  59.4,
+  36.4,
+  59.7
+ ],
+ "stations": [
+  {
+   "name": "Airport metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Alandasht Metro Station",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Azadi metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "Northn",
+    "South"
+   ]
+  },
+  {
+   "name": "Bab Ol-Javad metro station",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Basij metro station",
+   "lines": [
+    "Line 1",
+    "Line 3"
+   ],
+   "exits": [
+    "Northeast",
+    "Northwest",
+    "Southeast",
+    "Southwest"
+   ]
+  },
+  {
+   "name": "Bustan-e Reyhaneh metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "North",
+    "South"
+   ]
+  },
+  {
+   "name": "Danesh Amouz metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "North",
+    "South"
+   ]
+  },
+  {
+   "name": "Eghbal Lahuri metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "North",
+    "South"
+   ]
+  },
+  {
+   "name": "Exhibition Metro Station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "North",
+    "South"
+   ]
+  },
+  {
+   "name": "Fajr Metro Station",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Felestin metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "Northeast",
+    "Northwest",
+    "Southeast",
+    "Southwest"
+   ]
+  },
+  {
+   "name": "Ghadir metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ghaem metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "North",
+    "South"
+   ]
+  },
+  {
+   "name": "Haft-e Tir metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "Northeast",
+    "Northwest",
+    "Southeast",
+    "Southwest"
+   ]
+  },
+  {
+   "name": "Hefdah-e Shahrivar metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "Northeast",
+    "Northwest",
+    "Southeast",
+    "Southwest"
+   ]
+  },
+  {
+   "name": "Imam Khomeini metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "Northeast",
+    "Northwest",
+    "Southeast",
+    "Southwest"
+   ]
+  },
+  {
+   "name": "Imam Reza metro station",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Khayyam metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "North",
+    "South"
+   ]
+  },
+  {
+   "name": "Kouh Sangi Metro Station",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kowsar metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "North",
+    "South"
+   ]
+  },
+  {
+   "name": "Kuhestan Park metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "North",
+    "South"
+   ]
+  },
+  {
+   "name": "Mellat Park metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "North",
+    "South"
+   ]
+  },
+  {
+   "name": "Mofatteh Metro Station",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "North",
+    "South"
+   ]
+  },
+  {
+   "name": "Nabovvat Metro Station",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "North",
+    "South"
+   ]
+  },
+  {
+   "name": "Parvin-e Etessami metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "Northeast",
+    "Northwest",
+    "Southeast"
+   ]
+  },
+  {
+   "name": "Raah Ahan Metro Station",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "Raah Ahan squer",
+    "Shahid Kamyab"
+   ]
+  },
+  {
+   "name": "Sa'di Metro Station",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sadaf metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "North",
+    "South"
+   ]
+  },
+  {
+   "name": "Sayyad Shirazi metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "North",
+    "South"
+   ]
+  },
+  {
+   "name": "Seyyed Razi metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "North",
+    "South"
+   ]
+  },
+  {
+   "name": "Shahid Fakouri metro station",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shahid Kaveh Metro Station",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "North",
+    "Piroozi",
+    "South"
+   ]
+  },
+  {
+   "name": "Shariati metro station",
+   "lines": [
+    "Line 1",
+    "Line 2"
+   ],
+   "exits": [
+    "Northeast",
+    "Northwest",
+    "Southeast",
+    "Southwest"
+   ]
+  },
+  {
+   "name": "Shohada metro station",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "City Hall",
+    "West"
+   ]
+  },
+  {
+   "name": "Tabarsi Metro Station",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "North",
+    "South"
+   ]
+  },
+  {
+   "name": "Taleghani metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "Northeast",
+    "Northwest",
+    "Southeast",
+    "Southwest"
+   ]
+  },
+  {
+   "name": "Vakilabad metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "South",
+    "West"
+   ]
+  },
+  {
+   "name": "Velayat Metro Station",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 38,
+  "stations_with_exits": 28,
+  "exits": 72,
+  "lines": 3,
+  "routes": 3,
+  "entrance_candidates": 83
+ }
+}

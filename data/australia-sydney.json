@@ -1,0 +1,267 @@
+{
+ "country": "Australia",
+ "city": "Sydney",
+ "bbox": [
+  -33.95,
+  151.0,
+  -33.85,
+  151.25
+ ],
+ "stations": [
+  {
+   "name": "Arlington",
+   "lines": [
+    "Central to Dulwich Hill",
+    "Dulwich Hill to Central"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bank Street",
+   "lines": [
+    "Central to Dulwich Hill",
+    "Dulwich Hill to Central"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Belmore",
+   "lines": [
+    "North West & Bankstown Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Campsie",
+   "lines": [
+    "North West & Bankstown Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Canterbury",
+   "lines": [
+    "North West & Bankstown Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Capitol Square",
+   "lines": [
+    "Central to Dulwich Hill",
+    "Dulwich Hill to Central"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Central Grand Concourse",
+   "lines": [
+    "Randwick Line",
+    "Kingsford Line",
+    "Central to Dulwich Hill",
+    "Dulwich Hill to Central"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Convention",
+   "lines": [
+    "Central to Dulwich Hill",
+    "Dulwich Hill to Central"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dulwich Grove",
+   "lines": [
+    "Central to Dulwich Hill",
+    "Dulwich Hill to Central"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dulwich Hill",
+   "lines": [
+    "Central to Dulwich Hill",
+    "Dulwich Hill to Central",
+    "North West & Bankstown Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Exhibition Centre",
+   "lines": [
+    "Central to Dulwich Hill",
+    "Dulwich Hill to Central"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hawthorne",
+   "lines": [
+    "Central to Dulwich Hill",
+    "Dulwich Hill to Central"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hurlstone Park",
+   "lines": [
+    "North West & Bankstown Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "John Street Square",
+   "lines": [
+    "Central to Dulwich Hill",
+    "Dulwich Hill to Central"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jubilee Park",
+   "lines": [
+    "Central to Dulwich Hill",
+    "Dulwich Hill to Central"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Lakemba",
+   "lines": [
+    "North West & Bankstown Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Leichhardt North",
+   "lines": [
+    "Central to Dulwich Hill",
+    "Dulwich Hill to Central"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Lewisham West",
+   "lines": [
+    "Central to Dulwich Hill",
+    "Dulwich Hill to Central"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Lilyfield",
+   "lines": [
+    "Central to Dulwich Hill",
+    "Dulwich Hill to Central"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Marion",
+   "lines": [
+    "Central to Dulwich Hill",
+    "Dulwich Hill to Central"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Marrickville",
+   "lines": [
+    "North West & Bankstown Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Paddy's Markets",
+   "lines": [
+    "Central to Dulwich Hill",
+    "Dulwich Hill to Central"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Punchbowl",
+   "lines": [
+    "North West & Bankstown Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pyrmont Bay",
+   "lines": [
+    "Central to Dulwich Hill",
+    "Dulwich Hill to Central"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rozelle Bay",
+   "lines": [
+    "Central to Dulwich Hill",
+    "Dulwich Hill to Central"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sydenham",
+   "lines": [
+    "North West & Bankstown Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Taverners Hill",
+   "lines": [
+    "Central to Dulwich Hill",
+    "Dulwich Hill to Central"
+   ],
+   "exits": []
+  },
+  {
+   "name": "The Star",
+   "lines": [
+    "Central to Dulwich Hill",
+    "Dulwich Hill to Central"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Waratah Mills",
+   "lines": [
+    "Central to Dulwich Hill",
+    "Dulwich Hill to Central"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wentworth Park",
+   "lines": [
+    "Central to Dulwich Hill",
+    "Dulwich Hill to Central"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wiley Park",
+   "lines": [
+    "North West & Bankstown Line"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 31,
+  "stations_with_exits": 1,
+  "exits": 4,
+  "lines": 5,
+  "routes": 5,
+  "entrance_candidates": 70
+ }
+}

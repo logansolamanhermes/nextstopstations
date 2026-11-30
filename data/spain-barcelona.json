@@ -1,0 +1,1293 @@
+{
+ "country": "Spain",
+ "city": "Barcelona",
+ "bbox": [
+  41.35,
+  2.1,
+  41.45,
+  2.2
+ ],
+ "stations": [
+  {
+   "name": "Alfons X",
+   "lines": [
+    "L4"
+   ],
+   "exits": [
+    "Lepant",
+    "Plaça Alfons el Savi",
+    "Ronda Guinardó"
+   ]
+  },
+  {
+   "name": "Arc de Triomf",
+   "lines": [
+    "L1"
+   ],
+   "exits": [
+    "Avinguda de Vilanova",
+    "Nàpols",
+    "Roger de Flor"
+   ]
+  },
+  {
+   "name": "Avinguda Carrilet",
+   "lines": [
+    "L1",
+    "L8",
+    "R5",
+    "R6",
+    "S3",
+    "S4",
+    "S8",
+    "S9",
+    "R50",
+    "R60"
+   ],
+   "exits": [
+    "Prat de la Riba"
+   ]
+  },
+  {
+   "name": "Avinguda Tibidabo",
+   "lines": [
+    "L7"
+   ],
+   "exits": [
+    "Plaça Kennedy"
+   ]
+  },
+  {
+   "name": "Bac de Roda",
+   "lines": [
+    "L2"
+   ],
+   "exits": [
+    "Fluvià"
+   ]
+  },
+  {
+   "name": "Badal",
+   "lines": [],
+   "exits": [
+    "Carrer de Sants",
+    "Carreras i Candi"
+   ]
+  },
+  {
+   "name": "Barcelona-Plaça Catalunya",
+   "lines": [
+    "L6",
+    "L7",
+    "S1",
+    "S2"
+   ],
+   "exits": [
+    "Balmes-Pelai",
+    "Bergara",
+    "La Rambla",
+    "Pelai",
+    "Ronda Universitat"
+   ]
+  },
+  {
+   "name": "Barceloneta",
+   "lines": [
+    "L4"
+   ],
+   "exits": [
+    "Plaça Pau Vila"
+   ]
+  },
+  {
+   "name": "Baró de Viver",
+   "lines": [
+    "L1"
+   ],
+   "exits": [
+    "Riu Besòs"
+   ]
+  },
+  {
+   "name": "Bellvitge Rambla Marina",
+   "lines": [
+    "L1"
+   ],
+   "exits": [
+    "Rambla de la Marina / Avinguda Granvia",
+    "Rambla de la Marina / Merca 2",
+    "Rambla de la Marina / Mercat Municipal",
+    "Rambla de la Marina / Travessera Industrial"
+   ]
+  },
+  {
+   "name": "Bogatell",
+   "lines": [
+    "L4"
+   ],
+   "exits": [
+    "Pujades",
+    "Pujades / Pere IV"
+   ]
+  },
+  {
+   "name": "Camp de l'Arpa",
+   "lines": [
+    "L5"
+   ],
+   "exits": [
+    "Indústria",
+    "Passeig Maragall"
+   ]
+  },
+  {
+   "name": "Camp Nou",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Campus Nord",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Can Serra",
+   "lines": [
+    "L1"
+   ],
+   "exits": [
+    "Avinguda Can Serra",
+    "Parc de les Planes"
+   ]
+  },
+  {
+   "name": "Can Tries - Gornal",
+   "lines": [
+    "L9S",
+    "L10S"
+   ],
+   "exits": [
+    "Can Tries - Narcís de Monturiol"
+   ]
+  },
+  {
+   "name": "Canyelles",
+   "lines": [
+    "L3"
+   ],
+   "exits": [
+    "García Lorca",
+    "Via Favència"
+   ]
+  },
+  {
+   "name": "Catalunya",
+   "lines": [
+    "L1",
+    "L3"
+   ],
+   "exits": [
+    "Centre Plaça",
+    "La Rambla",
+    "Passeig de Gràcia",
+    "Pelai",
+    "Rambla Catalunya",
+    "Ronda Sant Pere",
+    "Ronda Universitat"
+   ]
+  },
+  {
+   "name": "Ciutadella | Vila Olímpica",
+   "lines": [],
+   "exits": [
+    "Avinguda Icària",
+    "Zoo"
+   ]
+  },
+  {
+   "name": "Ciutat de la Justícia",
+   "lines": [
+    "L10S"
+   ],
+   "exits": [
+    "Granvia / Alhambra"
+   ]
+  },
+  {
+   "name": "Collblanc",
+   "lines": [
+    "L5",
+    "L9S",
+    "L10S"
+   ],
+   "exits": [
+    "Av. Sant Ramon",
+    "Doctor Martí i Julià",
+    "Travessera de les Corts"
+   ]
+  },
+  {
+   "name": "Congrés | Indians",
+   "lines": [
+    "L5"
+   ],
+   "exits": [
+    "Francesc Tàrrega",
+    "Matanzas"
+   ]
+  },
+  {
+   "name": "Diagonal",
+   "lines": [
+    "L3",
+    "L5"
+   ],
+   "exits": [
+    "Diagonal / Pau Claris",
+    "Diagonal / Rambla Catalunya",
+    "Pg. de Gràcia (escala mecànica)",
+    "Pg. de Gràcia / Pau Claris",
+    "Pg. de Gràcia / Rambla Catalunya",
+    "Rambla Catalunya",
+    "Rosselló / FGC"
+   ]
+  },
+  {
+   "name": "Drassanes",
+   "lines": [
+    "L3"
+   ],
+   "exits": [
+    "La Rambla",
+    "Santa Madrona"
+   ]
+  },
+  {
+   "name": "el Carmel",
+   "lines": [
+    "L5"
+   ],
+   "exits": [
+    "Llobregós",
+    "Mercat",
+    "Pl. Pastrana",
+    "Pl. Pastrana (ascensor)"
+   ]
+  },
+  {
+   "name": "El Clot",
+   "lines": [
+    "L1",
+    "L2"
+   ],
+   "exits": [
+    "Aragó",
+    "Aragó / Meridiana",
+    "Canonge Rodó",
+    "Sibelius",
+    "València"
+   ]
+  },
+  {
+   "name": "El Coll | La Teixonera",
+   "lines": [
+    "L5"
+   ],
+   "exits": [
+    "Arenys",
+    "Beat Almató",
+    "Passeig Mare de Déu del Coll"
+   ]
+  },
+  {
+   "name": "El Poble-sec",
+   "lines": [
+    "L3"
+   ],
+   "exits": [
+    "Manso",
+    "Parlament",
+    "Teodor Bonaplata"
+   ]
+  },
+  {
+   "name": "El Putxet",
+   "lines": [
+    "L7"
+   ],
+   "exits": [
+    "Balmes",
+    "Joaquim Folguera"
+   ]
+  },
+  {
+   "name": "Encants",
+   "lines": [
+    "L2"
+   ],
+   "exits": [
+    "València / Aragó",
+    "València / Mallorca"
+   ]
+  },
+  {
+   "name": "Entença",
+   "lines": [
+    "L5"
+   ],
+   "exits": [
+    "Rocafort"
+   ]
+  },
+  {
+   "name": "Ernest Lluch",
+   "lines": [
+    "L5"
+   ],
+   "exits": [
+    "Avinguda de Xile",
+    "Cementiri de Sants"
+   ]
+  },
+  {
+   "name": "Espanya",
+   "lines": [
+    "L1",
+    "L3",
+    "L8",
+    "R5",
+    "R6",
+    "S3",
+    "S4",
+    "S8",
+    "S9",
+    "R50",
+    "R60"
+   ],
+   "exits": [
+    "Avinguda Paral·lel",
+    "Creu Coberta",
+    "Exposició",
+    "Exposició / Gran Via",
+    "Exposició / Paral·lel",
+    "Gran Via",
+    "Tarragona"
+   ]
+  },
+  {
+   "name": "Europa | Fira",
+   "lines": [
+    "L8",
+    "R5",
+    "R6",
+    "S3",
+    "S4",
+    "S8",
+    "S9",
+    "L9S",
+    "R50",
+    "R60"
+   ],
+   "exits": [
+    "Fira Gran Via",
+    "Plaça Europa"
+   ]
+  },
+  {
+   "name": "Fabra i Puig",
+   "lines": [
+    "L1"
+   ],
+   "exits": [
+    "Av. Meridiana",
+    "Concepció Arenal",
+    "Pg. Fabra i Puig",
+    "Renfe",
+    "Sòcrates"
+   ]
+  },
+  {
+   "name": "Fira",
+   "lines": [
+    "L9S"
+   ],
+   "exits": [
+    "Botànica - Accés Nord/Est"
+   ]
+  },
+  {
+   "name": "Florida",
+   "lines": [
+    "L1"
+   ],
+   "exits": [
+    "Avinguda del Masnou",
+    "Blocs Florida"
+   ]
+  },
+  {
+   "name": "Foc",
+   "lines": [
+    "L10S"
+   ],
+   "exits": [
+    "Fira Gran Via (Pavellons 6·7·8)",
+    "Foc (costat Montjuïc)"
+   ]
+  },
+  {
+   "name": "Foneria",
+   "lines": [
+    "L10S"
+   ],
+   "exits": [
+    "Jardins dels Drets Humans",
+    "Mercat de la Marina"
+   ]
+  },
+  {
+   "name": "Fontana",
+   "lines": [
+    "L3"
+   ],
+   "exits": [
+    "Fontana / Gran de Gràcia / Astúries"
+   ]
+  },
+  {
+   "name": "Francesc Macià",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Girona",
+   "lines": [
+    "L4"
+   ],
+   "exits": [
+    "Consell de Cent"
+   ]
+  },
+  {
+   "name": "Glòries",
+   "lines": [
+    "L1"
+   ],
+   "exits": [
+    "13001",
+    "13002",
+    "13011"
+   ]
+  },
+  {
+   "name": "Gornal",
+   "lines": [
+    "L8",
+    "R5",
+    "R6",
+    "S3",
+    "S4",
+    "S8",
+    "S9",
+    "R50",
+    "R60"
+   ],
+   "exits": [
+    "Avinguda de Carmen Amaya"
+   ]
+  },
+  {
+   "name": "Gràcia",
+   "lines": [
+    "L6",
+    "L7",
+    "S1",
+    "S2"
+   ],
+   "exits": [
+    "Gal·la Placídia",
+    "Via Augusta - Marià Cubí"
+   ]
+  },
+  {
+   "name": "Guinardó | Hospital de Sant Pau",
+   "lines": [
+    "L4"
+   ],
+   "exits": [
+    "Sant Quintí"
+   ]
+  },
+  {
+   "name": "Horta",
+   "lines": [
+    "L5"
+   ],
+   "exits": [
+    "Lisboa",
+    "Pl. Eivissa",
+    "Tajo"
+   ]
+  },
+  {
+   "name": "Hospital Clínic",
+   "lines": [
+    "L5"
+   ],
+   "exits": [
+    "Rosselló",
+    "Villarroel"
+   ]
+  },
+  {
+   "name": "Hostafrancs",
+   "lines": [
+    "L1"
+   ],
+   "exits": [
+    "Consell de Cent",
+    "Consell de Cent / Mercat"
+   ]
+  },
+  {
+   "name": "Ildefons Cerdà",
+   "lines": [
+    "L8",
+    "R5",
+    "R6",
+    "S3",
+    "S4",
+    "S8",
+    "S9",
+    "R50",
+    "R60"
+   ],
+   "exits": [
+    "Granvia / Alhambra"
+   ]
+  },
+  {
+   "name": "Jaume I",
+   "lines": [
+    "L4"
+   ],
+   "exits": [
+    "Argenteria",
+    "Plaça de l'Àngel"
+   ]
+  },
+  {
+   "name": "Joanic",
+   "lines": [
+    "L4"
+   ],
+   "exits": [
+    "Escorial",
+    "Pi i Margall"
+   ]
+  },
+  {
+   "name": "La Bonanova",
+   "lines": [
+    "L6",
+    "S1",
+    "S2"
+   ],
+   "exits": [
+    "Via Augusta-Ganduxer"
+   ]
+  },
+  {
+   "name": "La Sagrera",
+   "lines": [
+    "L1",
+    "L5",
+    "L9N",
+    "L10N"
+   ],
+   "exits": [
+    "Felip II",
+    "Garcilaso",
+    "Hondures",
+    "Jardins d'Elx",
+    "Martí Molins",
+    "Meridiana | Hondures"
+   ]
+  },
+  {
+   "name": "les Corts",
+   "lines": [
+    "L3"
+   ],
+   "exits": [
+    "Joan Güell",
+    "Travessera de les Corts"
+   ]
+  },
+  {
+   "name": "Les Tres Torres",
+   "lines": [
+    "L6",
+    "S1",
+    "S2"
+   ],
+   "exits": [
+    "Via Augusta-Doctor Roux",
+    "Via Augusta-Rosari"
+   ]
+  },
+  {
+   "name": "Lesseps",
+   "lines": [
+    "L3"
+   ],
+   "exits": [
+    "Plaça Lesseps",
+    "Septimània"
+   ]
+  },
+  {
+   "name": "Liceu",
+   "lines": [
+    "L3"
+   ],
+   "exits": [
+    "La Rambla / Mercat de la Boqueria",
+    "La Rambla / Teatre Liceu"
+   ]
+  },
+  {
+   "name": "Llacuna",
+   "lines": [
+    "L4"
+   ],
+   "exits": [
+    "Pujades / Ciutat de Granada"
+   ]
+  },
+  {
+   "name": "Llucmajor",
+   "lines": [
+    "L4"
+   ],
+   "exits": [
+    "Passeig Verdum / Llucmajor",
+    "Pi i Molist",
+    "Plaça Jardins d'Alfàbia"
+   ]
+  },
+  {
+   "name": "Magòria-La Campana",
+   "lines": [
+    "L8",
+    "R5",
+    "R6",
+    "S3",
+    "S4",
+    "S8",
+    "S9",
+    "R60"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mandri",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Manuel Girona",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Maragall",
+   "lines": [
+    "L4",
+    "L5"
+   ],
+   "exits": [
+    "Avinguda dels Quinze",
+    "Prat d'en Roquer",
+    "Ramon Albó",
+    "Ronda Guinardó - costat mar",
+    "Ronda Guinardó - costat muntanya"
+   ]
+  },
+  {
+   "name": "Maria Cristina",
+   "lines": [
+    "L3"
+   ],
+   "exits": [
+    "Capità Arenas",
+    "Gran Via Carles III"
+   ]
+  },
+  {
+   "name": "Marina",
+   "lines": [
+    "L1"
+   ],
+   "exits": [
+    "Almogàvers"
+   ]
+  },
+  {
+   "name": "Mercat Nou",
+   "lines": [
+    "L1"
+   ],
+   "exits": [
+    "Riera de Tena"
+   ]
+  },
+  {
+   "name": "Montbau",
+   "lines": [
+    "L3"
+   ],
+   "exits": [
+    "Jardins de Pedro Muñoz Seca",
+    "Ronda de Dalt / Pare Mariana"
+   ]
+  },
+  {
+   "name": "Monumental",
+   "lines": [
+    "L2"
+   ],
+   "exits": [
+    "Marina / Plaça de Toros"
+   ]
+  },
+  {
+   "name": "Mundet",
+   "lines": [
+    "L3"
+   ],
+   "exits": [
+    "Can Marcet",
+    "Pg. Vall d'Hebron",
+    "Salesians"
+   ]
+  },
+  {
+   "name": "Muntaner",
+   "lines": [
+    "L6",
+    "S1",
+    "S2"
+   ],
+   "exits": [
+    "Via Augusta-Muntaner",
+    "Via Augusta-Santaló"
+   ]
+  },
+  {
+   "name": "Navas",
+   "lines": [
+    "L1"
+   ],
+   "exits": [
+    "Biscaia",
+    "Navas de Tolosa"
+   ]
+  },
+  {
+   "name": "Onze de Setembre",
+   "lines": [
+    "L9N",
+    "L10N"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Palau Reial",
+   "lines": [
+    "L3"
+   ],
+   "exits": [
+    "Av. Diagonal",
+    "Palau de Pedralbes"
+   ]
+  },
+  {
+   "name": "Paral·lel",
+   "lines": [
+    "L2",
+    "L3"
+   ],
+   "exits": [
+    "Avinguda Paral·lel",
+    "Fontrodona",
+    "Nou de la Rambla",
+    "Ronda Sant Pau"
+   ]
+  },
+  {
+   "name": "Passeig de Gràcia",
+   "lines": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "exits": [
+    "Aragó / Pau Claris",
+    "Aragó / Rambla Catalunya",
+    "Aragó / València",
+    "Consell de Cent",
+    "Passeig de Gràcia / Gran Via",
+    "Pau Claris",
+    "Rambla Catalunya"
+   ]
+  },
+  {
+   "name": "Penitents",
+   "lines": [
+    "L3"
+   ],
+   "exits": [
+    "Anna Piferrer",
+    "Av. Vallcarca"
+   ]
+  },
+  {
+   "name": "Plaça de Maragall",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Plaça de Sants",
+   "lines": [
+    "L1",
+    "L5"
+   ],
+   "exits": [
+    "Alcolea",
+    "Alcolea (Escala mecànica)",
+    "Cros",
+    "Galileu",
+    "Olzinelles",
+    "Riego"
+   ]
+  },
+  {
+   "name": "Plaça del Centre",
+   "lines": [
+    "L3"
+   ],
+   "exits": [
+    "Plaça del Centre (mar)",
+    "Plaça del Centre (muntanya)"
+   ]
+  },
+  {
+   "name": "Plaça Molina",
+   "lines": [
+    "L6",
+    "L7",
+    "S1",
+    "S2"
+   ],
+   "exits": [
+    "Plaça Molina-Balmes",
+    "Plaça Molina-Via Augusta"
+   ]
+  },
+  {
+   "name": "Provença",
+   "lines": [
+    "L6",
+    "L7",
+    "S1",
+    "S2"
+   ],
+   "exits": [
+    "Balmes-Provença",
+    "Balmes-Rosselló Enric Granados",
+    "Balmes-Rosselló Rambla Catalunya"
+   ]
+  },
+  {
+   "name": "Provençana",
+   "lines": [
+    "L10S"
+   ],
+   "exits": [
+    "Aprestadora / Rosell"
+   ]
+  },
+  {
+   "name": "Pubilla Cases",
+   "lines": [
+    "L5"
+   ],
+   "exits": [
+    "Avinguda Josep Molins",
+    "Doctor Ramon Solanich",
+    "Esteve Grau"
+   ]
+  },
+  {
+   "name": "Pàdua",
+   "lines": [
+    "L7"
+   ],
+   "exits": [
+    "Balmes-Corint",
+    "Balmes-Pàdua"
+   ]
+  },
+  {
+   "name": "Reina Elisenda",
+   "lines": [
+    "L12"
+   ],
+   "exits": [
+    "Duquessa d'Orleans",
+    "Josep Vicenç Foix"
+   ]
+  },
+  {
+   "name": "Rocafort",
+   "lines": [
+    "L1"
+   ],
+   "exits": [
+    "Calàbria / Diputació",
+    "Calàbria / Sepúlveda",
+    "Rocafort / Diputació",
+    "Rocafort / Sepúlveda"
+   ]
+  },
+  {
+   "name": "Roquetes",
+   "lines": [
+    "L3"
+   ],
+   "exits": [
+    "Jaume Pinent",
+    "Les Torres",
+    "Vidal i Guasch"
+   ]
+  },
+  {
+   "name": "Sagrada Família",
+   "lines": [
+    "L2",
+    "L5"
+   ],
+   "exits": [
+    "Mallorca / Marina",
+    "Plaça de la Sagrada Família",
+    "Provença / Avinguda Gaudí",
+    "Sardenya"
+   ]
+  },
+  {
+   "name": "Sant Andreu",
+   "lines": [
+    "L1"
+   ],
+   "exits": [
+    "Joan Torras",
+    "Plaça d'Orfila"
+   ]
+  },
+  {
+   "name": "Sant Antoni",
+   "lines": [
+    "L2"
+   ],
+   "exits": [
+    "Sant Antoni Abat",
+    "Urgell",
+    "Villarroel"
+   ]
+  },
+  {
+   "name": "Sant Gervasi",
+   "lines": [
+    "L6",
+    "L7",
+    "S1",
+    "S2"
+   ],
+   "exits": [
+    "Plaça Molina-Balmes",
+    "Plaça Molina-Via Augusta"
+   ]
+  },
+  {
+   "name": "Sant Josep",
+   "lines": [
+    "L8",
+    "R5",
+    "R6",
+    "S3",
+    "S4",
+    "S8",
+    "S9",
+    "R50",
+    "R60"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sant Pau | Dos de Maig",
+   "lines": [
+    "L5"
+   ],
+   "exits": [
+    "Cartagena"
+   ]
+  },
+  {
+   "name": "Santa Eulàlia",
+   "lines": [
+    "L1"
+   ],
+   "exits": [
+    "Pont de la Torrassa",
+    "Riera Blanca"
+   ]
+  },
+  {
+   "name": "Sants Estació",
+   "lines": [
+    "L3",
+    "L5"
+   ],
+   "exits": [
+    "Av. Josep Tarradellas",
+    "Dolors Batlle i Sunyer",
+    "Estació RENFE / Plaça dels Països Catalans",
+    "Estació RENFE / Plaça Joan Peiró",
+    "Numància",
+    "Pl. Països Catalans / Numància / Ambulatori"
+   ]
+  },
+  {
+   "name": "Sarrià",
+   "lines": [
+    "L6",
+    "S1",
+    "S2",
+    "L12"
+   ],
+   "exits": [
+    "Cardenal de Sentmenat",
+    "Via Augusta-Hort de la Vila",
+    "Via Augusta-Pau Alcover"
+   ]
+  },
+  {
+   "name": "Tarragona",
+   "lines": [
+    "L3"
+   ],
+   "exits": [
+    "Aragó",
+    "Elisi",
+    "València"
+   ]
+  },
+  {
+   "name": "Tetuan",
+   "lines": [
+    "L2"
+   ],
+   "exits": [
+    "Casp / Passeig de Sant Joan",
+    "Diputació / Passeig de Sant Joan"
+   ]
+  },
+  {
+   "name": "Torras i Bages",
+   "lines": [
+    "L1"
+   ],
+   "exits": [
+    "Palomar / costat mar",
+    "Palomar / costat muntanya",
+    "Passeig Santa Coloma / costat mar",
+    "Passeig Santa Coloma / costat muntanya"
+   ]
+  },
+  {
+   "name": "Torrassa",
+   "lines": [
+    "L1",
+    "L9S",
+    "L10S"
+   ],
+   "exits": [
+    "Av. Catalunya",
+    "Rosalía de Castro"
+   ]
+  },
+  {
+   "name": "Trinitat Nova",
+   "lines": [
+    "L3",
+    "L4",
+    "L11"
+   ],
+   "exits": [
+    "Aiguablava",
+    "Palamós",
+    "Pedrosa"
+   ]
+  },
+  {
+   "name": "Trinitat Vella",
+   "lines": [
+    "L1"
+   ],
+   "exits": [
+    "Parc de la Trinitat",
+    "Via de Bàrcino"
+   ]
+  },
+  {
+   "name": "Universitat",
+   "lines": [
+    "L1",
+    "L2"
+   ],
+   "exits": [
+    "Pelai",
+    "Plaça Universitat",
+    "Ronda Sant Antoni",
+    "Ronda Universitat"
+   ]
+  },
+  {
+   "name": "Urgell",
+   "lines": [
+    "L1"
+   ],
+   "exits": [
+    "Comte d'Urgell",
+    "Villaroel / Diputació",
+    "Villarroel / Sepúlveda"
+   ]
+  },
+  {
+   "name": "Urquinaona",
+   "lines": [
+    "L1",
+    "L4"
+   ],
+   "exits": [
+    "Bruc",
+    "Jonqueres",
+    "Plaça Urquinaona",
+    "Trafalgar"
+   ]
+  },
+  {
+   "name": "Vall d’Hebron | Sant Genís",
+   "lines": [
+    "L3",
+    "L5"
+   ],
+   "exits": [
+    "Avinguda Jordà",
+    "Mercat de Vall d'Hebron",
+    "Residència Sanitària"
+   ]
+  },
+  {
+   "name": "Vallcarca",
+   "lines": [
+    "L3"
+   ],
+   "exits": [
+    "Avinguda de la República Argentina",
+    "Avinguda Vallcarca + Park Güell",
+    "Gomis"
+   ]
+  },
+  {
+   "name": "Valldaura",
+   "lines": [
+    "L3"
+   ],
+   "exits": [
+    "Passeig Valldaura"
+   ]
+  },
+  {
+   "name": "Verdaguer",
+   "lines": [
+    "L4",
+    "L5"
+   ],
+   "exits": [
+    "Avinguda Diagonal",
+    "Bailèn",
+    "Girona",
+    "Pg. Sant Joan"
+   ]
+  },
+  {
+   "name": "Via Júlia",
+   "lines": [
+    "L4"
+   ],
+   "exits": [
+    "Via Júlia / Argullós",
+    "Via Júlia / Joaquim Valls"
+   ]
+  },
+  {
+   "name": "Vilapicina",
+   "lines": [
+    "L5"
+   ],
+   "exits": [
+    "Canfranc",
+    "Cartellà",
+    "Passeig de les Palmeres",
+    "Teide"
+   ]
+  },
+  {
+   "name": "Virrei Amat",
+   "lines": [
+    "L5"
+   ],
+   "exits": [
+    "Fabra i Puig",
+    "Felip II / Virrei Amat",
+    "Pi i Molist",
+    "Virrei Amat (mar)",
+    "Virrei Amat (muntanya)"
+   ]
+  },
+  {
+   "name": "Zona Universitària",
+   "lines": [
+    "L3",
+    "L9S"
+   ],
+   "exits": [
+    "Av. Diagonal",
+    "Diagonal - Dr. Marañón",
+    "Dr. Marañón",
+    "Facultat d'Economia",
+    "Parc de Cervantes"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 114,
+  "stations_with_exits": 105,
+  "exits": 277,
+  "lines": 24,
+  "routes": 24,
+  "entrance_candidates": 375
+ }
+}

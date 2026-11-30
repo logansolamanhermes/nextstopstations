@@ -1,0 +1,1801 @@
+{
+ "country": "United Kingdom",
+ "city": "London",
+ "bbox": [
+  51.4,
+  -0.3,
+  51.65,
+  0.0
+ ],
+ "stations": [
+  {
+   "name": "Acton Town",
+   "lines": [
+    "District line",
+    "Piccadilly line"
+   ],
+   "exits": [
+    "Bollo Lane",
+    "Gunnersbury Lane"
+   ]
+  },
+  {
+   "name": "Aldgate",
+   "lines": [
+    "Circle line",
+    "Metropolitan line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Aldgate East",
+   "lines": [
+    "District line",
+    "Hammersmith & City line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "All Saints",
+   "lines": [
+    "DLR"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Angel",
+   "lines": [],
+   "exits": [
+    "Angel Station"
+   ]
+  },
+  {
+   "name": "Archway",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Arnos Grove",
+   "lines": [
+    "Piccadilly line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Arsenal",
+   "lines": [
+    "Piccadilly line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Baker Street",
+   "lines": [
+    "Circle line",
+    "Bakerloo line",
+    "Metropolitan line",
+    "Hammersmith & City line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Balham",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bank",
+   "lines": [
+    "Central line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "Bank station, Walbrook exit",
+    "G",
+    "P"
+   ]
+  },
+  {
+   "name": "Barbican",
+   "lines": [
+    "Circle line",
+    "Metropolitan line",
+    "Hammersmith & City line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Barons Court",
+   "lines": [
+    "District line",
+    "Piccadilly line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Battersea Power Station",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bayswater",
+   "lines": [
+    "Circle line",
+    "District line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Belsize Park",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bermondsey",
+   "lines": [
+    "Jubilee line"
+   ],
+   "exits": [
+    "A"
+   ]
+  },
+  {
+   "name": "Bethnal Green",
+   "lines": [
+    "Central line"
+   ],
+   "exits": [
+    "C"
+   ]
+  },
+  {
+   "name": "Blackfriars",
+   "lines": [
+    "Circle line",
+    "District line"
+   ],
+   "exits": [
+    "Blackfriars Station"
+   ]
+  },
+  {
+   "name": "Blackhorse Road",
+   "lines": [
+    "Victoria line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Blackwall",
+   "lines": [
+    "DLR"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bond Street",
+   "lines": [
+    "Central line",
+    "Jubilee line"
+   ],
+   "exits": [
+    "Davies Street",
+    "Marylebone Lane",
+    "Oxford Street",
+    "W1 Shopping Centre"
+   ]
+  },
+  {
+   "name": "Borough",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bounds Green",
+   "lines": [
+    "Piccadilly line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bow Church",
+   "lines": [
+    "DLR"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bow Road",
+   "lines": [
+    "District line",
+    "Hammersmith & City line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Brent Cross",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Brixton",
+   "lines": [
+    "Victoria line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bromley-by-Bow",
+   "lines": [
+    "District line",
+    "Hammersmith & City line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Burnt Oak",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Caledonian Road",
+   "lines": [
+    "Piccadilly line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Camden Town",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Canada Water",
+   "lines": [
+    "Jubilee line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Canary Wharf",
+   "lines": [
+    "DLR"
+   ],
+   "exits": [
+    "East Entrance",
+    "Fosterito Entrance",
+    "West Entrance"
+   ]
+  },
+  {
+   "name": "Cannon Street",
+   "lines": [
+    "Circle line",
+    "District line"
+   ],
+   "exits": [
+    "Bank Station Exit",
+    "Bank station, Walbrook exit"
+   ]
+  },
+  {
+   "name": "Canons Park",
+   "lines": [
+    "Jubilee line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Chalk Farm",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Chancery Lane",
+   "lines": [
+    "Central line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Charing Cross",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Chiswick Park",
+   "lines": [
+    "District line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Clapham Common",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Clapham North",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Clapham South",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Colindale",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Colliers Wood",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Covent Garden",
+   "lines": [
+    "Piccadilly line"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Crossharbour",
+   "lines": [
+    "DLR"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Cutty Sark for Maritime Greenwich",
+   "lines": [
+    "DLR"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Deptford Bridge",
+   "lines": [
+    "DLR"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Devons Road",
+   "lines": [
+    "DLR"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dollis Hill",
+   "lines": [
+    "Jubilee line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ealing Common",
+   "lines": [
+    "District line",
+    "Piccadilly line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Earl's Court",
+   "lines": [
+    "District line",
+    "Piccadilly line"
+   ],
+   "exits": [
+    "Earl's Court (Warwick Road)"
+   ]
+  },
+  {
+   "name": "East Acton",
+   "lines": [
+    "Central line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "East Finchley",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "East India",
+   "lines": [
+    "DLR"
+   ],
+   "exits": []
+  },
+  {
+   "name": "East Putney",
+   "lines": [
+    "District line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Edgware",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Edgware Road",
+   "lines": [
+    "Circle line",
+    "District line",
+    "Hammersmith & City line"
+   ],
+   "exits": [
+    "Edgware Road (Bakerloo line)",
+    "Edgware Road (Circle, District and Hammersmith & City lines)"
+   ]
+  },
+  {
+   "name": "Elephant & Castle",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Elverson Road",
+   "lines": [
+    "DLR"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Embankment",
+   "lines": [
+    "Circle line",
+    "District line",
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Euston",
+   "lines": [
+    "Northern line",
+    "Victoria line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Euston Square",
+   "lines": [
+    "Circle line",
+    "Metropolitan line",
+    "Hammersmith & City line"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Farringdon",
+   "lines": [
+    "Circle line",
+    "Metropolitan line",
+    "Hammersmith & City line"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Finchley Central",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Finchley Road",
+   "lines": [
+    "Jubilee line",
+    "Metropolitan line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Finsbury Park",
+   "lines": [
+    "Victoria line",
+    "Piccadilly line"
+   ],
+   "exits": [
+    "City North Place"
+   ]
+  },
+  {
+   "name": "Fulham Broadway",
+   "lines": [
+    "District line"
+   ],
+   "exits": [
+    "Football Exit"
+   ]
+  },
+  {
+   "name": "Gloucester Road",
+   "lines": [
+    "Circle line",
+    "District line",
+    "Piccadilly line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Golders Green",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Goldhawk Road",
+   "lines": [
+    "Circle line",
+    "Hammersmith & City line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Goodge Street",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Great Portland Street",
+   "lines": [
+    "Circle line",
+    "Metropolitan line",
+    "Hammersmith & City line"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Green Park",
+   "lines": [
+    "Victoria line",
+    "Piccadilly line"
+   ],
+   "exits": [
+    "Piccadilly (north side)",
+    "Piccadilly (south side)",
+    "Stratton Street"
+   ]
+  },
+  {
+   "name": "Greenwich",
+   "lines": [
+    "DLR"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gunnersbury",
+   "lines": [
+    "District line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hammersmith (Circle and Hammersmith & City lines)",
+   "lines": [
+    "Circle line",
+    "Hammersmith & City line"
+   ],
+   "exits": [
+    "Hammersmith (District and Piccadilly lines)"
+   ]
+  },
+  {
+   "name": "Hammersmith (District and Piccadilly lines)",
+   "lines": [
+    "District line",
+    "Piccadilly line"
+   ],
+   "exits": [
+    "Hammersmith (Circle and Hammersmith & City lines)"
+   ]
+  },
+  {
+   "name": "Hampstead",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Hanger Lane",
+   "lines": [
+    "Central line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Harlesden",
+   "lines": [
+    "Bakerloo line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hendon Central",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Heron Quays",
+   "lines": [
+    "DLR"
+   ],
+   "exits": []
+  },
+  {
+   "name": "High Street Kensington",
+   "lines": [
+    "Circle line",
+    "District line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Highbury & Islington",
+   "lines": [
+    "Victoria line"
+   ],
+   "exits": [
+    "Exit",
+    "Highbury and Islington"
+   ]
+  },
+  {
+   "name": "Highgate",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": [
+    "3"
+   ]
+  },
+  {
+   "name": "Holborn",
+   "lines": [
+    "Central line",
+    "Piccadilly line"
+   ],
+   "exits": [
+    "A"
+   ]
+  },
+  {
+   "name": "Holland Park",
+   "lines": [
+    "Central line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Holloway Road",
+   "lines": [
+    "Piccadilly line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hyde Park Corner",
+   "lines": [
+    "Piccadilly line"
+   ],
+   "exits": [
+    "B",
+    "G"
+   ]
+  },
+  {
+   "name": "Island Gardens",
+   "lines": [
+    "DLR"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kennington",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kensal Green",
+   "lines": [
+    "Bakerloo line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kensington (Olympia)",
+   "lines": [
+    "District line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kentish Town",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Kew Gardens",
+   "lines": [
+    "District line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kilburn",
+   "lines": [
+    "Jubilee line"
+   ],
+   "exits": [
+    "A"
+   ]
+  },
+  {
+   "name": "Kilburn Park",
+   "lines": [
+    "Bakerloo line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "King's Cross St Pancras",
+   "lines": [
+    "Northern line",
+    "Piccadilly line"
+   ],
+   "exits": [
+    "King's Cross St Pancras Underground Station"
+   ]
+  },
+  {
+   "name": "Kingsbury",
+   "lines": [
+    "Jubilee line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Knightsbridge",
+   "lines": [
+    "Piccadilly line"
+   ],
+   "exits": [
+    "A",
+    "C"
+   ]
+  },
+  {
+   "name": "Ladbroke Grove",
+   "lines": [
+    "Circle line",
+    "Hammersmith & City line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Lambeth North",
+   "lines": [
+    "Bakerloo line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Lancaster Gate",
+   "lines": [
+    "Central line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Langdon Park",
+   "lines": [
+    "DLR"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Latimer Road",
+   "lines": [
+    "Circle line",
+    "Hammersmith & City line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Leicester Square",
+   "lines": [
+    "Northern line",
+    "Piccadilly line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Lewisham DLR",
+   "lines": [
+    "DLR"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Leyton",
+   "lines": [
+    "Central line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Limehouse",
+   "lines": [
+    "DLR"
+   ],
+   "exits": [
+    "Limehouse DLR and National Rail Station, Bekesbourne Street entrance 1",
+    "Limehouse DLR, Bekesbourne Street entrance 2",
+    "Limehouse DLR, Bekesbourne Street ramped entrance",
+    "Limehouse DLR, Branch Road Concourse entrance",
+    "Limehouse DLR, Branch Road entrance"
+   ]
+  },
+  {
+   "name": "Liverpool Street",
+   "lines": [
+    "Circle line",
+    "Central line",
+    "Metropolitan line",
+    "Hammersmith & City line"
+   ],
+   "exits": [
+    "Broadgate",
+    "Old Broad Street"
+   ]
+  },
+  {
+   "name": "London Bridge",
+   "lines": [
+    "Jubilee line",
+    "Northern line"
+   ],
+   "exits": [
+    "A",
+    "Borough High Street (East)",
+    "Borough High Street (West)",
+    "C"
+   ]
+  },
+  {
+   "name": "Maida Vale",
+   "lines": [
+    "Bakerloo line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Manor House",
+   "lines": [
+    "Piccadilly line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Mansion House",
+   "lines": [
+    "Circle line",
+    "District line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Marble Arch",
+   "lines": [
+    "Central line"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Marylebone",
+   "lines": [
+    "Bakerloo line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mile End",
+   "lines": [
+    "Central line",
+    "District line",
+    "Hammersmith & City line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mill Hill East",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Monument",
+   "lines": [
+    "Circle line",
+    "District line"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "Bank Station Exit",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Moorgate",
+   "lines": [
+    "Circle line",
+    "Northern line",
+    "Metropolitan line",
+    "Hammersmith & City line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Morden",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": [
+    "Station Entrance"
+   ]
+  },
+  {
+   "name": "Mornington Crescent",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mudchute",
+   "lines": [
+    "DLR"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Neasden",
+   "lines": [
+    "Jubilee line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nine Elms",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "North Acton",
+   "lines": [
+    "Central line"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "North Ealing",
+   "lines": [
+    "Piccadilly line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Notting Hill Gate",
+   "lines": [
+    "Circle line",
+    "Central line",
+    "District line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Oakwood",
+   "lines": [
+    "Piccadilly line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Old Street",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": [
+    "2",
+    "4",
+    "Old Street Station"
+   ]
+  },
+  {
+   "name": "Oval",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Oxford Circus",
+   "lines": [
+    "Central line",
+    "Bakerloo line",
+    "Victoria line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "Hanover Square"
+   ]
+  },
+  {
+   "name": "Paddington",
+   "lines": [
+    "Circle line",
+    "District line"
+   ],
+   "exits": [
+    "Paddington (Bakerloo, Circle and District lines)",
+    "Paddington Underground Station"
+   ]
+  },
+  {
+   "name": "Paddington (Circle and Hammersmith & City lines)",
+   "lines": [
+    "Circle line",
+    "Hammersmith & City line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Park Royal",
+   "lines": [
+    "Piccadilly line"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Parsons Green",
+   "lines": [
+    "District line"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Piccadilly Circus",
+   "lines": [
+    "Bakerloo line",
+    "Piccadilly line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Pimlico",
+   "lines": [
+    "Victoria line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Poplar",
+   "lines": [
+    "DLR"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Preston Road",
+   "lines": [
+    "Metropolitan line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pudding Mill Lane",
+   "lines": [
+    "DLR"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Putney Bridge",
+   "lines": [
+    "District line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Queen's Park",
+   "lines": [
+    "Bakerloo line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Queensbury",
+   "lines": [
+    "Jubilee line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Queensway",
+   "lines": [
+    "Central line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ravenscourt Park",
+   "lines": [
+    "District line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Regent's Park",
+   "lines": [
+    "Bakerloo line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Royal Oak",
+   "lines": [
+    "Circle line",
+    "Hammersmith & City line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Russell Square",
+   "lines": [
+    "Piccadilly line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Seven Sisters",
+   "lines": [
+    "Victoria line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shadwell",
+   "lines": [
+    "DLR"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shepherd's Bush",
+   "lines": [
+    "Central line"
+   ],
+   "exits": [
+    "Shepherd's Bush (Central Line)"
+   ]
+  },
+  {
+   "name": "Shepherd's Bush Market",
+   "lines": [
+    "Circle line",
+    "Hammersmith & City line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sloane Square",
+   "lines": [
+    "Circle line",
+    "District line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "South Kensington",
+   "lines": [
+    "Circle line",
+    "District line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "South Quay",
+   "lines": [
+    "DLR"
+   ],
+   "exits": []
+  },
+  {
+   "name": "South Wimbledon",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Southfields",
+   "lines": [
+    "District line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Southgate",
+   "lines": [
+    "Piccadilly line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Southwark",
+   "lines": [
+    "Jubilee line"
+   ],
+   "exits": [
+    "Southwark Station"
+   ]
+  },
+  {
+   "name": "St. James's Park",
+   "lines": [
+    "Circle line",
+    "District line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "St. John's Wood",
+   "lines": [
+    "Jubilee line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "St. Paul's",
+   "lines": [],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Stamford Brook",
+   "lines": [
+    "District line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Stepney Green",
+   "lines": [
+    "District line",
+    "Hammersmith & City line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Stockwell",
+   "lines": [
+    "Northern line",
+    "Victoria line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Stonebridge Park",
+   "lines": [
+    "Bakerloo line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Stratford",
+   "lines": [
+    "DLR",
+    "Central line",
+    "Jubilee line"
+   ],
+   "exits": [
+    "Gibbins Road",
+    "Town centre",
+    "Westfield Stratford City"
+   ]
+  },
+  {
+   "name": "Stratford High Street",
+   "lines": [
+    "DLR"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Stratford International DLR",
+   "lines": [
+    "DLR"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Swiss Cottage",
+   "lines": [
+    "Jubilee line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "Swiss Cottage Exit 4&5"
+   ]
+  },
+  {
+   "name": "Temple",
+   "lines": [
+    "Circle line",
+    "District line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tooting Bec",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tooting Broadway",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tottenham Court Road",
+   "lines": [
+    "Central line",
+    "Northern line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Tottenham Hale",
+   "lines": [
+    "Victoria line"
+   ],
+   "exits": [
+    "Tottenham Hale Station"
+   ]
+  },
+  {
+   "name": "Totteridge & Whetstone",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tower Gateway",
+   "lines": [
+    "DLR"
+   ],
+   "exits": [
+    "Tower Gateway DLR station"
+   ]
+  },
+  {
+   "name": "Tower Hill",
+   "lines": [
+    "Circle line",
+    "District line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tufnell Park",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Turnham Green",
+   "lines": [
+    "District line",
+    "Piccadilly line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Turnpike Lane",
+   "lines": [
+    "Piccadilly line"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Vauxhall",
+   "lines": [
+    "Victoria line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Victoria",
+   "lines": [
+    "Circle line",
+    "District line",
+    "Victoria line"
+   ],
+   "exits": [
+    "Tube: North Ticket Hall"
+   ]
+  },
+  {
+   "name": "Walthamstow Central",
+   "lines": [
+    "Victoria line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Warren Street",
+   "lines": [
+    "Northern line",
+    "Victoria line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Warwick Avenue",
+   "lines": [
+    "Bakerloo line"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Waterloo",
+   "lines": [
+    "Jubilee line",
+    "Bakerloo line",
+    "Northern line",
+    "Waterloo & City line"
+   ],
+   "exits": [
+    "5",
+    "York Road"
+   ]
+  },
+  {
+   "name": "Wembley Central",
+   "lines": [
+    "Bakerloo line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wembley Park",
+   "lines": [
+    "Jubilee line",
+    "Metropolitan line"
+   ],
+   "exits": [
+    "C",
+    "D",
+    "Lift"
+   ]
+  },
+  {
+   "name": "West Acton",
+   "lines": [
+    "Central line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "West Brompton",
+   "lines": [
+    "District line"
+   ],
+   "exits": [
+    "A",
+    "C"
+   ]
+  },
+  {
+   "name": "West Finchley",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "West Hampstead",
+   "lines": [
+    "Jubilee line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "West India Quay",
+   "lines": [
+    "DLR"
+   ],
+   "exits": []
+  },
+  {
+   "name": "West Kensington",
+   "lines": [
+    "District line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Westbourne Park",
+   "lines": [
+    "Circle line",
+    "Hammersmith & City line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Westferry",
+   "lines": [
+    "DLR"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Westminster",
+   "lines": [
+    "Circle line",
+    "Jubilee line",
+    "District line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "White City",
+   "lines": [
+    "Central line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Whitechapel",
+   "lines": [
+    "District line",
+    "Hammersmith & City line"
+   ],
+   "exits": [
+    "Durward Street"
+   ]
+  },
+  {
+   "name": "Willesden Green",
+   "lines": [
+    "Jubilee line"
+   ],
+   "exits": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "name": "Willesden Junction",
+   "lines": [
+    "Bakerloo line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wimbledon",
+   "lines": [
+    "District line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wimbledon Park",
+   "lines": [
+    "District line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wood Green",
+   "lines": [
+    "Piccadilly line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wood Lane",
+   "lines": [
+    "Circle line",
+    "Hammersmith & City line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Woodside Park",
+   "lines": [
+    "Northern line"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 210,
+  "stations_with_exits": 67,
+  "exits": 165,
+  "lines": 12,
+  "routes": 12,
+  "entrance_candidates": 294
+ }
+}

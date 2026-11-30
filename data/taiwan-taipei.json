@@ -1,0 +1,1187 @@
+{
+ "country": "Taiwan",
+ "city": "Taipei",
+ "bbox": [
+  24.95,
+  121.5,
+  25.1,
+  121.6
+ ],
+ "stations": [
+  {
+   "name": "Ankang",
+   "lines": [
+    "G"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Beimen",
+   "lines": [
+    "Songshan => Taipower Building",
+    "Taipower Building => Songshan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "5",
+    "Y21",
+    "Y23",
+    "Y25",
+    "Y26",
+    "Y27",
+    "Y28"
+   ]
+  },
+  {
+   "name": "Beitou",
+   "lines": [
+    "Tamsui–Xinyi line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Cailiao",
+   "lines": [
+    "Zhonghe–Xinlu line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Cardinal Tien Hospital An Kang Branch",
+   "lines": [
+    "G"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Chiang Kai-Shek Memorial Hall",
+   "lines": [
+    "Tamsui–Xinyi line",
+    "Songshan => Taipower Building",
+    "Taipower Building => Songshan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "7"
+   ]
+  },
+  {
+   "name": "Daan",
+   "lines": [
+    "Wenhu Line",
+    "Tamsui–Xinyi line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Daan Park",
+   "lines": [
+    "Tamsui–Xinyi line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Dahu Park",
+   "lines": [
+    "Wenhu Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Danfeng",
+   "lines": [
+    "Zhonghe–Xinlu line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dapinglin",
+   "lines": [
+    "Circular Line Northbound",
+    "Circular Line Southbound",
+    "Songshan => Taipower Building"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Daqiaotou",
+   "lines": [
+    "Zhonghe–Xinlu line"
+   ],
+   "exits": [
+    "1",
+    "1A",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Dazhi",
+   "lines": [
+    "Wenhu Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Dingpu",
+   "lines": [
+    "Nangang-Banqiao-Tucheng Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dingxi",
+   "lines": [
+    "Zhonghe–Xinlu line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Donghu",
+   "lines": [
+    "Wenhu Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dongmen",
+   "lines": [
+    "Tamsui–Xinyi line",
+    "Zhonghe–Xinlu line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Far Eastern Hospital",
+   "lines": [
+    "Nangang-Banqiao-Tucheng Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fu Jen University",
+   "lines": [
+    "Zhonghe–Xinlu line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fuxinggang",
+   "lines": [
+    "Tamsui–Xinyi line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fuzhong",
+   "lines": [
+    "Nangang-Banqiao-Tucheng Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gangqian",
+   "lines": [
+    "Wenhu Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gongguan",
+   "lines": [
+    "Songshan => Taipower Building"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Guandu",
+   "lines": [
+    "Tamsui–Xinyi line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Guting",
+   "lines": [
+    "Zhonghe–Xinlu line",
+    "Songshan => Taipower Building",
+    "Taipower Building => Songshan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ]
+  },
+  {
+   "name": "Haishan",
+   "lines": [
+    "Nangang-Banqiao-Tucheng Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hongshulin",
+   "lines": [
+    "Tamsui–Xinyi line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Houshanpi",
+   "lines": [
+    "Nangang-Banqiao-Tucheng Line"
+   ],
+   "exits": [
+    "1 (Wufenpu Commercial Zone)",
+    "2 (Yucheng Park)",
+    "3 (Taipei City Hospital (Zhongxiao Branch))",
+    "4 (Yongji Rd.)"
+   ]
+  },
+  {
+   "name": "Huilong",
+   "lines": [
+    "Zhonghe–Xinlu line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Huzhou",
+   "lines": [
+    "Wenhu Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jiangzicui",
+   "lines": [
+    "Nangang-Banqiao-Tucheng Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jiannan Road",
+   "lines": [
+    "Wenhu Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Jiantan",
+   "lines": [
+    "Tamsui–Xinyi line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Jingan",
+   "lines": [
+    "Zhonghe–Xinlu line",
+    "Circular Line Northbound",
+    "Circular Line Southbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jingmei",
+   "lines": [
+    "Songshan => Taipower Building"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Jingping",
+   "lines": [
+    "Circular Line Northbound",
+    "Circular Line Southbound"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Jinwen University of Science and Technology",
+   "lines": [
+    "G"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kunyang",
+   "lines": [
+    "Nangang-Banqiao-Tucheng Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Linguang",
+   "lines": [
+    "Wenhu Line"
+   ],
+   "exits": [
+    "MRT Linguang Station Exit 1",
+    "MRT Linguang Station Exit 2"
+   ]
+  },
+  {
+   "name": "Liuzhangli",
+   "lines": [
+    "Wenhu Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Longshan Temple",
+   "lines": [
+    "Nangang-Banqiao-Tucheng Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Luzhou",
+   "lines": [
+    "Zhonghe–Xinlu line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mingde",
+   "lines": [
+    "Tamsui–Xinyi line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Minquan W. Rd.",
+   "lines": [
+    "Tamsui–Xinyi line",
+    "Zhonghe–Xinlu line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "name": "Muzha",
+   "lines": [
+    "Wenhu Line"
+   ],
+   "exits": [
+    "MRT Muzha Station Exit 1"
+   ]
+  },
+  {
+   "name": "Nangang",
+   "lines": [
+    "Nangang-Banqiao-Tucheng Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nangang Software Park",
+   "lines": [
+    "Wenhu Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nanjing Fuxing",
+   "lines": [
+    "Wenhu Line",
+    "Songshan => Taipower Building",
+    "Taipower Building => Songshan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Nanjing Sanmin",
+   "lines": [
+    "Songshan => Taipower Building",
+    "Taipower Building => Songshan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Nanshijiao",
+   "lines": [
+    "Zhonghe–Xinlu line"
+   ],
+   "exits": [
+    "2",
+    "4",
+    "MRT Nanshijiao Station Exit3",
+    "MRT Nanshijiao Station Exit 1"
+   ]
+  },
+  {
+   "name": "Neihu",
+   "lines": [
+    "Wenhu Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "NTU Hospital",
+   "lines": [
+    "Tamsui–Xinyi line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Qilian",
+   "lines": [
+    "Tamsui–Xinyi line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Qiyan",
+   "lines": [
+    "Tamsui–Xinyi line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Qizhang",
+   "lines": [
+    "Xiaobitan Branch Line",
+    "Songshan => Taipower Building"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Sanchong",
+   "lines": [
+    "Zhonghe–Xinlu line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sanchong Elementary School",
+   "lines": [
+    "Zhonghe–Xinlu line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sanhe Junior High School",
+   "lines": [
+    "Zhonghe–Xinlu line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sanmin Senior High School",
+   "lines": [
+    "Zhonghe–Xinlu line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shandao Temple",
+   "lines": [
+    "Nangang-Banqiao-Tucheng Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Shilin",
+   "lines": [
+    "Tamsui–Xinyi line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Shipai",
+   "lines": [
+    "Tamsui–Xinyi line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shisizhang",
+   "lines": [
+    "G",
+    "Circular Line Northbound",
+    "Circular Line Southbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shuanglian",
+   "lines": [
+    "Tamsui–Xinyi line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Songjiang Nanjing",
+   "lines": [
+    "Zhonghe–Xinlu line",
+    "Songshan => Taipower Building",
+    "Taipower Building => Songshan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Songshan",
+   "lines": [
+    "Songshan => Taipower Building",
+    "Taipower Building => Songshan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "4A",
+    "5"
+   ]
+  },
+  {
+   "name": "Songshan Airport",
+   "lines": [
+    "Wenhu Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "St. Ignatius High School",
+   "lines": [
+    "Zhonghe–Xinlu line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sun Yat-Sen Memorial Hall",
+   "lines": [
+    "Nangang-Banqiao-Tucheng Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Sunshine Sports Park",
+   "lines": [
+    "G"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Taipei 101/World Trade Center",
+   "lines": [
+    "Tamsui–Xinyi line"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Taipei Arena",
+   "lines": [
+    "Songshan => Taipower Building",
+    "Taipower Building => Songshan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Taipei Bridge",
+   "lines": [
+    "Zhonghe–Xinlu line"
+   ],
+   "exits": [
+    "1 (Chongxin Road Sec. 1)"
+   ]
+  },
+  {
+   "name": "Taipei City Hall",
+   "lines": [
+    "Nangang-Banqiao-Tucheng Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "MRT Taipei City Hall Station Exit 4"
+   ]
+  },
+  {
+   "name": "Taipei main station",
+   "lines": [
+    "Tamsui–Xinyi line",
+    "Nangang-Banqiao-Tucheng Line"
+   ],
+   "exits": [
+    "5",
+    "M1",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7",
+    "M8",
+    "Y9",
+    "Y10",
+    "Y11",
+    "Y12",
+    "Y13",
+    "Y14",
+    "Y15",
+    "Y16",
+    "Y17",
+    "Y18",
+    "Y19",
+    "Y20",
+    "Y22"
+   ]
+  },
+  {
+   "name": "Taipei Zoo",
+   "lines": [
+    "Wenhu Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Taipower Building",
+   "lines": [
+    "Songshan => Taipower Building",
+    "Taipower Building => Songshan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Tamsui",
+   "lines": [
+    "Tamsui–Xinyi line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Technology Building",
+   "lines": [
+    "Wenhu Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Touqianzhuang",
+   "lines": [
+    "Zhonghe–Xinlu line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tucheng",
+   "lines": [
+    "Nangang-Banqiao-Tucheng Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wanfang Community",
+   "lines": [
+    "Wenhu Line"
+   ],
+   "exits": [
+    "MRT Wanfang Community Station Exit 1"
+   ]
+  },
+  {
+   "name": "Wanfang Hospital",
+   "lines": [
+    "Wenhu Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wanlong",
+   "lines": [
+    "Songshan => Taipower Building"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Wende",
+   "lines": [
+    "Wenhu Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xiangshan",
+   "lines": [
+    "Tamsui–Xinyi line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Xianse Temple",
+   "lines": [
+    "Zhonghe–Xinlu line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xiaobitan",
+   "lines": [
+    "Xiaobitan Branch Line",
+    "Songshan => Taipower Building"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Xiaonanmen",
+   "lines": [
+    "Songshan => Taipower Building",
+    "Taipower Building => Songshan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Xihu",
+   "lines": [
+    "Wenhu Line"
+   ],
+   "exits": [
+    "MRT Exit 1"
+   ]
+  },
+  {
+   "name": "Ximen",
+   "lines": [
+    "Nangang-Banqiao-Tucheng Line",
+    "Songshan => Taipower Building",
+    "Taipower Building => Songshan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Xindian",
+   "lines": [
+    "Songshan => Taipower Building"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xindian District Office",
+   "lines": [
+    "Songshan => Taipower Building"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Xingtian Temple",
+   "lines": [
+    "Zhonghe–Xinlu line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Xinhai",
+   "lines": [
+    "Wenhu Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xinhe Elementary School",
+   "lines": [
+    "G"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xinpu",
+   "lines": [
+    "Nangang-Banqiao-Tucheng Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xinyi Anhe",
+   "lines": [
+    "Tamsui–Xinyi line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "2A",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Xinzhuang",
+   "lines": [
+    "Zhonghe–Xinlu line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xiulang Bridge",
+   "lines": [
+    "Circular Line Northbound",
+    "Circular Line Southbound"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "天橋"
+   ]
+  },
+  {
+   "name": "Yongan Market",
+   "lines": [
+    "Zhonghe–Xinlu line"
+   ],
+   "exits": [
+    "MRT Yongan Market Station Exit 1"
+   ]
+  },
+  {
+   "name": "Yongchun",
+   "lines": [
+    "Nangang-Banqiao-Tucheng Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Yongning",
+   "lines": [
+    "Nangang-Banqiao-Tucheng Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yuanshan",
+   "lines": [
+    "Tamsui–Xinyi line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Zhishan",
+   "lines": [
+    "Tamsui–Xinyi line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhongshan",
+   "lines": [
+    "Tamsui–Xinyi line",
+    "Songshan => Taipower Building"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Zhongshan Elementary School",
+   "lines": [
+    "Zhonghe–Xinlu line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Zhongshan Junior High School",
+   "lines": [
+    "Wenhu Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhongxiao Dunhua",
+   "lines": [
+    "Nangang-Banqiao-Tucheng Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Zhongxiao Fuxing",
+   "lines": [
+    "Wenhu Line",
+    "Nangang-Banqiao-Tucheng Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Zhongxiao Xinsheng",
+   "lines": [
+    "Zhonghe–Xinlu line",
+    "Nangang-Banqiao-Tucheng Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Zhongyi",
+   "lines": [
+    "Tamsui–Xinyi line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhuwei",
+   "lines": [
+    "Tamsui–Xinyi line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "大坪林",
+   "lines": [
+    "Circular Line Northbound",
+    "Circular Line Southbound",
+    "Songshan => Taipower Building"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 114,
+  "stations_with_exits": 61,
+  "exits": 273,
+  "lines": 10,
+  "routes": 16,
+  "entrance_candidates": 301
+ }
+}

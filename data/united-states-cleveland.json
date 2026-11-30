@@ -1,0 +1,71 @@
+{
+ "country": "United States",
+ "city": "Cleveland",
+ "bbox": [
+  41.48,
+  -81.7,
+  41.52,
+  -81.64
+ ],
+ "stations": [
+  {
+   "name": "East 9th–North Coast",
+   "lines": [
+    "RTA Blue Line",
+    "RTA Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "East 55th",
+   "lines": [
+    "RTA Red Line",
+    "RTA Blue Line",
+    "RTA Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "South Harbor",
+   "lines": [
+    "RTA Blue Line",
+    "RTA Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tower City",
+   "lines": [
+    "RTA Red Line",
+    "RTA Blue Line",
+    "RTA Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tri-C–Campus District",
+   "lines": [
+    "RTA Red Line",
+    "RTA Blue Line",
+    "RTA Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "West 3rd",
+   "lines": [
+    "RTA Blue Line",
+    "RTA Green Line"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 6,
+  "stations_with_exits": 0,
+  "exits": 0,
+  "lines": 3,
+  "routes": 3,
+  "entrance_candidates": 0
+ }
+}

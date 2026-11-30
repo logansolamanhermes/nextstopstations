@@ -1,0 +1,3816 @@
+{
+ "country": "South Korea",
+ "city": "Seoul",
+ "bbox": [
+  37.45,
+  126.8,
+  37.65,
+  127.1
+ ],
+ "stations": [
+  {
+   "name": "Achasan",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Aeogae",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Ahyeon",
+   "lines": [
+    "Seoul Subway Line 2: Inner Circle Line",
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Airport Market",
+   "lines": [
+    "Seoul Subway Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Anam",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Anguk",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Apgujeong",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "April 19th National Cemetery",
+   "lines": [
+    "Ui-Sinseol Line"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "Balsan",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ]
+  },
+  {
+   "name": "Bangbae",
+   "lines": [
+    "Seoul Subway Line 2: Inner Circle Line",
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Banghwa",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Banpo",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Beotigogae",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Bomun",
+   "lines": [
+    "Ui-Sinseol Line",
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Bongcheon",
+   "lines": [
+    "Seoul Subway Line 2: Inner Circle Line",
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Bongeunsa",
+   "lines": [
+    "Seoul Subway Line 9",
+    "Seoul Subway Line 9 Express Train"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Bonghwasan",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Boramae",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7",
+    "Seoul LRT Sillim Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Boramae Medical Center",
+   "lines": [
+    "Seoul LRT Sillim Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Boramae Park",
+   "lines": [
+    "Seoul LRT Sillim Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Bukhansan Bogungmun",
+   "lines": [
+    "Ui-Sinseol Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Bulgwang",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ]
+  },
+  {
+   "name": "Changsin",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Cheolsan",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Cheongdam",
+   "lines": [
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ]
+  },
+  {
+   "name": "Cheonggu",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 6",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Cheongnyangni",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Rapid",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Cheonwang",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Children's Grand Park",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Chongshin Univ. (Isu)",
+   "lines": [
+    "Seoul Metropolitan Subway Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "13",
+    "14"
+   ]
+  },
+  {
+   "name": "Chungjeongno",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "name": "Chungmuro",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "City Hall",
+   "lines": [
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ]
+  },
+  {
+   "name": "Daebang",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Rapid",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Daecheong",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Daechi",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Daegok",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Daeheung",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Daerim",
+   "lines": [
+    "Seoul Subway Line 2: Inner Circle Line",
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "12"
+   ]
+  },
+  {
+   "name": "Danggok",
+   "lines": [
+    "Seoul LRT Sillim Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Dangsan",
+   "lines": [
+    "Seoul Subway Line 9",
+    "Seoul Subway Line 9 Express Train",
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13"
+   ]
+  },
+  {
+   "name": "Dapsipri",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Deungchon",
+   "lines": [
+    "Seoul Subway Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Digital Media City",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Dogok",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Dokbawi",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Doksan",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Dolgoji",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Dongdaemun",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Rapid",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "name": "Dongdaemun History & Culture Park (DDP)",
+   "lines": [
+    "Seoul Metropolitan Subway Line 4",
+    "Seoul Subway Line 2: Inner Circle Line",
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14"
+   ]
+  },
+  {
+   "name": "Dongguk Univ.",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Dongjak",
+   "lines": [
+    "Seoul Subway Line 9",
+    "Seoul Subway Line 9 Express Train"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Dongmyo",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Rapid",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "name": "Dongnimmun",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "3-1",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Dorimcheon",
+   "lines": [
+    "Seoul Subway Line 2 Sinjeong Branch"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Eonju",
+   "lines": [
+    "Seoul Subway Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Euljiro 1(il)-ga",
+   "lines": [
+    "Seoul Subway Line 2: Inner Circle Line",
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1-1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Euljiro 3(sam)-ga",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "2",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ]
+  },
+  {
+   "name": "Euljiro 4(sa)-ga",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan",
+    "Seoul Subway Line 2: Inner Circle Line",
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "name": "Eungam",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Ewha Womans Univ.",
+   "lines": [
+    "Seoul Subway Line 2: Inner Circle Line",
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Express Bus Terminal",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "7",
+    "8",
+    "8-1",
+    "8-2"
+   ]
+  },
+  {
+   "name": "Gaebong",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Rapid",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Gaehwasan",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Gangbyeon",
+   "lines": [
+    "Seoul Subway Line 2: Inner Circle Line",
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Gangnam",
+   "lines": [
+    "Seoul Subway Line 2: Inner Circle Line",
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ]
+  },
+  {
+   "name": "Gangnam-gu Office",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "3-1",
+    "4"
+   ]
+  },
+  {
+   "name": "Gaori",
+   "lines": [
+    "Ui-Sinseol Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Gasan Digital Complex",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Rapid"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ]
+  },
+  {
+   "name": "Gayang",
+   "lines": [
+    "Seoul Subway Line 9",
+    "Seoul Subway Line 9 Express Train"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ]
+  },
+  {
+   "name": "Geumcheon-gu Office",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Rapid"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Geumho",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Gimpo Int'l Airport",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 9",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 9 Express Train",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Gireum",
+   "lines": [
+    "Seoul Metropolitan Subway Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "name": "Gongdeok",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 6",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ]
+  },
+  {
+   "name": "Gongneung",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Gubanpo",
+   "lines": [
+    "Seoul Subway Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Guil",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Rapid",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Gunja",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Line 7",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 7",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Gupabal",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Guro",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Rapid"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Guro Digital Complex",
+   "lines": [
+    "Seoul Subway Line 2: Inner Circle Line",
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Gusan",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Guui",
+   "lines": [
+    "Seoul Subway Line 2: Inner Circle Line",
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Gwanaksan",
+   "lines": [
+    "Seoul LRT Sillim Line"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Gwangheungchang",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Gwanghwamun",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ]
+  },
+  {
+   "name": "Gwangmyeongsageori",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "name": "Gyeongbokgung",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "3-1",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Haengdang",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Hagye",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Hak-dong",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "name": "Hangangjin",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "한강진역 2번출구"
+   ]
+  },
+  {
+   "name": "Hangnyeoul",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Hankuk Univ. of Foreign Studies",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Rapid",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Hansung University",
+   "lines": [
+    "Seoul Metropolitan Subway Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Hanyang Univ.",
+   "lines": [
+    "Seoul Subway Line 2: Inner Circle Line",
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Hapjeong",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "name": "Heukseok",
+   "lines": [
+    "Seoul Subway Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Hoegi",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Rapid",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Hoehyeon",
+   "lines": [
+    "Seoul Metropolitan Subway Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Hongik Univ.",
+   "lines": [
+    "Seoul Subway Line 2: Inner Circle Line",
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "8",
+    "9"
+   ]
+  },
+  {
+   "name": "Hongje",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Hwagok",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Hwagye",
+   "lines": [
+    "Ui-Sinseol Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Hwajeong",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Hwarangdae",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Hyehwa",
+   "lines": [
+    "Seoul Metropolitan Subway Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Hyochang Park",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Ichon",
+   "lines": [
+    "Seoul Metropolitan Subway Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "3-1",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Ilwon",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Isu",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ]
+  },
+  {
+   "name": "Itaewon",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Jamsilsaenae",
+   "lines": [
+    "Seoul Subway Line 2: Inner Circle Line",
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Jamwon",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Janghanpyeong",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Jangseungbaegi",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Jayang",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Jegi-dong",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Rapid",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Jeongneung",
+   "lines": [
+    "Ui-Sinseol Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Jeungmi",
+   "lines": [
+    "Seoul Subway Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Jeungsan",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Jichuk",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Jonggak",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Rapid",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "3-1",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ]
+  },
+  {
+   "name": "Jongno 3(sam)-ga",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Rapid",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "2-1",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15"
+   ]
+  },
+  {
+   "name": "Jongno 5(o)-ga",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Rapid",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "6",
+    "7",
+    "8",
+    "11",
+    "13"
+   ]
+  },
+  {
+   "name": "Junggok",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Junggye",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Junghwa",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Kkachisan",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Kkachiul",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Konkuk Univ.",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7",
+    "Seoul Subway Line 2: Inner Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Korea Univ.",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Kwangwoon University",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Rapid",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Maebong",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Magok",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Magongnaru",
+   "lines": [
+    "Seoul Subway Line 9",
+    "Seoul Subway Line 9 Express Train"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Majang",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Mangwon",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Mapo",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Mapo-gu Office",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Meokgol",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Mia",
+   "lines": [],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Miasageori",
+   "lines": [
+    "Seoul Metropolitan Subway Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Mok-dong",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Muakjae",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Mullae",
+   "lines": [
+    "Seoul Subway Line 2: Inner Circle Line",
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Myeongdong",
+   "lines": [
+    "Seoul Metropolitan Subway Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "name": "Myeonmok",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Naebang",
+   "lines": [
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Nakseongdae",
+   "lines": [
+    "Seoul Subway Line 2: Inner Circle Line",
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Nambu Bus Terminal",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "4-1",
+    "4-2",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Namguro",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Namseong",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Namtaeryeong",
+   "lines": [
+    "Seoul Metropolitan Subway Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Namyeong",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Rapid",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "National Assembly",
+   "lines": [
+    "Seoul Subway Line 9",
+    "Seoul Subway Line 9 Express Train"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Nodeul",
+   "lines": [
+    "Seoul Subway Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Nokbeon",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Nokcheon",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Noksapyeong",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Nonhyeon",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "name": "Noryangjin",
+   "lines": [
+    "Seoul Subway Line 9",
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Subway Line 9 Express Train",
+    "Seoul Metropolitan Subway Line 1 Rapid",
+    "Seoul Metropolitan Subway Line 1 Limited Express",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "3-1",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ]
+  },
+  {
+   "name": "Oksu",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Omokgyo",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Onsu",
+   "lines": [
+    "Seoul Subway Line 7",
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Rapid",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Oryu-dong",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Rapid",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Sadang",
+   "lines": [
+    "Seoul Metropolitan Subway Line 4",
+    "Seoul Subway Line 2: Inner Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14"
+   ]
+  },
+  {
+   "name": "Saejeol",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Saetgang",
+   "lines": [
+    "Seoul Subway Line 9",
+    "Seoul Subway Line 9 Express Train"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Sagajeong",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Samgakji",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "엘리베이터"
+   ]
+  },
+  {
+   "name": "Samjeon",
+   "lines": [
+    "Seoul Subway Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Samseong",
+   "lines": [
+    "Seoul Subway Line 2: Inner Circle Line",
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Samseong Jungang",
+   "lines": [
+    "Seoul Subway Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Samyang",
+   "lines": [
+    "Ui-Sinseol Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Samyang Sageori",
+   "lines": [
+    "Ui-Sinseol Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Sangbong",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Sangdo",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Sangsu",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Sangwangsimni",
+   "lines": [
+    "Seoul Subway Line 2: Inner Circle Line",
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1",
+    "1-1",
+    "2",
+    "3",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Sangwolgok",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4"
+   ]
+  },
+  {
+   "name": "Sapyeong",
+   "lines": [
+    "Seoul Subway Line 9"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Seocho",
+   "lines": [
+    "Seoul Subway Line 2: Inner Circle Line",
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Seodaemun",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Seokchon Gobun",
+   "lines": [
+    "Seoul Subway Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Seokgye",
+   "lines": [
+    "Seoul Subway Line 6",
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Rapid",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Seolleung",
+   "lines": [
+    "Seoul Subway Line 2: Inner Circle Line",
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "name": "Seonbawi",
+   "lines": [
+    "Seoul Metropolitan Subway Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Seongsu",
+   "lines": [
+    "Seoul Subway Line 2 Seongsu Branch",
+    "Seoul Subway Line 2: Inner Circle Line",
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Seonjeongneung",
+   "lines": [
+    "Seoul Subway Line 9",
+    "Seoul Subway Line 9 Express Train"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Seonyudo",
+   "lines": [
+    "Seoul Subway Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Seoul",
+   "lines": [],
+   "exits": [
+    "1",
+    "9-1",
+    "15"
+   ]
+  },
+  {
+   "name": "Seoul Nat'l Univ.",
+   "lines": [
+    "Seoul Subway Line 2: Inner Circle Line",
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Seoul Nat'l Univ. of Education",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14"
+   ]
+  },
+  {
+   "name": "Seoul Nat'l Univ. Venture Town",
+   "lines": [
+    "Seoul LRT Sillim Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Seoul Regional Office of Military Manpower",
+   "lines": [
+    "Seoul LRT Sillim Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Seoul Station",
+   "lines": [
+    "Seoul Metropolitan Subway Line 4",
+    "Seoul Metropolitan Subway Line 1 Rapid"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "9-1",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14"
+   ]
+  },
+  {
+   "name": "Seowon",
+   "lines": [
+    "Seoul LRT Sillim Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Sillim",
+   "lines": [
+    "Seoul LRT Sillim Line",
+    "Seoul Subway Line 2: Inner Circle Line",
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Sinbanghwa",
+   "lines": [
+    "Seoul Subway Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Sinbanpo",
+   "lines": [
+    "Seoul Subway Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Sinchon",
+   "lines": [
+    "Seoul Subway Line 2: Inner Circle Line",
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Sindaebang",
+   "lines": [
+    "Seoul Subway Line 2: Inner Circle Line",
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Sindaebangsamgeori",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Sindang",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "11-1",
+    "12"
+   ]
+  },
+  {
+   "name": "Sindap",
+   "lines": [
+    "Seoul Subway Line 2 Seongsu Branch"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Sindorim",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Subway Line 2 Sinjeong Branch",
+    "Seoul Metropolitan Subway Line 1 Rapid",
+    "Seoul Subway Line 2: Inner Circle Line",
+    "Seoul Subway Line 2: Outer Circle Line",
+    "Seoul Metropolitan Subway Line 1 Limited Express Syste",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Singeumho",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Singil",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Sinimun",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Rapid",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Sinjeong",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Sinjeongnegeori",
+   "lines": [
+    "Seoul Subway Line 2 Sinjeong Branch"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Sinmokdong",
+   "lines": [
+    "Seoul Subway Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Sinnonhyeon",
+   "lines": [
+    "Seoul Subway Line 9",
+    "Seoul Subway Line 9 Express Train"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ]
+  },
+  {
+   "name": "Sinpung",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Sinsa",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Sinseol-dong",
+   "lines": [
+    "Seoul Subway Line 2 Seongsu Branch"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ]
+  },
+  {
+   "name": "Sinyongsan",
+   "lines": [
+    "Seoul Metropolitan Subway Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Solsaem",
+   "lines": [
+    "Ui-Sinseol Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Songjeong",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Sookmyung Women's Univ.",
+   "lines": [
+    "Seoul Metropolitan Subway Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "name": "Soongsil Univ.",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Sports Complex",
+   "lines": [],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16"
+   ]
+  },
+  {
+   "name": "Ssangmun",
+   "lines": [
+    "Seoul Metropolitan Subway Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Sungshin Women's University",
+   "lines": [
+    "Ui-Sinseol Line",
+    "Seoul Metropolitan Subway Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Suyu",
+   "lines": [
+    "Seoul Metropolitan Subway Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Taereung",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Ttukseom",
+   "lines": [
+    "Seoul Subway Line 2: Inner Circle Line",
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Ujangsan",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Wangsimni",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 2: Inner Circle Line",
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "6-1",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13"
+   ]
+  },
+  {
+   "name": "Wolgok",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Wolgye",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "World Cup Stadium",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Yaksu",
+   "lines": [
+    "Seoul Metro Line 3",
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "name": "Yangcheon Hyanggyo",
+   "lines": [
+    "Seoul Subway Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Yangcheon-gu Office",
+   "lines": [
+    "Seoul Subway Line 2 Sinjeong Branch"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Yangjae",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "9",
+    "10",
+    "11",
+    "12"
+   ]
+  },
+  {
+   "name": "Yangjae Citizen's Forest",
+   "lines": [],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Yangpyeong",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Yeokchon",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Yeokgok",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Rapid",
+    "Seoul Metropolitan Subway Line 1 Limited Express",
+    "Seoul Metropolitan Subway Line 1 Limited Express Syste",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Yeoksam",
+   "lines": [
+    "Seoul Subway Line 2: Inner Circle Line",
+    "Seoul Subway Line 2: Outer Circle Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Yeomchang",
+   "lines": [
+    "Seoul Subway Line 9",
+    "Seoul Subway Line 9 Express Train"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Yeongdeungpo",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Rapid",
+    "Seoul Metropolitan Subway Line 1 Limited Express Syste",
+    "Seoul Metropolitan Subway Line 1 Gyeongin-Gyeongwon System"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Yeongdeungpo Market",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Yeongdeungpo-gu Office",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Yeonsinnae",
+   "lines": [
+    "Seoul Metro Line 3",
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Yeouido",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 9",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 9 Express Train",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Yeouinaru",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Yongdap",
+   "lines": [
+    "Seoul Subway Line 2 Seongsu Branch"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Yongdu",
+   "lines": [
+    "Seoul Subway Line 2 Seongsu Branch"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Yongmasan",
+   "lines": [
+    "Seoul Line 7",
+    "Seoul Subway Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Yongsan",
+   "lines": [
+    "Seoul Metropolitan Subway Line 1",
+    "Seoul Metropolitan Subway Line 1 Rapid",
+    "Seoul Metropolitan Subway Line 1 Limited Express"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 254,
+  "stations_with_exits": 254,
+  "exits": 1483,
+  "lines": 23,
+  "routes": 24,
+  "entrance_candidates": 1627
+ }
+}

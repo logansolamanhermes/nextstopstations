@@ -1,0 +1,1345 @@
+{
+ "country": "Germany",
+ "city": "Berlin",
+ "bbox": [
+  52.45,
+  13.3,
+  52.55,
+  13.5
+ ],
+ "stations": [
+  {
+   "name": "Adenauerplatz",
+   "lines": [
+    "U7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Alexanderplatz",
+   "lines": [
+    "S3",
+    "S5",
+    "S7",
+    "S9",
+    "U2",
+    "U5",
+    "U8"
+   ],
+   "exits": [
+    "H",
+    "J",
+    "K",
+    "M",
+    "O",
+    "Q"
+   ]
+  },
+  {
+   "name": "Alt-Tempelhof",
+   "lines": [
+    "U6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Amrumer Straße",
+   "lines": [
+    "U9"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Anton-Wilhelm-Amo-Straße",
+   "lines": [
+    "U2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Augsburger Straße",
+   "lines": [
+    "U3"
+   ],
+   "exits": [
+    "2",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Baumschulenweg",
+   "lines": [
+    "S8",
+    "S9",
+    "S46",
+    "S47",
+    "S85"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bayerischer Platz",
+   "lines": [
+    "U4",
+    "U7"
+   ],
+   "exits": [
+    "D",
+    "F",
+    "G"
+   ]
+  },
+  {
+   "name": "Berlin Hauptbahnhof",
+   "lines": [
+    "S15"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Berliner Straße",
+   "lines": [
+    "U7",
+    "U9"
+   ],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Bernauer Straße",
+   "lines": [
+    "U8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Beusselstraße",
+   "lines": [
+    "S-Bahn Circle Line (Clockwise, Ringbahn S41)",
+    "S-Bahn Circle Line (Anticlockwise, Ringbahn S42)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Birkenstraße",
+   "lines": [
+    "U9"
+   ],
+   "exits": [
+    "C"
+   ]
+  },
+  {
+   "name": "Bismarckstraße",
+   "lines": [
+    "U2",
+    "U7"
+   ],
+   "exits": [
+    "D"
+   ]
+  },
+  {
+   "name": "Blaschkoallee",
+   "lines": [
+    "U7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Blissestraße",
+   "lines": [
+    "U7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Boddinstraße",
+   "lines": [
+    "U8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Brandenburger Tor",
+   "lines": [
+    "S1",
+    "S2",
+    "U5",
+    "S25",
+    "S26"
+   ],
+   "exits": [
+    "C",
+    "S+U Brandenburger Tor"
+   ]
+  },
+  {
+   "name": "Breitenbachplatz",
+   "lines": [
+    "U3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bundesplatz",
+   "lines": [
+    "U9",
+    "S46",
+    "S-Bahn Circle Line (Clockwise, Ringbahn S41)",
+    "S-Bahn Circle Line (Anticlockwise, Ringbahn S42)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bundestag",
+   "lines": [
+    "U5"
+   ],
+   "exits": [
+    "C"
+   ]
+  },
+  {
+   "name": "Bülowstraße",
+   "lines": [
+    "U2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Charlottenburg",
+   "lines": [
+    "S3",
+    "S5",
+    "S7",
+    "S9"
+   ],
+   "exits": [
+    "Wilmersdorfer Straße"
+   ]
+  },
+  {
+   "name": "Deutsche Oper",
+   "lines": [
+    "U2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Eberswalder Straße",
+   "lines": [
+    "U2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Eisenacher Straße",
+   "lines": [
+    "U7"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Ernst-Reuter-Platz",
+   "lines": [
+    "U2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fehrbelliner Platz",
+   "lines": [
+    "U3",
+    "U7"
+   ],
+   "exits": [
+    "U-Fehrbelliner Platz"
+   ]
+  },
+  {
+   "name": "Frankfurter Allee",
+   "lines": [
+    "S8",
+    "U5",
+    "S85",
+    "S-Bahn Circle Line (Clockwise, Ringbahn S41)",
+    "S-Bahn Circle Line (Anticlockwise, Ringbahn S42)"
+   ],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Frankfurter Tor",
+   "lines": [
+    "U5"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D",
+    "G",
+    "H"
+   ]
+  },
+  {
+   "name": "Friedenau",
+   "lines": [
+    "S1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Friedrich-Wilhelm-Platz",
+   "lines": [
+    "U9"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gesundbrunnen",
+   "lines": [
+    "S1",
+    "S2",
+    "U8",
+    "S15",
+    "S25",
+    "S26",
+    "S-Bahn Circle Line (Clockwise, Ringbahn S41)",
+    "S-Bahn Circle Line (Anticlockwise, Ringbahn S42)"
+   ],
+   "exits": [
+    "C"
+   ]
+  },
+  {
+   "name": "Gleisdreieck",
+   "lines": [
+    "U1",
+    "U2",
+    "U3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gneisenaustraße",
+   "lines": [
+    "U7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Greifswalder Straße",
+   "lines": [
+    "S8",
+    "S85",
+    "S-Bahn Circle Line (Clockwise, Ringbahn S41)",
+    "S-Bahn Circle Line (Anticlockwise, Ringbahn S42)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Grenzallee",
+   "lines": [
+    "U7"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Görlitzer Bahnhof",
+   "lines": [
+    "U1",
+    "U3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Güntzelstraße",
+   "lines": [
+    "U9"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hallesches Tor",
+   "lines": [
+    "U1",
+    "U3",
+    "U6"
+   ],
+   "exits": [
+    "1",
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Hansaplatz",
+   "lines": [
+    "U9"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hauptbahnhof",
+   "lines": [
+    "S3",
+    "S5",
+    "S7",
+    "S9",
+    "U5"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hausvogteiplatz",
+   "lines": [
+    "U2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Heidelberger Platz",
+   "lines": [
+    "U3",
+    "S46",
+    "S-Bahn Circle Line (Clockwise, Ringbahn S41)",
+    "S-Bahn Circle Line (Anticlockwise, Ringbahn S42)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Heinrich-Heine-Straße",
+   "lines": [
+    "U8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hermannplatz",
+   "lines": [
+    "U7",
+    "U8"
+   ],
+   "exits": [
+    "Hasenheide/Lucy-Lameck-Straße/Volkspark-Hasenheide",
+    "Hermannplatz / Hermannstraße",
+    "Hermannstraße",
+    "Karl-Marx-Straße/Hobrechtstraße",
+    "Karl-Marx-Straße/Mainzer Straße"
+   ]
+  },
+  {
+   "name": "Hermannstraße",
+   "lines": [
+    "U8",
+    "S46",
+    "S47",
+    "S-Bahn Circle Line (Clockwise, Ringbahn S41)",
+    "S-Bahn Circle Line (Anticlockwise, Ringbahn S42)"
+   ],
+   "exits": [
+    "B",
+    "F",
+    "G",
+    "Hermann Quartier",
+    "J"
+   ]
+  },
+  {
+   "name": "Hohenzollernplatz",
+   "lines": [
+    "U3"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Innsbrucker Platz",
+   "lines": [
+    "U4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jannowitzbrücke",
+   "lines": [
+    "S3",
+    "S5",
+    "S7",
+    "S9",
+    "U8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jungfernheide",
+   "lines": [
+    "U7",
+    "S-Bahn Circle Line (Clockwise, Ringbahn S41)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kaiserin-Augusta-Straße",
+   "lines": [
+    "U6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Karl-Marx-Straße",
+   "lines": [
+    "U7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kleistpark",
+   "lines": [
+    "U7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Klosterstraße",
+   "lines": [
+    "U2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kochstraße/Checkpoint Charlie",
+   "lines": [
+    "U6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Konstanzer Straße",
+   "lines": [
+    "U7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kottbusser Tor",
+   "lines": [
+    "U1",
+    "U3",
+    "U8"
+   ],
+   "exits": [
+    "A",
+    "C",
+    "D",
+    "F",
+    "G",
+    "H",
+    "J"
+   ]
+  },
+  {
+   "name": "Kurfürstendamm",
+   "lines": [
+    "U1",
+    "U9"
+   ],
+   "exits": [
+    "U-Bhf Kurfürstendamm"
+   ]
+  },
+  {
+   "name": "Kurfürstenstraße",
+   "lines": [
+    "U1",
+    "U3"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Landsberger Allee",
+   "lines": [
+    "S8",
+    "S85",
+    "S-Bahn Circle Line (Clockwise, Ringbahn S41)",
+    "S-Bahn Circle Line (Anticlockwise, Ringbahn S42)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Leinestraße",
+   "lines": [
+    "U8"
+   ],
+   "exits": [
+    "Hermannstraße;Altenbracker Straße;Thomasstraße;Jonasstraße;Leinestraße",
+    "Hermannstraße;Leinestraße;Tempelhofer Feld",
+    "Hermannstraße;Leykestraße;Mittelweg",
+    "Hermannstraße;Okerstraße"
+   ]
+  },
+  {
+   "name": "Leopoldplatz",
+   "lines": [
+    "U6",
+    "U9"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Lichtenberg",
+   "lines": [
+    "S5",
+    "S7",
+    "U5",
+    "S75"
+   ],
+   "exits": [
+    "F"
+   ]
+  },
+  {
+   "name": "Magdalenenstraße (Campus für Demokratie)",
+   "lines": [
+    "U5"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Mehringdamm",
+   "lines": [
+    "U6",
+    "U7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mendelssohn-Bartholdy-Park",
+   "lines": [
+    "U2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mierendorffplatz",
+   "lines": [
+    "U7"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Moritzplatz",
+   "lines": [
+    "U8"
+   ],
+   "exits": [
+    "Heinrich-Heine-Straße, Sebastianstraße",
+    "Heinrich-Heine-Straße, Sebastianstraße, Taxi",
+    "Oranienstraße, Lobeckstraße, Bus M29 -> Hermannplatz",
+    "Oranienstraße, Oranienplatz, Luckauer Straße",
+    "Oranienstraße, Stallschreiberstraße",
+    "Prinzenstraße, Ritterstraße, Aufbau Haus"
+   ]
+  },
+  {
+   "name": "Museumsinsel",
+   "lines": [
+    "U5"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Märkisches Museum",
+   "lines": [
+    "U2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Möckernbrücke",
+   "lines": [
+    "U1",
+    "U3",
+    "U7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Naturkundemuseum",
+   "lines": [
+    "U6"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Neukölln",
+   "lines": [
+    "U7",
+    "S46",
+    "S47",
+    "S-Bahn Circle Line (Clockwise, Ringbahn S41)",
+    "S-Bahn Circle Line (Anticlockwise, Ringbahn S42)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nollendorfplatz",
+   "lines": [
+    "U1",
+    "U2",
+    "U3",
+    "U4"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Nordbahnhof",
+   "lines": [
+    "S1",
+    "S2",
+    "S25",
+    "S26"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Oranienburger Straße",
+   "lines": [
+    "S1",
+    "S2",
+    "S25",
+    "S26"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Oranienburger Tor",
+   "lines": [
+    "U6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ostbahnhof",
+   "lines": [
+    "S3",
+    "S5",
+    "S7",
+    "S9",
+    "S75"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ostkreuz",
+   "lines": [
+    "S3",
+    "S5",
+    "S7",
+    "S8",
+    "S75",
+    "S85",
+    "S-Bahn Circle Line (Clockwise, Ringbahn S41)",
+    "S-Bahn Circle Line (Anticlockwise, Ringbahn S42)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Paradestraße",
+   "lines": [
+    "U6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Platz der Luftbrücke",
+   "lines": [
+    "U6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Potsdamer Platz",
+   "lines": [
+    "S1",
+    "S2",
+    "U2",
+    "S25",
+    "S26"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "S+U Potsdamer Platz"
+   ]
+  },
+  {
+   "name": "Priesterweg",
+   "lines": [
+    "S2",
+    "S25",
+    "S26"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Prinzenstraße",
+   "lines": [
+    "U1",
+    "U3"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Rathaus Neukölln",
+   "lines": [
+    "U7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rathaus Schöneberg",
+   "lines": [
+    "U4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rathaus Steglitz",
+   "lines": [
+    "U9"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Reinickendorfer Straße",
+   "lines": [
+    "U6"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Richard-Wagner-Platz",
+   "lines": [
+    "U7"
+   ],
+   "exits": [
+    "B",
+    "F"
+   ]
+  },
+  {
+   "name": "Rosa-Luxemburg-Platz",
+   "lines": [
+    "U2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rosenthaler Platz",
+   "lines": [
+    "U8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rotes Rathaus",
+   "lines": [
+    "U5"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Rummelsburg",
+   "lines": [
+    "S3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rüdesheimer Platz",
+   "lines": [
+    "U3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "S Anhalter Bahnhof",
+   "lines": [
+    "S1",
+    "S2",
+    "S25",
+    "S26"
+   ],
+   "exits": []
+  },
+  {
+   "name": "S Friedrichstraße",
+   "lines": [
+    "S1",
+    "S2",
+    "S3",
+    "S5",
+    "S7",
+    "S9",
+    "S25",
+    "S26"
+   ],
+   "exits": [
+    "S+U Friedrichstraße"
+   ]
+  },
+  {
+   "name": "Samariterstraße",
+   "lines": [
+    "U5"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Schillingstraße",
+   "lines": [
+    "U5"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Schlesisches Tor",
+   "lines": [
+    "U1",
+    "U3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Schloßstraße",
+   "lines": [
+    "U9"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Schwartzkopffstraße",
+   "lines": [
+    "U6"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Schöneberg",
+   "lines": [
+    "S1",
+    "S46",
+    "S-Bahn Circle Line (Clockwise, Ringbahn S41)",
+    "S-Bahn Circle Line (Anticlockwise, Ringbahn S42)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Schönhauser Allee",
+   "lines": [
+    "S8",
+    "U2",
+    "S85",
+    "S-Bahn Circle Line (Clockwise, Ringbahn S41)",
+    "S-Bahn Circle Line (Anticlockwise, Ringbahn S42)"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Schönleinstraße",
+   "lines": [
+    "U8"
+   ],
+   "exits": [
+    "Kottbusser Damm/Bürknerstraße",
+    "Kottbusser Damm/Graefestraße/Planufer",
+    "Kottbusser Damm/Schinkestraße/Maybachufer",
+    "Kottbusser Damm/Schönleinstraße/Böckhstraße"
+   ]
+  },
+  {
+   "name": "Seestraße",
+   "lines": [
+    "U6"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Senefelderplatz",
+   "lines": [
+    "U2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Spichernstraße",
+   "lines": [
+    "U3",
+    "U9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "B",
+    "D",
+    "F"
+   ]
+  },
+  {
+   "name": "Spittelmarkt",
+   "lines": [
+    "U2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Stadtmitte",
+   "lines": [
+    "U2",
+    "U6"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "F",
+    "G",
+    "H",
+    "J"
+   ]
+  },
+  {
+   "name": "Strausberger Platz",
+   "lines": [
+    "U5"
+   ],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Südkreuz (Nord-Süd)",
+   "lines": [
+    "S2",
+    "S25",
+    "S26",
+    "S46",
+    "S47",
+    "S-Bahn Circle Line (Clockwise, Ringbahn S41)",
+    "S-Bahn Circle Line (Anticlockwise, Ringbahn S42)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Südkreuz (Ringbahn)",
+   "lines": [
+    "S2",
+    "S25",
+    "S26",
+    "S46",
+    "S47",
+    "S-Bahn Circle Line (Clockwise, Ringbahn S41)",
+    "S-Bahn Circle Line (Anticlockwise, Ringbahn S42)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Südstern",
+   "lines": [
+    "U7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tempelhof",
+   "lines": [
+    "U6",
+    "S46",
+    "S47",
+    "S-Bahn Circle Line (Clockwise, Ringbahn S41)",
+    "S-Bahn Circle Line (Anticlockwise, Ringbahn S42)"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Tiergarten",
+   "lines": [
+    "S3",
+    "S5",
+    "S7",
+    "S9"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Treptower Park",
+   "lines": [
+    "S8",
+    "S9",
+    "S85",
+    "S-Bahn Circle Line (Clockwise, Ringbahn S41)",
+    "S-Bahn Circle Line (Anticlockwise, Ringbahn S42)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Turmstraße",
+   "lines": [
+    "U9"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "U Friedrichstraße",
+   "lines": [
+    "S3",
+    "S5",
+    "S7",
+    "S9",
+    "U6"
+   ],
+   "exits": [
+    "S+U Friedrichstraße"
+   ]
+  },
+  {
+   "name": "Uhlandstraße",
+   "lines": [
+    "U1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ullsteinstraße",
+   "lines": [
+    "U6"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Unter den Linden",
+   "lines": [
+    "U5",
+    "U6"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Viktoria-Luise-Platz",
+   "lines": [
+    "U4"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Voltastraße",
+   "lines": [
+    "U8"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Walther-Schreiber-Platz",
+   "lines": [
+    "U9"
+   ],
+   "exits": [
+    "D"
+   ]
+  },
+  {
+   "name": "Warschauer Straße",
+   "lines": [
+    "S3",
+    "S5",
+    "S7",
+    "S9",
+    "U1",
+    "U3",
+    "S75"
+   ],
+   "exits": [
+    "D",
+    "F"
+   ]
+  },
+  {
+   "name": "Weberwiese",
+   "lines": [
+    "U5"
+   ],
+   "exits": [
+    "A",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Wedding",
+   "lines": [
+    "U6",
+    "S15",
+    "S-Bahn Circle Line (Clockwise, Ringbahn S41)",
+    "S-Bahn Circle Line (Anticlockwise, Ringbahn S42)"
+   ],
+   "exits": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "name": "Weinmeisterstraße",
+   "lines": [
+    "U8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Westhafen",
+   "lines": [
+    "U9",
+    "S-Bahn Circle Line (Clockwise, Ringbahn S41)",
+    "S-Bahn Circle Line (Anticlockwise, Ringbahn S42)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wilmersdorfer Straße",
+   "lines": [
+    "U7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wittenbergplatz",
+   "lines": [
+    "U1",
+    "U2",
+    "U3"
+   ],
+   "exits": [
+    "Aufzug U1 U2 U3 Fahrtrichtung West",
+    "Aufzug U2 U3 Fahrtrichtung Ost"
+   ]
+  },
+  {
+   "name": "Yorckstraße",
+   "lines": [
+    "U7"
+   ],
+   "exits": [
+    "D"
+   ]
+  },
+  {
+   "name": "Yorckstraße (Großgörschenstraße)",
+   "lines": [
+    "S1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zoologischer Garten",
+   "lines": [
+    "S3",
+    "S5",
+    "S7",
+    "S9",
+    "U2"
+   ],
+   "exits": [
+    "K",
+    "Kurfürstendamm",
+    "M",
+    "P",
+    "Q"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 135,
+  "stations_with_exits": 61,
+  "exits": 148,
+  "lines": 25,
+  "routes": 25,
+  "entrance_candidates": 450
+ }
+}

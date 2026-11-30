@@ -1,0 +1,121 @@
+{
+ "country": "India",
+ "city": "Kanpur",
+ "bbox": [
+  26.4,
+  80.2,
+  26.55,
+  80.4
+ ],
+ "stations": [
+  {
+   "name": "Bada Chauraha",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Chunniganj",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Geeta Nagar",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gurudev Chauraha",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "IIT Kanpur",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kalyanpur",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kanpur Central",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "LLR Hospital",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Moti Jheel",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Naveen Market",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nayaganj",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rawatpur",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "SPM Hospital",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Vishwavidyalaya",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 14,
+  "stations_with_exits": 1,
+  "exits": 2,
+  "lines": 1,
+  "routes": 1,
+  "entrance_candidates": 2
+ }
+}

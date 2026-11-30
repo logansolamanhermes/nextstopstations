@@ -1,0 +1,89 @@
+{
+ "country": "Iran",
+ "city": "Karaj",
+ "bbox": [
+  35.75,
+  50.85,
+  35.9,
+  51.05
+ ],
+ "stations": [
+  {
+   "name": "Atmosfer",
+   "lines": [
+    "Line 5 eastbound",
+    "Line 5 westbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ayatollah Taleghani Metro Station",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "Helal Ahmar"
+   ]
+  },
+  {
+   "name": "Chehel-o-panj Metri Golshahr Metro Station",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Karaj metro station",
+   "lines": [
+    "Line 5 eastbound",
+    "Line 5 westbound"
+   ],
+   "exits": [
+    "Shahid Soltani"
+   ]
+  },
+  {
+   "name": "Mohammad Shahr Metro Station",
+   "lines": [
+    "Line 5 eastbound",
+    "Line 5 westbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rajaei Shahr Metro Station",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shahid Soltani Metro Station",
+   "lines": [
+    "Line 2",
+    "Line 5 eastbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Golshahr",
+   "lines": [
+    "Line 5 eastbound",
+    "Line 5 westbound"
+   ],
+   "exits": [
+    "east shaghayegh",
+    "west akhtar",
+    "west pouneh"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 8,
+  "stations_with_exits": 3,
+  "exits": 5,
+  "lines": 3,
+  "routes": 3,
+  "entrance_candidates": 10
+ }
+}

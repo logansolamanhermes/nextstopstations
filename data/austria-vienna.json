@@ -1,0 +1,894 @@
+{
+ "country": "Austria",
+ "city": "Vienna",
+ "bbox": [
+  48.15,
+  16.25,
+  48.25,
+  16.45
+ ],
+ "stations": [
+  {
+   "name": "Alaudagasse",
+   "lines": [
+    "U1"
+   ],
+   "exits": [
+    "Favoritenstraße",
+    "Per-Albin-Hansson-SiedIung Ost",
+    "Per-Albin-Hansson-Siedlung West"
+   ]
+  },
+  {
+   "name": "Alser Straße",
+   "lines": [
+    "U6"
+   ],
+   "exits": [
+    "Hernalser Hauptstraße, Jörgerstraße",
+    "Lazarettgasse, Kinderspitalgasse"
+   ]
+  },
+  {
+   "name": "Alte Donau",
+   "lines": [
+    "U1"
+   ],
+   "exits": [
+    "Arbeiterstrandbadstraße"
+   ]
+  },
+  {
+   "name": "Alterlaa",
+   "lines": [
+    "U6"
+   ],
+   "exits": [
+    "Anton-Baumgartner-Straße",
+    "Erlaaer Schleife",
+    "Romy-Schneider-Gasse",
+    "Wohnpark"
+   ]
+  },
+  {
+   "name": "Altes Landgut",
+   "lines": [
+    "U1"
+   ],
+   "exits": [
+    "Favoritenstraße"
+   ]
+  },
+  {
+   "name": "Am Schöpfwerk",
+   "lines": [
+    "U6"
+   ],
+   "exits": [
+    "Zanaschkagasse"
+   ]
+  },
+  {
+   "name": "Bahnhof Meidling",
+   "lines": [
+    "U6"
+   ],
+   "exits": [
+    "Franz-Reinelt-Steg",
+    "Meidlinger Hauptstraße",
+    "Schedifkaplatz",
+    "Wilhelmstraße"
+   ]
+  },
+  {
+   "name": "Braunschweiggasse",
+   "lines": [
+    "U4"
+   ],
+   "exits": [
+    "Dommayergasse",
+    "Jenullgasse"
+   ]
+  },
+  {
+   "name": "Burggasse-Stadthalle",
+   "lines": [
+    "U6"
+   ],
+   "exits": [
+    "Kandlgasse",
+    "Sorbaitgasse",
+    "Urban-Loritz-Platz"
+   ]
+  },
+  {
+   "name": "Donauinsel",
+   "lines": [
+    "U1"
+   ],
+   "exits": [
+    "Copa Beach",
+    "Reichsbrücke"
+   ]
+  },
+  {
+   "name": "Donaumarina",
+   "lines": [
+    "U2"
+   ],
+   "exits": [
+    "Handelskai",
+    "Wehlistraße"
+   ]
+  },
+  {
+   "name": "Donaustadtbrücke",
+   "lines": [
+    "U2"
+   ],
+   "exits": [
+    "Effenbergplatz",
+    "Neue Donau"
+   ]
+  },
+  {
+   "name": "Dresdner Straße",
+   "lines": [
+    "U6"
+   ],
+   "exits": [
+    "Pasettistraße"
+   ]
+  },
+  {
+   "name": "Enkplatz",
+   "lines": [
+    "U3"
+   ],
+   "exits": [
+    "Gottschalkgasse",
+    "Grillgasse"
+   ]
+  },
+  {
+   "name": "Erdberg",
+   "lines": [
+    "U3"
+   ],
+   "exits": [
+    "Franzosengraben",
+    "Nottendorfer Gasse",
+    "Thomas-Klestil-Platz"
+   ]
+  },
+  {
+   "name": "Friedensbrücke",
+   "lines": [
+    "U4"
+   ],
+   "exits": [
+    "Gussenbauergasse"
+   ]
+  },
+  {
+   "name": "Gasometer",
+   "lines": [
+    "U3"
+   ],
+   "exits": [
+    "Modecenterstraße"
+   ]
+  },
+  {
+   "name": "Gumpendorfer Straße",
+   "lines": [
+    "U6"
+   ],
+   "exits": [
+    "Sechshauser Straße"
+   ]
+  },
+  {
+   "name": "Handelskai",
+   "lines": [
+    "U6"
+   ],
+   "exits": [
+    "Donaupromenade",
+    "Engerthstraße"
+   ]
+  },
+  {
+   "name": "Heiligenstadt",
+   "lines": [
+    "U4"
+   ],
+   "exits": [
+    "12.-Februar-Platz",
+    "Mooslackengasse"
+   ]
+  },
+  {
+   "name": "Herrengasse",
+   "lines": [
+    "U3"
+   ],
+   "exits": [
+    "Minoritenplatz"
+   ]
+  },
+  {
+   "name": "Hietzing",
+   "lines": [
+    "U4"
+   ],
+   "exits": [
+    "Hadikgasse",
+    "Hietzinger Hauptstraße"
+   ]
+  },
+  {
+   "name": "Hütteldorf",
+   "lines": [
+    "U4"
+   ],
+   "exits": [
+    "Bahnhofsvorplatz",
+    "Hadikgasse",
+    "Keißlergasse"
+   ]
+  },
+  {
+   "name": "Hütteldorfer Straße",
+   "lines": [
+    "U3"
+   ],
+   "exits": [
+    "Breitenseer Straße",
+    "Draskovichgasse",
+    "Feilplatz",
+    "Reinlgasse"
+   ]
+  },
+  {
+   "name": "Johnstraße",
+   "lines": [
+    "U3"
+   ],
+   "exits": [
+    "Hütteldorfer Straße",
+    "Kröllgasse",
+    "Meiselmarkt",
+    "Sturzgasse",
+    "Wasserwelt"
+   ]
+  },
+  {
+   "name": "Josefstädter Straße",
+   "lines": [
+    "U6"
+   ],
+   "exits": [
+    "Neulerchenfelder Straße"
+   ]
+  },
+  {
+   "name": "Jägerstraße",
+   "lines": [
+    "U6"
+   ],
+   "exits": [
+    "Leipziger Platz"
+   ]
+  },
+  {
+   "name": "Kagran",
+   "lines": [
+    "U1"
+   ],
+   "exits": [
+    "Donizettiweg",
+    "Gartenbaumuseum",
+    "Siebeckstraße",
+    "Straße der Menschenrechte"
+   ]
+  },
+  {
+   "name": "Kaisermühlen-VIC",
+   "lines": [
+    "U1"
+   ],
+   "exits": [
+    "Muhammad-Asad-Platz",
+    "Schüttaustraße"
+   ]
+  },
+  {
+   "name": "Kardinal-Nagl-Platz",
+   "lines": [
+    "U3"
+   ],
+   "exits": [
+    "Keinergasse"
+   ]
+  },
+  {
+   "name": "Karlsplatz",
+   "lines": [
+    "U1",
+    "U2",
+    "U4"
+   ],
+   "exits": [
+    "Akademiehof",
+    "Akademiestraße",
+    "Bösendorferstraße",
+    "Elisabethstraße",
+    "Girardipark",
+    "Kärntner Ring",
+    "Kärntner Straße",
+    "Künstlerhaus, Musikverein",
+    "Oper",
+    "Operngasse",
+    "Opernring",
+    "Resselpark",
+    "Secession",
+    "Wiedner Hauptstraße"
+   ]
+  },
+  {
+   "name": "Kendlerstraße",
+   "lines": [
+    "U3"
+   ],
+   "exits": [
+    "Opfermanngasse",
+    "Steinbruchstraße"
+   ]
+  },
+  {
+   "name": "Keplerplatz",
+   "lines": [
+    "U1"
+   ],
+   "exits": [
+    "Favoritenstraße",
+    "Raaber-Bahn-Gasse",
+    "Viktor-Adler-Platz"
+   ]
+  },
+  {
+   "name": "Kettenbrückengasse",
+   "lines": [
+    "U4"
+   ],
+   "exits": [
+    "Eggertgasse",
+    "Naschmarkt",
+    "Wehrgasse"
+   ]
+  },
+  {
+   "name": "Krieau",
+   "lines": [
+    "U2"
+   ],
+   "exits": [
+    "Messe",
+    "Sturgasse",
+    "Vorgartenstraße"
+   ]
+  },
+  {
+   "name": "Landstraße",
+   "lines": [
+    "U3",
+    "U4"
+   ],
+   "exits": [
+    "Beatrixgasse",
+    "Gigergasse",
+    "Landstraßer Hauptstraße"
+   ]
+  },
+  {
+   "name": "Längenfeldgasse",
+   "lines": [
+    "U4",
+    "U6"
+   ],
+   "exits": [
+    "Storchensteg"
+   ]
+  },
+  {
+   "name": "Margaretengürtel",
+   "lines": [
+    "U4"
+   ],
+   "exits": [
+    "Morizgasse"
+   ]
+  },
+  {
+   "name": "Meidling Hauptstraße",
+   "lines": [
+    "U4"
+   ],
+   "exits": [
+    "Meidlinger Hauptstraße",
+    "Ruckergasse",
+    "Ullmannstraße"
+   ]
+  },
+  {
+   "name": "Messe-Prater",
+   "lines": [
+    "U2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Michelbeuern-AKH",
+   "lines": [
+    "U6"
+   ],
+   "exits": [
+    "Allgemeines Krankenhaus",
+    "Innerer Währinger Gürtel",
+    "Äußerer Währinger Gürtel"
+   ]
+  },
+  {
+   "name": "Museumsquartier",
+   "lines": [
+    "U2"
+   ],
+   "exits": [
+    "Babenbergerstraße",
+    "Mariahilfer Straße",
+    "Ring"
+   ]
+  },
+  {
+   "name": "Nestroyplatz",
+   "lines": [
+    "U1"
+   ],
+   "exits": [
+    "Aspernbrückengasse",
+    "Komödiengasse",
+    "Praterstraße",
+    "Rotensterngasse",
+    "Weintraubengasse"
+   ]
+  },
+  {
+   "name": "Neubaugasse",
+   "lines": [
+    "U3"
+   ],
+   "exits": [
+    "Amerlingstraße",
+    "Kirchengasse",
+    "Stiftgasse"
+   ]
+  },
+  {
+   "name": "Neue Donau",
+   "lines": [
+    "U6"
+   ],
+   "exits": [
+    "Strandbäder"
+   ]
+  },
+  {
+   "name": "Niederhofstraße",
+   "lines": [
+    "U6"
+   ],
+   "exits": [
+    "Reschgasse"
+   ]
+  },
+  {
+   "name": "Nußdorfer Straße",
+   "lines": [
+    "U6"
+   ],
+   "exits": [
+    "Döblinger Hauptstraße"
+   ]
+  },
+  {
+   "name": "Ober St. Veit",
+   "lines": [
+    "U4"
+   ],
+   "exits": [
+    "Preindlsteg",
+    "St.-Veiter-Brücke"
+   ]
+  },
+  {
+   "name": "Ottakring",
+   "lines": [
+    "U3"
+   ],
+   "exits": [
+    "Hasnerstraße",
+    "Koppstraße",
+    "Rankgasse",
+    "Thaliastraße"
+   ]
+  },
+  {
+   "name": "Pilgramgasse",
+   "lines": [
+    "U4"
+   ],
+   "exits": [
+    "Ramperstorffergasse"
+   ]
+  },
+  {
+   "name": "Praterstern",
+   "lines": [
+    "U1",
+    "U2"
+   ],
+   "exits": [
+    "Heinestraße",
+    "Joseph-Roth-Gasse",
+    "Lassallestraße",
+    "Straße der Wiener Wirtschaft",
+    "Venediger Au"
+   ]
+  },
+  {
+   "name": "Rathaus",
+   "lines": [
+    "U2"
+   ],
+   "exits": [
+    "Florianigasse",
+    "Josefstädter Straße",
+    "Schmidgasse"
+   ]
+  },
+  {
+   "name": "Reumannplatz",
+   "lines": [
+    "U1"
+   ],
+   "exits": [
+    "Amalienbad",
+    "Quellenstraße"
+   ]
+  },
+  {
+   "name": "Rochusgasse",
+   "lines": [
+    "U3"
+   ],
+   "exits": [
+    "Hainburger Straße",
+    "Rochusmarkt"
+   ]
+  },
+  {
+   "name": "Roßauer Lände",
+   "lines": [
+    "U4"
+   ],
+   "exits": [
+    "Promenadenweg",
+    "Seegasse"
+   ]
+  },
+  {
+   "name": "Schlachthausgasse",
+   "lines": [
+    "U3"
+   ],
+   "exits": [
+    "Kleingasse",
+    "Markhofgasse"
+   ]
+  },
+  {
+   "name": "Schottenring",
+   "lines": [
+    "U2",
+    "U4"
+   ],
+   "exits": [
+    "Herminengasse",
+    "Promenadenweg",
+    "Salztorbrücke"
+   ]
+  },
+  {
+   "name": "Schottentor",
+   "lines": [
+    "U2"
+   ],
+   "exits": [
+    "Hohenstaufengasse",
+    "Liechtensteinstraße",
+    "Mölker Bastei",
+    "Schottengasse",
+    "Universitätsring",
+    "Währinger Straße"
+   ]
+  },
+  {
+   "name": "Schwedenplatz",
+   "lines": [
+    "U1",
+    "U4"
+   ],
+   "exits": [
+    "Rotenturmstraße",
+    "Urania"
+   ]
+  },
+  {
+   "name": "Schweglerstraße",
+   "lines": [
+    "U3"
+   ],
+   "exits": [
+    "Benedikt-Schellinger-Gasse",
+    "Goldschlagstraße",
+    "Märzstraße",
+    "Stättermayergasse"
+   ]
+  },
+  {
+   "name": "Schönbrunn",
+   "lines": [
+    "U4"
+   ],
+   "exits": [
+    "Grünbergstraße",
+    "Schloß Schönbrunn"
+   ]
+  },
+  {
+   "name": "Simmering",
+   "lines": [
+    "U3"
+   ],
+   "exits": [
+    "Braunhubergasse",
+    "Hasenleitengasse",
+    "Kaiserebersdorfer Straße",
+    "Simmeringer Hauptstraße",
+    "Strachegasse"
+   ]
+  },
+  {
+   "name": "Spittelau",
+   "lines": [
+    "U4",
+    "U6"
+   ],
+   "exits": [
+    "Döblinger Hauptstraße",
+    "Heiligenstädter Straße",
+    "Josef-Holaubek-Platz"
+   ]
+  },
+  {
+   "name": "Stadion",
+   "lines": [
+    "U2"
+   ],
+   "exits": [
+    "Krieau",
+    "Olympiaplatz",
+    "Vorgartenstraße"
+   ]
+  },
+  {
+   "name": "Stadlau",
+   "lines": [
+    "U2"
+   ],
+   "exits": [
+    "Kaisermühlenstraße"
+   ]
+  },
+  {
+   "name": "Stadtpark",
+   "lines": [
+    "U4"
+   ],
+   "exits": [
+    "Johannesgasse"
+   ]
+  },
+  {
+   "name": "Stephansplatz",
+   "lines": [
+    "U1",
+    "U3"
+   ],
+   "exits": [
+    "Goldschmiedgasse",
+    "Graben",
+    "Kärntner Straße"
+   ]
+  },
+  {
+   "name": "Stubentor",
+   "lines": [
+    "U3"
+   ],
+   "exits": [
+    "Dr.-Karl-Lueger-Platz",
+    "Parkring",
+    "Wollzeile"
+   ]
+  },
+  {
+   "name": "Südtiroler Platz – Hauptbahnhof",
+   "lines": [
+    "U1"
+   ],
+   "exits": [
+    "Kolschitzkygasse",
+    "Laxenburger Straße",
+    "Weyringergasse",
+    "Wiedner Gürtel"
+   ]
+  },
+  {
+   "name": "Taborstraße",
+   "lines": [
+    "U2"
+   ],
+   "exits": [
+    "Augarten",
+    "Novaragasse"
+   ]
+  },
+  {
+   "name": "Taubstummengasse",
+   "lines": [
+    "U1"
+   ],
+   "exits": [
+    "Favoritenstraße",
+    "Floragasse",
+    "Mayerhofgasse"
+   ]
+  },
+  {
+   "name": "Thaliastraße",
+   "lines": [
+    "U6"
+   ],
+   "exits": [
+    "Koppstraße",
+    "Lerchenfelder Straße",
+    "Neustiftgasse"
+   ]
+  },
+  {
+   "name": "Troststraße",
+   "lines": [
+    "U1"
+   ],
+   "exits": [
+    "Angeligasse",
+    "Favoritenstraße",
+    "Hebbelplatz",
+    "Klausenburger Straße"
+   ]
+  },
+  {
+   "name": "Tscherttegasse",
+   "lines": [
+    "U6"
+   ],
+   "exits": [
+    "Am Kabelwerk",
+    "Kirschenallee"
+   ]
+  },
+  {
+   "name": "Unter St. Veit",
+   "lines": [
+    "U4"
+   ],
+   "exits": [
+    "Hietzinger Kai, Hadikgasse"
+   ]
+  },
+  {
+   "name": "Volkstheater",
+   "lines": [
+    "U2",
+    "U3"
+   ],
+   "exits": [
+    "Bellariastraße",
+    "Burggasse",
+    "Burgring",
+    "Dr.-Karl-Renner-Ring",
+    "Lerchenfelder Straße",
+    "Neustiftgasse",
+    "Volksgarten"
+   ]
+  },
+  {
+   "name": "Vorgartenstraße",
+   "lines": [
+    "U1"
+   ],
+   "exits": [
+    "Radingerstraße"
+   ]
+  },
+  {
+   "name": "Westbahnhof",
+   "lines": [
+    "U3",
+    "U6"
+   ],
+   "exits": [
+    "Christian-Broda-Platz",
+    "Europaplatz",
+    "Felberstraße",
+    "Gerstnerstraße",
+    "Innere Mariahilfer Straße",
+    "Neubaugürtel",
+    "Ohrfandlpark",
+    "Äußere Mariahilfer Straße"
+   ]
+  },
+  {
+   "name": "Währinger Straße-Volksoper",
+   "lines": [
+    "U6"
+   ],
+   "exits": [
+    "Gentzgasse",
+    "Währinger Straße, Volksoper"
+   ]
+  },
+  {
+   "name": "Zieglergasse",
+   "lines": [
+    "U3"
+   ],
+   "exits": [
+    "Andreasgasse",
+    "Otto-Bauer-Gasse",
+    "Schottenfeldgasse",
+    "Webgasse"
+   ]
+  },
+  {
+   "name": "Zippererstraße",
+   "lines": [
+    "U3"
+   ],
+   "exits": [
+    "Eisteichstraße",
+    "Hyblerpark"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 81,
+  "stations_with_exits": 80,
+  "exits": 216,
+  "lines": 5,
+  "routes": 6,
+  "entrance_candidates": 358
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "country": "Iran",
+ "city": "Tabriz",
+ "bbox": [
+  38.0,
+  46.2,
+  38.15,
+  46.4
+ ],
+ "stations": [
+  {
+   "name": "29 Bahman metro station",
+   "lines": [
+    "El Goli → Noor",
+    "Noor → El Goli"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Abresan metro station",
+   "lines": [
+    "El Goli → Noor",
+    "Noor → El Goli"
+   ],
+   "exits": [
+    "Kalantar Kuche"
+   ]
+  },
+  {
+   "name": "Daneshgah metro station",
+   "lines": [
+    "El Goli → Noor",
+    "Noor → El Goli"
+   ],
+   "exits": [
+    "North",
+    "South"
+   ]
+  },
+  {
+   "name": "El Goli Metro Station",
+   "lines": [
+    "El Goli → Noor",
+    "Noor → El Goli"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Emam Reza metro station",
+   "lines": [
+    "El Goli → Noor",
+    "Noor → El Goli"
+   ],
+   "exits": [
+    "Eastern",
+    "Western"
+   ]
+  },
+  {
+   "name": "Gazeran metro station",
+   "lines": [
+    "El Goli → Noor",
+    "Noor → El Goli"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ghongha metro station",
+   "lines": [
+    "El Goli → Noor",
+    "Noor → El Goli"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Khayyam metro station",
+   "lines": [
+    "El Goli → Noor",
+    "Noor → El Goli"
+   ],
+   "exits": [
+    "banafshe",
+    "Khayyam 2nd",
+    "Mikhak 1st"
+   ]
+  },
+  {
+   "name": "Laleh metro station",
+   "lines": [
+    "El Goli → Noor",
+    "Noor → El Goli"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mansour–Beheshti Intersection metro station",
+   "lines": [
+    "El Goli → Noor",
+    "Noor → El Goli"
+   ],
+   "exits": [
+    "East Shahid Beheshti Square",
+    "West Shahid Beheshti Square"
+   ]
+  },
+  {
+   "name": "Meydan-e Emam Hossein metro station",
+   "lines": [
+    "El Goli → Noor",
+    "Noor → El Goli"
+   ],
+   "exits": [
+    "Northern",
+    "Southern"
+   ]
+  },
+  {
+   "name": "Meydan-e Kohan metro station",
+   "lines": [
+    "El Goli → Noor",
+    "Noor → El Goli"
+   ],
+   "exits": [
+    "Northern",
+    "Southern"
+   ]
+  },
+  {
+   "name": "Meydan-e Qhotb metro station",
+   "lines": [
+    "El Goli → Noor",
+    "Noor → El Goli"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Meydan-e Saat metro station",
+   "lines": [
+    "El Goli → Noor",
+    "Noor → El Goli"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Noor metro station",
+   "lines": [
+    "El Goli → Noor",
+    "Noor → El Goli"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ostad Shahriar metro station",
+   "lines": [
+    "El Goli → Noor",
+    "Noor → El Goli"
+   ],
+   "exits": [
+    "Northern",
+    "Southern"
+   ]
+  },
+  {
+   "name": "Sahand metro station",
+   "lines": [
+    "El Goli → Noor",
+    "Noor → El Goli"
+   ],
+   "exits": [
+    "Eastern",
+    "Western"
+   ]
+  },
+  {
+   "name": "Shahid Bakeri metro station",
+   "lines": [
+    "El Goli → Noor",
+    "Noor → El Goli"
+   ],
+   "exits": [
+    "Northeastern",
+    "Northwestern",
+    "Southeastern",
+    "Southwestern"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 18,
+  "stations_with_exits": 11,
+  "exits": 26,
+  "lines": 2,
+  "routes": 2,
+  "entrance_candidates": 34
+ }
+}

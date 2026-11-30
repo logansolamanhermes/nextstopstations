@@ -1,0 +1,1122 @@
+{
+ "country": "China",
+ "city": "Qingdao",
+ "bbox": [
+  36.0,
+  120.15,
+  36.35,
+  120.55
+ ],
+ "stations": [
+  {
+   "name": "Anshun Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Aokema Flyover",
+   "lines": [
+    "Line 8",
+    "Line 8 Express"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "C1",
+    "C2"
+   ]
+  },
+  {
+   "name": "Beiling",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Beizhai",
+   "lines": [
+    "Oceantec Valley Line"
+   ],
+   "exits": [
+    "B1",
+    "B2"
+   ]
+  },
+  {
+   "name": "Bijiashangliu",
+   "lines": [],
+   "exits": [
+    "C"
+   ]
+  },
+  {
+   "name": "Buxi",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "A",
+    "C"
+   ]
+  },
+  {
+   "name": "Cang'an Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Changjian",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Changle Road",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Changsha Road",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Convention Center",
+   "lines": [
+    "Oceantec Valley Line"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Cuobuling",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "A",
+    "B1"
+   ]
+  },
+  {
+   "name": "Cuobuling",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "B2",
+    "D"
+   ]
+  },
+  {
+   "name": "Dabudong",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "E"
+   ]
+  },
+  {
+   "name": "Dajian",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dashan",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Dayang",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Dongguozhuang",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Donghan",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "B"
+   ]
+  },
+  {
+   "name": "Dongjiaxiazhuang",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Dunhua Road",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fenggang Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Fitness Center",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Fo'erya",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Fuliao Flyover",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Gangtou",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gaoxiong Road",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "B1",
+    "B2"
+   ]
+  },
+  {
+   "name": "Goucha",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Guangrao Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Guantao",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Guanxiangshan",
+   "lines": [
+    "Line 1",
+    "Line 4"
+   ],
+   "exits": [
+    "C",
+    "D",
+    "E"
+   ]
+  },
+  {
+   "name": "Hai'an Road",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "C"
+   ]
+  },
+  {
+   "name": "Hai'er Road",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "C1",
+    "C2"
+   ]
+  },
+  {
+   "name": "Haichuan Road",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Haipo Bridge",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "C1"
+   ]
+  },
+  {
+   "name": "Haipo Bridge",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "C1",
+    "C2"
+   ]
+  },
+  {
+   "name": "Haipohe Park",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Haixin Bridge",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Haiyou Road",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Hall of the People",
+   "lines": [
+    "Line 3",
+    "Line 4"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Health Center",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "D"
+   ]
+  },
+  {
+   "name": "Hongdao Railway Station",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "B",
+    "K"
+   ]
+  },
+  {
+   "name": "Hongdao Science and Technology Museum",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Hongshanpo",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hualoushan Road",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Huiquan Square",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "International Horticultural Expo Park",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "International Horticultural Expo Park",
+   "lines": [
+    "Oceantec Valley Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jiangxi Road",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Jingsong 3rd Road",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Junfeng Road",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kutao",
+   "lines": [
+    "Oceantec Valley Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Liaoyang East Road",
+   "lines": [
+    "Line 2",
+    "Line 4"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Licun",
+   "lines": [
+    "Line 2",
+    "Line 3"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "D",
+    "E"
+   ]
+  },
+  {
+   "name": "Licun Park",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Lijiashangliu",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Lijin Road",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "C"
+   ]
+  },
+  {
+   "name": "Liuting",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Maidao",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "B",
+    "E"
+   ]
+  },
+  {
+   "name": "Majialou",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "May 4th Square",
+   "lines": [
+    "Line 2",
+    "Line 3",
+    "Line 8",
+    "Line 8 Express"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Metro Building",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "A",
+    "C"
+   ]
+  },
+  {
+   "name": "Miaoling Road",
+   "lines": [
+    "Line 2",
+    "Oceantec Valley Line"
+   ],
+   "exits": [
+    "B",
+    "E",
+    "F"
+   ]
+  },
+  {
+   "name": "Nanling",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "C1",
+    "C2",
+    "D"
+   ]
+  },
+  {
+   "name": "Nanwangjiashangliu",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Nanzhaike",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "A1",
+    "C"
+   ]
+  },
+  {
+   "name": "Ningxia Road",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Ocean University of China",
+   "lines": [
+    "Oceantec Valley Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pengjiazhuang",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Qingdao Agricultural University",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Qingdao Central Hospital",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B1",
+    "B2"
+   ]
+  },
+  {
+   "name": "Qingdao Central Legal-services District",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Qingdao International Cruise Terminal",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Qingdao No. 2 Middle School",
+   "lines": [
+    "Oceantec Valley Line"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Qingdao North Railway Station",
+   "lines": [
+    "Line 1",
+    "Line 3",
+    "Line 8",
+    "Line 8 Express"
+   ],
+   "exits": [
+    "F"
+   ]
+  },
+  {
+   "name": "Qingdao Railway Station",
+   "lines": [
+    "Line 1",
+    "Line 3"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "E",
+    "K"
+   ]
+  },
+  {
+   "name": "Qingdao University of Science & Technology",
+   "lines": [
+    "Oceantec Valley Line"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Qingjiang Road",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Ruijin Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "A1",
+    "B"
+   ]
+  },
+  {
+   "name": "Shangzang",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Shazikou",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Shengli Bridge",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "A",
+    "C1",
+    "C2"
+   ]
+  },
+  {
+   "name": "Shilaoren Beach",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "B1",
+    "B2"
+   ]
+  },
+  {
+   "name": "Shuangshan",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Shuiqinggou",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "name": "Sichuan Road",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Taidong",
+   "lines": [
+    "Line 1",
+    "Line 2"
+   ],
+   "exits": [
+    "C",
+    "E",
+    "F"
+   ]
+  },
+  {
+   "name": "Taipingjiao Park",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "A1",
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Taishan Road",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "B",
+    "E"
+   ]
+  },
+  {
+   "name": "Taishan Road",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "E",
+    "F"
+   ]
+  },
+  {
+   "name": "Tong'an Road",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Tuandao",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wannianquan Road",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Xianjiazhai",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "A3",
+    "B"
+   ]
+  },
+  {
+   "name": "Xiaocunzhuang",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "C1",
+    "C2",
+    "D"
+   ]
+  },
+  {
+   "name": "Xiaogang",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Xiaolaoshan",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Xiaoshuiqinggou",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Xiaozhaizi",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xiawangbu",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Xingguo Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xinhaoshan",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "B1",
+    "B2",
+    "C"
+   ]
+  },
+  {
+   "name": "Xiong'an Road",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Xiwujiacun",
+   "lines": [
+    "Line 4",
+    "Line 8",
+    "Line 8 Express"
+   ],
+   "exits": [
+    "B1",
+    "B2",
+    "D",
+    "E"
+   ]
+  },
+  {
+   "name": "Xizhen",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "name": "Xuejiapozi",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yan'an 3rd Road",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Yanjiashan",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "D",
+    "E",
+    "F"
+   ]
+  },
+  {
+   "name": "Yongnian Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Yongping Road",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Zaoshan Road",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Zhangcun",
+   "lines": [
+    "Line 4",
+    "Oceantec Valley Line"
+   ],
+   "exits": [
+    "B",
+    "D",
+    "E"
+   ]
+  },
+  {
+   "name": "Zhengyang Middle Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Zhenhua Road",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Zhiquan Road",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Zhongshan Park",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhongshan Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Zunyi Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 118,
+  "stations_with_exits": 92,
+  "exits": 183,
+  "lines": 8,
+  "routes": 8,
+  "entrance_candidates": 297
+ }
+}

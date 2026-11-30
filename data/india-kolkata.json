@@ -1,0 +1,493 @@
+{
+ "country": "India",
+ "city": "Kolkata",
+ "bbox": [
+  22.45,
+  88.25,
+  22.65,
+  88.45
+ ],
+ "stations": [
+  {
+   "name": "Barun Sengupta",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": [
+    "Barun Sengupta Gate 1",
+    "Barun Sengupta Gate 2",
+    "Barun Sengupta Gate 3",
+    "Barun Sengupta Gate 4",
+    "Barun Sengupta Gate 5",
+    "Barun Sengupta Gate 6",
+    "Barun Sengupta Gate 7"
+   ]
+  },
+  {
+   "name": "Behala Bazar",
+   "lines": [
+    "Purple Line"
+   ],
+   "exits": [
+    "Behala Bazar Gate A",
+    "Behala Bazar Gate B",
+    "Behala Bazar Gate C",
+    "Behala Bazar Gate D",
+    "Behala Bazar Gate E",
+    "Behala Bazar Gate F"
+   ]
+  },
+  {
+   "name": "Behala Chowrasta",
+   "lines": [
+    "Purple Line"
+   ],
+   "exits": [
+    "Behala Chowrasta Gate A",
+    "Behala Chowrasta Gate B",
+    "Behala Chowrasta Gate C",
+    "Behala Chowrasta Gate D",
+    "Behala Chowrasta Gate E",
+    "Behala Chowrasta Gate F"
+   ]
+  },
+  {
+   "name": "Beleghata",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": [
+    "Beleghat Gate",
+    "Beleghata Gate",
+    "Beleghata Gate 1",
+    "Beleghata Gate 2",
+    "Beleghata Gate 3",
+    "Beleghata Gate 6",
+    "Beleghata Gate 7"
+   ]
+  },
+  {
+   "name": "Belgachia",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "2",
+    "Belgachia Gate 1",
+    "Belgachia Gate 3"
+   ]
+  },
+  {
+   "name": "Bengal Chemical",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [
+    "Bengal Chemical Gate B"
+   ]
+  },
+  {
+   "name": "Central",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Chandni Chowk",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Dum Dum",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "Dum Dum Gate 1",
+    "Dum Dum Gate 2",
+    "Dum Dum Gate 3",
+    "Dum Dum Gate 4"
+   ]
+  },
+  {
+   "name": "Esplanade (Line 1)",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "2",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Esplanade (Line 2)",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Girish Park",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Hemanta Mukhopadhyay",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": [
+    "Hemanta Mukhopadhyay Gate 1",
+    "Hemanta Mukhopadhyay Gate 2",
+    "Hemanta Mukhopadhyay Gate 3",
+    "Hemanta Mukhopadhyay Gate 4"
+   ]
+  },
+  {
+   "name": "Jatin Das Park",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "Jatin Das Park Gate 1",
+    "Jatin Das Park Gate 2",
+    "Jatin Das Park Gate 3",
+    "Jatin Das Park Gate 3A",
+    "Jatin Das Park Gate 4",
+    "Jatin Das Park Gate 5",
+    "Jatin Das Park Gate 6"
+   ]
+  },
+  {
+   "name": "Joka",
+   "lines": [
+    "Purple Line"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ]
+  },
+  {
+   "name": "Jyotirindra Nandi",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": [
+    "Jyotirindra Nandi Gate 1",
+    "Jyotirindra Nandi Gate 2",
+    "Jyotirindra Nandi Gate 3",
+    "Jyotirindra Nandi Gate 4"
+   ]
+  },
+  {
+   "name": "Kalighat",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "Kalighat Gate 1",
+    "Kalighat Gate 3",
+    "Kalighat Gate 4",
+    "Kalighat Gate 5",
+    "Kalighat Gate 6",
+    "Kalighat Gate 7",
+    "Kalighat Gate 8",
+    "Kalighat Gate 9",
+    "Kalighat Gate 10"
+   ]
+  },
+  {
+   "name": "Kavi Subhash (Blue Line)",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kavi Sukanta",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": [
+    "Kavi Sukanta Gate 1",
+    "Kavi Sukanta Gate 2",
+    "Kavi Sukanta Gate 3",
+    "Kavi Sukanta Gate 4"
+   ]
+  },
+  {
+   "name": "Mahakaran",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Mahanayak Uttam Kumar",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "Mahanayak Uttam Kumar Metro"
+   ]
+  },
+  {
+   "name": "Mahatma Gandhi Road",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Maidan",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "Maidan Gate 1",
+    "Maidan Gate 2",
+    "Maidan Gate 3"
+   ]
+  },
+  {
+   "name": "Majerhat",
+   "lines": [
+    "Purple Line"
+   ],
+   "exits": [
+    "Majherhat Gate A",
+    "Majherhat Gate B",
+    "Majherhat Gate C",
+    "Majherhat Gate D"
+   ]
+  },
+  {
+   "name": "Netaji",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "Netaji Gate 1",
+    "Netaji Gate 2"
+   ]
+  },
+  {
+   "name": "Netaji Bhavan",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "Netaji Bhavan Gate 1",
+    "Netaji Bhavan Gate 2",
+    "Netaji Bhavan Gate 3",
+    "Netaji Bhavan Gate 4"
+   ]
+  },
+  {
+   "name": "Park Street",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "1",
+    "Park Street Gate 2",
+    "Park Street Gate 3"
+   ]
+  },
+  {
+   "name": "Phoolbagan",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [
+    "Phoolbagan Gate A",
+    "Phoolbagan Gate B",
+    "Phoolbagan Gate C"
+   ]
+  },
+  {
+   "name": "Rabindra Sadan",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Rabindra Sarobar",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "Rabindra Sarobar Metro Gate 1",
+    "Rabindra Sarobar Metro Gate 2",
+    "Rabindra Sarobar Metro Gate 3",
+    "Rabindra Sarobar Metro Gate 4",
+    "Rabindra Sarobar Metro Gate 5",
+    "Rabindra Sarobar Metro Gate 6"
+   ]
+  },
+  {
+   "name": "Ritwik Ghatak",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": [
+    "Ritwick Ghatak Gate 1",
+    "Ritwick Ghatak Gate 2",
+    "Ritwick Ghatak Gate 3"
+   ]
+  },
+  {
+   "name": "Sakher Bazar",
+   "lines": [
+    "Purple Line"
+   ],
+   "exits": [
+    "Sakher Bazar Gate A",
+    "Sakher Bazar Gate B",
+    "Sakher Bazar Gate C",
+    "Sakher Bazar Gate D",
+    "Sakher Bazar Gate E",
+    "Sakher Bazar Gate F"
+   ]
+  },
+  {
+   "name": "Salt Lake Stadium",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [
+    "Bengal Chemical Gate B"
+   ]
+  },
+  {
+   "name": "Satyajit Ray",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": [
+    "Satyajit Ray Gate 1",
+    "Satyajit Ray Gate 2",
+    "Satyajit Ray Gate 3",
+    "Satyajit Ray Gate 4"
+   ]
+  },
+  {
+   "name": "Sealdah",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [
+    "C"
+   ]
+  },
+  {
+   "name": "Shobhabazar Sutanuti",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Shyambazar",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4",
+    "Shyambazar Gate 1"
+   ]
+  },
+  {
+   "name": "Taratala",
+   "lines": [
+    "Purple Line"
+   ],
+   "exits": [
+    "Taratala Gate A",
+    "Taratala Gate B",
+    "Taratala Gate C",
+    "Taratala Gate D",
+    "Taratala Gate E",
+    "Taratala Gate F"
+   ]
+  },
+  {
+   "name": "Thakurpukur",
+   "lines": [
+    "Purple Line"
+   ],
+   "exits": [
+    "Thakurpukur Gate A",
+    "Thakurpukur Gate B",
+    "Thakurpukur Gate C",
+    "Thakurpukur Gate D",
+    "Thakurpukur Gate E"
+   ]
+  },
+  {
+   "name": "VIP Bazar",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": [
+    "VIP Bazar Gate 1",
+    "VIP Bazar Gate 2",
+    "VIP Bazar Gate 3",
+    "VIP Bazar Gate 4"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 40,
+  "stations_with_exits": 39,
+  "exits": 154,
+  "lines": 4,
+  "routes": 8,
+  "entrance_candidates": 176
+ }
+}

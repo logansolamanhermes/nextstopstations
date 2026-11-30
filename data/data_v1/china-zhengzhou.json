@@ -1,0 +1,1745 @@
+{
+ "country": "China",
+ "city": "Zhengzhou",
+ "bbox": [
+  34.55,
+  113.45,
+  34.95,
+  113.85
+ ],
+ "stations": [
+  {
+   "name": "Anning Lu",
+   "lines": [
+    "Zhengzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Baimiao",
+   "lines": [
+    "Zhengzhou Metro Line 7",
+    "Zhengzhou Metro Line 8"
+   ],
+   "exits": [
+    "B1",
+    "D"
+   ]
+  },
+  {
+   "name": "Bei Daxuecheng",
+   "lines": [
+    "Zhengzhou Metro Line 7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Beiershilipu",
+   "lines": [
+    "Zhengzhou Metro Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Beisanhuan",
+   "lines": [
+    "Zhengzhou Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Binhe Xincheng",
+   "lines": [
+    "Binhe Xincheng Nan",
+    "Henan Sports Center"
+   ],
+   "exits": [
+    "A",
+    "D"
+   ]
+  },
+  {
+   "name": "Binhe Xincheng Nan",
+   "lines": [
+    "Binhe Xincheng Nan",
+    "Henan Sports Center"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bishagang",
+   "lines": [
+    "Zhengzhou Metro Line 1"
+   ],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Bolan Zhongxin",
+   "lines": [
+    "Binhe Xincheng Nan",
+    "Henan Sports Center"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Boxue Road",
+   "lines": [
+    "Zhengzhou Metro Line 1"
+   ],
+   "exits": [
+    "C"
+   ]
+  },
+  {
+   "name": "Central Business District",
+   "lines": [
+    "Zhengzhou Metro Line 5"
+   ],
+   "exits": [
+    "A1",
+    "G1",
+    "G2",
+    "H"
+   ]
+  },
+  {
+   "name": "Chang'an Lu Bei",
+   "lines": [
+    "Zhengxu Line"
+   ],
+   "exits": [
+    "D"
+   ]
+  },
+  {
+   "name": "Changhe Jie",
+   "lines": [
+    "Zhengzhou Metro Line 8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Changzhuang",
+   "lines": [
+    "Zhengzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Chaohe",
+   "lines": [
+    "Binhe Xincheng Nan",
+    "Henan Sports Center"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Chengdong Nanlu",
+   "lines": [
+    "Zhengzhou Metro Line 5"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Chenzhai",
+   "lines": [
+    "Zhengzhou Metro Line 7"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Chenzhaidong",
+   "lines": [
+    "Zhengzhou Metro Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Children's Hospital",
+   "lines": [
+    "Zhengzhou Metro Line 5"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Civic Center",
+   "lines": [
+    "Zhengzhou Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Convention and Exhibition Center",
+   "lines": [
+    "Zhengzhou Metro Line 1",
+    "Zhengzhou Metro Line 4"
+   ],
+   "exits": [
+    "B1",
+    "C1",
+    "C2",
+    "E1",
+    "E2",
+    "E3"
+   ]
+  },
+  {
+   "name": "Dashiqiao",
+   "lines": [
+    "Binhe Xincheng Nan",
+    "Henan Sports Center",
+    "Zhengzhou Metro Line 7"
+   ],
+   "exits": [
+    "B1",
+    "B2",
+    "C",
+    "E",
+    "F1",
+    "F2"
+   ]
+  },
+  {
+   "name": "Daxue Kejiyuan",
+   "lines": [
+    "Zhengzhou Metro Line 8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Daxue Zhonglu",
+   "lines": [
+    "Zhengzhou Metro Line 6",
+    "Zhengzhou Metro Line 7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dong Dajie",
+   "lines": [
+    "Zhengzhou Metro Line 2"
+   ],
+   "exits": [
+    "C",
+    "F",
+    "G1",
+    "G2",
+    "H"
+   ]
+  },
+  {
+   "name": "Dongfeng Lu",
+   "lines": [],
+   "exits": [
+    "A",
+    "C",
+    "H",
+    "I"
+   ]
+  },
+  {
+   "name": "Dongfeng Nanlu",
+   "lines": [
+    "Zhengzhou Metro Line 1"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Dongfengdong Lu",
+   "lines": [
+    "Zhengzhou Metro Line 12"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Donglinhu",
+   "lines": [
+    "Zhengzhou Metro Line 6"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Donglinsi",
+   "lines": [
+    "Zhengzhou Metro Line 6"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Dongqing Jie",
+   "lines": [
+    "Zhengzhou Metro Line 8"
+   ],
+   "exits": [
+    "C"
+   ]
+  },
+  {
+   "name": "Dongshilipu",
+   "lines": [
+    "Binhe Xincheng Nan",
+    "Henan Sports Center",
+    "Zhengzhou Metro Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dongzhao",
+   "lines": [
+    "Zhengzhou Metro Line 7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dongzhou",
+   "lines": [
+    "Binhe Xincheng Nan",
+    "Henan Sports Center"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Erligang",
+   "lines": [
+    "Zhengzhou Metro Line 2",
+    "Zhengzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Erligang Dong",
+   "lines": [
+    "Zhengzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Erqi Square",
+   "lines": [
+    "Binhe Xincheng Nan",
+    "Henan Sports Center",
+    "Zhengzhou Metro Line 1"
+   ],
+   "exits": [
+    "H",
+    "K",
+    "L"
+   ]
+  },
+  {
+   "name": "Ersha",
+   "lines": [
+    "郑州地铁10号线"
+   ],
+   "exits": [
+    "A3",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Fenghuangtai",
+   "lines": [
+    "Binhe Xincheng Nan",
+    "Henan Sports Center"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fenghuangtai Nan",
+   "lines": [
+    "Zhengzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fengqing Lu",
+   "lines": [
+    "Zhengzhou Metro Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fengwan",
+   "lines": [
+    "Zhengzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fengzhuang",
+   "lines": [
+    "Zhengzhou Metro Line 5"
+   ],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Futa Dong",
+   "lines": [
+    "Zhengzhou Metro Line 5",
+    "Zhengzhou Metro Line 12"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D11"
+   ]
+  },
+  {
+   "name": "Gangqu North",
+   "lines": [
+    "Zhengxu Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gaotie Gongyuan",
+   "lines": [
+    "Zhengzhou Metro Line 8",
+    "Zhengzhou Metro Line 12"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Guanhutun",
+   "lines": [
+    "Zhengzhou Metro Line 2"
+   ],
+   "exits": [
+    "C"
+   ]
+  },
+  {
+   "name": "Guoshusuo",
+   "lines": [
+    "Zhengzhou Metro Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Haitansi",
+   "lines": [
+    "Binhe Xincheng Nan",
+    "Henan Sports Center",
+    "Zhengzhou Metro Line 5"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hanghai Guangchang",
+   "lines": [
+    "Zhengzhou Metro Line 5"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Henan Jianyuan",
+   "lines": [
+    "Zhengzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Henan Orthopaedics Hospital",
+   "lines": [
+    "Binhe Xincheng Nan",
+    "Henan Sports Center",
+    "Zhengzhou Metro Line 5"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Henan People's Hospital",
+   "lines": [
+    "Zhengzhou Metro Line 5"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Henan Sports Center",
+   "lines": [
+    "Zhengzhou Metro Line 4"
+   ],
+   "exits": [
+    "B2",
+    "D"
+   ]
+  },
+  {
+   "name": "Henan University of Technology",
+   "lines": [
+    "Zhengzhou Metro Line 1"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Houhelu",
+   "lines": [
+    "Zhengzhou Metro Line 5"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Huanancheng East",
+   "lines": [
+    "Zhengzhou Metro Chengjiao Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Huanancheng West",
+   "lines": [
+    "Zhengzhou Metro Chengjiao Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Huanghe Yingbinguan",
+   "lines": [
+    "Zhengzhou Metro Line 2",
+    "Zhengzhou Metro Line 7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Huanghelu",
+   "lines": [
+    "Zhengzhou Metro Line 2",
+    "Zhengzhou Metro Line 5"
+   ],
+   "exits": [
+    "D"
+   ]
+  },
+  {
+   "name": "Huanghenanlu",
+   "lines": [
+    "Zhengzhou Metro Line 1",
+    "Zhengzhou Metro Line 12"
+   ],
+   "exits": [
+    "D"
+   ]
+  },
+  {
+   "name": "Huazhai",
+   "lines": [
+    "Zhengzhou Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Huiji Qu Zhengfu",
+   "lines": [
+    "Zhengzhou Metro Line 2"
+   ],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Hunancheng",
+   "lines": [
+    "Zhengzhou Metro Chengjiao Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Huochetou Tiyuchang",
+   "lines": [
+    "Zhengzhou Metro Line 6"
+   ],
+   "exits": [
+    "D"
+   ]
+  },
+  {
+   "name": "Huozhanjie",
+   "lines": [
+    "Zhengzhou Metro Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jiahe",
+   "lines": [
+    "Zhengzhou Metro Line 2"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Jinda Lu",
+   "lines": [
+    "Zhengzhou Metro Line 2"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Jindai",
+   "lines": [
+    "Zhengzhou Metro Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jingbei Erlu",
+   "lines": [
+    "Zhengzhou Metro Line 5"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jingbeiwu Lu",
+   "lines": [
+    "Zhengzhou Metro Line 12"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jingguang Nanlu",
+   "lines": [
+    "Zhengzhou Metro Line 5"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Jinghu",
+   "lines": [
+    "Zhengzhou Metro Line 7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jingkai Zhongxin Guangchang",
+   "lines": [
+    "Zhengzhou Metro Line 5"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jinhuiqiao",
+   "lines": [
+    "Zhengzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jinrongdao Bei",
+   "lines": [
+    "Zhengzhou Metro Line 4"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "C"
+   ]
+  },
+  {
+   "name": "Jinrongdao Nan",
+   "lines": [
+    "Zhengzhou Metro Line 4"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Jinrongdao Xi",
+   "lines": [
+    "Zhengzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jinshui Donglu",
+   "lines": [
+    "Zhengzhou Metro Line 5"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jinwa",
+   "lines": [
+    "Zhengzhou Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jinzhen Lu",
+   "lines": [
+    "Zhengzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kangning Jie",
+   "lines": [
+    "Zhengzhou Metro Line 5"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kangpinghu",
+   "lines": [
+    "Zhengzhou Metro Chengjiao Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Langzhuang",
+   "lines": [
+    "Zhengzhou Metro Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Lanzhai",
+   "lines": [
+    "Zhengzhou Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Laoyachen",
+   "lines": [
+    "Zhengzhou Metro Line 4"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Lianghu",
+   "lines": [
+    "Zhengzhou Metro Line 12"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Lianhu",
+   "lines": [
+    "Lianhu",
+    "Xushui"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Lijiang Lu",
+   "lines": [
+    "Zhengzhou Metro Line 7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Lijianggou",
+   "lines": [
+    "Zhengzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Liuhu",
+   "lines": [
+    "郑州地铁10号线"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Liulin",
+   "lines": [
+    "Zhengzhou Metro Line 2"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Liulisi",
+   "lines": [
+    "Zhengzhou Metro Line 7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Liuzhuang",
+   "lines": [
+    "Zhengzhou Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Longhai Xilu",
+   "lines": [
+    "Zhengzhou Metro Line 5"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Longhaidonglu",
+   "lines": [
+    "Zhengzhou Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Longhu Bei",
+   "lines": [
+    "Zhengzhou Metro Line 4"
+   ],
+   "exits": [
+    "A",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Longhu Nan",
+   "lines": [
+    "Zhengzhou Metro Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Longhu Zhonghuan Nan",
+   "lines": [
+    "Zhengzhou Metro Line 4"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "A3",
+    "B",
+    "D",
+    "E",
+    "F"
+   ]
+  },
+  {
+   "name": "Longhuzhonghuanbei",
+   "lines": [
+    "Zhengzhou Metro Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Longxiu Gongyuan",
+   "lines": [
+    "Zhengzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Longzihu",
+   "lines": [
+    "Zhengzhou Metro Line 1",
+    "Zhengzhou Metro Line 12"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ]
+  },
+  {
+   "name": "Longzihu Dong",
+   "lines": [
+    "Zhengzhou Metro Line 12"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Longzihu Xi",
+   "lines": [
+    "Zhengzhou Metro Line 12"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Lucheng Guangchang",
+   "lines": [],
+   "exits": [
+    "B",
+    "D",
+    "J",
+    "K"
+   ]
+  },
+  {
+   "name": "Maozhuang",
+   "lines": [
+    "Zhengzhou Metro Line 2"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Mazhai",
+   "lines": [
+    "Zhengzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mengzhuang",
+   "lines": [
+    "Zhengzhou Metro Chengjiao Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Miaowang",
+   "lines": [
+    "郑州地铁10号线"
+   ],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Minhang Road",
+   "lines": [
+    "Zhengzhou Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nangangliu",
+   "lines": [
+    "Zhengzhou Metro Line 7"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Nanhuan Gongyuan",
+   "lines": [
+    "Zhengzhou Metro Line 7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nanliu",
+   "lines": [
+    "Zhengzhou Metro Line 8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nansanhuan",
+   "lines": [
+    "Zhengzhou Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nansihuan",
+   "lines": [
+    "Zhengzhou Metro Chengjiao Line",
+    "Zhengzhou Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nanwulibao",
+   "lines": [
+    "Zhengzhou Metro Line 2",
+    "Zhengzhou Metro Line 5"
+   ],
+   "exits": [
+    "D1",
+    "D2",
+    "E",
+    "F"
+   ]
+  },
+  {
+   "name": "Nanyangxincun",
+   "lines": [
+    "Binhe Xincheng Nan",
+    "Henan Sports Center"
+   ],
+   "exits": []
+  },
+  {
+   "name": "New Campus of Henan University",
+   "lines": [
+    "Zhengzhou Metro Line 1"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Nongye Daxue",
+   "lines": [
+    "Zhengzhou Metro Line 7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nongye Nanlu",
+   "lines": [
+    "Zhengzhou Metro Line 1"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Nongyedonglu",
+   "lines": [
+    "Zhengzhou Metro Line 4"
+   ],
+   "exits": [
+    "A",
+    "C"
+   ]
+  },
+  {
+   "name": "Olympic Sports Center",
+   "lines": [
+    "Lianhu",
+    "Xushui",
+    "Zhengzhou Metro Line 6"
+   ],
+   "exits": [
+    "B",
+    "D",
+    "F"
+   ]
+  },
+  {
+   "name": "Olympic Sports Center West",
+   "lines": [
+    "Zhengzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Putian",
+   "lines": [
+    "Zhengzhou Metro Line 8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Putianxi",
+   "lines": [
+    "Binhe Xincheng Nan",
+    "Henan Sports Center",
+    "Zhengzhou Metro Line 8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Qilihe",
+   "lines": [
+    "Zhengzhou Metro Line 4",
+    "Zhengzhou Metro Line 5"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Qiliyan",
+   "lines": [
+    "Zhengzhou Metro Line 5"
+   ],
+   "exits": [
+    "A1",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Qinggongye Daxue",
+   "lines": [
+    "Zhengzhou Metro Line 8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Qinghua Fuzhong",
+   "lines": [
+    "Zhengzhou Metro Line 4",
+    "Zhengzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Qinling Lu",
+   "lines": [
+    "Zhengzhou Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Renmin Gongyuan",
+   "lines": [
+    "Binhe Xincheng Nan",
+    "Henan Sports Center"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Renmin Lu",
+   "lines": [
+    "Zhengzhou Metro Line 1"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Senlin Gongyuan Bei",
+   "lines": [
+    "Zhengzhou Metro Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shakoulu",
+   "lines": [
+    "Zhengzhou Metro Line 5"
+   ],
+   "exits": [
+    "B1",
+    "B3",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Shamen",
+   "lines": [
+    "Zhengzhou Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shangdinglu",
+   "lines": [
+    "Zhengzhou Metro Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shawoli",
+   "lines": [
+    "Zhengzhou Metro Chengjiao Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sheng Shekeyuan",
+   "lines": [
+    "Zhengzhou Metro Line 8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sheng Zhongyiyuan",
+   "lines": [
+    "Zhengzhou Metro Line 8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shi Dier Renminyiyuan",
+   "lines": [
+    "Zhengzhou Metro Line 5",
+    "Zhengzhou Metro Line 7"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Shi Guke Yiyuan",
+   "lines": [
+    "Zhengzhou Metro Line 7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shibalihe",
+   "lines": [
+    "Zhengzhou Metro Chengjiao Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shimin Dadao",
+   "lines": [
+    "Lianhu",
+    "Xushui"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shiwei Dangxiao",
+   "lines": [
+    "Lianhu",
+    "Xushui",
+    "郑州地铁10号线"
+   ],
+   "exits": [
+    "C",
+    "F"
+   ]
+  },
+  {
+   "name": "Shuanghudadao",
+   "lines": [
+    "Zhengzhou Metro Chengjiao Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sizhao",
+   "lines": [
+    "Binhe Xincheng Nan",
+    "Henan Sports Center"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Songhuai",
+   "lines": [
+    "Zhengzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tianjianhu",
+   "lines": [
+    "Zhengzhou Metro Line 8"
+   ],
+   "exits": [
+    "B1",
+    "B2",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Tielu",
+   "lines": [
+    "Lianhu",
+    "Xushui",
+    "Zhengzhou Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tonghuai",
+   "lines": [
+    "Zhengzhou Metro Line 5",
+    "Zhengzhou Metro Line 6"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D",
+    "F"
+   ]
+  },
+  {
+   "name": "Tongle",
+   "lines": [
+    "Binhe Xincheng Nan",
+    "Henan Sports Center",
+    "Zhengzhou Metro Line 8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tongtai Lu",
+   "lines": [
+    "Binhe Xincheng Nan",
+    "Henan Sports Center"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wanghuzhai",
+   "lines": [
+    "Zhengzhou Metro Line 7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wangzhai",
+   "lines": [
+    "Binhe Xincheng Nan",
+    "Henan Sports Center"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wenti Zhongxin",
+   "lines": [
+    "Zhengxu Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wenyuanbeilu",
+   "lines": [
+    "Zhengzhou Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wolonggang",
+   "lines": [
+    "Zhengzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wulongkou",
+   "lines": [
+    "Zhengzhou Metro Line 8"
+   ],
+   "exits": [
+    "B1",
+    "D"
+   ]
+  },
+  {
+   "name": "Wutong Jie",
+   "lines": [
+    "Zhengzhou Metro Line 1"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Wuyi Gongyuan",
+   "lines": [
+    "Zhengzhou Metro Line 1",
+    "Zhengzhou Metro Line 5"
+   ],
+   "exits": [
+    "C",
+    "D1",
+    "D2",
+    "E",
+    "F",
+    "H"
+   ]
+  },
+  {
+   "name": "Xi Dajie",
+   "lines": [
+    "Binhe Xincheng Nan",
+    "Henan Sports Center"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Xiangying",
+   "lines": [
+    "Zhengzhou Metro Line 8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xiaoqiao",
+   "lines": [
+    "Zhengzhou Metro Chengjiao Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xiaoying",
+   "lines": [
+    "Zhengzhou Metro Line 6",
+    "Zhengzhou Metro Line 8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xiliuhu",
+   "lines": [
+    "Zhengzhou Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xiliuhu Gongyuan Nan",
+   "lines": [
+    "郑州地铁10号线"
+   ],
+   "exits": [
+    "A2",
+    "B",
+    "D1"
+   ]
+  },
+  {
+   "name": "Xinglongpu",
+   "lines": [
+    "Binhe Xincheng Nan",
+    "Henan Sports Center"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xisanhuan",
+   "lines": [
+    "Zhengzhou Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xizhou",
+   "lines": [
+    "Binhe Xincheng Nan",
+    "Henan Sports Center"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yangjunliu",
+   "lines": [
+    "Zhengzhou Metro Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yanzhuang",
+   "lines": [
+    "Zhengzhou Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yaozhai",
+   "lines": [
+    "Zhengzhou Metro Line 5"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yaozhuang",
+   "lines": [
+    "Zhengzhou Metro Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yinggang",
+   "lines": [
+    "Binhe Xincheng Nan",
+    "Henan Sports Center"
+   ],
+   "exits": [
+    "C",
+    "D",
+    "F"
+   ]
+  },
+  {
+   "name": "Yinping Lu",
+   "lines": [
+    "Zhengzhou Metro Line 8"
+   ],
+   "exits": [
+    "D"
+   ]
+  },
+  {
+   "name": "Yixueyuan",
+   "lines": [
+    "Zhengzhou Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yixueyuan",
+   "lines": [
+    "Zhengzhou Metro Line 7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yueji Gongyuan",
+   "lines": [
+    "Zhengzhou Metro Line 5"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Zaoyuan",
+   "lines": [
+    "Zhengxu Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zaozhuang",
+   "lines": [
+    "Zhengzhou Metro Line 8"
+   ],
+   "exits": [
+    "A1",
+    "B",
+    "E"
+   ]
+  },
+  {
+   "name": "Zhacheng",
+   "lines": [
+    "Zhengzhou Metro Line 5"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhangjiacun",
+   "lines": [
+    "Zhengzhou Metro Line 4",
+    "Zhengzhou Metro Line 7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhanmatun",
+   "lines": [
+    "Zhengzhou Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhengda Yifuyuan",
+   "lines": [
+    "Zhengzhou Metro Line 7"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Zhengda Yifuyuan Dongqu",
+   "lines": [
+    "Zhengzhou Metro Line 8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhengzhou Central Hospital",
+   "lines": [
+    "Zhengzhou Metro Line 5"
+   ],
+   "exits": [
+    "F"
+   ]
+  },
+  {
+   "name": "Zhengzhou East Railway Station",
+   "lines": [
+    "Zhengzhou Metro Line 1",
+    "Zhengzhou Metro Line 5",
+    "Zhengzhou Metro Line 8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhengzhou People's Hospital",
+   "lines": [
+    "Zhengzhou Metro Line 5",
+    "Zhengzhou Metro Line 7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhengzhou Railway Station",
+   "lines": [
+    "Zhengzhou Metro Line 1",
+    "郑州地铁10号线"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhengzhou Sports Center",
+   "lines": [
+    "Zhengzhou Metro Line 1"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "D",
+    "F"
+   ]
+  },
+  {
+   "name": "Zhengzhou University",
+   "lines": [
+    "Zhengzhou Metro Line 1",
+    "Zhengzhou Metro Line 8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhengzhou University Sci-Tech Park",
+   "lines": [
+    "Zhengzhou Metro Line 1"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Zhengzhou Wenmiao",
+   "lines": [
+    "Binhe Xincheng Nan",
+    "Henan Sports Center"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Zhengzhou Yizhong",
+   "lines": [
+    "郑州地铁10号线"
+   ],
+   "exits": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "name": "Zhongyi Xilu",
+   "lines": [
+    "Zhengzhou Metro Line 5"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhongyuan Tower",
+   "lines": [
+    "Zhengzhou Metro Line 5"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Zijingshan",
+   "lines": [
+    "Zhengzhou Metro Line 2"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 197,
+  "stations_with_exits": 75,
+  "exits": 213,
+  "lines": 15,
+  "routes": 15,
+  "entrance_candidates": 321
+ }
+}

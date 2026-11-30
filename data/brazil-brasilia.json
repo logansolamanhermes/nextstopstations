@@ -1,0 +1,99 @@
+{
+ "country": "Brazil",
+ "city": "Brasília",
+ "bbox": [
+  -15.85,
+  -47.95,
+  -15.75,
+  -47.85
+ ],
+ "stations": [
+  {
+   "name": "102 Sul",
+   "lines": [
+    "Linha Verde",
+    "Linha Laranja"
+   ],
+   "exits": []
+  },
+  {
+   "name": "106 Sul",
+   "lines": [
+    "Linha Verde",
+    "Linha Laranja"
+   ],
+   "exits": []
+  },
+  {
+   "name": "108 Sul",
+   "lines": [
+    "Linha Verde",
+    "Linha Laranja"
+   ],
+   "exits": []
+  },
+  {
+   "name": "110 Sul",
+   "lines": [
+    "Linha Verde",
+    "Linha Laranja"
+   ],
+   "exits": []
+  },
+  {
+   "name": "112 Sul",
+   "lines": [
+    "Linha Verde",
+    "Linha Laranja"
+   ],
+   "exits": [
+    "EQS 112",
+    "EQS 113",
+    "EQS 212",
+    "EQS 213"
+   ]
+  },
+  {
+   "name": "114 Sul",
+   "lines": [
+    "Linha Verde",
+    "Linha Laranja"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Asa Sul",
+   "lines": [
+    "Linha Verde",
+    "Linha Laranja"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Central",
+   "lines": [
+    "Linha Verde",
+    "Linha Laranja"
+   ],
+   "exits": [
+    "Entrada e saida da Estação Central"
+   ]
+  },
+  {
+   "name": "Galeria",
+   "lines": [
+    "Linha Verde",
+    "Linha Laranja"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 9,
+  "stations_with_exits": 2,
+  "exits": 5,
+  "lines": 2,
+  "routes": 2,
+  "entrance_candidates": 19
+ }
+}

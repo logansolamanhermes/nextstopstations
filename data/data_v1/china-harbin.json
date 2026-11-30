@@ -1,0 +1,678 @@
+{
+ "country": "China",
+ "city": "Harbin",
+ "bbox": [
+  45.55,
+  126.45,
+  45.9,
+  126.85
+ ],
+ "stations": [
+  {
+   "name": "Beima Road",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Bohai Road",
+   "lines": [
+    "Harbin Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Chengxiang Road",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Chinese-baroque Block",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Conference and Exhibition Center",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dagengjia",
+   "lines": [
+    "Harbin Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dayoufang Street",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Friendship Palace Hotel",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gongbin Road",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gongnong Street",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hada",
+   "lines": [
+    "Harbin Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Haihe East Road",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Harbin East Railway Station",
+   "lines": [
+    "Harbin Metro Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Harbin Engineering University",
+   "lines": [
+    "Harbin Metro Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Harbin Institute of Technology",
+   "lines": [
+    "Harbin Metro Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Harbin Medical University Cancer Hospital",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Harbin Mosque",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Harbin North Railway Station",
+   "lines": [
+    "Harbin Metro Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Harbin Railway CO., Ltd",
+   "lines": [
+    "Harbin Metro Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Harbin Railway Station",
+   "lines": [
+    "Harbin Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Harbin South Railway Station",
+   "lines": [
+    "Harbin Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Harbin University of Science and Technology",
+   "lines": [
+    "Harbin Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Haxi Street",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3A",
+    "3B"
+   ]
+  },
+  {
+   "name": "Haxizhan",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Heilongjiang University",
+   "lines": [
+    "Harbin Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Heshan Street",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hesong Street",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hexing Road",
+   "lines": [
+    "Harbin Metro Line 1"
+   ],
+   "exits": [
+    "1a",
+    "1b",
+    "2a",
+    "2b",
+    "3"
+   ]
+  },
+  {
+   "name": "Highway Bridge",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Huashu Street",
+   "lines": [
+    "Harbin Metro Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Ice and Snow World",
+   "lines": [
+    "Harbin Metro Line 2"
+   ],
+   "exits": [
+    "1",
+    "2a",
+    "2b",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Jiangbei University Town",
+   "lines": [
+    "Harbin Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jiaotongxueyuan",
+   "lines": [
+    "Harbin Metro Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Jingpo Road",
+   "lines": [
+    "Harbin Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jingyu Park",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jinxiang Street",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Kaishengyuan Plaza",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Labor Park",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Lilac Park",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Longchuan Road",
+   "lines": [
+    "Harbin Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Meteorological Observatory",
+   "lines": [
+    "Harbin Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Museum of Heilongjiang Province",
+   "lines": [
+    "Harbin Metro Line 1",
+    "Harbin Metro Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3a",
+    "3b"
+   ]
+  },
+  {
+   "name": "Nanzhi Road",
+   "lines": [
+    "Harbin Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Northeast Agricultural University",
+   "lines": [
+    "Harbin Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "People's Square",
+   "lines": [
+    "Harbin Metro Line 2",
+    "Harbin Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Provincial Hospital",
+   "lines": [
+    "Harbin Metro Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Qunli 5th Avenue",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "3"
+   ]
+  },
+  {
+   "name": "Qunli Hospital",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Second Hospital of Harbin City",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shanghai Street",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shangzhi Street",
+   "lines": [
+    "Harbin Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shimao Avenue",
+   "lines": [
+    "Harbin Metro Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Sports Park",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sun Island",
+   "lines": [
+    "Harbin Metro Line 2"
+   ],
+   "exits": [
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Taipingqiao",
+   "lines": [
+    "Harbin Metro Line 1",
+    "Harbin Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "The First Affiliated Hospital of Harbin Medical University",
+   "lines": [
+    "Harbin Metro Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "The People's Government of Heilongjiang Province",
+   "lines": [
+    "Harbin Metro Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "The Second Affiliated Hospital of Harbin Medical University",
+   "lines": [
+    "Harbin Metro Line 1",
+    "Harbin Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Tobacco Manufacturer",
+   "lines": [
+    "Harbin Metro Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Tongjiang Road",
+   "lines": [
+    "Harbin Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Turbine Co., Ltd",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wapenyao",
+   "lines": [
+    "Harbin Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Workers' Cultural Palace",
+   "lines": [
+    "Harbin Metro Line 2"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "Xiangjiang Road",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xidaqiao",
+   "lines": [
+    "Harbin Metro Line 1"
+   ],
+   "exits": [
+    "1a",
+    "1b",
+    "2a",
+    "2b",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Xinjiang Street",
+   "lines": [
+    "Harbin Metro Line 1"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "Xuefu Road",
+   "lines": [
+    "Harbin Metro Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3a",
+    "3b"
+   ]
+  },
+  {
+   "name": "Xusheng Street",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Youfang Street",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhaolin Park",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhengyi Road",
+   "lines": [
+    "Harbin Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Zhongyang Street",
+   "lines": [
+    "Harbin Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhujiang Road",
+   "lines": [
+    "Harbin Metro Line 2",
+    "Harbin Metro Line 3"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 73,
+  "stations_with_exits": 32,
+  "exits": 110,
+  "lines": 3,
+  "routes": 3,
+  "entrance_candidates": 111
+ }
+}

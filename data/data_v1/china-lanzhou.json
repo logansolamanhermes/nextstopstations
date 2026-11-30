@@ -1,0 +1,275 @@
+{
+ "country": "China",
+ "city": "Lanzhou",
+ "bbox": [
+  36.0,
+  103.6,
+  36.15,
+  103.9
+ ],
+ "stations": [
+  {
+   "name": "Chenguanying",
+   "lines": [
+    "Donggang"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Cultural Palace",
+   "lines": [
+    "Donggang"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dongfanghong Square",
+   "lines": [
+    "Donggang"
+   ],
+   "exits": [
+    "C",
+    "D1",
+    "D6"
+   ]
+  },
+  {
+   "name": "Gansu Meteorological Bureau",
+   "lines": [
+    "Donggang"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gansu Provincial Government",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Gongxingdun",
+   "lines": [
+    "Donggang"
+   ],
+   "exits": [
+    "A"
+   ]
+  },
+  {
+   "name": "Hongxingxiang",
+   "lines": [],
+   "exits": [
+    "D"
+   ]
+  },
+  {
+   "name": "Huangjiatan",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Huoxing street",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Junjiatan",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Lanzhou City University (Gansu Science & Technology Museum)",
+   "lines": [
+    "Donggang"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Lanzhou Railway Station",
+   "lines": [],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Lanzhou University",
+   "lines": [
+    "Donggang"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Lanzhou University of Technology",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Matan",
+   "lines": [
+    "Donggang"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nanguanshenzi",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "North Square of Lanzhou West Railway Station",
+   "lines": [
+    "Donggang"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Olympic Sports Center",
+   "lines": [
+    "Donggang"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Postal Building",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Qilihe",
+   "lines": [
+    "Donggang"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Shilidian",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Shuangchenmen",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Sunjiatai",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Tuanjie Xincun",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Tumendun",
+   "lines": [
+    "Donggang"
+   ],
+   "exits": [
+    "A",
+    "C"
+   ]
+  },
+  {
+   "name": "Wulipu",
+   "lines": [],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Xiaoxihu Park",
+   "lines": [
+    "Donggang"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xiguan",
+   "lines": [
+    "Donggang"
+   ],
+   "exits": [
+    "B",
+    "C1",
+    "C2",
+    "D"
+   ]
+  },
+  {
+   "name": "Xizhanshizi",
+   "lines": [
+    "Donggang"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Yanbai Bridge",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Yellow River Market",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Yingmentan",
+   "lines": [
+    "Donggang"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Yuantaizi",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Zhangsutan",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "上西园",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "下河湾",
+   "lines": [],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 36,
+  "stations_with_exits": 13,
+  "exits": 30,
+  "lines": 1,
+  "routes": 4,
+  "entrance_candidates": 55
+ }
+}

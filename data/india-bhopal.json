@@ -1,0 +1,86 @@
+{
+ "country": "India",
+ "city": "Bhopal",
+ "bbox": [
+  23.15,
+  77.3,
+  23.35,
+  77.55
+ ],
+ "stations": [
+  {
+   "name": "AIIMS",
+   "lines": [
+    "Orange Line",
+    "Orange Line: Subhash Nagar ↔ AIIMS"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Alkapuri",
+   "lines": [
+    "Orange Line",
+    "Orange Line: Subhash Nagar ↔ AIIMS"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Board Office Chauraha",
+   "lines": [
+    "Orange Line",
+    "Orange Line: Subhash Nagar ↔ AIIMS"
+   ],
+   "exits": []
+  },
+  {
+   "name": "DRM Office",
+   "lines": [
+    "Orange Line",
+    "Orange Line: Subhash Nagar ↔ AIIMS"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kendriya Vidyalaya",
+   "lines": [
+    "Orange Line",
+    "Orange Line: Subhash Nagar ↔ AIIMS"
+   ],
+   "exits": []
+  },
+  {
+   "name": "MP Nagar",
+   "lines": [
+    "Orange Line",
+    "Orange Line: Subhash Nagar ↔ AIIMS"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rani Kamalapati Railway Station",
+   "lines": [
+    "Orange Line",
+    "Orange Line: Subhash Nagar ↔ AIIMS"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Subhash Nagar",
+   "lines": [
+    "Orange Line",
+    "Orange Line: Subhash Nagar ↔ AIIMS"
+   ],
+   "exits": [
+    "4"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 8,
+  "stations_with_exits": 1,
+  "exits": 1,
+  "lines": 2,
+  "routes": 2,
+  "entrance_candidates": 1
+ }
+}

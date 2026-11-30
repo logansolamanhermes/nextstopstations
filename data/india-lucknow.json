@@ -1,0 +1,176 @@
+{
+ "country": "India",
+ "city": "Lucknow",
+ "bbox": [
+  26.75,
+  80.85,
+  26.95,
+  81.05
+ ],
+ "stations": [
+  {
+   "name": "Alambagh",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Alambagh Bus Station",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Amausi",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Badshah Nagar",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [
+    "4"
+   ]
+  },
+  {
+   "name": "Bhootnath Market",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Charbagh Railway Station",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Chaudhary Charan Singh International Airport",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Durgapuri",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hazratganj",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hussainganj",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [
+    "3"
+   ]
+  },
+  {
+   "name": "Indira Nagar",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "IT College",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "KD Singh Babu Stadium",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Krishna Nagar",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Lekhraj Market",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mawaiya",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Munshipulia",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sachivalaya",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Singar Nagar",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Transport Nagar",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Vishwavidyalaya",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 21,
+  "stations_with_exits": 4,
+  "exits": 5,
+  "lines": 1,
+  "routes": 2,
+  "entrance_candidates": 5
+ }
+}

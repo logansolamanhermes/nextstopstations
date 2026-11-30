@@ -1,0 +1,1012 @@
+{
+ "country": "Japan",
+ "city": "Nagoya",
+ "bbox": [
+  35.05,
+  136.8,
+  35.25,
+  137.05
+ ],
+ "stations": [
+  {
+   "name": "Aioiyama",
+   "lines": [
+    "Sakura Dōri Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Akaike",
+   "lines": [
+    "Tsurumai Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Arahata",
+   "lines": [
+    "Tsurumai Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Aratama-bashi",
+   "lines": [
+    "Meijō Line"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "4",
+    "5",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Atsuta Jingu Nishi",
+   "lines": [
+    "Meijō Line"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Atsuta Jingu Temma-cho",
+   "lines": [
+    "Meijō Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Chayagasaka",
+   "lines": [
+    "Meijō Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Chikusa",
+   "lines": [
+    "Higashiyama Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "EV. 3"
+   ]
+  },
+  {
+   "name": "Fujigaoka",
+   "lines": [
+    "Higashiyama Line",
+    "Aichi Rapid Transit"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fukiage",
+   "lines": [
+    "Sakura Dōri Line"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Fushimi",
+   "lines": [
+    "Tsurumai Line",
+    "Higashiyama Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Gokiso",
+   "lines": [
+    "Tsurumai Line",
+    "Sakura Dōri Line"
+   ],
+   "exits": [
+    "5"
+   ]
+  },
+  {
+   "name": "Hanamizuki-dōri",
+   "lines": [
+    "Aichi Rapid Transit"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hara",
+   "lines": [
+    "Tsurumai Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Hatta",
+   "lines": [
+    "Higashiyama Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Heian-dōri",
+   "lines": [
+    "Meijō Line",
+    "Kamiiida Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Hibari",
+   "lines": [
+    "Tsurumai Line"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Hibino",
+   "lines": [
+    "Meikō Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Higashi Betsuin",
+   "lines": [
+    "Meijō Line"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Higashiyama Kōen (Higashiyama Park)",
+   "lines": [
+    "Higashiyama Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hisaya-odori",
+   "lines": [
+    "Meijō Line",
+    "Sakura Dōri Line"
+   ],
+   "exits": [
+    "1",
+    "1A",
+    "1B",
+    "2A",
+    "2B",
+    "3",
+    "3A",
+    "3B",
+    "4A",
+    "4B",
+    "5A",
+    "5B",
+    "8A",
+    "CentralPark Gate 1B",
+    "Hisaya-Odori No.2",
+    "Hisaya-Odori No.4"
+   ]
+  },
+  {
+   "name": "Hongō",
+   "lines": [
+    "Higashiyama Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Honjin",
+   "lines": [
+    "Higashiyama Line"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Horita",
+   "lines": [
+    "Meijō Line"
+   ],
+   "exits": [
+    "1",
+    "4"
+   ]
+  },
+  {
+   "name": "Hoshigaoka",
+   "lines": [
+    "Higashiyama Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ikeshita",
+   "lines": [
+    "Higashiyama Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Imaike",
+   "lines": [
+    "Sakura Dōri Line"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "11",
+    "12"
+   ]
+  },
+  {
+   "name": "Irigaike-kōen",
+   "lines": [
+    "Aichi Rapid Transit"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Irinaka",
+   "lines": [
+    "Tsurumai Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Issha",
+   "lines": [
+    "Higashiyama Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Iwatsuka",
+   "lines": [
+    "Higashiyama Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Jiyugaoka",
+   "lines": [
+    "Meijō Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Jōshin",
+   "lines": [
+    "Tsurumai Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Kakuōzan",
+   "lines": [
+    "Higashiyama Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kamejima",
+   "lines": [
+    "Higashiyama Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kami-Otai",
+   "lines": [
+    "Tsurumai Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kamimaezu",
+   "lines": [
+    "Meijō Line",
+    "Tsurumai Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "name": "Kamisawa",
+   "lines": [
+    "Sakura Dōri Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kamiyashiro",
+   "lines": [
+    "Higashiyama Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kanayama",
+   "lines": [
+    "Meijō Line",
+    "Meikō Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Kawana",
+   "lines": [
+    "Tsurumai Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Kokusai Center (International Center)",
+   "lines": [
+    "Sakura Dōri Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15"
+   ]
+  },
+  {
+   "name": "Kurokawa",
+   "lines": [
+    "Meijō Line"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Kurumamichi",
+   "lines": [
+    "Sakura Dōri Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Marunouchi",
+   "lines": [
+    "Tsurumai Line"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Meijō Kōen",
+   "lines": [
+    "Meijō Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4"
+   ]
+  },
+  {
+   "name": "Minato Kuyakusho",
+   "lines": [
+    "Meikō Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Mizuho Kuyakusho",
+   "lines": [
+    "Sakura Dōri Line"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Mizuho Undojo Higashi",
+   "lines": [
+    "Meijō Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Mizuho Undōjō Nishi",
+   "lines": [
+    "Sakura Dōri Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Motoyama",
+   "lines": [
+    "Meijō Line",
+    "Higashiyama Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Myōon-dōri",
+   "lines": [
+    "Meijō Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Nagakute Kosenjō",
+   "lines": [
+    "Aichi Rapid Transit"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nagoya",
+   "lines": [
+    "Higashiyama Line",
+    "Sakura Dōri Line"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "10",
+    "11",
+    "12",
+    "No.2)",
+    "S1",
+    "S2",
+    "S3",
+    "テルミナ"
+   ]
+  },
+  {
+   "name": "Nagoya Daigaku",
+   "lines": [
+    "Meijō Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Nagoya Dome-mae Yada",
+   "lines": [
+    "Meijō Line"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "Nagoyajo",
+   "lines": [
+    "Meijō Line"
+   ],
+   "exits": [
+    "1",
+    "4",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Nagoyakō",
+   "lines": [
+    "Meikō Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "EV.2"
+   ]
+  },
+  {
+   "name": "Nakamura Kōen",
+   "lines": [
+    "Higashiyama Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Nakamura Nisseki",
+   "lines": [
+    "Higashiyama Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Naruko Kita",
+   "lines": [],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Nishi Takakura",
+   "lines": [
+    "Meijō Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Nonami",
+   "lines": [
+    "Sakura Dōri Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Rokuban-chō",
+   "lines": [
+    "Meikō Line"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Sakae",
+   "lines": [
+    "Meijō Line",
+    "Higashiyama Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "4A",
+    "5",
+    "6",
+    "7",
+    "8",
+    "8B",
+    "9",
+    "10",
+    "10A",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16"
+   ]
+  },
+  {
+   "name": "Sakura-hommachi",
+   "lines": [
+    "Sakura Dōri Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Sakurayama",
+   "lines": [
+    "Sakura Dōri Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Sengen-chō",
+   "lines": [
+    "Tsurumai Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Shiga-hondōri",
+   "lines": [
+    "Meijō Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Shinsakae-machi",
+   "lines": [
+    "Higashiyama Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Shiogama-guchi",
+   "lines": [
+    "Tsurumai Line"
+   ],
+   "exits": [
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Shōnai Ryokuchi Kōen",
+   "lines": [
+    "Tsurumai Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Shōnai-dōri",
+   "lines": [
+    "Tsurumai Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Sogo Rihabiri Center",
+   "lines": [
+    "Meijō Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Sunadabashi",
+   "lines": [
+    "Meijō Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Taiko-dori",
+   "lines": [
+    "Sakura Dōri Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Takabata",
+   "lines": [
+    "Higashiyama Line"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Takaoka",
+   "lines": [
+    "Sakura Dōri Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tokushige",
+   "lines": [
+    "Sakura Dōri Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Tsukiji-guchi",
+   "lines": [
+    "Meikō Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Tsurumai",
+   "lines": [
+    "Tsurumai Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Tsurusato",
+   "lines": [
+    "Sakura Dōri Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Tōkai-dōri",
+   "lines": [
+    "Meikō Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Ueda",
+   "lines": [
+    "Tsurumai Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Yabachō",
+   "lines": [
+    "Meijō Line"
+   ],
+   "exits": [
+    "3"
+   ]
+  },
+  {
+   "name": "Yagoto",
+   "lines": [
+    "Meijō Line",
+    "Tsurumai Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yagoto Nisseki",
+   "lines": [
+    "Meijō Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Ōsu Kannon",
+   "lines": [
+    "Tsurumai Line"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Ōzone",
+   "lines": [
+    "Meijō Line"
+   ],
+   "exits": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 89,
+  "stations_with_exits": 71,
+  "exits": 289,
+  "lines": 7,
+  "routes": 7,
+  "entrance_candidates": 324
+ }
+}

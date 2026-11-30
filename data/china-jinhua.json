@@ -1,0 +1,48 @@
+{
+ "country": "China",
+ "city": "Jinhua",
+ "bbox": [
+  29.05,
+  119.6,
+  29.15,
+  119.7
+ ],
+ "stations": [
+  {
+   "name": "Dayanhe Street",
+   "lines": [
+    "Jinyi line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jinhua Railway Station",
+   "lines": [
+    "Jinyi line"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "West Shuangxi Road",
+   "lines": [
+    "Jinyi line"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 3,
+  "stations_with_exits": 2,
+  "exits": 5,
+  "lines": 1,
+  "routes": 2,
+  "entrance_candidates": 8
+ }
+}

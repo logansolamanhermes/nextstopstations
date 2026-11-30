@@ -1,0 +1,794 @@
+{
+ "country": "Belgium",
+ "city": "Brussels",
+ "bbox": [
+  50.8,
+  4.3,
+  50.9,
+  4.45
+ ],
+ "stations": [
+  {
+   "name": "Albert",
+   "lines": [],
+   "exits": [
+    "1",
+    "1H",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Anneessens",
+   "lines": [],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Arts-Loi - Kunst-Wet",
+   "lines": [
+    "Line 1",
+    "Line 2",
+    "Line 5",
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "3H",
+    "4",
+    "5",
+    "6",
+    "6H"
+   ]
+  },
+  {
+   "name": "Aumale",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "2H"
+   ]
+  },
+  {
+   "name": "Beaulieu",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Beekkant",
+   "lines": [
+    "Line 1",
+    "Line 2",
+    "Line 5",
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Belgica",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Bockstael",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "2H",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Boileau",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Botanique - Kruidtuin",
+   "lines": [
+    "Line 2",
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "1H",
+    "2",
+    "2H"
+   ]
+  },
+  {
+   "name": "Bourse - Beurs",
+   "lines": [],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "H"
+   ]
+  },
+  {
+   "name": "Brussels North Station",
+   "lines": [],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Central Station",
+   "lines": [
+    "Line 1",
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Clemenceau",
+   "lines": [
+    "Line 2",
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Comte de Flandre - Graaf van Vlaanderen",
+   "lines": [
+    "Line 1",
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "1H",
+    "2"
+   ]
+  },
+  {
+   "name": "De Brouckère",
+   "lines": [
+    "Line 1",
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "1H",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Delacroix",
+   "lines": [
+    "Line 2",
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Delta",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Demey",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Diamant",
+   "lines": [],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Elisabeth",
+   "lines": [
+    "Line 2",
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "4",
+    "6",
+    "6H"
+   ]
+  },
+  {
+   "name": "Gare de l'Ouest - Weststation",
+   "lines": [
+    "Line 1",
+    "Line 2",
+    "Line 5",
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Gare du Midi - Zuidstation",
+   "lines": [
+    "Line 2",
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "6",
+    "7",
+    "8",
+    "8H"
+   ]
+  },
+  {
+   "name": "Georges Henri",
+   "lines": [],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Gribaumont",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "1H",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Hankar",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Herrmann-Debroux",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "1H",
+    "2"
+   ]
+  },
+  {
+   "name": "Heysel - Heizel",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "3"
+   ]
+  },
+  {
+   "name": "Horta",
+   "lines": [],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Houba-Brugmann",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "2H"
+   ]
+  },
+  {
+   "name": "Hôtel des Monnaies - Munthof",
+   "lines": [
+    "Line 2",
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Jacques Brel",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "3H",
+    "4"
+   ]
+  },
+  {
+   "name": "Joséphine-Charlotte",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Lemonnier",
+   "lines": [],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Louise - Louiza",
+   "lines": [
+    "Line 2",
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "5H",
+    "6"
+   ]
+  },
+  {
+   "name": "Madou",
+   "lines": [
+    "Line 2",
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Maelbeek - Maalbeek",
+   "lines": [
+    "Line 1",
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Merode",
+   "lines": [
+    "Line 1",
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "4H",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Montgomery",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Osseghem - Ossegem",
+   "lines": [
+    "Line 2",
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Pannenhuis",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Parc - Park",
+   "lines": [
+    "Line 1",
+    "Line 5"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Parvis de Saint-Gilles - Sint-Gillisvoorplein",
+   "lines": [],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Porte de Hal - Hallepoort",
+   "lines": [
+    "Line 2",
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "1H",
+    "2",
+    "3",
+    "4",
+    "6"
+   ]
+  },
+  {
+   "name": "Porte de Namur - Naamsepoort",
+   "lines": [
+    "Line 2",
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "H"
+   ]
+  },
+  {
+   "name": "Pétillon",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Ribaucourt",
+   "lines": [
+    "Line 2",
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Rogier",
+   "lines": [
+    "Line 2",
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "1H",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Roi Baudouin - Koning Boudewijn",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "1H",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Roodebeek",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "1H",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Saint-Guidon - Sint-Guido",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Sainte-Catherine - Sint-Katelijne",
+   "lines": [
+    "Line 1",
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "1H",
+    "2",
+    "3",
+    "4",
+    "4H",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Schuman",
+   "lines": [
+    "Line 1",
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "1H",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Simonis",
+   "lines": [
+    "Line 2",
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "4",
+    "6",
+    "6H"
+   ]
+  },
+  {
+   "name": "Stuyvenbergh",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Thieffry",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Tomberg",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Trône - Troon",
+   "lines": [
+    "Line 2",
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "1H",
+    "2"
+   ]
+  },
+  {
+   "name": "Vandervelde",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Veeweyde - Veeweide",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "1H"
+   ]
+  },
+  {
+   "name": "Yser - IJzer",
+   "lines": [
+    "Line 2",
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Étangs Noirs - Zwarte Vijvers",
+   "lines": [
+    "Line 1",
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "2H"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 62,
+  "stations_with_exits": 62,
+  "exits": 262,
+  "lines": 4,
+  "routes": 4,
+  "entrance_candidates": 266
+ }
+}

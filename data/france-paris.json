@@ -1,0 +1,3172 @@
+{
+ "country": "France",
+ "city": "Paris",
+ "bbox": [
+  48.8,
+  2.25,
+  48.9,
+  2.45
+ ],
+ "stations": [
+  {
+   "name": "Abbesses",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Alexandre Dumas",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "Alexandre-Dumas"
+   ]
+  },
+  {
+   "name": "Alma-Marceau",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "Avenue du Président Wilson"
+   ]
+  },
+  {
+   "name": "Alésia",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Anatole France",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Anvers",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Argentine",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Arts et Métiers",
+   "lines": [
+    "Line 3",
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Assemblée Nationale",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Avenue Émile Zola",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Avron",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "Boulevard de Charonne"
+   ]
+  },
+  {
+   "name": "Bagneux-Lucie Aubrac",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Balard",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Barbara",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Barbès - Rochechouart",
+   "lines": [
+    "Line 2",
+    "Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Bastille",
+   "lines": [
+    "Line 5",
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ]
+  },
+  {
+   "name": "Bel-Air",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Belleville",
+   "lines": [
+    "Line 2",
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ]
+  },
+  {
+   "name": "Bercy",
+   "lines": [
+    "Line 6",
+    "Line 14"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Bibliothèque François Mitterrand",
+   "lines": [
+    "Line 14"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "Bir-Hakeim",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Blanche",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Bobigny - Pantin - Raymond Queneau",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Boissière",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Bolivar",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "6"
+   ]
+  },
+  {
+   "name": "Bonne Nouvelle",
+   "lines": [
+    "Line 8",
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Botzaris",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Boucicaut",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Bourse",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Brochant",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Bréguet-Sabin",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Buttes Chaumont",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Buzenval",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Bérault",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Cadet",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Cambronne",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Campo-Formio",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Cardinal Lemoine",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Censier - Daubenton",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Champs-Élysées - Clemenceau",
+   "lines": [
+    "Line 1",
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Chardon-Lagache",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Charenton - Écoles",
+   "lines": [],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Charles de Gaulle — Étoile",
+   "lines": [
+    "Line 1",
+    "Line 2",
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "9"
+   ]
+  },
+  {
+   "name": "Charles Michels",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Charonne",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Chaussée d'Antin - La Fayette",
+   "lines": [
+    "Line 7",
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "Saint-Lazare RER Haussmann - Rue de Mogador"
+   ]
+  },
+  {
+   "name": "Chemin Vert",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Chevaleret",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Château d'Eau",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Château de Vincennes",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Château Landon",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Château Rouge",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Châtelet",
+   "lines": [
+    "Line 1",
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18"
+   ]
+  },
+  {
+   "name": "Châtillon-Montrouge",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Cité",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Cluny-La Sorbonne",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Colonel Fabien",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Commerce",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Concorde",
+   "lines": [
+    "Line 8",
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Convention",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Corentin Cariou",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Corentin Celton",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Corvisart",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Cour Saint-Émilion",
+   "lines": [
+    "Line 14"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Courcelles",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Couronnes",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Crimée",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Croix de Chavaux",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Danube",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Daumesnil",
+   "lines": [
+    "Line 6",
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Denfert-Rochereau",
+   "lines": [
+    "Line 4",
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Dugommier",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Dupleix",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Duroc",
+   "lines": [
+    "Line 10",
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Edgar Quinet",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Esplanade de La Défense",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Europe",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Exelmans",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Faidherbe — Chaligny",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Falguière",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Filles du Calvaire",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Franklin D. Roosevelt",
+   "lines": [],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Félix Faure",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Gallieni",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "Gare Routière Internationale"
+   ]
+  },
+  {
+   "name": "Gambetta",
+   "lines": [
+    "Line 3",
+    "Ligne 3bis"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Gare d'Austerlitz",
+   "lines": [
+    "Line 5",
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Gare de l'Est",
+   "lines": [
+    "Line 4",
+    "Line 5",
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Gare de Lyon",
+   "lines": [],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "6",
+    "7",
+    "10",
+    "11",
+    "13",
+    "15"
+   ]
+  },
+  {
+   "name": "Gare du Nord",
+   "lines": [],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Gaîté",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "George V",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Glacière",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Goncourt",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Grands Boulevards",
+   "lines": [
+    "Line 8",
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Guy Môquet",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Havre - Caumartin",
+   "lines": [
+    "Line 3",
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "10"
+   ]
+  },
+  {
+   "name": "Hoche",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Hôpital Bicêtre",
+   "lines": [
+    "Line 14"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Hôtel de Ville",
+   "lines": [
+    "Line 1",
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "18",
+    "19"
+   ]
+  },
+  {
+   "name": "Invalides",
+   "lines": [
+    "Line 8",
+    "Line 13"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Iéna",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Jacques Bonsergent",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Jasmin",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Jaurès",
+   "lines": [
+    "Line 2",
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Javel - André Citroën",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Jourdain",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Jules Joffrin",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Jussieu",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Kléber",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "8"
+   ]
+  },
+  {
+   "name": "La Chapelle",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "La Fourche",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "La Motte-Picquet - Grenelle",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "La Muette",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "La Tour Maubourg",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Lamarck - Caulaincourt",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Laumière",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Le Kremlin-Bicêtre",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "-1",
+    "Avenue de Fontainebleau"
+   ]
+  },
+  {
+   "name": "Le Peletier",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Ledru-Rollin",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Les Gobelins",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Les Halles",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ]
+  },
+  {
+   "name": "Les Sablons",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Liberté",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Liège",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Louis Blanc",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Louise Michel",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Lourmel",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Louvre - Rivoli",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "8"
+   ]
+  },
+  {
+   "name": "Mabillon",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Mairie d'Issy",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mairie d'Ivry",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Mairie de Montreuil",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Mairie de Montrouge",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Mairie des Lilas",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Maison Blanche",
+   "lines": [
+    "Line 7",
+    "Line 14"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Maisons-Alfort — Les Juilliottes",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Maisons-Alfort — Stade",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Malakoff - Plateau de Vanves",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Malakoff - Rue Étienne Dolet",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Malesherbes",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Maraîchers",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Marcadet - Poissonniers",
+   "lines": [
+    "Line 4",
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Marx Dormoy",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Maubert - Mutualité",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Michel Bizot",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Michel-Ange - Auteuil",
+   "lines": [
+    "Line 9",
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Michel-Ange - Molitor",
+   "lines": [
+    "Line 9",
+    "Line 10"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Mirabeau",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Miromesnil",
+   "lines": [
+    "Line 9",
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Monceau",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Montgallet",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Montparnasse-Bienvenüe",
+   "lines": [
+    "Line 6",
+    "Line 13"
+   ],
+   "exits": [
+    "2",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "Montparnasse Bienvenüe"
+   ]
+  },
+  {
+   "name": "Mouton-Duvernet",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Ménilmontant",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Nation",
+   "lines": [
+    "Line 1",
+    "Line 2",
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Nationale",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Notre-Dame de Lorette",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Notre-Dame des Champs",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Oberkampf",
+   "lines": [
+    "Line 5",
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Odéon",
+   "lines": [
+    "Line 4",
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Olympiades",
+   "lines": [
+    "Line 14"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Opéra",
+   "lines": [
+    "Line 3",
+    "Line 7",
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Ourcq",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Palais Royal - Musée du Louvre",
+   "lines": [
+    "Line 1",
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Parmentier",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Passy",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Pasteur",
+   "lines": [
+    "Line 6",
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Pelleport",
+   "lines": [
+    "Ligne 3bis"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Pereire",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Pernety",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Philippe Auguste",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Picpus",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Pierre et Marie Curie",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Pigalle",
+   "lines": [
+    "Line 2",
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Place d'Italie",
+   "lines": [
+    "Line 5",
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Place de Clichy",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Place des Fêtes",
+   "lines": [
+    "Line 7",
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Place Monge",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Plaisance",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Poissonnière",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Pont Cardinet",
+   "lines": [
+    "Line 14"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Pont de Levallois - Bécon",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "Pont de Levallois – Bécon"
+   ]
+  },
+  {
+   "name": "Pont Marie",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Pont Neuf",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Porte d'Auteuil",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Porte d'Italie",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Porte d'Ivry",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Porte d'Orléans",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Porte Dauphine",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Porte de Bagnolet",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Porte de Champerret",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Porte de Charenton",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Porte de Choisy",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Porte de Clichy",
+   "lines": [
+    "Line 13",
+    "Line 14"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Porte de Clignancourt",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Porte de la Chapelle",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Porte de la Villette",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Porte de Montreuil",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Porte de Pantin",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Porte de Saint-Cloud",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Porte de Saint-Ouen",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Porte de Vanves",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Porte de Versailles",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Porte de Vincennes",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Porte des Lilas",
+   "lines": [
+    "Line 11",
+    "Ligne 3bis"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Porte Dorée",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Porte Maillot",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Pré Saint-Gervais",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Pyramides",
+   "lines": [
+    "Line 7",
+    "Line 14"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Pyrénées",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Père Lachaise",
+   "lines": [
+    "Line 2",
+    "Line 3"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Quai de la Gare",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Quai de la Rapée",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Quatre Septembre",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Rambuteau",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Ranelagh",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Raspail",
+   "lines": [
+    "Line 4",
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Rennes",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Reuilly — Diderot",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Richard Lenoir",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4"
+   ]
+  },
+  {
+   "name": "Richelieu - Drouot",
+   "lines": [
+    "Line 8",
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Riquet",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Robespierre",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Romainville - Carnot",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Rome",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Rue de la Pompe",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "Allée Maria-Callas"
+   ]
+  },
+  {
+   "name": "Rue des Boulets",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Rue du Bac",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Rue Saint-Maur",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Réaumur - Sébastopol",
+   "lines": [
+    "Line 3",
+    "Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "République",
+   "lines": [
+    "Line 3",
+    "Line 5",
+    "Line 8",
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "name": "Saint-Ambroise",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Saint-Augustin",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Saint-Fargeau",
+   "lines": [
+    "Ligne 3bis"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Saint-François-Xavier",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Saint-Georges",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Saint-Germain-des-Prés",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Saint-Jacques",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "4"
+   ]
+  },
+  {
+   "name": "Saint-Lazare",
+   "lines": [
+    "Line 3",
+    "Line 13",
+    "Line 14"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "6",
+    "7",
+    "8",
+    "9",
+    "11"
+   ]
+  },
+  {
+   "name": "Saint-Mandé",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Saint-Marcel",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Saint-Michel",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Saint-Paul",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Saint-Philippe du Roule",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Saint-Placide",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Saint-Sulpice",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Saint-Sébastien - Froissart",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Sentier",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Serge Gainsbourg",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Simplon",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Solférino",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Stalingrad",
+   "lines": [
+    "Line 2",
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Strasbourg - Saint-Denis",
+   "lines": [
+    "Line 4",
+    "Line 8",
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Sully - Morland",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Sèvres-Babylone",
+   "lines": [
+    "Line 10",
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Sèvres-Lecourbe",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Ségur",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Temple",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Ternes",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Tolbiac",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Trinité d'Estienne d'Orves",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Trocadéro",
+   "lines": [
+    "Line 6",
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Tuileries",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Télégraphe",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Vaneau",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Varenne",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Vaugirard",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Vavin",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Victor Hugo",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Villejuif - Léo Lagrange",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Villiers",
+   "lines": [
+    "Line 2",
+    "Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Volontaires",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Voltaire",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Wagram",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "École Militaire",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "École Vétérinaire de Maisons-Alfort",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Église d'Auteuil",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Église de Pantin",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Étienne Marcel",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "1"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 279,
+  "stations_with_exits": 272,
+  "exits": 876,
+  "lines": 15,
+  "routes": 16,
+  "entrance_candidates": 1067
+ }
+}

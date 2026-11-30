@@ -1,0 +1,123 @@
+{
+ "country": "Taiwan",
+ "city": "Taoyuan",
+ "bbox": [
+  24.95,
+  121.2,
+  25.05,
+  121.35
+ ],
+ "stations": [
+  {
+   "name": "Ceramics Old Street",
+   "lines": [
+    "Sanying Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Guohua",
+   "lines": [
+    "Sanying Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Hengshan",
+   "lines": [
+    "Taoyuan Airport MRT Commuter Train Laojiexi → Taipei Main Station",
+    "Taoyuan Airport MRT Commuter Train Taipei Main Station → Laojiexi"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Huanbei",
+   "lines": [
+    "Taoyuan Airport MRT Express Train Huanbei → Taipei Main Station",
+    "Taoyuan Airport MRT Express Train Taipei Main Station → Huanbei",
+    "Taoyuan Airport MRT Commuter Train Laojiexi → Taipei Main Station",
+    "Taoyuan Airport MRT Commuter Train Taipei Main Station → Laojiexi"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Laojie River",
+   "lines": [
+    "Taoyuan Airport MRT Commuter Train Laojiexi → Taipei Main Station",
+    "Taoyuan Airport MRT Commuter Train Taipei Main Station → Laojiexi"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Linghang",
+   "lines": [
+    "Taoyuan Airport MRT Commuter Train Laojiexi → Taipei Main Station",
+    "Taoyuan Airport MRT Commuter Train Taipei Main Station → Laojiexi"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Taoyuan HSR Station",
+   "lines": [
+    "Taoyuan Airport MRT Express Train Huanbei → Taipei Main Station",
+    "Taoyuan Airport MRT Express Train Taipei Main Station → Huanbei",
+    "Taoyuan Airport MRT Commuter Train Laojiexi → Taipei Main Station",
+    "Taoyuan Airport MRT Commuter Train Taipei Main Station → Laojiexi"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Taoyuan Sports Park",
+   "lines": [
+    "Taoyuan Airport MRT Commuter Train Laojiexi → Taipei Main Station",
+    "Taoyuan Airport MRT Commuter Train Taipei Main Station → Laojiexi"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xingnan",
+   "lines": [
+    "Taoyuan Airport MRT Commuter Train Laojiexi → Taipei Main Station",
+    "Taoyuan Airport MRT Commuter Train Taipei Main Station → Laojiexi"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yingtao Fude",
+   "lines": [
+    "Sanying Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Yongji Park",
+   "lines": [
+    "Sanying Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 11,
+  "stations_with_exits": 5,
+  "exits": 10,
+  "lines": 5,
+  "routes": 5,
+  "entrance_candidates": 10
+ }
+}

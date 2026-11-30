@@ -1,0 +1,561 @@
+{
+ "country": "United States",
+ "city": "Washington DC",
+ "bbox": [
+  38.82,
+  -77.1,
+  38.99,
+  -76.92
+ ],
+ "stations": [
+  {
+   "name": "Anacostia",
+   "lines": [
+    "WMATA Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Archives",
+   "lines": [
+    "WMATA Green Line",
+    "WMATA Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Arlington Cemetery",
+   "lines": [
+    "WMATA Blue Line"
+   ],
+   "exits": [
+    "To Franconia-Springfield",
+    "To Largo"
+   ]
+  },
+  {
+   "name": "Benning Road",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Bethesda",
+   "lines": [
+    "WMATA Red Line"
+   ],
+   "exits": [
+    "A09X01;MT2614",
+    "Bethesda Metro (Red Line) Entrance"
+   ]
+  },
+  {
+   "name": "Brookland–CUA",
+   "lines": [
+    "WMATA Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Capitol South",
+   "lines": [
+    "WMATA Blue Line",
+    "WMATA Orange Line",
+    "WMATA Silver Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Clarendon",
+   "lines": [
+    "WMATA Orange Line",
+    "WMATA Silver Line"
+   ],
+   "exits": [
+    "Clarendon Station"
+   ]
+  },
+  {
+   "name": "Cleveland Park",
+   "lines": [
+    "WMATA Red Line"
+   ],
+   "exits": [
+    "Cleveland Park Metro Station - East Entrance",
+    "Cleveland Park Metro Station - West Entrance"
+   ]
+  },
+  {
+   "name": "College Park–University of Maryland",
+   "lines": [
+    "WMATA Green Line",
+    "WMATA Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Columbia Heights",
+   "lines": [
+    "WMATA Green Line",
+    "WMATA Yellow Line"
+   ],
+   "exits": [
+    "Civic Plaza Entrance",
+    "Mount Pleasant Entrance",
+    "SW corner of 14th and Irving St. NW (Elevator)"
+   ]
+  },
+  {
+   "name": "Congress Heights",
+   "lines": [
+    "WMATA Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Court House",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Crystal City",
+   "lines": [
+    "WMATA Blue Line",
+    "WMATA Yellow Line"
+   ],
+   "exits": [
+    "Crystal City (Elevator)"
+   ]
+  },
+  {
+   "name": "Deanwood",
+   "lines": [
+    "WMATA Orange Line",
+    "WMATA Silver Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dirksen",
+   "lines": [
+    "Dirksen-Hart Line Northbound",
+    "Dirksen-Hart Line Southbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dupont Circle",
+   "lines": [
+    "WMATA Red Line"
+   ],
+   "exits": [
+    "Dupont Circle Metro (North Q St. Entrance)",
+    "Dupont Circle Metro (South)"
+   ]
+  },
+  {
+   "name": "Eastern Market",
+   "lines": [
+    "WMATA Blue Line",
+    "WMATA Orange Line",
+    "WMATA Silver Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Farragut North",
+   "lines": [
+    "WMATA Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Farragut West",
+   "lines": [
+    "WMATA Blue Line",
+    "WMATA Orange Line",
+    "WMATA Silver Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Federal Center Southwest",
+   "lines": [
+    "WMATA Blue Line",
+    "WMATA Orange Line",
+    "WMATA Silver Line"
+   ],
+   "exits": [
+    "Federal Center SW"
+   ]
+  },
+  {
+   "name": "Federal Triangle",
+   "lines": [
+    "WMATA Blue Line",
+    "WMATA Orange Line",
+    "WMATA Silver Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Foggy Bottom–GWU",
+   "lines": [
+    "WMATA Blue Line",
+    "WMATA Orange Line",
+    "WMATA Silver Line"
+   ],
+   "exits": [
+    "Foggy Bottom-GWU Elevator",
+    "Foggy Bottom-GWU Escalators"
+   ]
+  },
+  {
+   "name": "Fort Totten",
+   "lines": [
+    "WMATA Red Line",
+    "WMATA Green Line",
+    "WMATA Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Friendship Heights",
+   "lines": [
+    "WMATA Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gallery Place",
+   "lines": [
+    "WMATA Red Line",
+    "WMATA Green Line",
+    "WMATA Yellow Line"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Georgia Avenue–Petworth",
+   "lines": [
+    "WMATA Green Line",
+    "WMATA Yellow Line"
+   ],
+   "exits": [
+    "Georgia and New Hampshire Ave., NW",
+    "Georgia Ave NW & Quincy St. NW",
+    "Georgia Ave NW & Quincy St. NW (Elevator)"
+   ]
+  },
+  {
+   "name": "Hart",
+   "lines": [
+    "Dirksen-Hart Line Northbound",
+    "Dirksen-Hart Line Southbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hyattsville Crossing",
+   "lines": [
+    "WMATA Green Line",
+    "WMATA Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Judiciary Square",
+   "lines": [
+    "WMATA Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "L'Enfant Plaza",
+   "lines": [
+    "WMATA Blue Line",
+    "WMATA Green Line",
+    "WMATA Orange Line",
+    "WMATA Silver Line",
+    "WMATA Yellow Line"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "L'Enfant Plaza Elevator"
+   ]
+  },
+  {
+   "name": "McPherson Square",
+   "lines": [
+    "WMATA Blue Line",
+    "WMATA Orange Line",
+    "WMATA Silver Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Metro Center",
+   "lines": [
+    "WMATA Red Line",
+    "WMATA Blue Line",
+    "WMATA Orange Line",
+    "WMATA Silver Line"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Minnesota Avenue",
+   "lines": [
+    "WMATA Orange Line",
+    "WMATA Silver Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mount Vernon Square",
+   "lines": [
+    "WMATA Green Line",
+    "WMATA Yellow Line"
+   ],
+   "exits": [
+    "3",
+    "Mt Vernon Sq/7th St - Convention Center"
+   ]
+  },
+  {
+   "name": "Navy Yard–Ballpark",
+   "lines": [
+    "WMATA Green Line"
+   ],
+   "exits": [
+    "Navy Yard Metro: Ballpark Entrance",
+    "Navy Yard Metro: New Jersey Elevator",
+    "Navy Yard Metro: New Jersey Entrance"
+   ]
+  },
+  {
+   "name": "Naylor Road",
+   "lines": [
+    "WMATA Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "NoMa–Gallaudet U",
+   "lines": [
+    "WMATA Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pentagon",
+   "lines": [
+    "WMATA Blue Line",
+    "WMATA Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pentagon City",
+   "lines": [
+    "WMATA Blue Line",
+    "WMATA Yellow Line"
+   ],
+   "exits": [
+    "Pentagon City Metro",
+    "Pentagon City Metro Exit"
+   ]
+  },
+  {
+   "name": "Potomac Avenue",
+   "lines": [
+    "WMATA Blue Line",
+    "WMATA Orange Line",
+    "WMATA Silver Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Potomac Yard",
+   "lines": [
+    "WMATA Blue Line",
+    "WMATA Yellow Line"
+   ],
+   "exits": [
+    "North Pavilion",
+    "South Pavilion"
+   ]
+  },
+  {
+   "name": "Rayburn",
+   "lines": [
+    "Rayburn Line Northbound",
+    "Rayburn Line Southbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rhode Island Avenue–Brentwood",
+   "lines": [
+    "WMATA Red Line"
+   ],
+   "exits": [
+    "Rhode Island Ave Metro Station"
+   ]
+  },
+  {
+   "name": "Ronald Reagan Washington National Airport",
+   "lines": [
+    "WMATA Blue Line",
+    "WMATA Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rosslyn",
+   "lines": [
+    "WMATA Blue Line",
+    "WMATA Orange Line",
+    "WMATA Silver Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Russell",
+   "lines": [
+    "Russell Line Northbound",
+    "Russell Line Southbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shaw–Howard University",
+   "lines": [
+    "WMATA Green Line",
+    "WMATA Yellow Line"
+   ],
+   "exits": [
+    "Shaw-Howard University",
+    "Shaw-Howard University Metro Station",
+    "Shaw-Howard University Metro Station Elevator"
+   ]
+  },
+  {
+   "name": "Smithsonian",
+   "lines": [
+    "WMATA Blue Line",
+    "WMATA Orange Line",
+    "WMATA Silver Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Southern Avenue",
+   "lines": [
+    "WMATA Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Stadium–Armory",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Suitland",
+   "lines": [
+    "WMATA Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Takoma",
+   "lines": [
+    "WMATA Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tenleytown–AU",
+   "lines": [
+    "WMATA Red Line"
+   ],
+   "exits": [
+    "Tenleytown-AU"
+   ]
+  },
+  {
+   "name": "U Street",
+   "lines": [
+    "WMATA Green Line",
+    "WMATA Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "U.S. Capitol",
+   "lines": [
+    "Rayburn Line Northbound",
+    "Rayburn Line Southbound",
+    "Russell Line Northbound",
+    "Russell Line Southbound",
+    "Dirksen-Hart Line Northbound",
+    "Dirksen-Hart Line Southbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Union Station",
+   "lines": [
+    "WMATA Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Van Ness–UDC",
+   "lines": [
+    "WMATA Red Line"
+   ],
+   "exits": [
+    "Van Ness-UDC"
+   ]
+  },
+  {
+   "name": "Waterfront",
+   "lines": [
+    "WMATA Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "West Hyattsville",
+   "lines": [
+    "WMATA Green Line",
+    "WMATA Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Woodley Park",
+   "lines": [
+    "WMATA Red Line"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 61,
+  "stations_with_exits": 21,
+  "exits": 42,
+  "lines": 12,
+  "routes": 12,
+  "entrance_candidates": 72
+ }
+}

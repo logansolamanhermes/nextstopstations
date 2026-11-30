@@ -1,0 +1,929 @@
+{
+ "country": "Turkey",
+ "city": "Istanbul",
+ "bbox": [
+  40.9,
+  28.8,
+  41.15,
+  29.1
+ ],
+ "stations": [
+  {
+   "name": "4. Levent",
+   "lines": [
+    "M2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "15 Temmuz",
+   "lines": [
+    "M9"
+   ],
+   "exits": []
+  },
+  {
+   "name": "29 Ekim Cumhuriyet",
+   "lines": [
+    "M9"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Acıbadem",
+   "lines": [
+    "M4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Aksaray",
+   "lines": [
+    "M1A",
+    "M1B"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Alibeyköy",
+   "lines": [
+    "M7"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Altunizade",
+   "lines": [
+    "M5"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Ataköy",
+   "lines": [
+    "M9"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Ataköy-Şirinevler",
+   "lines": [
+    "M1A"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Atatürk Havalimanı",
+   "lines": [
+    "M1A"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Atatürk Oto Sanayi",
+   "lines": [
+    "M2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Ayrılık Çeşmesi",
+   "lines": [
+    "M4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Ayşekadın",
+   "lines": [
+    "M8"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Bahçelievler",
+   "lines": [
+    "M1A"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bakırköy Sahil",
+   "lines": [
+    "M3"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Bayrampaşa-Maltepe",
+   "lines": [
+    "M1A",
+    "M1B"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bağcılar Meydan",
+   "lines": [
+    "M1B"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bağlarbaşı",
+   "lines": [
+    "M5"
+   ],
+   "exits": [
+    "1",
+    "4",
+    "5",
+    "Giriş 2",
+    "Giriş 3"
+   ]
+  },
+  {
+   "name": "Bostancı",
+   "lines": [
+    "M8"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Boğaziçi Üniversitesi/Hisarüstü",
+   "lines": [
+    "M6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bulgurlu",
+   "lines": [
+    "M5"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Darüşşafaka",
+   "lines": [
+    "M2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Davutpaşa - YTÜ",
+   "lines": [
+    "M1A"
+   ],
+   "exits": [
+    "Davutpaşa Girişi",
+    "Üst Geçit Girişi"
+   ]
+  },
+  {
+   "name": "Doğu Sanayi",
+   "lines": [
+    "M9"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "DTM-İstanbul Fuar Merkezi",
+   "lines": [
+    "M1A"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Emin Ali Paşa",
+   "lines": [
+    "M8"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Emniyet - Fatih",
+   "lines": [
+    "M1A",
+    "M1B"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Esenler",
+   "lines": [
+    "M1B"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Etiler",
+   "lines": [
+    "M6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fulya",
+   "lines": [
+    "M7"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Fıstıkağacı",
+   "lines": [
+    "M5"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Gayrettepe",
+   "lines": [
+    "M2",
+    "M11"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Giyimkent-Tekstilkent",
+   "lines": [
+    "M7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Göztepe",
+   "lines": [
+    "M4",
+    "M7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Hacıosman",
+   "lines": [
+    "M2"
+   ],
+   "exits": [
+    "Cumhuriyet Mahallesi",
+    "Otobüs Durakları"
+   ]
+  },
+  {
+   "name": "Haliç",
+   "lines": [
+    "M2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Halkalı Caddesi",
+   "lines": [
+    "M9"
+   ],
+   "exits": [
+    "4"
+   ]
+  },
+  {
+   "name": "Hasdal",
+   "lines": [
+    "M11"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Haznedar",
+   "lines": [
+    "M3"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "İkitelli Sanayi",
+   "lines": [
+    "M3",
+    "M9"
+   ],
+   "exits": []
+  },
+  {
+   "name": "İlkyuva",
+   "lines": [
+    "M3"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "İncirli",
+   "lines": [
+    "M3",
+    "M1A"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "İSTOÇ",
+   "lines": [
+    "M3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "İTÜ-Ayazağa",
+   "lines": [
+    "M2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "Windowist Tower — Plazalar"
+   ]
+  },
+  {
+   "name": "Kadıköy",
+   "lines": [
+    "M4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Karadeniz Mahallesi",
+   "lines": [
+    "M7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5name=Giriş 5"
+   ]
+  },
+  {
+   "name": "Kağıthane",
+   "lines": [
+    "M7",
+    "M11"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Kirazlı",
+   "lines": [
+    "M3",
+    "M1B"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kocatepe",
+   "lines": [
+    "M1A",
+    "M1B"
+   ],
+   "exits": [
+    "Giriş 1",
+    "Giriş 2",
+    "Çıkış 3"
+   ]
+  },
+  {
+   "name": "Kozyatağı",
+   "lines": [
+    "M4",
+    "M8"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "5"
+   ]
+  },
+  {
+   "name": "Kâzım Karabekir",
+   "lines": [
+    "M7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Kısıklı",
+   "lines": [
+    "M5"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Levent",
+   "lines": [
+    "M2",
+    "M6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Mahmutbey",
+   "lines": [
+    "M3",
+    "M7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "MASKO",
+   "lines": [
+    "M9"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "Mecidiyeköy",
+   "lines": [
+    "M7"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Menderes",
+   "lines": [
+    "M1B"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Merter",
+   "lines": [
+    "M1A"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Metrokent",
+   "lines": [
+    "M3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mimar Sinan",
+   "lines": [
+    "M9"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Molla Gürani",
+   "lines": [
+    "M3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3 name=Giriş 3"
+   ]
+  },
+  {
+   "name": "Nispetiye",
+   "lines": [
+    "M6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nurtepe",
+   "lines": [
+    "M7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Oruç Reis",
+   "lines": [
+    "M7"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Osmanbey",
+   "lines": [
+    "M2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Otogar",
+   "lines": [
+    "M1A",
+    "M1B"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Sanayi",
+   "lines": [
+    "M2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sağmalcılar",
+   "lines": [
+    "M1A",
+    "M1B"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Seyrantepe",
+   "lines": [
+    "M2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Taksim",
+   "lines": [
+    "M2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Terazidere",
+   "lines": [
+    "M1A"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Topkapı Ulubatlı",
+   "lines": [
+    "M1A",
+    "M1B"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Vadistanbul",
+   "lines": [
+    "F3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Veysel Karani-Akşemsettin",
+   "lines": [
+    "M7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Vezneciler-İstanbul Üniversitesi",
+   "lines": [
+    "M2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yeni Mahalle",
+   "lines": [
+    "M3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yenibosna",
+   "lines": [
+    "M9",
+    "M1A"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Yenikapı",
+   "lines": [
+    "M2",
+    "M1A",
+    "M1B"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yenimahalle",
+   "lines": [
+    "M7"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Yenisahra",
+   "lines": [
+    "M4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Yeşilpınar",
+   "lines": [
+    "M7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Yıldız",
+   "lines": [
+    "M7"
+   ],
+   "exits": [
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Yıldıztepe",
+   "lines": [
+    "M3"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Zeytinburnu",
+   "lines": [
+    "M1A"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Çarşı",
+   "lines": [
+    "M5"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Çağlayan",
+   "lines": [
+    "M7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Çobançeşme",
+   "lines": [
+    "M9"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Çırçır",
+   "lines": [
+    "M7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Özgürlük Meydanı",
+   "lines": [
+    "M3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Ümraniye",
+   "lines": [
+    "M5"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Ünalan",
+   "lines": [
+    "M4"
+   ],
+   "exits": [
+    "1",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Üsküdar",
+   "lines": [
+    "M5"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Üçyüzlü",
+   "lines": [
+    "M1B"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Şişhane",
+   "lines": [
+    "M2"
+   ],
+   "exits": [
+    "M2, Şişhane Metro İstasyon Girişi"
+   ]
+  },
+  {
+   "name": "Şişli-Mecidiyeköy",
+   "lines": [
+    "M2"
+   ],
+   "exits": [
+    "4"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 95,
+  "stations_with_exits": 62,
+  "exits": 163,
+  "lines": 12,
+  "routes": 14,
+  "entrance_candidates": 216
+ }
+}

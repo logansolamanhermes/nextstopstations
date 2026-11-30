@@ -1,0 +1,313 @@
+{
+ "country": "United States",
+ "city": "Philadelphia",
+ "bbox": [
+  39.92,
+  -75.2,
+  39.99,
+  -75.1
+ ],
+ "stations": [
+  {
+   "name": "2nd Street",
+   "lines": [
+    "SEPTA Market-Frankford Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "5th Street",
+   "lines": [
+    "SEPTA Market-Frankford Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "8th & Market",
+   "lines": [
+    "PATCO Speedline",
+    "SEPTA Broad-Ridge Spur",
+    "SEPTA Market-Frankford Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "8th Street",
+   "lines": [
+    "PATCO Speedline",
+    "SEPTA Broad-Ridge Spur",
+    "SEPTA Market-Frankford Line",
+    "PATCO Speedline (late nights)",
+    "PATCO Speedline (morning rush local)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "9th-10th & Locust",
+   "lines": [
+    "PATCO Speedline",
+    "PATCO Speedline (morning rush local)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "11th Street",
+   "lines": [
+    "SEPTA Market-Frankford Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "12th-13th & Locust",
+   "lines": [
+    "PATCO Speedline",
+    "PATCO Speedline (late nights)",
+    "PATCO Speedline (morning rush local)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "13th Street",
+   "lines": [
+    "SEPTA Market-Frankford Line"
+   ],
+   "exits": [
+    "Eastbound MFL Entrance"
+   ]
+  },
+  {
+   "name": "15th Street",
+   "lines": [
+    "SEPTA Market-Frankford Line"
+   ],
+   "exits": [
+    "Broad Street Line Entrance"
+   ]
+  },
+  {
+   "name": "15th-16th & Locust",
+   "lines": [
+    "PATCO Speedline",
+    "PATCO Speedline (late nights)",
+    "PATCO Speedline (morning rush local)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "30th Street",
+   "lines": [
+    "SEPTA Market-Frankford Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "34th Street",
+   "lines": [
+    "SEPTA Market-Frankford Line"
+   ],
+   "exits": [
+    "33rd Street"
+   ]
+  },
+  {
+   "name": "Adventure Aquarium",
+   "lines": [
+    "River Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Berks",
+   "lines": [
+    "SEPTA Market-Frankford Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Broadway",
+   "lines": [
+    "River Line",
+    "PATCO Speedline",
+    "PATCO Speedline (late nights)",
+    "PATCO Speedline (morning rush local)"
+   ],
+   "exits": [
+    "PATCO Broadway"
+   ]
+  },
+  {
+   "name": "Cecil B. Moore",
+   "lines": [
+    "SEPTA Broad Street Line Local"
+   ],
+   "exits": [
+    "Cecil B Moore Station (Northbound)",
+    "Cecil B Moore Station (Southbound)",
+    "Cecil B. Moore Station (Northbound)"
+   ]
+  },
+  {
+   "name": "Chinatown",
+   "lines": [
+    "SEPTA Broad-Ridge Spur"
+   ],
+   "exits": []
+  },
+  {
+   "name": "City Hall",
+   "lines": [
+    "SEPTA Broad Street Line Local",
+    "SEPTA Broad Street Line Express",
+    "SEPTA Broad Street Line Special"
+   ],
+   "exits": [
+    "Broad Street Line Entrance",
+    "PATCO City Hall"
+   ]
+  },
+  {
+   "name": "Cooper Street–Rutgers",
+   "lines": [
+    "River Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ellsworth-Federal",
+   "lines": [
+    "SEPTA Broad Street Line Local"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Entertainment Center",
+   "lines": [
+    "River Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fairmount",
+   "lines": [
+    "SEPTA Broad-Ridge Spur",
+    "SEPTA Broad Street Line Local"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Franklin Square",
+   "lines": [
+    "PATCO Speedline"
+   ],
+   "exits": [
+    "PATCO Franklin Square Station"
+   ]
+  },
+  {
+   "name": "Girard",
+   "lines": [
+    "SEPTA Broad-Ridge Spur",
+    "SEPTA Broad Street Line Local",
+    "SEPTA Broad Street Line Express",
+    "SEPTA Broad Street Line Special"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Huntingdon",
+   "lines": [
+    "SEPTA Market-Frankford Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Lombard-South",
+   "lines": [
+    "SEPTA Broad Street Line Local"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Race-Vine",
+   "lines": [
+    "SEPTA Broad Street Line Local",
+    "SEPTA Broad Street Line Express",
+    "SEPTA Broad Street Line Special"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Snyder",
+   "lines": [
+    "SEPTA Broad Street Line Local"
+   ],
+   "exits": []
+  },
+  {
+   "name": "South Camden",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Spring Garden",
+   "lines": [
+    "SEPTA Broad Street Line Local",
+    "SEPTA Broad Street Line Express",
+    "SEPTA Broad Street Line Special"
+   ],
+   "exits": [
+    "Elevator to Spring Garden B Station"
+   ]
+  },
+  {
+   "name": "Susquehanna-Dauphin",
+   "lines": [
+    "SEPTA Broad Street Line Local"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tasker-Morris",
+   "lines": [
+    "SEPTA Broad Street Line Local"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Walnut-Locust",
+   "lines": [
+    "SEPTA Broad Street Line Local",
+    "SEPTA Broad Street Line Express",
+    "SEPTA Broad Street Line Special"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Walter Rand Transportation Center",
+   "lines": [
+    "River Line",
+    "PATCO Speedline",
+    "PATCO Speedline (late nights)",
+    "PATCO Speedline (morning rush local)"
+   ],
+   "exits": [
+    "PATCO Broadway"
+   ]
+  },
+  {
+   "name": "York-Dauphin",
+   "lines": [
+    "SEPTA Market-Frankford Line"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 35,
+  "stations_with_exits": 9,
+  "exits": 12,
+  "lines": 9,
+  "routes": 9,
+  "entrance_candidates": 27
+ }
+}

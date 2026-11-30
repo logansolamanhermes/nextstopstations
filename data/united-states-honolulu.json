@@ -1,0 +1,71 @@
+{
+ "country": "United States",
+ "city": "Honolulu",
+ "bbox": [
+  21.28,
+  -157.95,
+  21.4,
+  -157.8
+ ],
+ "stations": [
+  {
+   "name": "Aloha Stadium",
+   "lines": [
+    "Skyline - Eastbound",
+    "Skyline - Westbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Daniel K. Inouye International Airport",
+   "lines": [
+    "Skyline - Eastbound",
+    "Skyline - Westbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Joint Base Pearl Harbor–Hickam",
+   "lines": [
+    "Skyline - Eastbound",
+    "Skyline - Westbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Lagoon Drive",
+   "lines": [
+    "Skyline - Eastbound",
+    "Skyline - Westbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Middle Street–Kalihi Transit Center",
+   "lines": [
+    "Skyline - Eastbound",
+    "Skyline - Westbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pearlridge",
+   "lines": [
+    "Skyline - Eastbound",
+    "Skyline - Westbound"
+   ],
+   "exits": [
+    "Makai Entrance",
+    "Mauka Entrance"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 6,
+  "stations_with_exits": 1,
+  "exits": 2,
+  "lines": 2,
+  "routes": 2,
+  "entrance_candidates": 2
+ }
+}

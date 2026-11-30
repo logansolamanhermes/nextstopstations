@@ -1,0 +1,380 @@
+{
+ "country": "Denmark",
+ "city": "Copenhagen",
+ "bbox": [
+  55.6,
+  12.45,
+  55.75,
+  12.6
+ ],
+ "stations": [
+  {
+   "name": "Aksel Møllers Have",
+   "lines": [
+    "Cityringen (M3)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bella Center",
+   "lines": [
+    "M1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Buddinge",
+   "lines": [
+    "S-tog B",
+    "S-tog Bx"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Christianshavn",
+   "lines": [
+    "M1",
+    "M2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Copenhagen Central Station",
+   "lines": [
+    "M4",
+    "S-tog A",
+    "S-tog B",
+    "S-tog C",
+    "S-tog E",
+    "S-tog H",
+    "S-tog Bx",
+    "Cityringen (M3)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Copenhagen South",
+   "lines": [
+    "M4",
+    "S-tog A",
+    "S-tog E",
+    "S-tog F"
+   ],
+   "exits": []
+  },
+  {
+   "name": "DR Byen",
+   "lines": [
+    "M1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dyssegård",
+   "lines": [
+    "S-tog B",
+    "S-tog Bx"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Enghave Brygge",
+   "lines": [
+    "M4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Enghave Plads",
+   "lines": [
+    "Cityringen (M3)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fasanvej",
+   "lines": [
+    "M1",
+    "M2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Flintholm",
+   "lines": [
+    "M1",
+    "M2",
+    "S-tog C",
+    "S-tog F",
+    "S-tog H"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Forum",
+   "lines": [
+    "M1",
+    "M2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Frederiksberg",
+   "lines": [
+    "M1",
+    "M2",
+    "Cityringen (M3)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Frederiksberg Allé",
+   "lines": [
+    "Cityringen (M3)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gammel Strand",
+   "lines": [
+    "M4",
+    "Cityringen (M3)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Havneholmen",
+   "lines": [
+    "M4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hellerup",
+   "lines": [
+    "S-tog A",
+    "S-tog C",
+    "S-tog E",
+    "S-tog F"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Islands Brygge",
+   "lines": [
+    "M1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kongens Nytorv",
+   "lines": [
+    "M1",
+    "M2",
+    "M4",
+    "Cityringen (M3)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Lindevang",
+   "lines": [
+    "M1",
+    "M2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Marmorkirken",
+   "lines": [
+    "M4",
+    "Cityringen (M3)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mozarts Plads",
+   "lines": [
+    "M4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nordhavn",
+   "lines": [
+    "M4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nuuks Plads",
+   "lines": [
+    "Cityringen (M3)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nørrebro",
+   "lines": [
+    "S-tog F",
+    "Cityringen (M3)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nørrebros Runddel",
+   "lines": [
+    "Cityringen (M3)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nørreport",
+   "lines": [
+    "M1",
+    "M2",
+    "S-tog A",
+    "S-tog B",
+    "S-tog C",
+    "S-tog E",
+    "S-tog H",
+    "S-tog Bx"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Orientkaj",
+   "lines": [
+    "M4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Poul Henningsens Plads",
+   "lines": [
+    "Cityringen (M3)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rådhuspladsen",
+   "lines": [
+    "M4",
+    "Cityringen (M3)"
+   ],
+   "exits": [
+    "Rådhuspladsen metro",
+    "Rådhuspladsen Metro"
+   ]
+  },
+  {
+   "name": "Skjolds Plads",
+   "lines": [
+    "Cityringen (M3)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sluseholmen",
+   "lines": [
+    "M4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sundby",
+   "lines": [
+    "M1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Svanemøllen",
+   "lines": [
+    "S-tog A",
+    "S-tog B",
+    "S-tog C",
+    "S-tog E",
+    "S-tog Bx"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Trianglen",
+   "lines": [
+    "Cityringen (M3)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Valby",
+   "lines": [
+    "S-tog B",
+    "S-tog C",
+    "S-tog H",
+    "S-tog Bx"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Vanløse",
+   "lines": [
+    "M1",
+    "M2",
+    "S-tog C",
+    "S-tog H"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Vestamager",
+   "lines": [
+    "M1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Vibenhus Runddel",
+   "lines": [
+    "Cityringen (M3)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Åmarken",
+   "lines": [
+    "S-tog A",
+    "S-tog E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ørestad",
+   "lines": [
+    "M1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Østerport",
+   "lines": [
+    "M4",
+    "S-tog A",
+    "S-tog B",
+    "S-tog C",
+    "S-tog E",
+    "S-tog Bx",
+    "Cityringen (M3)"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 43,
+  "stations_with_exits": 1,
+  "exits": 2,
+  "lines": 11,
+  "routes": 26,
+  "entrance_candidates": 10
+ }
+}

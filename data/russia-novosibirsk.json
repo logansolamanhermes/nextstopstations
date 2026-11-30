@@ -1,0 +1,172 @@
+{
+ "country": "Russia",
+ "city": "Novosibirsk",
+ "bbox": [
+  54.98,
+  82.85,
+  55.05,
+  83.0
+ ],
+ "stations": [
+  {
+   "name": "Beryozovaya roshcha",
+   "lines": [
+    "Dzerzhinskaya Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Garin-Mikhailovsky Square",
+   "lines": [
+    "Dzerzhinskaya Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "5А"
+   ]
+  },
+  {
+   "name": "Krasnyi Prospekt",
+   "lines": [
+    "Leninskaya Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Lenin Square",
+   "lines": [
+    "Leninskaya Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Marshala Pokryshkina",
+   "lines": [
+    "Dzerzhinskaya Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Oktyabrskaya",
+   "lines": [
+    "Leninskaya Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Ploschad Marksa",
+   "lines": [
+    "Leninskaya Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Rechnoy Vokzal",
+   "lines": [
+    "Leninskaya Line"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Sibirskaya",
+   "lines": [
+    "Dzerzhinskaya Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4"
+   ]
+  },
+  {
+   "name": "Sportivnaya",
+   "lines": [
+    "Leninskaya Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Studencheskaya",
+   "lines": [
+    "Leninskaya Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Zolotaya Niva",
+   "lines": [
+    "Dzerzhinskaya Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 12,
+  "stations_with_exits": 12,
+  "exits": 56,
+  "lines": 2,
+  "routes": 2,
+  "entrance_candidates": 64
+ }
+}

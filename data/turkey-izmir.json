@@ -1,0 +1,126 @@
+{
+ "country": "Turkey",
+ "city": "Izmir",
+ "bbox": [
+  38.4,
+  27.05,
+  38.5,
+  27.2
+ ],
+ "stations": [
+  {
+   "name": "Basmane",
+   "lines": [
+    "Evka 3 → Kaymakamlık",
+    "Kaymakamlık → Evka 3"
+   ],
+   "exits": [
+    "Gar"
+   ]
+  },
+  {
+   "name": "Halkapınar",
+   "lines": [
+    "Evka 3 → Kaymakamlık",
+    "Kaymakamlık → Evka 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hatay",
+   "lines": [
+    "Evka 3 → Kaymakamlık",
+    "Kaymakamlık → Evka 3"
+   ],
+   "exits": [
+    "Hakimevleri",
+    "Renkli"
+   ]
+  },
+  {
+   "name": "Hilal",
+   "lines": [
+    "Evka 3 → Kaymakamlık",
+    "Kaymakamlık → Evka 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "İzmirspor",
+   "lines": [
+    "Evka 3 → Kaymakamlık",
+    "Kaymakamlık → Evka 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Konak",
+   "lines": [
+    "Evka 3 → Kaymakamlık",
+    "Kaymakamlık → Evka 3"
+   ],
+   "exits": [
+    "Bahribaba",
+    "İskele",
+    "Kemeraltı",
+    "Park",
+    "Varyant"
+   ]
+  },
+  {
+   "name": "Sanayi",
+   "lines": [
+    "Evka 3 → Kaymakamlık",
+    "Kaymakamlık → Evka 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Stadyum",
+   "lines": [
+    "Evka 3 → Kaymakamlık",
+    "Kaymakamlık → Evka 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zafertepe",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Çankaya",
+   "lines": [
+    "Evka 3 → Kaymakamlık",
+    "Kaymakamlık → Evka 3"
+   ],
+   "exits": [
+    "Fevzipaşa",
+    "Gümrük",
+    "Hisarönü",
+    "İkiçeşmelik"
+   ]
+  },
+  {
+   "name": "Üçyol",
+   "lines": [
+    "Evka 3 → Kaymakamlık",
+    "Kaymakamlık → Evka 3"
+   ],
+   "exits": [
+    "Betonyol",
+    "Cami",
+    "İnönü",
+    "Meydan"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 11,
+  "stations_with_exits": 5,
+  "exits": 16,
+  "lines": 2,
+  "routes": 2,
+  "entrance_candidates": 22
+ }
+}

@@ -1,0 +1,259 @@
+{
+ "country": "Algeria",
+ "city": "Algiers",
+ "bbox": [
+  36.65,
+  3.0,
+  36.8,
+  3.15
+ ],
+ "stations": [
+  {
+   "name": "1st May",
+   "lines": [
+    "L1",
+    "L1R",
+    "L1-2",
+    "L1R-2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ain Naadja",
+   "lines": [
+    "L1-2",
+    "L1R-2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Aissat Idir",
+   "lines": [
+    "L1",
+    "L1R",
+    "L1-2",
+    "L1R-2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ali Boumendjel",
+   "lines": [
+    "L1",
+    "L1R",
+    "L1-2",
+    "L1R-2"
+   ],
+   "exits": [
+    "علي بومنجل - مدخل 2",
+    "علي بومنجل - مدخل 3",
+    "علي بومنجل - مدخل 4"
+   ]
+  },
+  {
+   "name": "Amirouche City",
+   "lines": [
+    "L1",
+    "L1R",
+    "L1-2",
+    "L1R-2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bachdjarah - Tennis",
+   "lines": [
+    "L1",
+    "L1R"
+   ],
+   "exits": [
+    "Bachdjerah - Tennis"
+   ]
+  },
+  {
+   "name": "Bachdjerrah",
+   "lines": [
+    "L1",
+    "L1R"
+   ],
+   "exits": []
+  },
+  {
+   "name": "El Harrach Station",
+   "lines": [
+    "L1",
+    "L1R"
+   ],
+   "exits": []
+  },
+  {
+   "name": "El-Harrach Center",
+   "lines": [
+    "L1",
+    "L1R"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gué de Constantine (Ford of Constatin)",
+   "lines": [
+    "L1-2",
+    "L1R-2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hamma",
+   "lines": [
+    "L1",
+    "L1R",
+    "L1-2",
+    "L1R-2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Haï El Badr",
+   "lines": [
+    "L1",
+    "L1R",
+    "L1-2",
+    "L1R-2"
+   ],
+   "exits": [
+    "Cité El-Badr"
+   ]
+  },
+  {
+   "name": "Jardin d'essai (Botanical garden)",
+   "lines": [
+    "L1",
+    "L1R",
+    "L1-2",
+    "L1R-2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Khelifa Boukhalfa",
+   "lines": [
+    "L1",
+    "L1R",
+    "L1-2",
+    "L1R-2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Les fusillés (The shots)",
+   "lines": [
+    "L1",
+    "L1R",
+    "L1-2",
+    "L1R-2"
+   ],
+   "exits": [
+    "Ruisseau"
+   ]
+  },
+  {
+   "name": "Mer et Soleil (Sea and Sun)",
+   "lines": [
+    "L1",
+    "L1R",
+    "L1-2",
+    "L1R-2"
+   ],
+   "exits": [
+    "حي البحر والشمس"
+   ]
+  },
+  {
+   "name": "Place des Martyrs (Martyrs Square)",
+   "lines": [
+    "L1",
+    "L1R",
+    "L1-2",
+    "L1R-2"
+   ],
+   "exits": [
+    "مدخل القصبة السفلى",
+    "مدخل ساحة الشهداء"
+   ]
+  },
+  {
+   "name": "Station des Ateliers (Workshop station)",
+   "lines": [
+    "L1-2",
+    "L1R-2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tafourah - Main post office",
+   "lines": [
+    "L1",
+    "L1R",
+    "L1-2",
+    "L1R-2"
+   ],
+   "exits": [
+    "Tafourah - Grande Poste"
+   ]
+  },
+  {
+   "name": "Berraki - Le Jardin",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Station des Trois Horloges",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Parc Urbain",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Station Triolet",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Hacen Badi",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Taleb Abderrahmane",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Mohamed Belarbi",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Ain Naadja Gare",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Mohamed Boudiaf",
+   "lines": [],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 28,
+  "stations_with_exits": 7,
+  "exits": 10,
+  "lines": 4,
+  "routes": 0,
+  "entrance_candidates": 0,
+  "restored_from": "docs/data.json"
+ }
+}

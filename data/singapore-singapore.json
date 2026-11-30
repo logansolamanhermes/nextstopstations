@@ -1,0 +1,299 @@
+{
+ "country": "Singapore",
+ "city": "Singapore",
+ "bbox": [
+  1.25,
+  103.75,
+  1.45,
+  104.0
+ ],
+ "stations": [
+  {
+   "name": "Admiralty",
+   "lines": [
+    "NSL MRT"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Aljunied",
+   "lines": [
+    "EWL MRT"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ang Mo Kio",
+   "lines": [
+    "NSL MRT"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Bakau",
+   "lines": [
+    "SKLRT LRT"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bedok",
+   "lines": [
+    "EWL MRT"
+   ],
+   "exits": [
+    "A",
+    "C"
+   ]
+  },
+  {
+   "name": "Bukit Gombak",
+   "lines": [
+    "NSL MRT"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Cheng Lim",
+   "lines": [
+    "SKLRT LRT"
+   ],
+   "exits": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "name": "Commonwealth",
+   "lines": [
+    "EWL MRT"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Compassvale",
+   "lines": [
+    "SKLRT LRT"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dover",
+   "lines": [
+    "EWL MRT"
+   ],
+   "exits": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "name": "Eunos",
+   "lines": [
+    "EWL MRT"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Farmway",
+   "lines": [
+    "SKLRT LRT"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fernvale",
+   "lines": [
+    "SKLRT LRT"
+   ],
+   "exits": []
+  },
+  {
+   "name": "HarbourFront",
+   "lines": [
+    "CCL MRT",
+    "NEL MRT"
+   ],
+   "exits": [
+    "C",
+    "D",
+    "E"
+   ]
+  },
+  {
+   "name": "Kallang",
+   "lines": [
+    "EWL MRT"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kangkar",
+   "lines": [
+    "SKLRT LRT"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kembangan",
+   "lines": [
+    "EWL MRT"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Khatib",
+   "lines": [
+    "NSL MRT"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kranji",
+   "lines": [
+    "NSL MRT"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Kupang",
+   "lines": [
+    "SKLRT LRT"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Layar",
+   "lines": [
+    "SKLRT LRT"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Marsiling",
+   "lines": [
+    "NSL MRT"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Queenstown",
+   "lines": [
+    "EWL MRT"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ranggung",
+   "lines": [
+    "SKLRT LRT"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Redhill",
+   "lines": [
+    "EWL MRT"
+   ],
+   "exits": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "name": "Renjong",
+   "lines": [
+    "SKLRT LRT"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rumbia",
+   "lines": [
+    "SKLRT LRT"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sembawang",
+   "lines": [
+    "NSL MRT"
+   ],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Simei",
+   "lines": [
+    "EWL MRT"
+   ],
+   "exits": [
+    "A"
+   ]
+  },
+  {
+   "name": "Thanggam",
+   "lines": [
+    "SKLRT LRT"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tongkang",
+   "lines": [
+    "SKLRT LRT"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yio Chu Kang",
+   "lines": [
+    "NSL MRT"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Yishun",
+   "lines": [
+    "NSL MRT"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 33,
+  "stations_with_exits": 14,
+  "exits": 33,
+  "lines": 5,
+  "routes": 31,
+  "entrance_candidates": 498
+ }
+}

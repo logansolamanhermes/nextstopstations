@@ -1,0 +1,101 @@
+{
+ "country": "Vietnam",
+ "city": "Ho Chi Minh City",
+ "bbox": [
+  10.7,
+  106.6,
+  10.85,
+  106.8
+ ],
+ "stations": [
+  {
+   "name": "An Phu",
+   "lines": [
+    "Ben Thanh - Suoi Tien",
+    "Suoi Tien - Ben Thanh"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Binh Thai",
+   "lines": [
+    "Ben Thanh - Suoi Tien",
+    "Suoi Tien - Ben Thanh"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Phuoc Long",
+   "lines": [
+    "Ben Thanh - Suoi Tien",
+    "Suoi Tien - Ben Thanh"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rach Chiec",
+   "lines": [
+    "Ben Thanh - Suoi Tien",
+    "Suoi Tien - Ben Thanh"
+   ],
+   "exits": [
+    "1",
+    "3"
+   ]
+  },
+  {
+   "name": "Tan Cang",
+   "lines": [
+    "Ben Thanh - Suoi Tien",
+    "Suoi Tien - Ben Thanh"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Thao Dien",
+   "lines": [
+    "Ben Thanh - Suoi Tien",
+    "Suoi Tien - Ben Thanh"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Thu Duc",
+   "lines": [
+    "Ben Thanh - Suoi Tien",
+    "Suoi Tien - Ben Thanh"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Van Thanh Park",
+   "lines": [
+    "Ben Thanh - Suoi Tien",
+    "Suoi Tien - Ben Thanh"
+   ],
+   "exits": [
+    "3"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 8,
+  "stations_with_exits": 5,
+  "exits": 12,
+  "lines": 2,
+  "routes": 6,
+  "entrance_candidates": 25
+ }
+}

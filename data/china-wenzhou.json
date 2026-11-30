@@ -1,0 +1,110 @@
+{
+ "country": "China",
+ "city": "Wenzhou",
+ "bbox": [
+  27.8,
+  120.5,
+  28.2,
+  120.95
+ ],
+ "stations": [
+  {
+   "name": "Airport",
+   "lines": [
+    "S1",
+    "S2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Baotian",
+   "lines": [
+    "S2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Haicheng",
+   "lines": [
+    "S2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ouhua",
+   "lines": [
+    "S1"
+   ],
+   "exits": [
+    "1",
+    "2A",
+    "2B"
+   ]
+  },
+  {
+   "name": "Oujiang Islet",
+   "lines": [
+    "S1"
+   ],
+   "exits": [
+    "1A",
+    "1B",
+    "2"
+   ]
+  },
+  {
+   "name": "Shacheng",
+   "lines": [
+    "S2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shuang'ou Avenue",
+   "lines": [
+    "S1"
+   ],
+   "exits": [
+    "1A",
+    "1B"
+   ]
+  },
+  {
+   "name": "Tianhe",
+   "lines": [
+    "S2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yongxing",
+   "lines": [
+    "S2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "塘下站",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "罗凤",
+   "lines": [],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 11,
+  "stations_with_exits": 4,
+  "exits": 12,
+  "lines": 2,
+  "routes": 2,
+  "entrance_candidates": 47
+ }
+}

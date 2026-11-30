@@ -1,0 +1,29 @@
+{
+ "country": "France",
+ "city": "Marseille",
+ "bbox": [
+  43.25,
+  5.3,
+  43.35,
+  5.45
+ ],
+ "stations": [
+  {
+   "name": "Frais Vallon",
+   "lines": [
+    "M1"
+   ],
+   "exits": [
+    "metro frais vallon"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 1,
+  "stations_with_exits": 1,
+  "exits": 1,
+  "lines": 1,
+  "routes": 2,
+  "entrance_candidates": 58
+ }
+}

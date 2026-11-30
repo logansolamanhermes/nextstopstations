@@ -1,0 +1,260 @@
+{
+ "country": "Ukraine",
+ "city": "Kharkiv",
+ "bbox": [
+  49.95,
+  36.15,
+  50.05,
+  36.3
+ ],
+ "stations": [
+  {
+   "name": "23 Serpnya",
+   "lines": [
+    "Oleksiivska metro line"
+   ],
+   "exits": [
+    "1",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ]
+  },
+  {
+   "name": "Arkhitektora Beketova",
+   "lines": [
+    "Oleksiivska metro line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Botanichny Sad",
+   "lines": [
+    "Oleksiivska metro line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Derzhprom",
+   "lines": [
+    "Oleksiivska metro line"
+   ],
+   "exits": [
+    "1",
+    "5"
+   ]
+  },
+  {
+   "name": "Istorychnyi Muzei",
+   "lines": [
+    "Saltivska line",
+    "Kholodnohirsko-Zavodska line",
+    "Kholodnohirsko-Zavodskaya line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "Konstytutsiyi Square"
+   ]
+  },
+  {
+   "name": "Kholodna Hora",
+   "lines": [
+    "Kholodnohirsko-Zavodska line",
+    "Kholodnohirsko-Zavodskaya line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Kyivska",
+   "lines": [
+    "Saltivska line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Levada",
+   "lines": [
+    "Kholodnohirsko-Zavodska line",
+    "Kholodnohirsko-Zavodskaya line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Maidan Konstytutsii",
+   "lines": [
+    "Saltivska line",
+    "Kholodnohirsko-Zavodska line",
+    "Kholodnohirsko-Zavodskaya line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "Konstytutsiyi Square"
+   ]
+  },
+  {
+   "name": "Metrobudivnykiv",
+   "lines": [
+    "Oleksiivska metro line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4"
+   ]
+  },
+  {
+   "name": "Naukova",
+   "lines": [
+    "Oleksiivska metro line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Sportyvna",
+   "lines": [
+    "Kholodnohirsko-Zavodska line",
+    "Kholodnohirsko-Zavodskaya line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Tsentralny Rynok",
+   "lines": [
+    "Kholodnohirsko-Zavodska line",
+    "Kholodnohirsko-Zavodskaya line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "University",
+   "lines": [
+    "Saltivska line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "Unіversytet"
+   ]
+  },
+  {
+   "name": "Vokzalna",
+   "lines": [
+    "Kholodnohirsko-Zavodska line",
+    "Kholodnohirsko-Zavodskaya line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Yaroslava Mudroho",
+   "lines": [
+    "Saltivska line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Zakhysnykiv Ukrainy",
+   "lines": [
+    "Oleksiivska metro line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Zavodska",
+   "lines": [
+    "Kholodnohirsko-Zavodska line",
+    "Kholodnohirsko-Zavodskaya line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 18,
+  "stations_with_exits": 18,
+  "exits": 86,
+  "lines": 4,
+  "routes": 4,
+  "entrance_candidates": 87
+ }
+}

@@ -1,0 +1,282 @@
+{
+ "country": "Iran",
+ "city": "Shiraz",
+ "bbox": [
+  29.5,
+  52.4,
+  29.7,
+  52.65
+ ],
+ "stations": [
+  {
+   "name": "Basij metro station",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Doctor Shari'ati metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "North",
+    "Southeast",
+    "Southwest"
+   ]
+  },
+  {
+   "name": "Dowlat metro station",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ehsan metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "North",
+    "Southeast",
+    "Southwest"
+   ]
+  },
+  {
+   "name": "Emam Hossein metro station",
+   "lines": [
+    "Line 1",
+    "Line 2"
+   ],
+   "exits": [
+    "Northeast",
+    "Northwest"
+   ]
+  },
+  {
+   "name": "Esteqlal metro station",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fazilat metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "North",
+    "South"
+   ]
+  },
+  {
+   "name": "Forsat Shirazi metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "East",
+    "West"
+   ]
+  },
+  {
+   "name": "Ghadir metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "North",
+    "South"
+   ]
+  },
+  {
+   "name": "Ghahramanan metro station",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Janbazan metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "South"
+   ]
+  },
+  {
+   "name": "Mirza-ye Shirazi Metro Station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "North",
+    "South"
+   ]
+  },
+  {
+   "name": "Namazi Metro Station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "Daneshjoo Square",
+    "Namazi Hospital",
+    "West Saheli"
+   ]
+  },
+  {
+   "name": "Qasr Dasht metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rahmat metro station",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Razi metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "North",
+    "South"
+   ]
+  },
+  {
+   "name": "Shahed metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "East",
+    "Northwest",
+    "West"
+   ]
+  },
+  {
+   "name": "Shahid Avini Metro Station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "North",
+    "Southeast",
+    "Southwest"
+   ]
+  },
+  {
+   "name": "Shahid Dastgheib Metro Station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "Northeast",
+    "Northwest",
+    "Southeast",
+    "Southwest"
+   ]
+  },
+  {
+   "name": "Shahid Doran metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "East",
+    "West 1",
+    "West 2"
+   ]
+  },
+  {
+   "name": "Shahid Kaveh metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "North",
+    "South"
+   ]
+  },
+  {
+   "name": "Shahid Motahhari Metro Station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "North",
+    "West"
+   ]
+  },
+  {
+   "name": "Shohada-ye Adel Abad metro station",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Vakil-Al-Roaya metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "North",
+    "South"
+   ]
+  },
+  {
+   "name": "Valiasr metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "East",
+    "West"
+   ]
+  },
+  {
+   "name": "Zandiyeh metro station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "North 1",
+    "North 2",
+    "North 3",
+    "South 1",
+    "South 2",
+    "South 3"
+   ]
+  },
+  {
+   "name": "Shahid Avini",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "North",
+    "Southeast",
+    "Southwest"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 27,
+  "stations_with_exits": 20,
+  "exits": 52,
+  "lines": 2,
+  "routes": 2,
+  "entrance_candidates": 56
+ }
+}

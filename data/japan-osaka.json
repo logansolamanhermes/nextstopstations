@@ -1,0 +1,1481 @@
+{
+ "country": "Japan",
+ "city": "Osaka",
+ "bbox": [
+  34.55,
+  135.35,
+  34.8,
+  135.65
+ ],
+ "stations": [
+  {
+   "name": "Abeno",
+   "lines": [
+    "Tanimachi Line"
+   ],
+   "exits": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Abiko",
+   "lines": [
+    "Midosuji Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Asashiobashi",
+   "lines": [
+    "Chūō Line"
+   ],
+   "exits": [
+    "1",
+    "2-A",
+    "2-B",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Awaza",
+   "lines": [
+    "Chūō Line",
+    "Sennichimae Line"
+   ],
+   "exits": [
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "name": "Bentencho",
+   "lines": [
+    "Chūō Line"
+   ],
+   "exits": [
+    "1",
+    "2-A",
+    "2-B",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Cosmo Square",
+   "lines": [
+    "Chūō Line",
+    "Nankō Port Town Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Daido-Toyosato",
+   "lines": [
+    "Imazatosuji Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Daikokucho",
+   "lines": [
+    "Midosuji Line",
+    "Yotsubashi Line"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Dainichi",
+   "lines": [
+    "Tanimachi Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Deto",
+   "lines": [
+    "Tanimachi Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dobutsuen-mae",
+   "lines": [
+    "Midosuji Line",
+    "Sakaisuji Line",
+    "JR Yamatoji Line Rapid"
+   ],
+   "exits": [
+    "1",
+    "5"
+   ]
+  },
+  {
+   "name": "Dome-mae Chiyozaki",
+   "lines": [
+    "Nagahori Tsurumi-Ryokuchi"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Ebisucho",
+   "lines": [
+    "Sakaisuji Line"
+   ],
+   "exits": [
+    "1-A",
+    "1-B",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Esaka",
+   "lines": [
+    "Midosuji Line",
+    "KitaKyu Nanboku Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "10"
+   ]
+  },
+  {
+   "name": "Ferry Terminal",
+   "lines": [
+    "Nankō Port Town Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fukaebashi",
+   "lines": [
+    "Chūō Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fuminosato",
+   "lines": [
+    "Tanimachi Line"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Gamo 4-chome",
+   "lines": [
+    "Imazatosuji Line",
+    "Nagahori Tsurumi-Ryokuchi"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hanazonocho",
+   "lines": [
+    "Yotsubashi Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Higashi-Mikuni",
+   "lines": [
+    "Midosuji Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Higashi-Umeda",
+   "lines": [
+    "Tanimachi Line"
+   ],
+   "exits": [
+    "7-58",
+    "7-65",
+    "7-66",
+    "7-72",
+    "7-75",
+    "8-5",
+    "8-10",
+    "8-17",
+    "8-22",
+    "9",
+    "10-7",
+    "10-8",
+    "10-9",
+    "10-18",
+    "10-21",
+    "10-22",
+    "D-22",
+    "D-34",
+    "D-44",
+    "E-2",
+    "E-8",
+    "E-13",
+    "E-14",
+    "E-15",
+    "E-17",
+    "E-20",
+    "E-25",
+    "E-26",
+    "E-32",
+    "E-33",
+    "E-34",
+    "F23",
+    "F-34",
+    "F-40",
+    "F-51",
+    "F-54",
+    "F-62",
+    "F-70",
+    "F-82",
+    "G-1a",
+    "G-1b",
+    "H-49",
+    "H-51",
+    "H-52",
+    "H-58",
+    "H-60",
+    "H-68",
+    "H-80",
+    "H-82",
+    "J-4",
+    "M-13"
+   ]
+  },
+  {
+   "name": "Higobashi",
+   "lines": [
+    "Yotsubashi Line"
+   ],
+   "exits": [
+    "1-A",
+    "1-B",
+    "2",
+    "3",
+    "5-A",
+    "5-B",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "name": "Hirabayashi",
+   "lines": [
+    "Nankō Port Town Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hirano",
+   "lines": [
+    "Tanimachi Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hommachi",
+   "lines": [
+    "Chūō Line",
+    "Midosuji Line",
+    "Yotsubashi Line"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28"
+   ]
+  },
+  {
+   "name": "Imafuku-Tsurumi",
+   "lines": [
+    "Nagahori Tsurumi-Ryokuchi"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Imazato",
+   "lines": [
+    "Sennichimae Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Itakano",
+   "lines": [
+    "Imazatosuji Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Kadoma-Minami",
+   "lines": [
+    "Nagahori Tsurumi-Ryokuchi"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kire-Uriwari",
+   "lines": [
+    "Tanimachi Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kita-Hanada",
+   "lines": [
+    "Midosuji Line"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Kita-Tatsumi",
+   "lines": [
+    "Sennichimae Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kitahama",
+   "lines": [
+    "Sakaisuji Line"
+   ],
+   "exits": [
+    "1A",
+    "1B",
+    "2",
+    "3",
+    "6"
+   ]
+  },
+  {
+   "name": "Kitakagaya",
+   "lines": [
+    "Yotsubashi Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Komagawa-Nakano",
+   "lines": [
+    "Tanimachi Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kujō",
+   "lines": [
+    "Chūō Line"
+   ],
+   "exits": [
+    "1",
+    "1-A",
+    "1-B",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Kyobashi",
+   "lines": [
+    "Nagahori Tsurumi-Ryokuchi"
+   ],
+   "exits": [
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Matsuyamachi",
+   "lines": [
+    "Nagahori Tsurumi-Ryokuchi"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Midoribashi",
+   "lines": [
+    "Chūō Line",
+    "Imazatosuji Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Minami-Morimachi",
+   "lines": [
+    "Sakaisuji Line",
+    "Tanimachi Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Minami-Tatsumi",
+   "lines": [
+    "Sennichimae Line"
+   ],
+   "exits": [
+    "3"
+   ]
+  },
+  {
+   "name": "Minamimorimachi",
+   "lines": [
+    "Sakaisuji Line",
+    "Tanimachi Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Miyakojima",
+   "lines": [
+    "Tanimachi Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Momoyamadai",
+   "lines": [
+    "KitaKyu Nanboku Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Moriguchi",
+   "lines": [
+    "Tanimachi Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Morinomiya",
+   "lines": [
+    "Chūō Line",
+    "Nagahori Tsurumi-Ryokuchi"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3B",
+    "4",
+    "5",
+    "6",
+    "7-A",
+    "7B"
+   ]
+  },
+  {
+   "name": "Nagahara",
+   "lines": [
+    "Tanimachi Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Nagahoribashi",
+   "lines": [
+    "Sakaisuji Line",
+    "Nagahori Tsurumi-Ryokuchi"
+   ],
+   "exits": [
+    "1",
+    "2-B",
+    "3",
+    "4",
+    "5-A",
+    "6",
+    "7",
+    "北1",
+    "北2",
+    "北3",
+    "北4",
+    "北5",
+    "南1",
+    "南3",
+    "南4",
+    "南5",
+    "南6"
+   ]
+  },
+  {
+   "name": "Nagai",
+   "lines": [
+    "Midosuji Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "5"
+   ]
+  },
+  {
+   "name": "Nagata",
+   "lines": [
+    "Chūō Line",
+    "Kintetsu Keihanna Line Local"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Nakafuto",
+   "lines": [
+    "Nankō Port Town Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nakamozu",
+   "lines": [
+    "Midosuji Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Nakatsu",
+   "lines": [
+    "Midosuji Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Nakazakicho",
+   "lines": [
+    "Tanimachi Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Namba",
+   "lines": [
+    "Midosuji Line",
+    "Rapid Express",
+    "Yotsubashi Line",
+    "Sennichimae Line"
+   ],
+   "exits": [
+    "5",
+    "7",
+    "8",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15-A",
+    "15-B",
+    "18",
+    "19",
+    "20",
+    "21",
+    "24",
+    "25",
+    "26-A",
+    "26-B",
+    "26-C",
+    "26-D",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "B1",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B9",
+    "B10",
+    "B11",
+    "B12",
+    "B13",
+    "B14",
+    "B15",
+    "B16",
+    "B17",
+    "B18",
+    "B19",
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E10",
+    "E11"
+   ]
+  },
+  {
+   "name": "Nanko-guchi",
+   "lines": [
+    "Nankō Port Town Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nanko-higashi",
+   "lines": [
+    "Nankō Port Town Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nippombashi",
+   "lines": [
+    "Rapid Express",
+    "Sakaisuji Line",
+    "Sennichimae Line"
+   ],
+   "exits": [
+    "2",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "B25",
+    "B26",
+    "B27",
+    "B28",
+    "B29",
+    "B30"
+   ]
+  },
+  {
+   "name": "Nishi-Nagahori",
+   "lines": [
+    "Sennichimae Line",
+    "Nagahori Tsurumi-Ryokuchi"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4B",
+    "5"
+   ]
+  },
+  {
+   "name": "Nishi-Tanabe",
+   "lines": [
+    "Midosuji Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Nishi-Umeda",
+   "lines": [
+    "Yotsubashi Line"
+   ],
+   "exits": [
+    "4-A",
+    "4-B",
+    "5-2",
+    "6-46",
+    "6-47",
+    "6-48",
+    "6-57",
+    "6-58",
+    "6-70",
+    "6-71",
+    "6-77",
+    "10-7",
+    "10-8",
+    "10-9",
+    "11-4",
+    "11-5",
+    "11-21",
+    "11-23",
+    "C-1",
+    "C-7",
+    "C-12",
+    "C-30",
+    "C-49",
+    "C-57",
+    "C-60",
+    "C-61",
+    "C-69",
+    "C-72",
+    "D-13",
+    "D-18",
+    "D-21",
+    "D-22",
+    "D-23",
+    "D-24",
+    "D-27",
+    "D-31",
+    "D-33",
+    "D-34",
+    "D-39",
+    "D-40",
+    "D-41",
+    "D-44",
+    "D-49",
+    "D-50",
+    "D-51",
+    "D-52",
+    "D-55",
+    "D-56",
+    "D-57",
+    "D-58",
+    "E-2",
+    "E-8",
+    "E-13",
+    "E-15",
+    "E-17",
+    "E-25"
+   ]
+  },
+  {
+   "name": "Nishinakajima-Minamigata",
+   "lines": [
+    "Midosuji Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nishiohashi",
+   "lines": [
+    "Nagahori Tsurumi-Ryokuchi"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "Nodahanshin",
+   "lines": [
+    "Sennichimae Line"
+   ],
+   "exits": [
+    "7"
+   ]
+  },
+  {
+   "name": "Noe-Uchindai",
+   "lines": [
+    "Tanimachi Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ogimachi",
+   "lines": [
+    "Sakaisuji Line"
+   ],
+   "exits": [
+    "1",
+    "2-A",
+    "2-B",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Osaka Business Park",
+   "lines": [
+    "Nagahori Tsurumi-Ryokuchi"
+   ],
+   "exits": [
+    "1",
+    "4"
+   ]
+  },
+  {
+   "name": "Port Town-higashi",
+   "lines": [
+    "Nankō Port Town Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Port Town-nishi",
+   "lines": [
+    "Nankō Port Town Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ryokuchi-kōen",
+   "lines": [
+    "KitaKyu Nanboku Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sakaisuji-Hommachi",
+   "lines": [
+    "Chūō Line",
+    "Sakaisuji Line"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "17"
+   ]
+  },
+  {
+   "name": "Sakuragawa",
+   "lines": [
+    "Rapid Express",
+    "Sennichimae Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "7"
+   ]
+  },
+  {
+   "name": "Sekime-Seiiku",
+   "lines": [
+    "Imazatosuji Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sekime-Takadono",
+   "lines": [
+    "Tanimachi Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sembayashi-Omiya",
+   "lines": [
+    "Tanimachi Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shigino",
+   "lines": [
+    "Imazatosuji Line"
+   ],
+   "exits": [
+    "Shigino)"
+   ]
+  },
+  {
+   "name": "Shimizu",
+   "lines": [
+    "Imazatosuji Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Shimmori-Furuichi",
+   "lines": [
+    "Imazatosuji Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shin-Fukae",
+   "lines": [
+    "Sennichimae Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Shin-Kanaoka",
+   "lines": [
+    "Midosuji Line"
+   ],
+   "exits": [
+    "1",
+    "4"
+   ]
+  },
+  {
+   "name": "Shin-Osaka",
+   "lines": [
+    "Midosuji Line"
+   ],
+   "exits": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Shinsaibashi",
+   "lines": [
+    "Midosuji Line",
+    "Nagahori Tsurumi-Ryokuchi"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "中8",
+    "中9",
+    "中12",
+    "北8",
+    "北9",
+    "北10",
+    "北11",
+    "北13",
+    "南9",
+    "南10",
+    "南11",
+    "南12",
+    "南13",
+    "南14",
+    "南15",
+    "南16",
+    "南17"
+   ]
+  },
+  {
+   "name": "Shitennoji-mae Yuhigaoka",
+   "lines": [
+    "Tanimachi Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Shoji",
+   "lines": [
+    "Sennichimae Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Showacho",
+   "lines": [
+    "Midosuji Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Suminoekoen",
+   "lines": [
+    "Yotsubashi Line",
+    "Nankō Port Town Line"
+   ],
+   "exits": [
+    "4"
+   ]
+  },
+  {
+   "name": "Taishibashi-Imaichi",
+   "lines": [
+    "Tanimachi Line",
+    "Imazatosuji Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Taisho",
+   "lines": [
+    "Nagahori Tsurumi-Ryokuchi"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Takaida",
+   "lines": [
+    "Chūō Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tamade",
+   "lines": [
+    "Yotsubashi Line"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "5"
+   ]
+  },
+  {
+   "name": "Tamagawa",
+   "lines": [
+    "Sennichimae Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Tamatsukuri",
+   "lines": [
+    "Nagahori Tsurumi-Ryokuchi"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Tanabe",
+   "lines": [
+    "Tanimachi Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tanimachi 4-chome",
+   "lines": [
+    "Chūō Line",
+    "Tanimachi Line"
+   ],
+   "exits": [
+    "1-B",
+    "2",
+    "3",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Tanimachi 6-chome",
+   "lines": [
+    "Tanimachi Line",
+    "Nagahori Tsurumi-Ryokuchi"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Tanimachi 9-chome",
+   "lines": [
+    "Tanimachi Line",
+    "Sennichimae Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Temmabashi",
+   "lines": [
+    "Tanimachi Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tengachaya",
+   "lines": [
+    "Sakaisuji Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tenjinbashisuji 6-chome",
+   "lines": [
+    "Tanimachi Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "8",
+    "9",
+    "10",
+    "11"
+   ]
+  },
+  {
+   "name": "Tenjinbashisuji-rokuchome",
+   "lines": [
+    "Sakaisuji Line"
+   ],
+   "exits": [
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13"
+   ]
+  },
+  {
+   "name": "Tennoji",
+   "lines": [
+    "Midosuji Line",
+    "Tanimachi Line",
+    "JR Yamatoji Line Rapid"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "2-A",
+    "2-B",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "16",
+    "21"
+   ]
+  },
+  {
+   "name": "Trade Center-mae",
+   "lines": [
+    "Nankō Port Town Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tsuruhashi",
+   "lines": [
+    "Sennichimae Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Tsurumi-ryokuchi",
+   "lines": [
+    "Nagahori Tsurumi-Ryokuchi"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Umeda",
+   "lines": [
+    "Midosuji Line",
+    "JR Kobe Line Special Rapid",
+    "JR Kosei/Tokaido/Sanyo Lines Special Rapid",
+    "JR Hokuriku/Kosei/Tokaido/Sanyo Lines Special Rapid"
+   ],
+   "exits": [
+    "3-1",
+    "3-2",
+    "3-4",
+    "3-9",
+    "3-10",
+    "5-10",
+    "5-22",
+    "5-30",
+    "5-38",
+    "5-42",
+    "5-64",
+    "5-66",
+    "5-68",
+    "7-22",
+    "7-30",
+    "D-1",
+    "D-13",
+    "D-14",
+    "F-14",
+    "G-1",
+    "G-1a",
+    "G-1b",
+    "H-8",
+    "H-16",
+    "H-28",
+    "H-30",
+    "H-32",
+    "H-41",
+    "H-43",
+    "H-49",
+    "H-51",
+    "H-52",
+    "J-3",
+    "J-4"
+   ]
+  },
+  {
+   "name": "Yao-Minami",
+   "lines": [
+    "Tanimachi Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yodoyabashi",
+   "lines": [
+    "Midosuji Line"
+   ],
+   "exits": [
+    "1",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "12"
+   ]
+  },
+  {
+   "name": "Yokozutsumi",
+   "lines": [
+    "Nagahori Tsurumi-Ryokuchi"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yotsubashi",
+   "lines": [
+    "Yotsubashi Line"
+   ],
+   "exits": [
+    "1-A",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "北13",
+    "南17"
+   ]
+  },
+  {
+   "name": "Yumeshima",
+   "lines": [
+    "Chūō Line"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Zuiko 4-chome",
+   "lines": [
+    "Imazatosuji Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ōsakakō",
+   "lines": [
+    "Chūō Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 112,
+  "stations_with_exits": 70,
+  "exits": 573,
+  "lines": 16,
+  "routes": 28,
+  "entrance_candidates": 661
+ }
+}

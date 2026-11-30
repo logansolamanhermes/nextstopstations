@@ -1,0 +1,428 @@
+{
+ "country": "Canada",
+ "city": "Montreal",
+ "bbox": [
+  45.45,
+  -73.65,
+  45.55,
+  -73.55
+ ],
+ "stations": [
+  {
+   "name": "Acadie",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Atwater",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Beaubien",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Beaudry",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Berri-UQAM",
+   "lines": [
+    "Green Line",
+    "Orange Line"
+   ],
+   "exits": [
+    "Berri-UQAM (Berri)",
+    "Métro Berri-UQAM"
+   ]
+  },
+  {
+   "name": "Bonaventure",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Canora",
+   "lines": [
+    "REM A1",
+    "REM A3",
+    "REM A4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Champ-de-Mars",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Charlevoix",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Crémazie",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Côte-des-Neiges",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "name": "Côte-Sainte-Catherine",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "De Castelnau",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "Saint-Laurent est",
+    "Saint-Laurent ouest"
+   ]
+  },
+  {
+   "name": "De l'Église",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fabre",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Frontenac",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gare Centrale",
+   "lines": [
+    "REM A1",
+    "REM A3",
+    "REM A4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Georges-Vanier",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Guy-Concordia",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [
+    "Guy-Concordia (Saint-Mathieu Exit)",
+    "Métro Guy-Concordia"
+   ]
+  },
+  {
+   "name": "Jarry",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": [
+    "Rue Berri",
+    "Rue Lajeunesse"
+   ]
+  },
+  {
+   "name": "Jean-Talon",
+   "lines": [
+    "Blue Line",
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jolicoeur",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Joliette",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "LaSalle",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Laurier",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": [
+    "Laurier (Saint-Joseph)"
+   ]
+  },
+  {
+   "name": "Lionel-Groulx Station",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Lucien-L'Allier",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": [
+    "Rue de la Montagne",
+    "Rue Saint-Antoine Ouest"
+   ]
+  },
+  {
+   "name": "McGill",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [
+    "Mcgill (De Maisonneuve)",
+    "Mcgill (Rue Union Nord)",
+    "McGill (Rue Union sud)"
+   ]
+  },
+  {
+   "name": "Monk",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mont-Royal",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Outremont",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Papineau",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [
+    "Papineau;Station Papineau"
+   ]
+  },
+  {
+   "name": "Parc",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Peel",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [
+    "Peel (De Maisonneuve)"
+   ]
+  },
+  {
+   "name": "Place d’Armes",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": [
+    "Place d'Armes"
+   ]
+  },
+  {
+   "name": "Place Saint-Henri",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Place-des-Arts",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [
+    "Place-des-Arts (Bleury)",
+    "Place-des-Arts (Jeanne-Mance)",
+    "Place-des-Arts (Président-Kennedy)"
+   ]
+  },
+  {
+   "name": "Plamondon",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Préfontaine",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [
+    "Péfontaine"
+   ]
+  },
+  {
+   "name": "Rosemont",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Saint-Laurent",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [
+    "Saint Laurent"
+   ]
+  },
+  {
+   "name": "Sherbrooke",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": [
+    "Sherbrooke (Malines)",
+    "Sherbrooke (Rigaud)"
+   ]
+  },
+  {
+   "name": "Snowdon",
+   "lines": [
+    "Blue Line",
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Square-Victoria-OACI",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": [
+    "Square Victoria",
+    "Station Square-Victoria"
+   ]
+  },
+  {
+   "name": "Université-de-Montréal",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Vendôme",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": [
+    "McGill University Health Centre"
+   ]
+  },
+  {
+   "name": "Verdun",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Villa-Maria",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ville-de-Mont-Royal",
+   "lines": [
+    "REM A1",
+    "REM A3",
+    "REM A4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Édouard-Montpetit",
+   "lines": [
+    "REM A1",
+    "REM A3",
+    "REM A4",
+    "Blue Line"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 50,
+  "stations_with_exits": 18,
+  "exits": 30,
+  "lines": 6,
+  "routes": 7,
+  "entrance_candidates": 103
+ }
+}

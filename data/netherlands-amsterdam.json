@@ -1,0 +1,88 @@
+{
+ "country": "Netherlands",
+ "city": "Amsterdam",
+ "bbox": [
+  52.35,
+  4.85,
+  52.4,
+  4.95
+ ],
+ "stations": [
+  {
+   "name": "Centraal Station",
+   "lines": [
+    "Line 51",
+    "Line 52",
+    "Line 53",
+    "Line 54"
+   ],
+   "exits": [
+    "Damrak/Prins Hendrikkade",
+    "Oosterdokskade",
+    "Open Havenfront"
+   ]
+  },
+  {
+   "name": "De Pijp",
+   "lines": [
+    "Line 52"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Isolatorweg",
+   "lines": [
+    "Line 50",
+    "Line 51"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nieuwmarkt",
+   "lines": [
+    "Line 51",
+    "Line 53",
+    "Line 54"
+   ],
+   "exits": [
+    "Closed entrance Nieuwmarkt"
+   ]
+  },
+  {
+   "name": "Noorderpark",
+   "lines": [
+    "Line 52"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Vijzelgracht",
+   "lines": [
+    "Line 52"
+   ],
+   "exits": [
+    "Lift",
+    "Lijnbaansgracht",
+    "Prinsengracht",
+    "Weteringcircuit"
+   ]
+  },
+  {
+   "name": "Wibautstraat",
+   "lines": [
+    "Line 51",
+    "Line 53",
+    "Line 54"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 7,
+  "stations_with_exits": 3,
+  "exits": 8,
+  "lines": 5,
+  "routes": 5,
+  "entrance_candidates": 25
+ }
+}

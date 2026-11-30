@@ -1,0 +1,2375 @@
+{
+ "country": "India",
+ "city": "Delhi",
+ "bbox": [
+  28.4,
+  76.85,
+  28.9,
+  77.4
+ ],
+ "stations": [
+  {
+   "name": "A.I.I.M.S.",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Adarsh Nagar",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Anand Vihar (Blue Line)",
+   "lines": [
+    "Blue Line",
+    "Pink Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Anand Vihar (Pink Line)",
+   "lines": [
+    "Blue Line",
+    "Pink Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Arjan Garh",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Arthala",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ashok Park Main",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ashram",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Azadpur (Pink Line)",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Azadpur (Yellow Line)",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Badhkal Mor",
+   "lines": [
+    "Violet Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bahadurgarh City",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Barakhambha Road",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Belvedere Towers",
+   "lines": [
+    "Rapid MetroRail Gurgaon"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bhajanpura",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bhalaswa",
+   "lines": [
+    "Magenta Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bhikaji Cama Place",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Botanical Garden (Blue Line)",
+   "lines": [
+    "Blue Line",
+    "Magenta Line"
+   ],
+   "exits": [
+    "4"
+   ]
+  },
+  {
+   "name": "Botanical Garden (Magenta Line)",
+   "lines": [
+    "Blue Line",
+    "Magenta Line"
+   ],
+   "exits": [
+    "4"
+   ]
+  },
+  {
+   "name": "Brigadier Hoshiyar Singh",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Burari",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Central Secretariat",
+   "lines": [
+    "Violet Line",
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Chandni Chowk",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "5"
+   ]
+  },
+  {
+   "name": "Chawri Bazaar",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Chhatarpur",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Chirag Delhi",
+   "lines": [
+    "Magenta Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "5"
+   ]
+  },
+  {
+   "name": "Civil Lines",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Cyber City",
+   "lines": [
+    "Rapid MetroRail Gurgaon"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Dabri Mor - Janakpuri South",
+   "lines": [
+    "Magenta Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Dashrath Puri",
+   "lines": [
+    "Magenta Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Deepali Chowk",
+   "lines": [
+    "Magenta Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Delhi Aerocity",
+   "lines": [
+    "Airport Express Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Delhi Cantt",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Delhi Gate",
+   "lines": [
+    "Violet Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Dhansa Bus Stand",
+   "lines": [
+    "Grey Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Dhaula Kuan",
+   "lines": [
+    "Airport Express Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Dilli Haat - INA (Pink Line)",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "5",
+    "Gate No. 4"
+   ]
+  },
+  {
+   "name": "Dilli Haat - INA (Yellow Line)",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "DLF Phase 1",
+   "lines": [
+    "Rapid MetroRail Gurgaon"
+   ],
+   "exits": [
+    "1B",
+    "2A",
+    "2B"
+   ]
+  },
+  {
+   "name": "DLF Phase 2",
+   "lines": [
+    "Rapid MetroRail Gurgaon"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Dwarka - Kakrola (Blue Line)",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dwarka - Kakrola (Grey Line)",
+   "lines": [
+    "Grey Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dwarka Mor",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Dwarka Sector 8",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Dwarka Sector 9",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Dwarka Sector 10",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "Dwarka Sector 11",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "Dwarka Sector 12",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dwarka Sector 13",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "Dwarka Sector 14",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "Dwarka Sector 21",
+   "lines": [
+    "Blue Line",
+    "Airport Express Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "East Azad Nagar",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "East Vinod Nagar - Mayur Vihar - II",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "ESI - Basaidarapur",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Ghevra",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ghitorni",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Gokulpuri",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "Govind Puri",
+   "lines": [
+    "Violet Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Greater Kailash",
+   "lines": [
+    "Magenta Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Green Park",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "GTB Nagar",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Guru Dronacharya",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Haiderpur Badli Mor",
+   "lines": [
+    "Yellow Line",
+    "Magenta Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Haiderpur Village",
+   "lines": [
+    "Magenta Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Harkesh Nagar Okhla",
+   "lines": [
+    "Violet Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Hauz Khas (Magenta Line)",
+   "lines": [
+    "Magenta Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4"
+   ]
+  },
+  {
+   "name": "Hauz Khas (Yellow Line)",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "IFFCO Chowk",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "IGI Airport",
+   "lines": [
+    "Airport Express Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "IIT Delhi",
+   "lines": [
+    "Magenta Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Inderlok (Green Line)",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Inderlok (Red Line)",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Indraprastha",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "IP Extension",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "ITO",
+   "lines": [
+    "Violet Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Jaffrabad",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jagatpur - Wazirabad",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jahangirpuri",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Jamia Millia Islamia",
+   "lines": [
+    "Magenta Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Janakpuri East",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Janakpuri West",
+   "lines": [
+    "Blue Line",
+    "Magenta Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Jangpura",
+   "lines": [
+    "Violet Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Janpath",
+   "lines": [
+    "Violet Line"
+   ],
+   "exits": [
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Jasola Vihar Shaheen Bagh",
+   "lines": [
+    "Magenta Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Jawaharlal Nehru Stadium",
+   "lines": [
+    "Violet Line"
+   ],
+   "exits": [
+    "2",
+    "4"
+   ]
+  },
+  {
+   "name": "Jhandewalan",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "1",
+    "1A",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Jharoda Majra",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jhilmil",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Johri Enclave",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jor Bagh",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "Jor Bagh (Elevator)"
+   ]
+  },
+  {
+   "name": "Kailash Colony",
+   "lines": [
+    "Violet Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4"
+   ]
+  },
+  {
+   "name": "Kalindi Kunj",
+   "lines": [
+    "Magenta Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kalkaji Mandir",
+   "lines": [
+    "Violet Line",
+    "Magenta Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Kanhaiya Nagar",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Karkarduma (Blue Line)",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Karkarduma (Pink Line)",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Karkarduma Court",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Karol Bagh",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Kashmere Gate",
+   "lines": [
+    "Red Line",
+    "Violet Line",
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Kaushambi",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Keshav Puram",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Khajuri Khas",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Khan Market",
+   "lines": [
+    "Violet Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Kirti Nagar (Blue Line)",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kirti Nagar (Green Line)",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kohat Enclave",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Krishna Nagar",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "Krishna Park Extension",
+   "lines": [
+    "Magenta Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Lajpat Nagar (Pink Line)",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "5"
+   ]
+  },
+  {
+   "name": "Lajpat Nagar (Violet Line)",
+   "lines": [
+    "Violet Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Lal Quila",
+   "lines": [
+    "Violet Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Laxmi Nagar",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Lok Kalyan Marg",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "M G Road",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Madhuban Chowk",
+   "lines": [
+    "Red Line",
+    "Magenta Line"
+   ],
+   "exits": [
+    "1",
+    "3"
+   ]
+  },
+  {
+   "name": "Madipur",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Majlis Park",
+   "lines": [
+    "Pink Line",
+    "Magenta Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Malviya Nagar",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Mandawali - West Vinod Nagar",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Mandi House",
+   "lines": [
+    "Blue Line",
+    "Violet Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Mansarovar Park",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Maujpur-Babarpur",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "4"
+   ]
+  },
+  {
+   "name": "Mayapuri",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Mayur Vihar - I (Blue Line)",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "6A"
+   ]
+  },
+  {
+   "name": "Mayur Vihar - I (Pink Line)",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "4A",
+    "6A"
+   ]
+  },
+  {
+   "name": "Millennium City Centre Gurugram",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "3",
+    "4",
+    "Millennium City Centre Gurugram Metro Station Gate #1",
+    "Millennium City Centre Gurugram Metro Station Gate #3"
+   ]
+  },
+  {
+   "name": "Model Town",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Mohan Estate",
+   "lines": [
+    "Violet Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mohan Nagar",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Moolchand",
+   "lines": [
+    "Violet Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Moti Nagar",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Moulsari Avenue Station",
+   "lines": [
+    "Rapid MetroRail Gurgaon"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mundka",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mundka Industrial Area",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Munirka",
+   "lines": [
+    "Magenta Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Najafgarh",
+   "lines": [
+    "Grey Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Nanaksar - Sonia Vihar",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nangli",
+   "lines": [
+    "Grey Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nangloi",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nangloi Railway Station",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Naraina Vihar",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Nawada",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nehru Enclave",
+   "lines": [
+    "Magenta Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Nehru Place",
+   "lines": [
+    "Violet Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Netaji Subhash Place (Pink Line)",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "Netaji Subhash Place (Red Line)",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "New Ashok Nagar",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "New Delhi",
+   "lines": [
+    "Yellow Line",
+    "Airport Express Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "New Delhi Metro Station",
+    "New Delhi Metro Station Airport Line"
+   ]
+  },
+  {
+   "name": "Nirman Vihar",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Noida City Centre",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "Noida Electronic City",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "1",
+    "3"
+   ]
+  },
+  {
+   "name": "Noida Golf Course",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Noida Office",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Noida Sector 15",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Noida Sector 16",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Noida Sector 18",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "Noida Sector 34",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "Noida Sector 44",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Noida Sector 51",
+   "lines": [
+    "Aqua Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Noida Sector 52",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Noida Sector 59",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Noida Sector 61",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Noida Sector 62",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Noida Sector 70",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Noida Sector 76",
+   "lines": [
+    "Aqua Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Noida Sector 81",
+   "lines": [
+    "Aqua Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Noida Sector 83",
+   "lines": [
+    "Aqua Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Noida Sector 101",
+   "lines": [
+    "Aqua Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "North Pitampura - Prashant Vihar",
+   "lines": [
+    "Magenta Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "NSEZ",
+   "lines": [
+    "Aqua Line"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Okhla Bird Sanctuary",
+   "lines": [
+    "Magenta Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Okhla Vihar",
+   "lines": [
+    "Magenta Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Palam",
+   "lines": [
+    "Magenta Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Panchsheel Park",
+   "lines": [
+    "Magenta Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Pandit Shree Ram Sharma",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Paschim Vihar East",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Paschim Vihar West",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Patel Chowk",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "3"
+   ]
+  },
+  {
+   "name": "Patel Nagar",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Peera Garhi",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Phase 3 Station",
+   "lines": [
+    "Rapid MetroRail Gurgaon"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pratap Nagar",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Preet Vihar",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Pul Bangash",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Punjabi Bagh",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Punjabi Bagh West",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Qutab Minar",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "R. K. Puram",
+   "lines": [
+    "Magenta Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Rainbow Metro Station",
+   "lines": [
+    "Aqua Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Raj Bagh",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rajdhani Park",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rajendra Nagar",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rajendra Place",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4"
+   ]
+  },
+  {
+   "name": "Rajiv Chowk",
+   "lines": [
+    "Blue Line",
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Rajouri Garden (Blue Line)",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "5"
+   ]
+  },
+  {
+   "name": "Rajouri Garden (Pink Line)",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ramakrishna Ashram Marg",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Ramesh Nagar",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rithala",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Rohini East",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Rohini Sector 18, 19",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "Rohini West",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sadar Bazar Cantonment",
+   "lines": [
+    "Magenta Line"
+   ],
+   "exits": [
+    "1",
+    "1A",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Saket",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Samaypur Badli",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Sarai Kale Khan - Nizamuddin",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Sarojini Nagar",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Satguru Ramsingh Marg",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sector 42-43",
+   "lines": [
+    "Rapid MetroRail Gurgaon"
+   ],
+   "exits": [
+    "1A",
+    "2A",
+    "2B"
+   ]
+  },
+  {
+   "name": "Sector 53-54",
+   "lines": [
+    "Rapid MetroRail Gurgaon"
+   ],
+   "exits": [
+    "2A",
+    "2B"
+   ]
+  },
+  {
+   "name": "Sector 54 Chowk",
+   "lines": [
+    "Rapid MetroRail Gurgaon"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sector 55–56",
+   "lines": [
+    "Rapid MetroRail Gurgaon"
+   ],
+   "exits": [
+    "1A",
+    "2A"
+   ]
+  },
+  {
+   "name": "Seelampur",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Seva Teerth",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Shadipur",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "1",
+    "4",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Shahdara",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shaheed Nagar",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shakurpur",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shalimar Bagh",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Shankar Vihar",
+   "lines": [
+    "Magenta Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shastri Nagar",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [
+    "Gate Number 1",
+    "Gate Number 2"
+   ]
+  },
+  {
+   "name": "Shastri Park",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shiv Vihar",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shivaji Park",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shivaji Stadium",
+   "lines": [
+    "Airport Express Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shree Ram Mandir Mayur Vihar",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Shyam Park",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sikanderpur",
+   "lines": [
+    "Yellow Line",
+    "Rapid MetroRail Gurgaon"
+   ],
+   "exits": [
+    "3"
+   ]
+  },
+  {
+   "name": "Sir M. Vishweshwaraiah Moti Bagh",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Soorghat",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "South Extension",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Subhash Nagar",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Sukhdev Vihar",
+   "lines": [
+    "Magenta Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Sultanpur",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Supreme Court",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Surajmal Stadium",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tagore Garden",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Terminal 1 IGI Airport",
+   "lines": [
+    "Magenta Line"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Tikri Border",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tikri Kalan",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tilak Nagar",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "4"
+   ]
+  },
+  {
+   "name": "Tis Hazari",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Trilokpuri Sanjay Lake",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "Udyog Nagar",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Uttam Nagar East",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Uttam Nagar West",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Vaishali",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "Vasant Vihar",
+   "lines": [
+    "Magenta Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Vidhan Sabha",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Vinobapuri",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Vishwa Vidyalaya",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Welcome (Pink Line)",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Welcome (Red Line)",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yamuna Bank",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yamuna Vihar",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yashobhoomi Dwarka Sector 25",
+   "lines": [
+    "Airport Express Line"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 256,
+  "stations_with_exits": 142,
+  "exits": 410,
+  "lines": 11,
+  "routes": 33,
+  "entrance_candidates": 482
+ }
+}

@@ -1,0 +1,710 @@
+{
+ "country": "Argentina",
+ "city": "Buenos Aires",
+ "bbox": [
+  -34.65,
+  -58.45,
+  -34.55,
+  -58.35
+ ],
+ "stations": [
+  {
+   "name": "9 de Julio",
+   "lines": [
+    "Línea D"
+   ],
+   "exits": [
+    "4",
+    "5",
+    "7"
+   ]
+  },
+  {
+   "name": "Acoyte",
+   "lines": [
+    "Línea A"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Agüero",
+   "lines": [
+    "Línea D"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Alberti",
+   "lines": [
+    "Línea A"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Avenida de Mayo",
+   "lines": [
+    "Línea C"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Avenida La Plata",
+   "lines": [
+    "Línea E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Belgrano",
+   "lines": [
+    "Línea E"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Boedo",
+   "lines": [
+    "Línea E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bolívar",
+   "lines": [
+    "Línea E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bulnes",
+   "lines": [
+    "Línea D"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Callao (B)",
+   "lines": [
+    "Línea B"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Callao (D)",
+   "lines": [
+    "Línea D"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Carlos Gardel",
+   "lines": [
+    "Línea B"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Carlos Pellegrini",
+   "lines": [
+    "Línea B"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "7"
+   ]
+  },
+  {
+   "name": "Caseros",
+   "lines": [
+    "Línea H"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Castro Barros",
+   "lines": [
+    "Línea A"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Catalinas",
+   "lines": [
+    "Línea E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Catedral",
+   "lines": [
+    "Línea D"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Congreso - Raúl Alfonsín",
+   "lines": [
+    "Línea A"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Constitución",
+   "lines": [
+    "Línea C"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Correo Central",
+   "lines": [
+    "Línea E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Corrientes",
+   "lines": [
+    "Línea B",
+    "Línea H"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Córdoba",
+   "lines": [
+    "Línea H"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Diagonal Norte",
+   "lines": [
+    "Línea C",
+    "Línea D"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dorrego",
+   "lines": [
+    "Línea B"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Emilio Mitre",
+   "lines": [
+    "Línea E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Entre Ríos - Rodolfo Walsh",
+   "lines": [
+    "Línea E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Facultad de Derecho - Julieta Lanteri",
+   "lines": [
+    "Línea H"
+   ],
+   "exits": [
+    "Subte H"
+   ]
+  },
+  {
+   "name": "Facultad de Medicina",
+   "lines": [
+    "Línea D"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Florida",
+   "lines": [
+    "Línea B"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "General San Martín",
+   "lines": [
+    "Línea C"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "General Urquiza",
+   "lines": [
+    "Línea E"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Hospitales - Ringo Bonavena",
+   "lines": [
+    "Línea H"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Humberto I",
+   "lines": [
+    "Línea H"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "5",
+    "7"
+   ]
+  },
+  {
+   "name": "Inclán-Mezquita Al Ahmad",
+   "lines": [
+    "Línea H"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "6"
+   ]
+  },
+  {
+   "name": "Independencia (C)",
+   "lines": [
+    "Línea C"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Independencia - Santa Mama Antula",
+   "lines": [
+    "Línea E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "José María Moreno",
+   "lines": [
+    "Línea E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jujuy",
+   "lines": [
+    "Línea E"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "7"
+   ]
+  },
+  {
+   "name": "Las Heras",
+   "lines": [
+    "Línea H"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Lavalle",
+   "lines": [
+    "Línea C"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Leandro N. Alem",
+   "lines": [
+    "Línea B",
+    "Línea E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Lima",
+   "lines": [
+    "Línea A"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Loria",
+   "lines": [
+    "Línea A"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Malabia - Osvaldo Pugliese",
+   "lines": [
+    "Línea B"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Medrano - Almagro",
+   "lines": [
+    "Línea B"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ministro Carranza",
+   "lines": [
+    "Línea D"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "7"
+   ]
+  },
+  {
+   "name": "Olleros",
+   "lines": [
+    "Línea D"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Once - 30 de Diciembre",
+   "lines": [
+    "Línea A",
+    "Línea H"
+   ],
+   "exits": [
+    "5",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Palermo",
+   "lines": [
+    "Línea D"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Parque Patricios",
+   "lines": [
+    "Línea H"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pasco",
+   "lines": [
+    "Línea A"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pasteur - AMIA",
+   "lines": [
+    "Línea B"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Perú",
+   "lines": [
+    "Línea A"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pichincha",
+   "lines": [
+    "Línea E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Piedras",
+   "lines": [
+    "Línea A"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Plaza de Mayo",
+   "lines": [
+    "Línea A"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Plaza Italia",
+   "lines": [
+    "Línea D"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Plaza Miserere",
+   "lines": [
+    "Línea A",
+    "Línea H"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Primera Junta",
+   "lines": [
+    "Línea A"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4"
+   ]
+  },
+  {
+   "name": "Puan",
+   "lines": [
+    "Línea A"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pueyrredón (B)",
+   "lines": [
+    "Línea B",
+    "Línea H"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Pueyrredón (D)",
+   "lines": [
+    "Línea D",
+    "Línea H"
+   ],
+   "exits": [
+    "1",
+    "4"
+   ]
+  },
+  {
+   "name": "Retiro (C)",
+   "lines": [
+    "Línea C"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "7"
+   ]
+  },
+  {
+   "name": "Retiro (E)",
+   "lines": [
+    "Línea E"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "7"
+   ]
+  },
+  {
+   "name": "Río de Janeiro",
+   "lines": [
+    "Línea A"
+   ],
+   "exits": []
+  },
+  {
+   "name": "San José",
+   "lines": [
+    "Línea E"
+   ],
+   "exits": []
+  },
+  {
+   "name": "San Juan",
+   "lines": [
+    "Línea C"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Santa Fe - Carlos Jáuregui",
+   "lines": [
+    "Línea D",
+    "Línea H"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Scalabrini Ortiz",
+   "lines": [
+    "Línea D"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sáenz Peña",
+   "lines": [
+    "Línea A"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tribunales - Teatro Colón",
+   "lines": [
+    "Línea D"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Uruguay",
+   "lines": [
+    "Línea B"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4",
+    "5",
+    "7",
+    "9"
+   ]
+  },
+  {
+   "name": "Venezuela",
+   "lines": [
+    "Línea H"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "6"
+   ]
+  },
+  {
+   "name": "Ángel Gallardo",
+   "lines": [
+    "Línea B"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 75,
+  "stations_with_exits": 32,
+  "exits": 125,
+  "lines": 6,
+  "routes": 6,
+  "entrance_candidates": 122
+ }
+}

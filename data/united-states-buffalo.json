@@ -1,0 +1,57 @@
+{
+ "country": "United States",
+ "city": "Buffalo",
+ "bbox": [
+  42.88,
+  -78.88,
+  42.9,
+  -78.85
+ ],
+ "stations": [
+  {
+   "name": "Allen/Medical Campus",
+   "lines": [
+    "NFTA Metro Rail"
+   ],
+   "exits": [
+    "Metro Rail Station"
+   ]
+  },
+  {
+   "name": "Church",
+   "lines": [
+    "NFTA Metro Rail"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fountain Plaza",
+   "lines": [
+    "NFTA Metro Rail"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Lafayette Square",
+   "lines": [
+    "NFTA Metro Rail"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Seneca",
+   "lines": [
+    "NFTA Metro Rail"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 5,
+  "stations_with_exits": 1,
+  "exits": 1,
+  "lines": 1,
+  "routes": 1,
+  "entrance_candidates": 1
+ }
+}

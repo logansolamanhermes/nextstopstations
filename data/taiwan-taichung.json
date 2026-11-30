@@ -1,0 +1,153 @@
+{
+ "country": "Taiwan",
+ "city": "Taichung",
+ "bbox": [
+  24.1,
+  120.6,
+  24.2,
+  120.7
+ ],
+ "stations": [
+  {
+   "name": "Daqing (Chungshan Medical University)",
+   "lines": [
+    "Green Line, Taichung MRT",
+    "Green Line, Taichung MRT Toward HSR Taichung Station"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Feng-le Park",
+   "lines": [
+    "Green Line, Taichung MRT",
+    "Green Line, Taichung MRT Toward HSR Taichung Station"
+   ],
+   "exits": []
+  },
+  {
+   "name": "HSR Taichung Station",
+   "lines": [
+    "Green Line, Taichung MRT",
+    "Green Line, Taichung MRT Toward HSR Taichung Station"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Jiude",
+   "lines": [
+    "Green Line, Taichung MRT",
+    "Green Line, Taichung MRT Toward HSR Taichung Station"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Jiuzhangli",
+   "lines": [
+    "Green Line, Taichung MRT",
+    "Green Line, Taichung MRT Toward HSR Taichung Station"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nantun (Wuquan West Wenxin)",
+   "lines": [
+    "Green Line, Taichung MRT",
+    "Green Line, Taichung MRT Toward HSR Taichung Station"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shui-an Temple",
+   "lines": [
+    "Green Line, Taichung MRT",
+    "Green Line, Taichung MRT Toward HSR Taichung Station"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sihwei Elementary School",
+   "lines": [
+    "Green Line, Taichung MRT",
+    "Green Line, Taichung MRT Toward HSR Taichung Station"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Taichung City Hall",
+   "lines": [
+    "Green Line, Taichung MRT",
+    "Green Line, Taichung MRT Toward HSR Taichung Station"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Wenhua Senior High School",
+   "lines": [
+    "Green Line, Taichung MRT",
+    "Green Line, Taichung MRT Toward HSR Taichung Station"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wenxin Chongde",
+   "lines": [
+    "Green Line, Taichung MRT",
+    "Green Line, Taichung MRT Toward HSR Taichung Station"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wenxin Forest Park",
+   "lines": [
+    "Green Line, Taichung MRT",
+    "Green Line, Taichung MRT Toward HSR Taichung Station"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wenxin Yinghua",
+   "lines": [
+    "Green Line, Taichung MRT",
+    "Green Line, Taichung MRT Toward HSR Taichung Station"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wenxin Zhongqing (Tianjin Shopping District)",
+   "lines": [
+    "Green Line, Taichung MRT",
+    "Green Line, Taichung MRT Toward HSR Taichung Station"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wuri",
+   "lines": [
+    "Green Line, Taichung MRT",
+    "Green Line, Taichung MRT Toward HSR Taichung Station"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 15,
+  "stations_with_exits": 4,
+  "exits": 9,
+  "lines": 2,
+  "routes": 2,
+  "entrance_candidates": 11
+ }
+}

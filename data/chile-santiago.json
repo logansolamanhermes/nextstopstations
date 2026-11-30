@@ -1,0 +1,749 @@
+{
+ "country": "Chile",
+ "city": "Santiago",
+ "bbox": [
+  -33.5,
+  -70.75,
+  -33.4,
+  -70.6
+ ],
+ "stations": [
+  {
+   "name": "Baquedano",
+   "lines": [
+    "Line 1",
+    "Line 5",
+    "Ruta Roja de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Roja de la Línea 5: Dirección Vicente Valdés",
+    "Ruta Verde de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Verde de la Línea 5: Dirección Vicente Valdés"
+   ],
+   "exits": [
+    "C"
+   ]
+  },
+  {
+   "name": "Barrancas",
+   "lines": [
+    "Line 5",
+    "Ruta Roja de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Roja de la Línea 5: Dirección Vicente Valdés"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bellas Artes",
+   "lines": [
+    "Line 5",
+    "Ruta Roja de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Roja de la Línea 5: Dirección Vicente Valdés",
+    "Ruta Verde de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Verde de la Línea 5: Dirección Vicente Valdés"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Blanqueado",
+   "lines": [
+    "Line 5",
+    "Ruta Roja de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Roja de la Línea 5: Dirección Vicente Valdés"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bío Bío",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "A"
+   ]
+  },
+  {
+   "name": "Camino Agrícola",
+   "lines": [
+    "Line 5",
+    "Ruta Roja de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Roja de la Línea 5: Dirección Vicente Valdés"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Carlos Valdovinos",
+   "lines": [
+    "Line 5",
+    "Ruta Verde de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Verde de la Línea 5: Dirección Vicente Valdés"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Cementerios",
+   "lines": [
+    "Line 2",
+    "Ruta Roja de la Línea 2: Dirección Vespucio Norte",
+    "Ruta Roja de la Línea 2: Dirección Hospital El Pino"
+   ],
+   "exits": [
+    "Av. Recoleta"
+   ]
+  },
+  {
+   "name": "Cerrillos",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "A"
+   ]
+  },
+  {
+   "name": "Cerro Blanco",
+   "lines": [
+    "Line 2",
+    "Ruta Verde de la Línea 2: Dirección Vespucio Norte",
+    "Ruta Verde de la Línea 2: Dirección Hospital El Pino"
+   ],
+   "exits": [
+    "Av. Recoleta"
+   ]
+  },
+  {
+   "name": "Cumming",
+   "lines": [
+    "Line 5",
+    "Ruta Verde de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Verde de la Línea 5: Dirección Vicente Valdés"
+   ],
+   "exits": [
+    "Catedral"
+   ]
+  },
+  {
+   "name": "Ecuador",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "Noreste",
+    "Noroeste",
+    "Sur"
+   ]
+  },
+  {
+   "name": "Einstein",
+   "lines": [
+    "Line 2",
+    "Ruta Verde de la Línea 2: Dirección Vespucio Norte",
+    "Ruta Verde de la Línea 2: Dirección Hospital El Pino"
+   ],
+   "exits": []
+  },
+  {
+   "name": "El Llano",
+   "lines": [
+    "Line 2",
+    "Ruta Roja de la Línea 2: Dirección Vespucio Norte",
+    "Ruta Roja de la Línea 2: Dirección Hospital El Pino"
+   ],
+   "exits": [
+    "Norte",
+    "Sudeste",
+    "Suroeste"
+   ]
+  },
+  {
+   "name": "Estación Central",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "Interior"
+   ]
+  },
+  {
+   "name": "Estadio Nacional",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Franklin",
+   "lines": [
+    "Line 2",
+    "Line 6",
+    "Ruta Roja de la Línea 2: Dirección Vespucio Norte",
+    "Ruta Verde de la Línea 2: Dirección Vespucio Norte",
+    "Ruta Roja de la Línea 2: Dirección Hospital El Pino",
+    "Ruta Verde de la Línea 2: Dirección Hospital El Pino"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Gruta de Lourdes",
+   "lines": [
+    "Line 5",
+    "Ruta Verde de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Verde de la Línea 5: Dirección Vicente Valdés"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Hospitales",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Inés de Suárez",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "A"
+   ]
+  },
+  {
+   "name": "Irarrázaval",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "La Moneda",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "Sur"
+   ]
+  },
+  {
+   "name": "Laguna Sur",
+   "lines": [
+    "Line 5",
+    "Ruta Roja de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Roja de la Línea 5: Dirección Vicente Valdés",
+    "Ruta Verde de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Verde de la Línea 5: Dirección Vicente Valdés"
+   ],
+   "exits": [
+    "Av. Teniente Cruz"
+   ]
+  },
+  {
+   "name": "Las Parcelas",
+   "lines": [
+    "Line 5",
+    "Ruta Verde de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Verde de la Línea 5: Dirección Vicente Valdés"
+   ],
+   "exits": [
+    "Av. Los Pajaritos"
+   ]
+  },
+  {
+   "name": "Las Rejas",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "Noreste",
+    "Noroeste",
+    "Norte",
+    "Sudeste",
+    "Suroeste"
+   ]
+  },
+  {
+   "name": "Lo Prado",
+   "lines": [
+    "Line 5",
+    "Ruta Verde de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Verde de la Línea 5: Dirección Vicente Valdés"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Lo Valledor",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Lo Vial",
+   "lines": [
+    "Line 2",
+    "Ruta Roja de la Línea 2: Dirección Vespucio Norte",
+    "Ruta Roja de la Línea 2: Dirección Hospital El Pino"
+   ],
+   "exits": [
+    "Oriente",
+    "Poniente"
+   ]
+  },
+  {
+   "name": "Los Héroes",
+   "lines": [
+    "Line 1",
+    "Line 2",
+    "Ruta Roja de la Línea 2: Dirección Vespucio Norte",
+    "Ruta Verde de la Línea 2: Dirección Vespucio Norte",
+    "Ruta Roja de la Línea 2: Dirección Hospital El Pino",
+    "Ruta Verde de la Línea 2: Dirección Hospital El Pino"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Los Leones",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "F",
+    "Sudeste"
+   ]
+  },
+  {
+   "name": "Manuel Montt",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D",
+    "Providencia",
+    "Sur"
+   ]
+  },
+  {
+   "name": "Matta",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Monseñor Eyzaguirre",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Monte Tabor",
+   "lines": [
+    "Line 5",
+    "Ruta Roja de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Roja de la Línea 5: Dirección Vicente Valdés"
+   ],
+   "exits": [
+    "Av. Los Pajaritos"
+   ]
+  },
+  {
+   "name": "Neptuno",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "name": "Pajaritos",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "Interior",
+    "Sur"
+   ]
+  },
+  {
+   "name": "Parque Almagro",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "San Diego"
+   ]
+  },
+  {
+   "name": "Parque Bustamante",
+   "lines": [
+    "Line 5",
+    "Ruta Roja de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Roja de la Línea 5: Dirección Vicente Valdés"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Parque O'Higgins",
+   "lines": [
+    "Line 2",
+    "Ruta Roja de la Línea 2: Dirección Vespucio Norte",
+    "Ruta Verde de la Línea 2: Dirección Vespucio Norte",
+    "Ruta Roja de la Línea 2: Dirección Hospital El Pino",
+    "Ruta Verde de la Línea 2: Dirección Hospital El Pino"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Patronato",
+   "lines": [
+    "Line 2",
+    "Ruta Roja de la Línea 2: Dirección Vespucio Norte",
+    "Ruta Roja de la Línea 2: Dirección Hospital El Pino"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Pedro de Valdivia",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "Sudeste"
+   ]
+  },
+  {
+   "name": "Plaza Chacabuco",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Plaza de Armas",
+   "lines": [
+    "Line 5",
+    "Ruta Roja de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Roja de la Línea 5: Dirección Vicente Valdés",
+    "Ruta Verde de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Verde de la Línea 5: Dirección Vicente Valdés"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Presidente Pedro Aguirre Cerda",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pudahuel",
+   "lines": [
+    "Line 5",
+    "Ruta Roja de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Roja de la Línea 5: Dirección Vicente Valdés",
+    "Ruta Verde de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Verde de la Línea 5: Dirección Vicente Valdés"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Puente Cal y Canto",
+   "lines": [
+    "Line 2",
+    "Line 3",
+    "Ruta Roja de la Línea 2: Dirección Vespucio Norte",
+    "Ruta Verde de la Línea 2: Dirección Vespucio Norte",
+    "Ruta Roja de la Línea 2: Dirección Hospital El Pino",
+    "Ruta Verde de la Línea 2: Dirección Hospital El Pino"
+   ],
+   "exits": [
+    "D",
+    "F"
+   ]
+  },
+  {
+   "name": "Pío Nono",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Quinta Normal",
+   "lines": [
+    "Line 5",
+    "Ruta Roja de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Roja de la Línea 5: Dirección Vicente Valdés"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "República",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rodrigo de Araya",
+   "lines": [
+    "Line 5",
+    "Ruta Roja de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Roja de la Línea 5: Dirección Vicente Valdés"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rondizzoni",
+   "lines": [
+    "Line 2",
+    "Ruta Verde de la Línea 2: Dirección Vespucio Norte",
+    "Ruta Verde de la Línea 2: Dirección Hospital El Pino"
+   ],
+   "exits": [
+    "Ñuble"
+   ]
+  },
+  {
+   "name": "Salvador",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "E"
+   ]
+  },
+  {
+   "name": "San Alberto Hurtado",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "Norte",
+    "Sur"
+   ]
+  },
+  {
+   "name": "San Joaquín",
+   "lines": [
+    "Line 5",
+    "Ruta Roja de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Roja de la Línea 5: Dirección Vicente Valdés",
+    "Ruta Verde de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Verde de la Línea 5: Dirección Vicente Valdés"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "San Miguel",
+   "lines": [
+    "Line 2",
+    "Ruta Verde de la Línea 2: Dirección Vespucio Norte",
+    "Ruta Verde de la Línea 2: Dirección Hospital El Pino"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "San Pablo",
+   "lines": [
+    "Line 1",
+    "Line 5",
+    "Ruta Roja de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Roja de la Línea 5: Dirección Vicente Valdés",
+    "Ruta Verde de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Verde de la Línea 5: Dirección Vicente Valdés"
+   ],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Santa Ana",
+   "lines": [
+    "Line 2",
+    "Line 5",
+    "Ruta Roja de la Línea 2: Dirección Vespucio Norte",
+    "Ruta Roja de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Roja de la Línea 5: Dirección Vicente Valdés",
+    "Ruta Verde de la Línea 2: Dirección Vespucio Norte",
+    "Ruta Verde de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Verde de la Línea 5: Dirección Vicente Valdés",
+    "Ruta Roja de la Línea 2: Dirección Hospital El Pino",
+    "Ruta Verde de la Línea 2: Dirección Hospital El Pino"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Santa Isabel",
+   "lines": [
+    "Line 5",
+    "Ruta Verde de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Verde de la Línea 5: Dirección Vicente Valdés"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Santa Lucía",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "Norte",
+    "Sur"
+   ]
+  },
+  {
+   "name": "Tobalaba",
+   "lines": [
+    "Line 1",
+    "Ruta Roja de la Línea 4: Dirección Tobalaba",
+    "Ruta Verde de la Línea 4: Dirección Tobalaba",
+    "Ruta Roja de la Línea 4: Dirección Plaza de Puente Alto",
+    "Ruta Verde de la Línea 4: Dirección Plaza de Puente Alto"
+   ],
+   "exits": [
+    "C",
+    "D",
+    "E",
+    "F"
+   ]
+  },
+  {
+   "name": "Toesca",
+   "lines": [
+    "Line 2",
+    "Ruta Roja de la Línea 2: Dirección Vespucio Norte",
+    "Ruta Verde de la Línea 2: Dirección Vespucio Norte",
+    "Ruta Roja de la Línea 2: Dirección Hospital El Pino",
+    "Ruta Verde de la Línea 2: Dirección Hospital El Pino"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Universidad Católica",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "Sur"
+   ]
+  },
+  {
+   "name": "Universidad de Chile",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "Universidad de Chile - Ascensor Preferencial"
+   ]
+  },
+  {
+   "name": "Universidad de Santiago",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "Norte",
+    "Sur"
+   ]
+  },
+  {
+   "name": "Unión Latinoamericana",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "Sudeste"
+   ]
+  },
+  {
+   "name": "Ñuble",
+   "lines": [
+    "Line 5",
+    "Line 6",
+    "Ruta Roja de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Roja de la Línea 5: Dirección Vicente Valdés",
+    "Ruta Verde de la Línea 5: Dirección Plaza de Maipú",
+    "Ruta Verde de la Línea 5: Dirección Vicente Valdés"
+   ],
+   "exits": [
+    "A"
+   ]
+  },
+  {
+   "name": "Ñuñoa",
+   "lines": [
+    "Line 3",
+    "Line 6"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 67,
+  "stations_with_exits": 49,
+  "exits": 99,
+  "lines": 17,
+  "routes": 30,
+  "entrance_candidates": 177
+ }
+}

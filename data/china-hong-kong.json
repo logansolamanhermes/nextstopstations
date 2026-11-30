@@ -1,0 +1,3035 @@
+{
+ "country": "China",
+ "city": "Hong Kong",
+ "bbox": [
+  22.13,
+  113.81,
+  22.57,
+  114.51
+ ],
+ "stations": [
+  {
+   "name": "Affluence",
+   "lines": [
+    "Line 610",
+    "Line 751"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Antuo Hill",
+   "lines": [
+    "Line 2",
+    "Line 7",
+    "Line 2&8"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ]
+  },
+  {
+   "name": "AsiaWorld-Expo",
+   "lines": [
+    "Airport Express"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Austin",
+   "lines": [
+    "MTR Tuen Ma Line"
+   ],
+   "exits": [
+    "B",
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "C",
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "E",
+    "F",
+    "G",
+    "H",
+    "J",
+    "K1",
+    "K2",
+    "K4",
+    "L"
+   ]
+  },
+  {
+   "name": "Bagualing",
+   "lines": [
+    "Line 6",
+    "Line 7"
+   ],
+   "exits": [
+    "D",
+    "E",
+    "F",
+    "G1",
+    "G2"
+   ]
+  },
+  {
+   "name": "Baishizhou",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Bao'an Center",
+   "lines": [
+    "Line 1",
+    "Line 5"
+   ],
+   "exits": [
+    "D",
+    "F"
+   ]
+  },
+  {
+   "name": "Bao'an Stadium",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "C",
+    "E",
+    "F"
+   ]
+  },
+  {
+   "name": "Baohua",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Bao’an",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Butterfly",
+   "lines": [
+    "Line 610",
+    "Line 615",
+    "Line 615P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Chai Wan",
+   "lines": [
+    "MTR Island Line"
+   ],
+   "exits": [
+    "B",
+    "D",
+    "E"
+   ]
+  },
+  {
+   "name": "Chegongmiao",
+   "lines": [
+    "Line 1",
+    "Line 7",
+    "Line 9",
+    "Line 11"
+   ],
+   "exits": [
+    "D1",
+    "D2",
+    "F"
+   ]
+  },
+  {
+   "name": "Chestwood",
+   "lines": [
+    "Line 751",
+    "Line 751P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Cheung Sha Wan",
+   "lines": [
+    "MTR Tsuen Wan Line"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "A3",
+    "B",
+    "C1",
+    "C2"
+   ]
+  },
+  {
+   "name": "Children's Palace",
+   "lines": [
+    "Line 3",
+    "Line 4"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "B",
+    "F1",
+    "F2"
+   ]
+  },
+  {
+   "name": "Ching Chung",
+   "lines": [
+    "Line 505",
+    "Line 615",
+    "Line 615P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Chiwan",
+   "lines": [
+    "Line 5",
+    "Line 2&8"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Chiwei",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Choy Yee Bridge",
+   "lines": [
+    "Line 507",
+    "Line 751",
+    "MTR Tuen Ma Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Chung Fu",
+   "lines": [
+    "Line 751",
+    "Line 751P",
+    "Line 761P",
+    "705 (Tin Shui Wai Circular)",
+    "706 (Tin Shui Wai Circular)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Chung Uk Tsuen",
+   "lines": [
+    "Line 610",
+    "Line 614",
+    "Line 615",
+    "Line 751",
+    "Line 751P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Civic Center",
+   "lines": [
+    "Line 2",
+    "Line 4",
+    "Line 2&8"
+   ],
+   "exits": [
+    "3",
+    "A",
+    "B",
+    "F"
+   ]
+  },
+  {
+   "name": "Convention & Exhibition Center",
+   "lines": [
+    "Line 1",
+    "Line 4"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "C5",
+    "C6",
+    "D"
+   ]
+  },
+  {
+   "name": "Cuizhu",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "B1",
+    "B2",
+    "D"
+   ]
+  },
+  {
+   "name": "Daxin",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C1",
+    "C2"
+   ]
+  },
+  {
+   "name": "Dengliang",
+   "lines": [
+    "Line 2",
+    "Line 2&8"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Disneyland",
+   "lines": [
+    "MTR Disneyland Resort Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Donggualing",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "E",
+    "F",
+    "G2"
+   ]
+  },
+  {
+   "name": "Dongjiaotou",
+   "lines": [
+    "Line 2&8"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Dongmen",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "A",
+    "C",
+    "J1",
+    "J2",
+    "K",
+    "L"
+   ]
+  },
+  {
+   "name": "East Tsim Sha Tsui",
+   "lines": [
+    "MTR Tuen Ma Line"
+   ],
+   "exits": [
+    "J1",
+    "J2",
+    "K",
+    "L1",
+    "N1",
+    "N3",
+    "P1",
+    "P2",
+    "P3"
+   ]
+  },
+  {
+   "name": "Exhibition Centre",
+   "lines": [
+    "MTR East Rail Line"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "A3",
+    "B1",
+    "B2",
+    "B3"
+   ]
+  },
+  {
+   "name": "Fanshen",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Fortress Hill",
+   "lines": [
+    "MTR Island Line"
+   ],
+   "exits": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "name": "Fumin",
+   "lines": [
+    "Line 4",
+    "Line 7",
+    "Line 10"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "E",
+    "G",
+    "J1",
+    "J2",
+    "K"
+   ]
+  },
+  {
+   "name": "Fung Nin Road",
+   "lines": [
+    "Line 610",
+    "Line 614",
+    "Line 615",
+    "Line 761P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fung Tei",
+   "lines": [
+    "Line 614",
+    "Line 614P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Futian",
+   "lines": [
+    "Line 2",
+    "Line 11",
+    "Line 2&8",
+    "Dawn Express"
+   ],
+   "exits": [
+    "2a",
+    "2b",
+    "3a",
+    "3b",
+    "4a",
+    "4b",
+    "5",
+    "28",
+    "29a",
+    "29b",
+    "30a",
+    "30b",
+    "31",
+    "32"
+   ]
+  },
+  {
+   "name": "Futian Bonded Area",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "F1",
+    "F2"
+   ]
+  },
+  {
+   "name": "Futian Checkpoint",
+   "lines": [
+    "Line 4",
+    "Line 10"
+   ],
+   "exits": [
+    "B",
+    "D1"
+   ]
+  },
+  {
+   "name": "Fuxing",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gangxia",
+   "lines": [
+    "Line 1",
+    "Line 10"
+   ],
+   "exits": [
+    "9",
+    "10",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ]
+  },
+  {
+   "name": "Gangxia North",
+   "lines": [
+    "Line 2",
+    "Line 10",
+    "Line 11",
+    "Line 14",
+    "Line 2&8",
+    "Dawn Express"
+   ],
+   "exits": [
+    "1",
+    "2a",
+    "6a",
+    "7",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19"
+   ]
+  },
+  {
+   "name": "Ginza",
+   "lines": [
+    "Line 751",
+    "Line 751P",
+    "705 (Tin Shui Wai Circular)",
+    "706 (Tin Shui Wai Circular)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Goodview Garden",
+   "lines": [
+    "Line 507",
+    "Line 614",
+    "Line 614P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Grand Theater",
+   "lines": [
+    "Line 1",
+    "Line 2",
+    "Line 5",
+    "Line 2&8",
+    "Dawn Express"
+   ],
+   "exits": [
+    "B",
+    "F"
+   ]
+  },
+  {
+   "name": "Guiwan",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "E"
+   ]
+  },
+  {
+   "name": "Guomao",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ]
+  },
+  {
+   "name": "Haishan",
+   "lines": [
+    "Line 2&8",
+    "Dawn Express"
+   ],
+   "exits": [
+    "C"
+   ]
+  },
+  {
+   "name": "Haiyue",
+   "lines": [
+    "Line 2",
+    "Line 2&8"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Hang Hau",
+   "lines": [
+    "MTR Tseung Kwan O Line"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "B1",
+    "B2"
+   ]
+  },
+  {
+   "name": "Hang Mei Tsuen",
+   "lines": [
+    "Line 751",
+    "Line 751P",
+    "Line 761P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Heng Fa Chuen",
+   "lines": [
+    "MTR Island Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hi-Tech Central",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Hi-Tech North",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "D"
+   ]
+  },
+  {
+   "name": "Hi-Tech Park",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "High-Tech South",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "A",
+    "B1",
+    "B2",
+    "D"
+   ]
+  },
+  {
+   "name": "HKU",
+   "lines": [
+    "MTR Island Line"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1"
+   ]
+  },
+  {
+   "name": "Ho Tin",
+   "lines": [
+    "Line 507",
+    "Line 751"
+   ],
+   "exits": [
+    "D",
+    "E",
+    "F1",
+    "F2"
+   ]
+  },
+  {
+   "name": "Hoh Fuk Tong",
+   "lines": [
+    "Line 614",
+    "Line 614P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hoi Wong Road",
+   "lines": [
+    "Line 507",
+    "Line 614",
+    "Line 614P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hong Lok Road",
+   "lines": [
+    "Line 610",
+    "Line 614",
+    "Line 615",
+    "Line 761P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Honghu",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C1",
+    "C2",
+    "D"
+   ]
+  },
+  {
+   "name": "Hongling",
+   "lines": [
+    "Line 3",
+    "Line 9"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C1",
+    "C2",
+    "D",
+    "F"
+   ]
+  },
+  {
+   "name": "Hongling North",
+   "lines": [
+    "Line 7",
+    "Line 9"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "D",
+    "J"
+   ]
+  },
+  {
+   "name": "Hongling South",
+   "lines": [
+    "Line 9",
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4",
+    "5",
+    "A",
+    "C",
+    "D",
+    "E"
+   ]
+  },
+  {
+   "name": "Hongshuwan",
+   "lines": [
+    "Line 2",
+    "Line 2&8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hongshuwan South",
+   "lines": [
+    "Line 9",
+    "Line 11"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Houhai",
+   "lines": [
+    "Line 2",
+    "Line 11",
+    "Line 13",
+    "Line 2&8",
+    "Dawn Express"
+   ],
+   "exits": [
+    "D1",
+    "D2",
+    "E",
+    "E2",
+    "F",
+    "G",
+    "J",
+    "K1",
+    "K2",
+    "L",
+    "M",
+    "N"
+   ]
+  },
+  {
+   "name": "Huaguoshan",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "B",
+    "C1",
+    "C2"
+   ]
+  },
+  {
+   "name": "Huangbeiling",
+   "lines": [
+    "Line 2",
+    "Line 5",
+    "Line 2&8",
+    "Dawn Express"
+   ],
+   "exits": [
+    "C",
+    "D",
+    "F1",
+    "F2",
+    "G2"
+   ]
+  },
+  {
+   "name": "Huanggang Checkpoint",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "B",
+    "D",
+    "F"
+   ]
+  },
+  {
+   "name": "Huanggangcun",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "B1",
+    "B2",
+    "C1",
+    "C2",
+    "D",
+    "E"
+   ]
+  },
+  {
+   "name": "Huangmugang",
+   "lines": [
+    "Line 7",
+    "Line 14"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "9B",
+    "10",
+    "11",
+    "12A",
+    "12B",
+    "13"
+   ]
+  },
+  {
+   "name": "Huaqiang North",
+   "lines": [
+    "Line 2",
+    "Line 7",
+    "Line 2&8"
+   ],
+   "exits": [
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "B",
+    "C",
+    "D1",
+    "D2",
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "name": "Huaqiang Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Huaqiang South",
+   "lines": [
+    "Line 7",
+    "Line 11"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Huaxin",
+   "lines": [
+    "Line 3",
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ]
+  },
+  {
+   "name": "Hubei",
+   "lines": [
+    "Line 2",
+    "Line 5",
+    "Line 2&8",
+    "Dawn Express"
+   ],
+   "exits": [
+    "A",
+    "C",
+    "D",
+    "F",
+    "G"
+   ]
+  },
+  {
+   "name": "Hung Hom",
+   "lines": [
+    "MTR Tuen Ma Line",
+    "MTR East Rail Line"
+   ],
+   "exits": [
+    "A2",
+    "A3",
+    "D1",
+    "D2",
+    "D3",
+    "D6"
+   ]
+  },
+  {
+   "name": "Hung Shui Kiu",
+   "lines": [
+    "Line 610",
+    "Line 614",
+    "Line 615",
+    "Line 751",
+    "Line 751P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hung Tin Road Emergency Platform",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Jingtian",
+   "lines": [
+    "Line 2",
+    "Line 9",
+    "Line 2&8",
+    "Dawn Express"
+   ],
+   "exits": [
+    "C",
+    "D",
+    "E",
+    "F"
+   ]
+  },
+  {
+   "name": "Kei Lun",
+   "lines": [
+    "Line 505",
+    "Line 615P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kennedy Town",
+   "lines": [
+    "MTR Island Line"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Keyuan",
+   "lines": [
+    "Line 2",
+    "Line 13",
+    "Line 2&8"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D",
+    "E1",
+    "E2",
+    "F"
+   ]
+  },
+  {
+   "name": "Kin On",
+   "lines": [
+    "Line 505"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kin Sang",
+   "lines": [
+    "Line 505",
+    "Line 615",
+    "Line 615P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kowloon",
+   "lines": [
+    "Airport Express",
+    "Tung Chung Line"
+   ],
+   "exits": [
+    "C",
+    "C1",
+    "C2",
+    "D1",
+    "D2",
+    "E4",
+    "E5"
+   ]
+  },
+  {
+   "name": "Kowloon Tong",
+   "lines": [
+    "MTR East Rail Line"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "B",
+    "C1",
+    "C2",
+    "D",
+    "E",
+    "F",
+    "G1",
+    "G2",
+    "H"
+   ]
+  },
+  {
+   "name": "Lai Chi Kok",
+   "lines": [
+    "MTR Tsuen Wan Line"
+   ],
+   "exits": [
+    "B1",
+    "B2",
+    "D1",
+    "D2",
+    "D3",
+    "D4"
+   ]
+  },
+  {
+   "name": "Lam Tei",
+   "lines": [
+    "Line 610",
+    "Line 614",
+    "Line 615",
+    "Line 751",
+    "Line 751P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Laojie",
+   "lines": [
+    "Line 1",
+    "Line 3"
+   ],
+   "exits": [
+    "B",
+    "D",
+    "F",
+    "G",
+    "H"
+   ]
+  },
+  {
+   "name": "Leung King",
+   "lines": [
+    "Line 505",
+    "Line 507",
+    "Line 615",
+    "Line 615P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Lianhua North",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "B"
+   ]
+  },
+  {
+   "name": "Lianhua West",
+   "lines": [
+    "Line 2",
+    "Line 2&8"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Lianhuacun",
+   "lines": [
+    "Line 3",
+    "Line 10"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2",
+    "D",
+    "E"
+   ]
+  },
+  {
+   "name": "Liantang",
+   "lines": [
+    "Line 2",
+    "Line 2&8",
+    "Dawn Express"
+   ],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Liantang Checkpoint",
+   "lines": [
+    "Line 2",
+    "Line 2&8"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "A3",
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Light Rail Depot",
+   "lines": [
+    "Line 610",
+    "Line 615",
+    "Line 615P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Linhai",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "B2"
+   ]
+  },
+  {
+   "name": "Litchi Orchards",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "B1",
+    "B2",
+    "E"
+   ]
+  },
+  {
+   "name": "Liwan",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Liyumen",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Lo Wu",
+   "lines": [
+    "MTR East Rail Line"
+   ],
+   "exits": [
+    "A",
+    "A1",
+    "A2"
+   ]
+  },
+  {
+   "name": "Locwood",
+   "lines": [
+    "Line 761P",
+    "705 (Tin Shui Wai Circular)",
+    "706 (Tin Shui Wai Circular)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "LOHAS Park",
+   "lines": [
+    "MTR Tseung Kwan O Line"
+   ],
+   "exits": [
+    "B",
+    "C1",
+    "C2"
+   ]
+  },
+  {
+   "name": "Lok Fu",
+   "lines": [
+    "MTR Kwun Tong Line"
+   ],
+   "exits": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "name": "Longjing",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Ludancun",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "A1",
+    "A2"
+   ]
+  },
+  {
+   "name": "Lung Mun",
+   "lines": [
+    "Line 610",
+    "Line 615",
+    "Line 615P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Luohu",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E1"
+   ]
+  },
+  {
+   "name": "Mawan",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Mei Foo",
+   "lines": [
+    "MTR Tuen Ma Line",
+    "MTR Tsuen Wan Line"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C1",
+    "C2",
+    "D",
+    "G"
+   ]
+  },
+  {
+   "name": "Meijing",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Melody Garden",
+   "lines": [
+    "Line 610",
+    "Line 615",
+    "Line 615P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Menghai",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Ming Kum",
+   "lines": [
+    "Line 505",
+    "Line 610",
+    "Line 615",
+    "Line 615P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nai Wai",
+   "lines": [
+    "Line 610",
+    "Line 614",
+    "Line 615",
+    "Line 751",
+    "Line 751P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nam Cheong",
+   "lines": [
+    "Tung Chung Line",
+    "MTR Tuen Ma Line"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "B",
+    "D1",
+    "D2"
+   ]
+  },
+  {
+   "name": "Nanguang",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "B1",
+    "B2",
+    "C"
+   ]
+  },
+  {
+   "name": "Nanshan",
+   "lines": [
+    "Line 11",
+    "Line 12"
+   ],
+   "exits": [
+    "B1",
+    "B2",
+    "C",
+    "D",
+    "E1",
+    "E2",
+    "F",
+    "G"
+   ]
+  },
+  {
+   "name": "Nanshan Book Mall",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "C",
+    "D",
+    "E",
+    "F1",
+    "G"
+   ]
+  },
+  {
+   "name": "Nantou Ancient City",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "D",
+    "E2",
+    "E3",
+    "E4"
+   ]
+  },
+  {
+   "name": "Nanyou",
+   "lines": [
+    "Line 9",
+    "Line 12"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D",
+    "E",
+    "F1",
+    "F2"
+   ]
+  },
+  {
+   "name": "Nanyou West",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Ngan Wai",
+   "lines": [
+    "Line 507",
+    "Line 610",
+    "Line 751"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nonglin",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "North Point",
+   "lines": [
+    "MTR Island Line",
+    "MTR Tseung Kwan O Line"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "B1",
+    "B2",
+    "B3",
+    "B4"
+   ]
+  },
+  {
+   "name": "OCT",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "On Ting",
+   "lines": [
+    "Line 505",
+    "Line 507",
+    "Line 614",
+    "Line 751",
+    "Line 614P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ping Shan",
+   "lines": [
+    "Line 610",
+    "Line 614",
+    "Line 615",
+    "Line 761P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Prime View",
+   "lines": [
+    "Line 614",
+    "Line 614P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Prince Edward",
+   "lines": [
+    "MTR Kwun Tong Line",
+    "MTR Tsuen Wan Line"
+   ],
+   "exits": [
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+   ]
+  },
+  {
+   "name": "Pui To",
+   "lines": [
+    "Line 614",
+    "Line 614P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Qianhaiwan",
+   "lines": [
+    "Line 1",
+    "Line 5",
+    "Line 11"
+   ],
+   "exits": [
+    "B1",
+    "B2"
+   ]
+  },
+  {
+   "name": "Qianwan",
+   "lines": [
+    "Line 5",
+    "Line 9"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Qianwan Park",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Qiaocheng East",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C1",
+    "C2"
+   ]
+  },
+  {
+   "name": "Qiaocheng North",
+   "lines": [
+    "Line 2",
+    "Line 2&8"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Qiaoxiang",
+   "lines": [
+    "Line 2",
+    "Line 2&8"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Quarry Bay",
+   "lines": [
+    "MTR Island Line",
+    "MTR Tseung Kwan O Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Racecourse",
+   "lines": [
+    "MTR East Rail Line"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Railway Park",
+   "lines": [],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Renmin South",
+   "lines": [
+    "Line 1",
+    "Line 9"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Sai Wan Ho",
+   "lines": [
+    "MTR Island Line"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Sai Ying Pun",
+   "lines": [
+    "MTR Island Line"
+   ],
+   "exits": [
+    "B1",
+    "B2",
+    "C"
+   ]
+  },
+  {
+   "name": "Sam Shing",
+   "lines": [
+    "Line 505"
+   ],
+   "exits": []
+  },
+  {
+   "name": "San Hui",
+   "lines": [
+    "Line 614",
+    "Line 614P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "San Wai",
+   "lines": [
+    "Line 505",
+    "Line 507",
+    "Line 615",
+    "Line 615P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Science Museum",
+   "lines": [
+    "Line 1",
+    "Line 6"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "D",
+    "F"
+   ]
+  },
+  {
+   "name": "Sea World",
+   "lines": [
+    "Line 12",
+    "Line 2&8"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "F",
+    "G",
+    "H"
+   ]
+  },
+  {
+   "name": "Shaibu",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "A3",
+    "C",
+    "D1",
+    "D2",
+    "D3"
+   ]
+  },
+  {
+   "name": "Shan King (North)",
+   "lines": [
+    "Line 505"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shan King (South)",
+   "lines": [
+    "Line 505"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shangsha",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ]
+  },
+  {
+   "name": "Shatoujiao",
+   "lines": [
+    "Line 2&8"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Shau Kei Wan",
+   "lines": [
+    "MTR Island Line"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "A3",
+    "B",
+    "B1",
+    "B2",
+    "B3",
+    "C",
+    "D",
+    "D1",
+    "D2"
+   ]
+  },
+  {
+   "name": "Shawei",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Shek Pai",
+   "lines": [
+    "Line 505",
+    "Line 610",
+    "Line 615",
+    "Line 615P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shekou Port",
+   "lines": [
+    "Line 2&8"
+   ],
+   "exits": [
+    "C",
+    "D1"
+   ]
+  },
+  {
+   "name": "Shenkang",
+   "lines": [
+    "Line 2",
+    "Line 2&8"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Shenwan",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Shenyun",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Shenzhen Bay Checkpoint",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shenzhen Bay Park",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "C",
+    "D1",
+    "D2"
+   ]
+  },
+  {
+   "name": "Shenzhen University",
+   "lines": [
+    "Line 1",
+    "Line 13"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "C",
+    "D",
+    "F",
+    "G2",
+    "H1",
+    "H2",
+    "J",
+    "K",
+    "L"
+   ]
+  },
+  {
+   "name": "Shenzhen University South",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "name": "Sheung Shui",
+   "lines": [
+    "MTR East Rail Line"
+   ],
+   "exits": [
+    "A",
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "B",
+    "B1",
+    "B2",
+    "C",
+    "D",
+    "D1",
+    "D2",
+    "D3"
+   ]
+  },
+  {
+   "name": "Shixia",
+   "lines": [
+    "Line 3",
+    "Line 7"
+   ],
+   "exits": [
+    "C",
+    "E",
+    "F",
+    "G"
+   ]
+  },
+  {
+   "name": "Shopping Park",
+   "lines": [
+    "Line 1",
+    "Line 3"
+   ],
+   "exits": [
+    "B",
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Shui Pin Wai",
+   "lines": [
+    "Line 610",
+    "Line 614",
+    "Line 615",
+    "Line 761P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shuiwan",
+   "lines": [
+    "Line 2&8"
+   ],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Sihai",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "D",
+    "E",
+    "F",
+    "J"
+   ]
+  },
+  {
+   "name": "Siu Hei",
+   "lines": [
+    "Line 507",
+    "Line 614",
+    "Line 614P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Siu Hong",
+   "lines": [
+    "Line 505",
+    "Line 610",
+    "Line 614",
+    "Line 615",
+    "Line 751",
+    "Line 614P",
+    "Line 615P",
+    "Line 751P",
+    "MTR Tuen Ma Line"
+   ],
+   "exits": [
+    "A",
+    "B1",
+    "B2",
+    "C1",
+    "C2",
+    "C3",
+    "D",
+    "E",
+    "F"
+   ]
+  },
+  {
+   "name": "Siu Lun",
+   "lines": [
+    "Line 505",
+    "Line 507",
+    "Line 614",
+    "Line 614P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "SkyPier",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Sports Center",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "A3",
+    "B"
+   ]
+  },
+  {
+   "name": "Sungang",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "C1",
+    "C2",
+    "D",
+    "E"
+   ]
+  },
+  {
+   "name": "Sunny Bay",
+   "lines": [
+    "Airport Express",
+    "Tung Chung Line",
+    "MTR Disneyland Resort Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "T1 East Hall",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "T1 Midfield Concourse",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "T1 West Hall",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Tai Hing (North)",
+   "lines": [
+    "Line 507",
+    "Line 610"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tai Hing (South)",
+   "lines": [
+    "Line 507",
+    "Line 610"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tai Koo",
+   "lines": [
+    "MTR Island Line"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D1",
+    "D2",
+    "E1",
+    "E2",
+    "E3"
+   ]
+  },
+  {
+   "name": "Tai Po Market",
+   "lines": [
+    "MTR East Rail Line"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "A3",
+    "B"
+   ]
+  },
+  {
+   "name": "Tai Tong Road",
+   "lines": [
+    "Line 610",
+    "Line 614",
+    "Line 615",
+    "Line 761P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Taiziwan",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "B1",
+    "C",
+    "D1",
+    "D2"
+   ]
+  },
+  {
+   "name": "Talent Park",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "B1",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Taoyuan",
+   "lines": [
+    "Line 1",
+    "Line 12"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ]
+  },
+  {
+   "name": "Taoyuancun",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Tianbei",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "D",
+    "F"
+   ]
+  },
+  {
+   "name": "Tin Fu",
+   "lines": [
+    "Line 751",
+    "Line 751P",
+    "Line 761P",
+    "705 (Tin Shui Wai Circular)",
+    "706 (Tin Shui Wai Circular)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tin Hau",
+   "lines": [
+    "MTR Island Line"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "B"
+   ]
+  },
+  {
+   "name": "Tin Heng",
+   "lines": [
+    "705 (Tin Shui Wai Circular)",
+    "706 (Tin Shui Wai Circular)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tin King",
+   "lines": [
+    "Line 505",
+    "Line 507",
+    "Line 615",
+    "Line 615P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tin Sau",
+   "lines": [
+    "705 (Tin Shui Wai Circular)",
+    "706 (Tin Shui Wai Circular)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tin Shui",
+   "lines": [
+    "Line 761P",
+    "705 (Tin Shui Wai Circular)",
+    "706 (Tin Shui Wai Circular)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tin Shui Wai",
+   "lines": [
+    "Line 751",
+    "Line 751P",
+    "705 (Tin Shui Wai Circular)",
+    "706 (Tin Shui Wai Circular)"
+   ],
+   "exits": [
+    "C",
+    "D",
+    "E1",
+    "E2",
+    "E3"
+   ]
+  },
+  {
+   "name": "Tin Tsz",
+   "lines": [
+    "Line 751",
+    "Line 751P",
+    "705 (Tin Shui Wai Circular)",
+    "706 (Tin Shui Wai Circular)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tin Wing",
+   "lines": [
+    "Line 751",
+    "Line 751P",
+    "705 (Tin Shui Wai Circular)",
+    "706 (Tin Shui Wai Circular)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tin Wu",
+   "lines": [
+    "Line 751",
+    "Line 751P",
+    "705 (Tin Shui Wai Circular)",
+    "706 (Tin Shui Wai Circular)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tin Yat",
+   "lines": [
+    "Line 751",
+    "Line 751P",
+    "Line 761P",
+    "705 (Tin Shui Wai Circular)",
+    "706 (Tin Shui Wai Circular)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tin Yiu",
+   "lines": [
+    "Line 761P",
+    "705 (Tin Shui Wai Circular)",
+    "706 (Tin Shui Wai Circular)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tin Yuet",
+   "lines": [
+    "705 (Tin Shui Wai Circular)",
+    "706 (Tin Shui Wai Circular)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tiu Keng Leng",
+   "lines": [
+    "MTR Kwun Tong Line",
+    "MTR Tseung Kwan O Line"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "B"
+   ]
+  },
+  {
+   "name": "To Kwa Wan",
+   "lines": [
+    "MTR Tuen Ma Line"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Tong Fong Tsuen",
+   "lines": [
+    "Line 610",
+    "Line 614",
+    "Line 615",
+    "Line 761P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tongle South",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Tongxinling",
+   "lines": [
+    "Line 3",
+    "Line 6"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E1",
+    "E2",
+    "F"
+   ]
+  },
+  {
+   "name": "Town Centre",
+   "lines": [
+    "Line 505",
+    "Line 507",
+    "Line 614",
+    "Line 751",
+    "Line 614P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tsim Sha Tsui",
+   "lines": [
+    "MTR Tsuen Wan Line"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2",
+    "D1",
+    "D2",
+    "D3",
+    "E",
+    "G",
+    "J5",
+    "L1",
+    "L3",
+    "L4",
+    "L5",
+    "N1",
+    "N2",
+    "N3",
+    "N4",
+    "N5",
+    "R"
+   ]
+  },
+  {
+   "name": "Tsing Shan Tsuen",
+   "lines": [
+    "Line 610",
+    "Line 615",
+    "Line 615P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tsing Wun",
+   "lines": [
+    "Line 610",
+    "Line 615",
+    "Line 615P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tsing Yi",
+   "lines": [
+    "Airport Express",
+    "Tung Chung Line"
+   ],
+   "exits": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "F"
+   ]
+  },
+  {
+   "name": "Tsuen Wan",
+   "lines": [
+    "MTR Tsuen Wan Line"
+   ],
+   "exits": [
+    "A3",
+    "B",
+    "B1",
+    "B2",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Tuen Mun",
+   "lines": [
+    "Line 505",
+    "Line 507",
+    "Line 751"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C1",
+    "C2",
+    "C3",
+    "D"
+   ]
+  },
+  {
+   "name": "Tuen Mun Ferry Pier",
+   "lines": [
+    "Line 507",
+    "Line 610",
+    "Line 614",
+    "Line 615",
+    "Line 614P",
+    "Line 615P"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tuen Mun Hospital",
+   "lines": [
+    "Line 610",
+    "Line 751"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tung Chung",
+   "lines": [
+    "Tung Chung Line"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "University",
+   "lines": [
+    "MTR East Rail Line"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Wan Chai",
+   "lines": [
+    "MTR Island Line"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "B1",
+    "B2",
+    "D"
+   ]
+  },
+  {
+   "name": "Wanxia",
+   "lines": [
+    "Line 2",
+    "Line 2&8",
+    "Dawn Express"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Wenjin",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Wenti Park",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Wetland Park",
+   "lines": [
+    "705 (Tin Shui Wai Circular)",
+    "706 (Tin Shui Wai Circular)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Window of the World",
+   "lines": [
+    "Line 1",
+    "Line 2",
+    "Line 2&8",
+    "Dawn Express"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "J",
+    "K"
+   ]
+  },
+  {
+   "name": "Wong Chuk Hang",
+   "lines": [
+    "South Island Line"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "B"
+   ]
+  },
+  {
+   "name": "Wutong Mountain South",
+   "lines": [
+    "Line 2&8"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "C1",
+    "C2",
+    "C3",
+    "D"
+   ]
+  },
+  {
+   "name": "Xiameilin",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "B1",
+    "B2",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Xiangmei",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Xiangmei North",
+   "lines": [
+    "Line 2",
+    "Line 2&8"
+   ],
+   "exits": [
+    "B1",
+    "B2",
+    "B3",
+    "D"
+   ]
+  },
+  {
+   "name": "Xiangmi",
+   "lines": [
+    "Line 2",
+    "Line 2&8"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Xiangmihu",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C1",
+    "C2"
+   ]
+  },
+  {
+   "name": "Xiangxicun",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "B",
+    "D1",
+    "D2"
+   ]
+  },
+  {
+   "name": "Xianhu Road",
+   "lines": [
+    "Line 2",
+    "Line 2&8"
+   ],
+   "exits": [
+    "A1",
+    "C2",
+    "C3"
+   ]
+  },
+  {
+   "name": "Xiasha",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Xin'an",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ]
+  },
+  {
+   "name": "Xin'an Park",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "B",
+    "C1",
+    "C2",
+    "D"
+   ]
+  },
+  {
+   "name": "Xinxiu",
+   "lines": [
+    "Line 2",
+    "Line 2&8"
+   ],
+   "exits": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "name": "Yannan",
+   "lines": [
+    "Line 2",
+    "Line 2&8"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Yantian Port West",
+   "lines": [
+    "Line 2&8"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Yau Oi",
+   "lines": [
+    "Line 751"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yau Tong",
+   "lines": [
+    "MTR Kwun Tong Line",
+    "MTR Tseung Kwan O Line"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "B1",
+    "B2"
+   ]
+  },
+  {
+   "name": "Yihai",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "C"
+   ]
+  },
+  {
+   "name": "Yijing",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Yitian",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Yuanling",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Yuehaimen",
+   "lines": [
+    "Line 9",
+    "Line 13"
+   ],
+   "exits": [
+    "C",
+    "D1",
+    "D2",
+    "F1",
+    "F2",
+    "G"
+   ]
+  },
+  {
+   "name": "Yuen Long",
+   "lines": [
+    "Line 610",
+    "Line 614",
+    "Line 615",
+    "Line 761P",
+    "MTR Tuen Ma Line"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "F",
+    "G1",
+    "G2",
+    "H",
+    "J",
+    "K"
+   ]
+  },
+  {
+   "name": "Zhongshan Park",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Zhuzilin",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "A",
+    "B1",
+    "B2",
+    "D"
+   ]
+  },
+  {
+   "name": "Zuopaitai East",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 256,
+  "stations_with_exits": 178,
+  "exits": 802,
+  "lines": 37,
+  "routes": 79,
+  "entrance_candidates": 1376
+ }
+}

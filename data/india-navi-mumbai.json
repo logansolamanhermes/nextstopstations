@@ -1,0 +1,57 @@
+{
+ "country": "India",
+ "city": "Navi Mumbai",
+ "bbox": [
+  18.95,
+  72.95,
+  19.15,
+  73.15
+ ],
+ "stations": [
+  {
+   "name": "CBD Belapur",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Khandeshwar",
+   "lines": [
+    "Harbour Line",
+    "Trans-Harbour Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mansarovar",
+   "lines": [
+    "Harbour Line",
+    "Trans-Harbour Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pendhar",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "RBI Colony",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 5,
+  "stations_with_exits": 0,
+  "exits": 0,
+  "lines": 3,
+  "routes": 4,
+  "entrance_candidates": 0
+ }
+}

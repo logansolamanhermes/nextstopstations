@@ -1,0 +1,482 @@
+{
+ "country": "South Korea",
+ "city": "Daegu",
+ "bbox": [
+  35.8,
+  128.55,
+  35.9,
+  128.7
+ ],
+ "stations": [
+  {
+   "name": "Anjirang",
+   "lines": [
+    "Daegu Metro Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Ayanggyo",
+   "lines": [
+    "Daegu Metro Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Bangchon",
+   "lines": [
+    "Daegu Metro Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Bangogae",
+   "lines": [
+    "Daegu Metro Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Banwoldang",
+   "lines": [
+    "Daegu Metro Line 1",
+    "Daegu Metro Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23"
+   ]
+  },
+  {
+   "name": "Beomeo",
+   "lines": [
+    "Daegu Metro Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ]
+  },
+  {
+   "name": "Cheongna Hill",
+   "lines": [
+    "Daegu Metro Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ]
+  },
+  {
+   "name": "Chilseong Market",
+   "lines": [
+    "Daegu Metro Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Daegu Bank",
+   "lines": [
+    "Daegu Metro Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Daegu Station",
+   "lines": [
+    "Daegu Metro Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Daemyeong",
+   "lines": [
+    "Daegu Metro Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Damti",
+   "lines": [
+    "Daegu Metro Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Dong-gu Office",
+   "lines": [
+    "Daegu Metro Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Dongchon",
+   "lines": [
+    "Daegu Metro Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Dongdaegu",
+   "lines": [
+    "Daegu Metro Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Duryu",
+   "lines": [
+    "Daegu Metro Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20"
+   ]
+  },
+  {
+   "name": "Gosan",
+   "lines": [
+    "Daegu Metro Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Haean",
+   "lines": [
+    "Daegu Metro Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Hyeonchungno",
+   "lines": [
+    "Daegu Metro Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Jungangno",
+   "lines": [
+    "Daegu Metro Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Kyungpook Nat'l univ. Hospital",
+   "lines": [
+    "Daegu Metro Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Manchon",
+   "lines": [
+    "Daegu Metro Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Myeongdeok",
+   "lines": [
+    "Daegu Metro Line 1",
+    "Daegu Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Naedang",
+   "lines": [
+    "Daegu Metro Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "National University of Education",
+   "lines": [
+    "Daegu Metro Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Seobu Bus Terminal",
+   "lines": [
+    "Daegu Metro Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "엘리베이터"
+   ]
+  },
+  {
+   "name": "Sincheon",
+   "lines": [
+    "Daegu Metro Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Songhyeon",
+   "lines": [
+    "Daegu Metro Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Suseong Alpha City",
+   "lines": [
+    "Daegu Metro Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Suseong-gu Office",
+   "lines": [
+    "Daegu Metro Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Yeonho",
+   "lines": [
+    "Daegu Metro Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Yeungnam University Hospital",
+   "lines": [
+    "Daegu Metro Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Yonggye",
+   "lines": [
+    "Daegu Metro Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Yulha",
+   "lines": [
+    "Daegu Metro Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 34,
+  "stations_with_exits": 34,
+  "exits": 188,
+  "lines": 3,
+  "routes": 3,
+  "entrance_candidates": 240
+ }
+}

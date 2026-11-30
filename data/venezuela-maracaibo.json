@@ -1,0 +1,48 @@
+{
+ "country": "Venezuela",
+ "city": "Maracaibo",
+ "bbox": [
+  10.62,
+  -71.65,
+  10.68,
+  -71.61
+ ],
+ "stations": [
+  {
+   "name": "El Guayabal",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Libertador",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sabaneta",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Urdaneta",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 4,
+  "stations_with_exits": 0,
+  "exits": 0,
+  "lines": 1,
+  "routes": 1,
+  "entrance_candidates": 0
+ }
+}

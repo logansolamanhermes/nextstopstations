@@ -1,0 +1,699 @@
+{
+ "country": "United States",
+ "city": "San Francisco",
+ "bbox": [
+  37.7,
+  -122.5,
+  37.81,
+  -122.37
+ ],
+ "stations": [
+  {
+   "name": "2nd & King",
+   "lines": [
+    "Muni Metro N inbound",
+    "Muni Metro S inbound",
+    "Muni Metro N outbound",
+    "Muni Metro S outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "4th & King",
+   "lines": [
+    "Muni Metro N inbound",
+    "Muni Metro S inbound",
+    "Muni Metro N outbound",
+    "Muni Metro S outbound",
+    "Muni Metro T northbound",
+    "Muni Metro T southbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "16th Street Mission",
+   "lines": [
+    "BART Red Line",
+    "BART Blue Line",
+    "BART Green Line",
+    "BART Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "20th Street",
+   "lines": [
+    "Muni Metro T northbound",
+    "Muni Metro T southbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "23rd Street",
+   "lines": [
+    "Muni Metro T northbound",
+    "Muni Metro T southbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "24th Street Mission",
+   "lines": [
+    "BART Red Line",
+    "BART Blue Line",
+    "BART Green Line",
+    "BART Yellow Line"
+   ],
+   "exits": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "name": "Arleta",
+   "lines": [
+    "Muni Metro T northbound",
+    "Muni Metro T southbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Balboa Park",
+   "lines": [
+    "BART Red Line",
+    "BART Blue Line",
+    "BART Green Line",
+    "BART Yellow Line",
+    "Muni Metro J inbound",
+    "Muni Metro K inbound",
+    "Muni Metro M inbound",
+    "Muni Metro J outbound",
+    "Muni Metro K outbound",
+    "Muni Metro M outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Brannan",
+   "lines": [
+    "Muni Metro N inbound",
+    "Muni Metro S inbound",
+    "Muni Metro N outbound",
+    "Muni Metro S outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Caltrain",
+   "lines": [
+    "Muni Metro N inbound",
+    "Muni Metro S inbound",
+    "Muni Metro N outbound",
+    "Muni Metro S outbound",
+    "Muni Metro T northbound",
+    "Muni Metro T southbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Carl Street & Cole Street",
+   "lines": [
+    "Muni Metro N inbound",
+    "Muni Metro N outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Carroll",
+   "lines": [
+    "Muni Metro T northbound",
+    "Muni Metro T southbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Castro",
+   "lines": [
+    "Muni Metro K inbound",
+    "Muni Metro L inbound",
+    "Muni Metro M inbound",
+    "Muni Metro S inbound",
+    "Muni Metro K outbound",
+    "Muni Metro L outbound",
+    "Muni Metro M outbound",
+    "Muni Metro S outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Chinatown-Rose Pak",
+   "lines": [
+    "Muni Metro T northbound",
+    "Muni Metro T southbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Church",
+   "lines": [
+    "Muni Metro J inbound",
+    "Muni Metro K inbound",
+    "Muni Metro L inbound",
+    "Muni Metro M inbound",
+    "Muni Metro S inbound",
+    "Muni Metro J outbound",
+    "Muni Metro K outbound",
+    "Muni Metro L outbound",
+    "Muni Metro M outbound",
+    "Muni Metro S outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Church Street & 18th Street",
+   "lines": [
+    "Muni Metro J inbound",
+    "Muni Metro J outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Church Street & 24th Street",
+   "lines": [
+    "Muni Metro J inbound",
+    "Muni Metro J outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Church Street & 26th Street",
+   "lines": [
+    "Muni Metro J inbound",
+    "Muni Metro J outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Church Street & 28th Street",
+   "lines": [
+    "Muni Metro J inbound",
+    "Muni Metro J outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Church Street & Day Street",
+   "lines": [
+    "Muni Metro J inbound",
+    "Muni Metro J outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "City College",
+   "lines": [
+    "Muni Metro K inbound",
+    "Muni Metro K outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Civic Center",
+   "lines": [
+    "BART Red Line",
+    "BART Blue Line",
+    "BART Green Line",
+    "BART Yellow Line",
+    "Muni Metro J inbound",
+    "Muni Metro K inbound",
+    "Muni Metro L inbound",
+    "Muni Metro M inbound",
+    "Muni Metro N inbound",
+    "Muni Metro S inbound",
+    "Muni Metro J outbound",
+    "Muni Metro K outbound",
+    "Muni Metro L outbound",
+    "Muni Metro M outbound",
+    "Muni Metro N outbound",
+    "Muni Metro S outbound"
+   ],
+   "exits": [
+    "A2",
+    "A3",
+    "A4",
+    "B2",
+    "B3",
+    "B4"
+   ]
+  },
+  {
+   "name": "Daly City",
+   "lines": [
+    "BART Red Line",
+    "BART Blue Line",
+    "BART Green Line",
+    "BART Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Duboce Avenue & Church Street",
+   "lines": [
+    "Muni Metro J inbound",
+    "Muni Metro N inbound",
+    "Muni Metro J outbound",
+    "Muni Metro N outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Duboce Avenue & Noe Street",
+   "lines": [
+    "Muni Metro N inbound",
+    "Muni Metro N outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Embarcadero",
+   "lines": [
+    "BART Red Line",
+    "BART Blue Line",
+    "BART Green Line",
+    "BART Yellow Line",
+    "Muni Metro J inbound",
+    "Muni Metro K inbound",
+    "Muni Metro L inbound",
+    "Muni Metro M inbound",
+    "Muni Metro N inbound",
+    "Muni Metro S inbound",
+    "Muni Metro J outbound",
+    "Muni Metro K outbound",
+    "Muni Metro L outbound",
+    "Muni Metro M outbound",
+    "Muni Metro N outbound",
+    "Muni Metro S outbound"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "A3",
+    "B1",
+    "B2",
+    "B3"
+   ]
+  },
+  {
+   "name": "Evans",
+   "lines": [
+    "Muni Metro T northbound",
+    "Muni Metro T southbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Folsom",
+   "lines": [
+    "Muni Metro N inbound",
+    "Muni Metro S inbound",
+    "Muni Metro N outbound",
+    "Muni Metro S outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Forest Hill",
+   "lines": [
+    "Muni Metro K inbound",
+    "Muni Metro L inbound",
+    "Muni Metro M inbound",
+    "Muni Metro S inbound",
+    "Muni Metro K outbound",
+    "Muni Metro L outbound",
+    "Muni Metro M outbound",
+    "Muni Metro S outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fourth/Brannan",
+   "lines": [
+    "Muni Metro T northbound",
+    "Muni Metro T southbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gilman/Paul",
+   "lines": [
+    "Muni Metro T northbound",
+    "Muni Metro T southbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Glen Park",
+   "lines": [
+    "BART Red Line",
+    "BART Blue Line",
+    "BART Green Line",
+    "BART Yellow Line",
+    "Muni Metro J inbound",
+    "Muni Metro J outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hudson/Innes",
+   "lines": [
+    "Muni Metro T northbound",
+    "Muni Metro T southbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Judah Street & 9th Avenue",
+   "lines": [
+    "Muni Metro N inbound",
+    "Muni Metro N outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Judah Street & 19th Avenue",
+   "lines": [
+    "Muni Metro N inbound",
+    "Muni Metro N outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Judah Street & 28th Avenue",
+   "lines": [
+    "Muni Metro N inbound",
+    "Muni Metro N outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Judah Street & Sunset Boulevard",
+   "lines": [
+    "Muni Metro N inbound",
+    "Muni Metro N outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Junipero Serra Boulevard & Ocean Avenue",
+   "lines": [
+    "Muni Metro K inbound",
+    "Muni Metro K outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kirkwood/La Salle",
+   "lines": [
+    "Muni Metro T northbound",
+    "Muni Metro T southbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Le Conte",
+   "lines": [
+    "Muni Metro T northbound",
+    "Muni Metro T southbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Marin Street",
+   "lines": [
+    "Muni Metro T northbound",
+    "Muni Metro T southbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mission Rock",
+   "lines": [
+    "Muni Metro T northbound",
+    "Muni Metro T southbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Montgomery Street",
+   "lines": [
+    "BART Red Line",
+    "BART Blue Line",
+    "BART Green Line",
+    "BART Yellow Line",
+    "Muni Metro J inbound",
+    "Muni Metro K inbound",
+    "Muni Metro L inbound",
+    "Muni Metro M inbound",
+    "Muni Metro N inbound",
+    "Muni Metro S inbound",
+    "Muni Metro J outbound",
+    "Muni Metro K outbound",
+    "Muni Metro L outbound",
+    "Muni Metro M outbound",
+    "Muni Metro N outbound",
+    "Muni Metro S outbound"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "B1",
+    "B2",
+    "B3"
+   ]
+  },
+  {
+   "name": "Oakdale/Palou",
+   "lines": [
+    "Muni Metro T northbound",
+    "Muni Metro T southbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ocean Avenue & Jules Avenue",
+   "lines": [
+    "Muni Metro K inbound",
+    "Muni Metro K outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ocean Avenue & Lee Avenue",
+   "lines": [
+    "Muni Metro K inbound",
+    "Muni Metro K outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Powell Street",
+   "lines": [
+    "BART Red Line",
+    "BART Blue Line",
+    "BART Green Line",
+    "BART Yellow Line",
+    "Muni Metro J inbound",
+    "Muni Metro K inbound",
+    "Muni Metro L inbound",
+    "Muni Metro M inbound",
+    "Muni Metro N inbound",
+    "Muni Metro S inbound",
+    "Muni Metro J outbound",
+    "Muni Metro K outbound",
+    "Muni Metro L outbound",
+    "Muni Metro M outbound",
+    "Muni Metro N outbound",
+    "Muni Metro S outbound"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "A3",
+    "B1",
+    "B2",
+    "B3",
+    "San Francisco Centre"
+   ]
+  },
+  {
+   "name": "Randolph Street & Arch Street",
+   "lines": [
+    "Muni Metro M inbound",
+    "Muni Metro M outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Revere/Shafter",
+   "lines": [
+    "Muni Metro T northbound",
+    "Muni Metro T southbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "S.F. State",
+   "lines": [
+    "Muni Metro M inbound",
+    "Muni Metro M outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Saint Francis Circle",
+   "lines": [
+    "Muni Metro K inbound",
+    "Muni Metro M inbound",
+    "Muni Metro K outbound",
+    "Muni Metro M outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "San Jose Avenue & Randall Street",
+   "lines": [
+    "Muni Metro J inbound",
+    "Muni Metro J outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Stonestown",
+   "lines": [
+    "Muni Metro M inbound",
+    "Muni Metro M outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sunnydale",
+   "lines": [
+    "Muni Metro T northbound",
+    "Muni Metro T southbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Taraval Street & 22nd Avenue",
+   "lines": [
+    "Muni Metro L inbound",
+    "Muni Metro L outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Taraval Street & Sunset Boulevard",
+   "lines": [
+    "Muni Metro L inbound",
+    "Muni Metro L outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "UCSF Medical Center",
+   "lines": [
+    "Muni Metro T northbound",
+    "Muni Metro T southbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "UCSF Parnassus",
+   "lines": [
+    "Muni Metro N inbound",
+    "Muni Metro N outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "UCSF/Chase Center",
+   "lines": [
+    "Muni Metro T northbound",
+    "Muni Metro T southbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Union Square/Market Street",
+   "lines": [
+    "Muni Metro T northbound",
+    "Muni Metro T southbound"
+   ],
+   "exits": [
+    "A2",
+    "A3",
+    "A4",
+    "B4",
+    "Geary/Stockton Street"
+   ]
+  },
+  {
+   "name": "Van Ness",
+   "lines": [
+    "Muni Metro J inbound",
+    "Muni Metro K inbound",
+    "Muni Metro L inbound",
+    "Muni Metro M inbound",
+    "Muni Metro N inbound",
+    "Muni Metro S inbound",
+    "Muni Metro J outbound",
+    "Muni Metro K outbound",
+    "Muni Metro L outbound",
+    "Muni Metro M outbound",
+    "Muni Metro N outbound",
+    "Muni Metro S outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "West Portal",
+   "lines": [
+    "Muni Metro K inbound",
+    "Muni Metro L inbound",
+    "Muni Metro M inbound",
+    "Muni Metro S inbound",
+    "Muni Metro K outbound",
+    "Muni Metro L outbound",
+    "Muni Metro M outbound",
+    "Muni Metro S outbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Williams",
+   "lines": [
+    "Muni Metro T northbound",
+    "Muni Metro T southbound"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yerba Buena/Moscone",
+   "lines": [
+    "Muni Metro T northbound",
+    "Muni Metro T southbound"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 64,
+  "stations_with_exits": 6,
+  "exits": 33,
+  "lines": 18,
+  "routes": 18,
+  "entrance_candidates": 36
+ }
+}

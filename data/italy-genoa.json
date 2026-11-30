@@ -1,0 +1,86 @@
+{
+ "country": "Italy",
+ "city": "Genoa",
+ "bbox": [
+  44.4,
+  8.9,
+  44.43,
+  8.95
+ ],
+ "stations": [
+  {
+   "name": "Brignole",
+   "lines": [
+    "Brignole - Brin",
+    "Brin - Brignole"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Darsena",
+   "lines": [
+    "Brignole - Brin",
+    "Brin - Brignole"
+   ],
+   "exits": [
+    "M Darsena"
+   ]
+  },
+  {
+   "name": "De Ferrari",
+   "lines": [
+    "Brignole - Brin",
+    "Brin - Brignole"
+   ],
+   "exits": [
+    "Palazzo Ducale - Via XXV Aprile - Centro Storico",
+    "Piazza De Ferrari - Piccapietra - Via XX Settembre"
+   ]
+  },
+  {
+   "name": "Dinegro",
+   "lines": [
+    "Brignole - Brin",
+    "Brin - Brignole"
+   ],
+   "exits": [
+    "M Dinegro"
+   ]
+  },
+  {
+   "name": "Principe",
+   "lines": [
+    "Brignole - Brin",
+    "Brin - Brignole"
+   ],
+   "exits": []
+  },
+  {
+   "name": "San Giorgio",
+   "lines": [
+    "Brignole - Brin",
+    "Brin - Brignole"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sarzano/Sant'Agostino",
+   "lines": [
+    "Brignole - Brin",
+    "Brin - Brignole"
+   ],
+   "exits": [
+    "M Sarzano / Mura della Marina",
+    "M Sarzano/Sant'Agostino"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 7,
+  "stations_with_exits": 4,
+  "exits": 6,
+  "lines": 2,
+  "routes": 3,
+  "entrance_candidates": 16
+ }
+}

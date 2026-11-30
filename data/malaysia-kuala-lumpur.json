@@ -1,0 +1,49 @@
+{
+ "country": "Malaysia",
+ "city": "Kuala Lumpur",
+ "bbox": [
+  3.05,
+  101.6,
+  3.25,
+  101.75
+ ],
+ "stations": [
+  {
+   "name": "KL Sentral",
+   "lines": [
+    "Kelana Jaya Line",
+    "Kelana Jaya Line (Gombak"
+   ],
+   "exits": [
+    "C"
+   ]
+  },
+  {
+   "name": "KLCC",
+   "lines": [
+    "Kelana Jaya Line",
+    "Kelana Jaya Line (Gombak"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Masjid Jamek",
+   "lines": [
+    "Ampang Line",
+    "Sri Petaling Line"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 3,
+  "stations_with_exits": 2,
+  "exits": 3,
+  "lines": 4,
+  "routes": 8,
+  "entrance_candidates": 159
+ }
+}

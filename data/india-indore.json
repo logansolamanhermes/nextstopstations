@@ -1,0 +1,58 @@
+{
+ "country": "India",
+ "city": "Indore",
+ "bbox": [
+  22.65,
+  75.75,
+  22.8,
+  75.95
+ ],
+ "stations": [
+  {
+   "name": "Gandhi Nagar",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Maharani Lakshmi Bai",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rani Avanti Bai Lodhi",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rani Durgavati",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Veerangana Jhalkari Bai",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 5,
+  "stations_with_exits": 1,
+  "exits": 2,
+  "lines": 1,
+  "routes": 2,
+  "entrance_candidates": 2
+ }
+}

@@ -1,0 +1,945 @@
+{
+ "country": "China",
+ "city": "Changchun",
+ "bbox": [
+  43.75,
+  125.15,
+  44.0,
+  125.45
+ ],
+ "stations": [
+  {
+   "name": "Agricultural Expo Garden",
+   "lines": [
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Automobile Park",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Baihuayuan",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Baoxiang Street",
+   "lines": [
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Beiyatai Street",
+   "lines": [
+    "Station (North)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Boshuo Road",
+   "lines": [
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Changchun Movie Wonderland",
+   "lines": [
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Changchun Movie Wonderland",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Changchun Railway Station",
+   "lines": [
+    "Line 1",
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Changchun Railway Station (North)",
+   "lines": [
+    "Line 1",
+    "Station (North)"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Changchun West Railway Station",
+   "lines": [
+    "Line 2",
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Changqing",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Chaoyang Bridge",
+   "lines": [
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Conference and Exhibition Centre",
+   "lines": [
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Daxuecheng Road",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Diantai Street",
+   "lines": [
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dong Guang Chang",
+   "lines": [
+    "Station (North)",
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dongfang Square",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dongling Nanjie",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dongsheng Street",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dongxin Road",
+   "lines": [
+    "Station (North)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "East Ring Road",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fanrong Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Feiyue Guangchang",
+   "lines": [
+    "Line 6",
+    "Line 7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fusong Road",
+   "lines": [
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fuzhi Avenue",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fuzhi Avenue",
+   "lines": [
+    "Station (North)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gongnong Square",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Gongnong Square",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Guanggu Dajie",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Guangji Road",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Guidao Jituan",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Guigu Guangchang",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ha'erbin Dajie",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Heping Street",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hongzuizi",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Huaqing Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Huguang Road",
+   "lines": [
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Huinan Jie",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Huizhan Dajie",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Huxi Bridge",
+   "lines": [
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Institute of Geography",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Jianshe Square",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Jieda Avenue",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jiefang Avenue",
+   "lines": [
+    "Line 1",
+    "Line 2"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Jiefang Overpass",
+   "lines": [
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jiefang Overpass",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jilin Avenue",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jilin TV and Radio Center",
+   "lines": [
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jingyang Square",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jingyuetan Natural Park",
+   "lines": [
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jinhe Street",
+   "lines": [
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jinxin Street",
+   "lines": [
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Juye Dajie",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kuanping Bridge",
+   "lines": [
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Lanraohu Gongyuan",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Lingdong Lu",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mengjiatun",
+   "lines": [
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mengjiatun",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Municipal Government",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B1",
+    "B2",
+    "D"
+   ]
+  },
+  {
+   "name": "Nanchang Road",
+   "lines": [
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nanguan",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nanhu Square",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Nanxi Shidi Gongyuan",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "No.123 Middle School",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "North Lake Bridge",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "North Lake Park",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "North Ring Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "North Ring Road",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Northeast Normal University",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Olympic Park",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ouya Maichang",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pingyang Street",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Qianjin Street",
+   "lines": [
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Qianshilipu",
+   "lines": [
+    "Station (North)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Qingfeng Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Renmin Square",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D1",
+    "D2"
+   ]
+  },
+  {
+   "name": "Shengbowuyuan",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shengli Park",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B1",
+    "D"
+   ]
+  },
+  {
+   "name": "Shifayuan",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shiji Square",
+   "lines": [
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shuangfeng",
+   "lines": [
+    "Line 2",
+    "Line 6"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Ski Resort",
+   "lines": [
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "South Ring Road",
+   "lines": [
+    "Station (North)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tengyue Jie",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Tiangong Road",
+   "lines": [
+    "Station (North)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tianpu Road",
+   "lines": [
+    "Station (North)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tianqing Road",
+   "lines": [
+    "Station (North)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tianxin Road",
+   "lines": [
+    "Station (North)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Vocational Institute of Technology",
+   "lines": [
+    "Station (North)",
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wanfu Street",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Weiguang Street",
+   "lines": [
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Weihai Street",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Weiming Street",
+   "lines": [
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Weixing Square",
+   "lines": [
+    "Line 1",
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": [
+    "A1",
+    "D"
+   ]
+  },
+  {
+   "name": "Weixing Square",
+   "lines": [
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": [
+    "A1",
+    "Weixing Square Line 3"
+   ]
+  },
+  {
+   "name": "Wenhua Square",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "West Lake",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "West Ring Road",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "C"
+   ]
+  },
+  {
+   "name": "Wujiadian",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "C"
+   ]
+  },
+  {
+   "name": "Xi'an Bridge",
+   "lines": [
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xiaochengzi Street",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xiaonan",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xinglongpu",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xinming Jie",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yatai Overpass",
+   "lines": [
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yatai Zuqiu Jidi",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yikuang Street",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yinghua Jie",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yisheng Street",
+   "lines": [
+    "Station (North)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yitong River",
+   "lines": [
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhinong Dajie",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhongdongdashichang",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zishan Road",
+   "lines": [
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "伪满皇宫",
+   "lines": [
+    "Station (North)",
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "兴安路",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "兴顺路",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "南湖公园",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "省税务局",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "第一汽车制造厂",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "芙蓉桥",
+   "lines": [
+    "Puppet Regime Palace Musesum"
+   ],
+   "exits": []
+  },
+  {
+   "name": "西湖大路",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "赛得广场",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 123,
+  "stations_with_exits": 19,
+  "exits": 37,
+  "lines": 7,
+  "routes": 11,
+  "entrance_candidates": 53
+ }
+}

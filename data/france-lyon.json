@@ -1,0 +1,356 @@
+{
+ "country": "France",
+ "city": "Lyon",
+ "bbox": [
+  45.7,
+  4.8,
+  45.8,
+  4.9
+ ],
+ "stations": [
+  {
+   "name": "Ampère - Victor Hugo",
+   "lines": [
+    "Line A"
+   ],
+   "exits": [
+    "Ascenseur TCL N°271",
+    "Ascenseur TCL N°272"
+   ]
+  },
+  {
+   "name": "Bellecour",
+   "lines": [
+    "Line A",
+    "Line D"
+   ],
+   "exits": [
+    "Ascenseur TCL N°264",
+    "Ascenseur TCL N°265"
+   ]
+  },
+  {
+   "name": "Brotteaux",
+   "lines": [
+    "Line B"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Charpennes - Charles Hernu (Ligne A)",
+   "lines": [
+    "Line A",
+    "Line B"
+   ],
+   "exits": [
+    "Ascenseur TCL N°211",
+    "Ascenseur TCL N°212"
+   ]
+  },
+  {
+   "name": "Charpennes - Charles Hernu (Ligne B)",
+   "lines": [
+    "Line A",
+    "Line B"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Cordeliers",
+   "lines": [
+    "Line A"
+   ],
+   "exits": [
+    "Ascenseur TCL N°251"
+   ]
+  },
+  {
+   "name": "Croix-Paquet",
+   "lines": [
+    "Line C"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Croix-Rousse",
+   "lines": [
+    "Line C"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Cuire",
+   "lines": [
+    "Line C"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Flachet - Alain Gilles",
+   "lines": [
+    "Line A"
+   ],
+   "exits": [
+    "Ascenseur TCL N°182"
+   ]
+  },
+  {
+   "name": "Foch",
+   "lines": [
+    "Line A"
+   ],
+   "exits": [
+    "Ascenseur TCL N°231",
+    "Ascenseur TCL N°232"
+   ]
+  },
+  {
+   "name": "Gare d'Oullins",
+   "lines": [
+    "Line B"
+   ],
+   "exits": [
+    "Gare d'Oullins - Ascenseur TCL"
+   ]
+  },
+  {
+   "name": "Gare de Vaise - Gérard Collomb",
+   "lines": [
+    "Line D"
+   ],
+   "exits": [
+    "Ascenseur TCL N°848",
+    "Ascenseur TCL N°???",
+    "Gare de Vaise - Ascenseur TCL"
+   ]
+  },
+  {
+   "name": "Gare Part-Dieu - Vivier Merle",
+   "lines": [
+    "Line B"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Garibaldi",
+   "lines": [
+    "Line D"
+   ],
+   "exits": [
+    "Ascenseur TCL N°772"
+   ]
+  },
+  {
+   "name": "Gorge de Loup",
+   "lines": [
+    "Line D"
+   ],
+   "exits": [
+    "Ascenseur TCL N°821",
+    "Ascenseur TCL N°822"
+   ]
+  },
+  {
+   "name": "Grange Blanche",
+   "lines": [
+    "Line D"
+   ],
+   "exits": [
+    "Ascenseur TCL N°741",
+    "Ascenseur TCL N°742",
+    "Ascenseur TCL N°743"
+   ]
+  },
+  {
+   "name": "Gratte-Ciel",
+   "lines": [
+    "Line A"
+   ],
+   "exits": [
+    "Ascenseur TCL N°191",
+    "Ascenseur TCL N°192"
+   ]
+  },
+  {
+   "name": "Guillotière - Gabriel Péri",
+   "lines": [
+    "Line D"
+   ],
+   "exits": [
+    "Ascenseur TCL N°793"
+   ]
+  },
+  {
+   "name": "Hénon",
+   "lines": [
+    "Line C"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hôtel de Ville - Louis Pradel",
+   "lines": [
+    "Line A",
+    "Line C"
+   ],
+   "exits": [
+    "Ascenseur TCL N°241"
+   ]
+  },
+  {
+   "name": "Jean Macé",
+   "lines": [
+    "Line B"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Laennec",
+   "lines": [
+    "Line D"
+   ],
+   "exits": [
+    "Ascenseur TCL N°731",
+    "Ascenseur TCL N°732"
+   ]
+  },
+  {
+   "name": "Masséna",
+   "lines": [
+    "Line A"
+   ],
+   "exits": [
+    "Ascenseur TCL N°221",
+    "Ascenseur TCL N°222"
+   ]
+  },
+  {
+   "name": "Mermoz - Pinel",
+   "lines": [
+    "Line D"
+   ],
+   "exits": [
+    "Ascenseur TCL N°722",
+    "Mermoz Pinel"
+   ]
+  },
+  {
+   "name": "Monplaisir - Lumière",
+   "lines": [
+    "Line D"
+   ],
+   "exits": [
+    "Ascenseur TCL N°751",
+    "Ascenseur TCL N°752"
+   ]
+  },
+  {
+   "name": "Oullins Centre",
+   "lines": [
+    "Line B"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Parilly",
+   "lines": [
+    "Line D"
+   ],
+   "exits": [
+    "Ascenseur TCL N°711",
+    "Ascenseur TCL N°712"
+   ]
+  },
+  {
+   "name": "Perrache",
+   "lines": [
+    "Line A"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Place Guichard - Bourse du Travail",
+   "lines": [
+    "Line B"
+   ],
+   "exits": []
+  },
+  {
+   "name": "République - Villeurbanne",
+   "lines": [
+    "Line A"
+   ],
+   "exits": [
+    "Ascenseur TCL N°201",
+    "Ascenseur TCL N°202"
+   ]
+  },
+  {
+   "name": "Saint-Genis-Laval Hôpital Lyon Sud",
+   "lines": [
+    "Line B"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sans Souci",
+   "lines": [
+    "Line D"
+   ],
+   "exits": [
+    "Ascenseur TCL N°761",
+    "Ascenseur TCL N°762"
+   ]
+  },
+  {
+   "name": "Saxe - Gambetta",
+   "lines": [
+    "Line D"
+   ],
+   "exits": [
+    "Ascenseur TCL N°443"
+   ]
+  },
+  {
+   "name": "Stade de Gerland—Le LOU",
+   "lines": [
+    "Line B"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Valmy",
+   "lines": [
+    "Line D"
+   ],
+   "exits": [
+    "Ascenseur TCL N°832",
+    "place Ferber"
+   ]
+  },
+  {
+   "name": "Vieux Lyon - Cathédrale Saint-Jean",
+   "lines": [
+    "Line D"
+   ],
+   "exits": [
+    "Ascenseur TCL N°811"
+   ]
+  },
+  {
+   "name": "Vénissieux",
+   "lines": [
+    "Line D"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 38,
+  "stations_with_exits": 24,
+  "exits": 42,
+  "lines": 4,
+  "routes": 9,
+  "entrance_candidates": 180
+ }
+}

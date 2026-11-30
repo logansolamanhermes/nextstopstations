@@ -1,0 +1,196 @@
+{
+ "country": "India",
+ "city": "Kochi",
+ "bbox": [
+  9.9,
+  76.2,
+  10.1,
+  76.4
+ ],
+ "stations": [
+  {
+   "name": "Ambattukavu",
+   "lines": [
+    "Aluva"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Changampuzha Park",
+   "lines": [
+    "Aluva"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Cochin University",
+   "lines": [
+    "Aluva"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Companypady",
+   "lines": [
+    "Aluva"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Edappally",
+   "lines": [
+    "Aluva"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Elamkulam",
+   "lines": [
+    "Aluva"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ernakulam South",
+   "lines": [
+    "Aluva"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "InfoPark I Station",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "JLN Stadium",
+   "lines": [
+    "Aluva"
+   ],
+   "exits": [
+    "JLSD"
+   ]
+  },
+  {
+   "name": "Kadavanthra",
+   "lines": [
+    "Aluva"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kalamassery Town",
+   "lines": [
+    "Aluva"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kaloor",
+   "lines": [
+    "Aluva"
+   ],
+   "exits": [
+    "KALR"
+   ]
+  },
+  {
+   "name": "M. G. Road",
+   "lines": [
+    "Aluva"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Maharaja's College",
+   "lines": [
+    "Aluva"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Muttom",
+   "lines": [
+    "Aluva"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Palarivattom",
+   "lines": [
+    "Aluva"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pathadipalam",
+   "lines": [
+    "Aluva"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pettah",
+   "lines": [
+    "Aluva"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pulinchodu",
+   "lines": [
+    "Aluva"
+   ],
+   "exits": []
+  },
+  {
+   "name": "SN Junction",
+   "lines": [
+    "Aluva"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Thrippunithura Terminal",
+   "lines": [
+    "Aluva"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Thykoodam",
+   "lines": [
+    "Aluva"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Town Hall",
+   "lines": [
+    "Aluva"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Vadakkekotta",
+   "lines": [
+    "Aluva"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 24,
+  "stations_with_exits": 5,
+  "exits": 5,
+  "lines": 1,
+  "routes": 2,
+  "entrance_candidates": 6
+ }
+}

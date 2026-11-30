@@ -1,0 +1,218 @@
+{
+ "country": "Italy",
+ "city": "Naples",
+ "bbox": [
+  40.83,
+  14.2,
+  40.88,
+  14.3
+ ],
+ "stations": [
+  {
+   "name": "Arco Mirelli",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Chiaia - Monte di Dio",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Colli Aminei",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dante",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Duomo",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Garibaldi",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gianturco",
+   "lines": [
+    "Line 12",
+    "Line 13",
+    "Line 14"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Materdei",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Medaglie d'Oro",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mergellina",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Montedonzelli",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Municipio",
+   "lines": [
+    "Line 1",
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Museo",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Napoli Centro Direzionale",
+   "lines": [
+    "Line 1",
+    "Line 7",
+    "Line 9"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Napoli Garibaldi",
+   "lines": [
+    "Line 7",
+    "Line 9",
+    "Line 12",
+    "Line 13",
+    "Line 14"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Napoli Porta Nolana",
+   "lines": [
+    "Line 7",
+    "Line 9",
+    "Line 12",
+    "Line 13",
+    "Line 14"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Poggioreale",
+   "lines": [
+    "Line 7",
+    "Line 9"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Policlinico",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "Policlinico Linea 1"
+   ]
+  },
+  {
+   "name": "Quattro Giornate",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rione Alto",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Salvator Rosa",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "San Pasquale",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Toledo",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "Montecalvario (Toledo)"
+   ]
+  },
+  {
+   "name": "Tribunale",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Università",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Vanvitelli",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 26,
+  "stations_with_exits": 2,
+  "exits": 2,
+  "lines": 7,
+  "routes": 9,
+  "entrance_candidates": 58
+ }
+}

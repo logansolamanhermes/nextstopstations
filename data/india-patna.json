@@ -1,0 +1,62 @@
+{
+ "country": "India",
+ "city": "Patna",
+ "bbox": [
+  25.55,
+  85.05,
+  25.65,
+  85.2
+ ],
+ "stations": [
+  {
+   "name": "Bhootnath",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Khemnichak",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Malahi Pakri",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Patliputra Bus Terminal",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rajendra Nagar Station",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Zero Mile",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 6,
+  "stations_with_exits": 1,
+  "exits": 1,
+  "lines": 1,
+  "routes": 2,
+  "entrance_candidates": 1
+ }
+}

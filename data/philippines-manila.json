@@ -1,0 +1,112 @@
+{
+ "country": "Philippines",
+ "city": "Manila",
+ "bbox": [
+  14.55,
+  120.95,
+  14.68,
+  121.08
+ ],
+ "stations": [
+  {
+   "name": "Anonas",
+   "lines": [
+    "Manila"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Araneta Center - Cubao",
+   "lines": [
+    "MRT Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Camp Aguinaldo",
+   "lines": [
+    "Manila"
+   ],
+   "exits": []
+  },
+  {
+   "name": "East Avenue",
+   "lines": [
+    "Manila"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kalayaan Avenue",
+   "lines": [
+    "Manila"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Katipunan",
+   "lines": [
+    "LRT Line 2"
+   ],
+   "exits": [
+    "Katipunan North Entrance",
+    "Katipunan South Entrance"
+   ]
+  },
+  {
+   "name": "North Avenue",
+   "lines": [
+    "Manila"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ortigas",
+   "lines": [
+    "Manila"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Quezon Avenue",
+   "lines": [
+    "Manila",
+    "MRT Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Quezon Memorial Circle",
+   "lines": [],
+   "exits": []
+  },
+  {
+   "name": "Shaw Boulevard",
+   "lines": [
+    "Manila",
+    "MRT Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tandang Sora",
+   "lines": [
+    "Manila"
+   ],
+   "exits": []
+  },
+  {
+   "name": "University Avenue",
+   "lines": [],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 13,
+  "stations_with_exits": 1,
+  "exits": 2,
+  "lines": 3,
+  "routes": 7,
+  "entrance_candidates": 12
+ }
+}

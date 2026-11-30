@@ -1,0 +1,260 @@
+{
+ "country": "South Korea",
+ "city": "Gimpo",
+ "bbox": [
+  37.56,
+  126.8,
+  37.66,
+  126.9
+ ],
+ "stations": [
+  {
+   "name": "Airport Market",
+   "lines": [
+    "Seoul Subway Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Banghwa",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Daegok",
+   "lines": [
+    "Seoul Metro Line 3",
+    "Seoul Metropolitan Subway Seohae Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Gaehwasan",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Gayang",
+   "lines": [
+    "Seoul Subway Line 9",
+    "Seoul Subway Line 9 Express Train"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ]
+  },
+  {
+   "name": "Gimpo Int'l Airport",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 9",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 9 Express Train",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Hwajeong",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Magok",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Magongnaru",
+   "lines": [
+    "Seoul Subway Line 9",
+    "Seoul Subway Line 9 Express Train"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Samsong",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Sinbanghwa",
+   "lines": [
+    "Seoul Subway Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Songjeong",
+   "lines": [
+    "서울 지하철 5호선",
+    "Seoul Subway Line 5",
+    "Seoul Subway Line 5 Banghwa",
+    "Seoul Subway Line 5 Sangil-dong",
+    "Seoul Subway Line 5 Hanam Geomdansan"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Wondang",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Wonheung",
+   "lines": [
+    "Seoul Metro Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "World Cup Stadium",
+   "lines": [
+    "Seoul Subway Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Yangcheon Hyanggyo",
+   "lines": [
+    "Seoul Subway Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 16,
+  "stations_with_exits": 16,
+  "exits": 87,
+  "lines": 10,
+  "routes": 11,
+  "entrance_candidates": 102
+ }
+}

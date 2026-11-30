@@ -1,0 +1,205 @@
+{
+ "country": "Spain",
+ "city": "Bilbao",
+ "bbox": [
+  43.25,
+  -2.95,
+  43.28,
+  -2.9
+ ],
+ "stations": [
+  {
+   "name": "Abando",
+   "lines": [
+    "L2 Basauri → Kabiezes",
+    "L2 Kabiezes → Basauri",
+    "L1 Etxebarri → Plentzia",
+    "L1 Plentzia → Etxebarri",
+    "L1 Etxebarri → Ibarbengoa",
+    "L1 Ibarbengoa → Etxebarri",
+    "L1 Etxebarri → Larrabasterra",
+    "L1 Larrabasterra → Etxebarri"
+   ],
+   "exits": [
+    "Berastegi",
+    "Gran Vía",
+    "Renfe"
+   ]
+  },
+  {
+   "name": "Basarrate",
+   "lines": [
+    "L2 Basauri → Kabiezes",
+    "L2 Kabiezes → Basauri",
+    "L1 Etxebarri → Plentzia",
+    "L1 Plentzia → Etxebarri",
+    "L1 Etxebarri → Ibarbengoa",
+    "L1 Ibarbengoa → Etxebarri",
+    "L1 Etxebarri → Larrabasterra",
+    "L1 Larrabasterra → Etxebarri"
+   ],
+   "exits": [
+    "Ascensor Iturriaga"
+   ]
+  },
+  {
+   "name": "Deustu",
+   "lines": [
+    "L2 Basauri → Kabiezes",
+    "L2 Kabiezes → Basauri",
+    "L1 Etxebarri → Plentzia",
+    "L1 Plentzia → Etxebarri",
+    "L1 Etxebarri → Ibarbengoa",
+    "L1 Ibarbengoa → Etxebarri",
+    "L1 Etxebarri → Larrabasterra",
+    "L1 Larrabasterra → Etxebarri"
+   ],
+   "exits": [
+    "Iruña",
+    "Lehendakari Agirre"
+   ]
+  },
+  {
+   "name": "Indautxu",
+   "lines": [
+    "L2 Basauri → Kabiezes",
+    "L2 Kabiezes → Basauri",
+    "L1 Etxebarri → Plentzia",
+    "L1 Plentzia → Etxebarri",
+    "L1 Etxebarri → Ibarbengoa",
+    "L1 Ibarbengoa → Etxebarri",
+    "L1 Etxebarri → Larrabasterra",
+    "L1 Larrabasterra → Etxebarri"
+   ],
+   "exits": [
+    "Areilza",
+    "Urquijo"
+   ]
+  },
+  {
+   "name": "Matiko",
+   "lines": [
+    "L3"
+   ],
+   "exits": [
+    "16",
+    "Plaza del Funicular"
+   ]
+  },
+  {
+   "name": "Moyua",
+   "lines": [
+    "L2 Basauri → Kabiezes",
+    "L2 Kabiezes → Basauri",
+    "L1 Etxebarri → Plentzia",
+    "L1 Plentzia → Etxebarri",
+    "L1 Etxebarri → Ibarbengoa",
+    "L1 Ibarbengoa → Etxebarri",
+    "L1 Etxebarri → Larrabasterra",
+    "L1 Larrabasterra → Etxebarri"
+   ],
+   "exits": [
+    "Diputación",
+    "Elcano",
+    "Ercilla"
+   ]
+  },
+  {
+   "name": "Santimami / San Mamés",
+   "lines": [
+    "L2 Basauri → Kabiezes",
+    "L2 Kabiezes → Basauri",
+    "L1 Etxebarri → Plentzia",
+    "L1 Plentzia → Etxebarri",
+    "L1 Etxebarri → Ibarbengoa",
+    "L1 Ibarbengoa → Etxebarri",
+    "L1 Etxebarri → Larrabasterra",
+    "L1 Larrabasterra → Etxebarri"
+   ],
+   "exits": [
+    "Luis Briñas",
+    "Sabino Arana",
+    "Torres Quevedo"
+   ]
+  },
+  {
+   "name": "Santutxu",
+   "lines": [
+    "L2 Basauri → Kabiezes",
+    "L2 Kabiezes → Basauri",
+    "L1 Etxebarri → Plentzia",
+    "L1 Plentzia → Etxebarri",
+    "L1 Etxebarri → Ibarbengoa",
+    "L1 Ibarbengoa → Etxebarri",
+    "L1 Etxebarri → Larrabasterra",
+    "L1 Larrabasterra → Etxebarri"
+   ],
+   "exits": [
+    "Karmelo",
+    "Zabalbide"
+   ]
+  },
+  {
+   "name": "Txurdinaga",
+   "lines": [
+    "L3"
+   ],
+   "exits": [
+    "Ascensor Txurdinaga",
+    "Gabriel Aresti",
+    "Gurena"
+   ]
+  },
+  {
+   "name": "Uribarri",
+   "lines": [
+    "L3"
+   ],
+   "exits": [
+    "Ascensor Uribarri",
+    "C Uribarri",
+    "Eskolako Landa",
+    "San Valentín de Berriotxoa",
+    "Zumalakarregi"
+   ]
+  },
+  {
+   "name": "Zazpikaleak / Casco Viejo",
+   "lines": [
+    "L3",
+    "L2 Basauri → Kabiezes",
+    "L2 Kabiezes → Basauri",
+    "L1 Etxebarri → Plentzia",
+    "L1 Plentzia → Etxebarri",
+    "L1 Etxebarri → Ibarbengoa",
+    "L1 Ibarbengoa → Etxebarri",
+    "L1 Etxebarri → Larrabasterra",
+    "L1 Larrabasterra → Etxebarri"
+   ],
+   "exits": [
+    "Begoña",
+    "San Nikolas",
+    "Unamuno"
+   ]
+  },
+  {
+   "name": "Zurbaranbarri",
+   "lines": [
+    "L3"
+   ],
+   "exits": [
+    "Ascensor Zurbaranbarri",
+    "Vía Vieja de Lezama",
+    "Zumaia"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 12,
+  "stations_with_exits": 12,
+  "exits": 32,
+  "lines": 9,
+  "routes": 10,
+  "entrance_candidates": 36
+ }
+}

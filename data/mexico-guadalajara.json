@@ -1,0 +1,27 @@
+{
+ "country": "Mexico",
+ "city": "Guadalajara",
+ "bbox": [
+  20.65,
+  -103.4,
+  20.72,
+  -103.3
+ ],
+ "stations": [
+  {
+   "name": "Independencia",
+   "lines": [
+    "Tren Ligero Linea 3"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 1,
+  "stations_with_exits": 0,
+  "exits": 0,
+  "lines": 1,
+  "routes": 3,
+  "entrance_candidates": 17
+ }
+}

@@ -1,0 +1,356 @@
+{
+ "country": "China",
+ "city": "Luoyang",
+ "bbox": [
+  34.55,
+  112.35,
+  34.75,
+  112.55
+ ],
+ "stations": [
+  {
+   "name": "Balitang",
+   "lines": [
+    "Luoyang Subway Line 2"
+   ],
+   "exits": [
+    "C",
+    "D",
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "name": "Citizens' Home",
+   "lines": [
+    "Luoyang Subway Line 2"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "D",
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "name": "Erqiao Road",
+   "lines": [
+    "Luoyang Subway Line 2"
+   ],
+   "exits": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "C"
+   ]
+  },
+  {
+   "name": "Guohua Road",
+   "lines": [
+    "Luoyang Subway Line 2"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Jiefang Road",
+   "lines": [
+    "Luoyang Subway Line 1",
+    "Luoyang Subway Line 2"
+   ],
+   "exits": [
+    "B",
+    "E1",
+    "F1",
+    "F2"
+   ]
+  },
+  {
+   "name": "Kaiyuan Lake",
+   "lines": [
+    "Luoyang Subway Line 2"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Lijingmen station",
+   "lines": [
+    "Luoyang Subway Line 1"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Longmen High-Speed Railway Station",
+   "lines": [
+    "Luoyang Subway Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Luoyang Railway Station",
+   "lines": [
+    "Luoyang Subway Line 2"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Luoyigucheng",
+   "lines": [
+    "Luoyang Subway Line 1"
+   ],
+   "exits": [
+    "A1",
+    "A3",
+    "B"
+   ]
+  },
+  {
+   "name": "Mangling",
+   "lines": [
+    "Luoyang Subway Line 2"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Mudan Bridge",
+   "lines": [
+    "Luoyang Subway Line 2"
+   ],
+   "exits": [
+    "C1",
+    "C2",
+    "C3",
+    "C4"
+   ]
+  },
+  {
+   "name": "Qilihe",
+   "lines": [
+    "Luoyang Subway Line 1"
+   ],
+   "exits": [
+    "A",
+    "D"
+   ]
+  },
+  {
+   "name": "Shachang Road",
+   "lines": [
+    "Luoyang Subway Line 2"
+   ],
+   "exits": [
+    "E"
+   ]
+  },
+  {
+   "name": "Shanghai Market",
+   "lines": [
+    "Luoyang Subway Line 1"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Shijiawan",
+   "lines": [
+    "Luoyang Subway Line 1"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Sports Center",
+   "lines": [
+    "Luoyang Subway Line 2"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "B6",
+    "C1",
+    "C2"
+   ]
+  },
+  {
+   "name": "Sui-Tang Botanical Garden",
+   "lines": [
+    "Luoyang Subway Line 2"
+   ],
+   "exits": [
+    "B1",
+    "B2",
+    "B3"
+   ]
+  },
+  {
+   "name": "Tawan",
+   "lines": [
+    "Luoyang Subway Line 1"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Wangcheng Park",
+   "lines": [
+    "Luoyang Subway Line 1"
+   ],
+   "exits": [
+    "C1",
+    "C2",
+    "D"
+   ]
+  },
+  {
+   "name": "Wenbo Park",
+   "lines": [
+    "Luoyang Subway Line 2"
+   ],
+   "exits": [
+    "B1",
+    "B2"
+   ]
+  },
+  {
+   "name": "Xingluo Lake",
+   "lines": [
+    "Luoyang Subway Line 2"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Yangwan",
+   "lines": [
+    "Luoyang Subway Line 1"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Yingtianmen Station",
+   "lines": [
+    "Luoyang Subway Line 1"
+   ],
+   "exits": [
+    "B",
+    "C1",
+    "C2"
+   ]
+  },
+  {
+   "name": "启明南路·河南省洛阳正骨医院",
+   "lines": [
+    "Luoyang Subway Line 1"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "周王城广场",
+   "lines": [
+    "Luoyang Subway Line 1"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "夹马营",
+   "lines": [
+    "Luoyang Subway Line 1"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "武汉路",
+   "lines": [
+    "Luoyang Subway Line 1"
+   ],
+   "exits": [
+    "A",
+    "C1",
+    "C2",
+    "D"
+   ]
+  },
+  {
+   "name": "牡丹广场",
+   "lines": [
+    "Luoyang Subway Line 1"
+   ],
+   "exits": [
+    "B",
+    "C1",
+    "C2",
+    "D"
+   ]
+  },
+  {
+   "name": "长安路",
+   "lines": [
+    "Luoyang Subway Line 1"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "E"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 30,
+  "stations_with_exits": 29,
+  "exits": 96,
+  "lines": 2,
+  "routes": 2,
+  "entrance_candidates": 134
+ }
+}

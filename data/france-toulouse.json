@@ -1,0 +1,170 @@
+{
+ "country": "France",
+ "city": "Toulouse",
+ "bbox": [
+  43.58,
+  1.4,
+  43.62,
+  1.48
+ ],
+ "stations": [
+  {
+   "name": "Arènes",
+   "lines": [
+    "A: Balma-Gramont - Basso Cambo",
+    "A: Basso Cambo - Balma-Gramont"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Canal du Midi",
+   "lines": [
+    "Line B"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Capitole",
+   "lines": [
+    "A: Balma-Gramont - Basso Cambo",
+    "A: Basso Cambo - Balma-Gramont"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Carmes",
+   "lines": [
+    "Line B"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Compans-Caffarelli",
+   "lines": [
+    "Line B"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Esquirol",
+   "lines": [
+    "A: Balma-Gramont - Basso Cambo",
+    "A: Basso Cambo - Balma-Gramont"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fontaine Lestang",
+   "lines": [
+    "A: Balma-Gramont - Basso Cambo",
+    "A: Basso Cambo - Balma-Gramont"
+   ],
+   "exits": []
+  },
+  {
+   "name": "François Verdier",
+   "lines": [
+    "Line B"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jean Jaurès",
+   "lines": [
+    "Line B",
+    "A: Balma-Gramont - Basso Cambo",
+    "A: Basso Cambo - Balma-Gramont"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jeanne d'Arc",
+   "lines": [
+    "Line B"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jolimont",
+   "lines": [
+    "A: Balma-Gramont - Basso Cambo",
+    "A: Basso Cambo - Balma-Gramont"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Marengo-SNCF",
+   "lines": [
+    "A: Balma-Gramont - Basso Cambo",
+    "A: Basso Cambo - Balma-Gramont"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mermoz",
+   "lines": [
+    "A: Balma-Gramont - Basso Cambo",
+    "A: Basso Cambo - Balma-Gramont"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Palais de Justice",
+   "lines": [
+    "Line B"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Patte d'Oie",
+   "lines": [
+    "A: Balma-Gramont - Basso Cambo",
+    "A: Basso Cambo - Balma-Gramont"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Roseraie",
+   "lines": [
+    "A: Balma-Gramont - Basso Cambo",
+    "A: Basso Cambo - Balma-Gramont"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Saint-Agne SNCF",
+   "lines": [
+    "Line B"
+   ],
+   "exits": [
+    "stop_area:SA_1045"
+   ]
+  },
+  {
+   "name": "Saint-Cyprien – République",
+   "lines": [
+    "A: Balma-Gramont - Basso Cambo",
+    "A: Basso Cambo - Balma-Gramont"
+   ],
+   "exits": [
+    "Saint-Cyprien - République",
+    "stop_area:SA_27"
+   ]
+  },
+  {
+   "name": "Saint-Michel - Marcel Langer",
+   "lines": [
+    "Line B"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 19,
+  "stations_with_exits": 2,
+  "exits": 3,
+  "lines": 3,
+  "routes": 4,
+  "entrance_candidates": 62
+ }
+}
