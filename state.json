@@ -377,32 +377,32 @@
   "scope": "area"
  },
  "China|Hong Kong": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
    "area: 162st/23ln ok (162 in 160-175)"
   ],
-  "seconds": 164,
-  "status": "failed",
+  "seconds": 433,
+  "status": "ok",
   "stats": {
    "stations": 162,
    "stations_with_line": 162,
-   "exits": 0,
+   "exits": 524,
    "lines": 23
   },
   "scope": "area",
   "note": "requeued: 0 exits (stale-mirror entrance query)"
  },
  "China|Nanjing": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
    "area: 292st/17ln ok"
   ],
-  "seconds": 714,
-  "status": "failed",
+  "seconds": 682,
+  "status": "ok",
   "stats": {
    "stations": 292,
    "stations_with_line": 292,
-   "exits": 0,
+   "exits": 264,
    "lines": 17
   },
   "scope": "area",

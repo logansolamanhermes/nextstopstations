@@ -12,7 +12,13 @@
     "MTR Tsuen Wan Line",
     "South Island Line"
    ],
-   "exits": []
+   "exits": [
+    "B",
+    "C1",
+    "C2",
+    "E",
+    "F"
+   ]
   },
   {
    "name": "Affluence",
@@ -27,21 +33,50 @@
    "lines": [
     "Airport Express"
    ],
-   "exits": []
+   "exits": [
+    "B",
+    "C",
+    "F",
+    "G"
+   ]
   },
   {
    "name": "AsiaWorld-Expo",
    "lines": [
     "Airport Express"
    ],
-   "exits": []
+   "exits": [
+    "B"
+   ]
   },
   {
    "name": "Austin",
    "lines": [
     "MTR Tuen Ma Line"
    ],
-   "exits": []
+   "exits": [
+    "B",
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "C",
+    "D",
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "E",
+    "F",
+    "G",
+    "H",
+    "J",
+    "K1",
+    "K2",
+    "K4",
+    "L"
+   ]
   },
   {
    "name": "Butterfly",
@@ -57,7 +92,15 @@
    "lines": [
     "MTR Island Line"
    ],
-   "exits": []
+   "exits": [
+    "D",
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "F1",
+    "F2"
+   ]
   },
   {
    "name": "Central",
@@ -65,21 +108,39 @@
     "MTR Island Line",
     "MTR Tsuen Wan Line"
    ],
-   "exits": []
+   "exits": [
+    "B",
+    "D1",
+    "D2",
+    "F",
+    "G",
+    "H",
+    "J1",
+    "K"
+   ]
   },
   {
    "name": "Chai Wan",
    "lines": [
     "MTR Island Line"
    ],
-   "exits": []
+   "exits": [
+    "B",
+    "D",
+    "E"
+   ]
   },
   {
    "name": "Che Kung Temple",
    "lines": [
     "MTR Tuen Ma Line"
    ],
-   "exits": []
+   "exits": [
+    "A",
+    "B",
+    "D",
+    "F"
+   ]
   },
   {
    "name": "Chestwood",
@@ -94,7 +155,14 @@
    "lines": [
     "MTR Tsuen Wan Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "A3",
+    "B",
+    "C1",
+    "C2"
+   ]
   },
   {
    "name": "Ching Chung",
@@ -110,7 +178,13 @@
    "lines": [
     "MTR Kwun Tong Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "A3",
+    "B",
+    "C2"
+   ]
   },
   {
    "name": "Choy Yee Bridge",
@@ -147,7 +221,11 @@
    "lines": [
     "MTR Tuen Ma Line"
    ],
-   "exits": []
+   "exits": [
+    "A",
+    "B",
+    "D"
+   ]
   },
   {
    "name": "Diamond Hill",
@@ -155,7 +233,13 @@
     "MTR Kwun Tong Line",
     "MTR Tuen Ma Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "B",
+    "C1",
+    "C2"
+   ]
   },
   {
    "name": "Disneyland Resort",
@@ -169,14 +253,31 @@
    "lines": [
     "MTR Tuen Ma Line"
    ],
-   "exits": []
+   "exits": [
+    "J1",
+    "J2",
+    "K",
+    "L1",
+    "N1",
+    "N3",
+    "P1",
+    "P2",
+    "P3"
+   ]
   },
   {
    "name": "Exhibition Centre",
    "lines": [
     "MTR East Rail Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "A3",
+    "B1",
+    "B2",
+    "B3"
+   ]
   },
   {
    "name": "Fanling",
@@ -184,7 +285,12 @@
     "East Rail Line",
     "MTR East Rail Line"
    ],
-   "exits": []
+   "exits": [
+    "A2",
+    "A3",
+    "B",
+    "C"
+   ]
   },
   {
    "name": "Fo Tan",
@@ -192,14 +298,21 @@
     "East Rail Line",
     "MTR East Rail Line"
    ],
-   "exits": []
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
   },
   {
    "name": "Fortress Hill",
    "lines": [
     "MTR Island Line"
    ],
-   "exits": []
+   "exits": [
+    "A",
+    "B"
+   ]
   },
   {
    "name": "Fung Nin Road",
@@ -243,7 +356,12 @@
    "lines": [
     "MTR Tseung Kwan O Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "B1",
+    "B2"
+   ]
   },
   {
    "name": "Hang Mei Tsuen",
@@ -266,21 +384,33 @@
    "lines": [
     "MTR Tuen Ma Line"
    ],
-   "exits": []
+   "exits": [
+    "A",
+    "B",
+    "C"
+   ]
   },
   {
    "name": "Hin Keng",
    "lines": [
     "MTR Tuen Ma Line"
    ],
-   "exits": []
+   "exits": [
+    "A"
+   ]
   },
   {
    "name": "HKU",
    "lines": [
     "MTR Island Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1"
+   ]
   },
   {
    "name": "Ho Man Tin",
@@ -288,7 +418,14 @@
     "MTR Kwun Tong Line",
     "MTR Tuen Ma Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "A3",
+    "B",
+    "B1",
+    "B2"
+   ]
   },
   {
    "name": "Ho Tin",
@@ -296,7 +433,11 @@
     "Line 507",
     "Line 751"
    ],
-   "exits": []
+   "exits": [
+    "E",
+    "F1",
+    "F2"
+   ]
   },
   {
    "name": "Hoh Fuk Tong",
@@ -321,7 +462,15 @@
     "Airport Express",
     "Tung Chung Line"
    ],
-   "exits": []
+   "exits": [
+    "A",
+    "B1",
+    "B2",
+    "C",
+    "D",
+    "E",
+    "F"
+   ]
   },
   {
    "name": "Hong Lok Road",
@@ -339,7 +488,14 @@
     "MTR East Rail Line",
     "MTR Tuen Ma Line"
    ],
-   "exits": []
+   "exits": [
+    "A2",
+    "A3",
+    "D1",
+    "D2",
+    "D3",
+    "D6"
+   ]
   },
   {
    "name": "Hung Shui Kiu",
@@ -357,21 +513,35 @@
    "lines": [
     "MTR Tsuen Wan Line"
    ],
-   "exits": []
+   "exits": [
+    "B1",
+    "B2",
+    "C1",
+    "C2",
+    "E"
+   ]
   },
   {
    "name": "Kai Tak",
    "lines": [
     "MTR Tuen Ma Line"
    ],
-   "exits": []
+   "exits": [
+    "B1",
+    "B2",
+    "C",
+    "D"
+   ]
   },
   {
    "name": "Kam Sheung Road",
    "lines": [
     "MTR Tuen Ma Line"
    ],
-   "exits": []
+   "exits": [
+    "B",
+    "C"
+   ]
   },
   {
    "name": "Kei Lun",
@@ -386,7 +556,11 @@
    "lines": [
     "MTR Island Line"
    ],
-   "exits": []
+   "exits": [
+    "A",
+    "B",
+    "C"
+   ]
   },
   {
    "name": "Kin On",
@@ -410,14 +584,24 @@
     "Airport Express",
     "Tung Chung Line"
    ],
-   "exits": []
+   "exits": [
+    "C",
+    "C1",
+    "C2",
+    "D1",
+    "D2",
+    "E4",
+    "E5"
+   ]
   },
   {
    "name": "Kowloon Bay",
    "lines": [
     "MTR Kwun Tong Line"
    ],
-   "exits": []
+   "exits": [
+    "C"
+   ]
   },
   {
    "name": "Kowloon Tong",
@@ -426,35 +610,80 @@
     "MTR East Rail Line",
     "MTR Kwun Tong Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "B",
+    "C1",
+    "C2",
+    "D",
+    "E",
+    "F",
+    "G1",
+    "G2",
+    "H"
+   ]
   },
   {
    "name": "Kwai Fong",
    "lines": [
     "MTR Tsuen Wan Line"
    ],
-   "exits": []
+   "exits": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ]
   },
   {
    "name": "Kwai Hing",
    "lines": [
     "MTR Tsuen Wan Line"
    ],
-   "exits": []
+   "exits": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ]
   },
   {
    "name": "Kwun Tong",
    "lines": [
     "MTR Kwun Tong Line"
    ],
-   "exits": []
+   "exits": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "B1",
+    "B2",
+    "B3",
+    "C",
+    "C1",
+    "C2",
+    "C3",
+    "D",
+    "D1",
+    "D3",
+    "D4"
+   ]
   },
   {
    "name": "Lai Chi Kok",
    "lines": [
     "MTR Tsuen Wan Line"
    ],
-   "exits": []
+   "exits": [
+    "B1",
+    "B2",
+    "D1",
+    "D2",
+    "D3",
+    "D4"
+   ]
   },
   {
    "name": "Lai King",
@@ -462,7 +691,13 @@
     "MTR Tsuen Wan Line",
     "Tung Chung Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "A3",
+    "B",
+    "C"
+   ]
   },
   {
    "name": "Lam Tei",
@@ -480,14 +715,23 @@
    "lines": [
     "MTR Kwun Tong Line"
    ],
-   "exits": []
+   "exits": [
+    "B",
+    "C",
+    "D1",
+    "D2"
+   ]
   },
   {
    "name": "Lei Tung",
    "lines": [
     "South Island Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "B"
+   ]
   },
   {
    "name": "Leung King",
@@ -513,7 +757,11 @@
    "lines": [
     "MTR East Rail Line"
    ],
-   "exits": []
+   "exits": [
+    "A",
+    "A1",
+    "A2"
+   ]
   },
   {
    "name": "Locwood",
@@ -529,14 +777,21 @@
    "lines": [
     "MTR Tseung Kwan O Line"
    ],
-   "exits": []
+   "exits": [
+    "B",
+    "C1",
+    "C2"
+   ]
   },
   {
    "name": "Lok Fu",
    "lines": [
     "MTR Kwun Tong Line"
    ],
-   "exits": []
+   "exits": [
+    "A",
+    "B"
+   ]
   },
   {
    "name": "Lok Ma Chau",
@@ -544,14 +799,24 @@
     "East Rail Line",
     "MTR East Rail Line"
    ],
-   "exits": []
+   "exits": [
+    "B"
+   ]
   },
   {
    "name": "Long Ping",
    "lines": [
     "MTR Tuen Ma Line"
    ],
-   "exits": []
+   "exits": [
+    "A",
+    "B1",
+    "B2",
+    "C",
+    "D",
+    "E",
+    "F"
+   ]
   },
   {
    "name": "Lung Mun",
@@ -567,7 +832,11 @@
    "lines": [
     "MTR Tuen Ma Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "B"
+   ]
   },
   {
    "name": "Mei Foo",
@@ -575,7 +844,14 @@
     "MTR Tsuen Wan Line",
     "MTR Tuen Ma Line"
    ],
-   "exits": []
+   "exits": [
+    "A",
+    "B",
+    "C1",
+    "C2",
+    "D",
+    "G"
+   ]
   },
   {
    "name": "Melody Garden",
@@ -602,7 +878,23 @@
     "MTR Kwun Tong Line",
     "MTR Tsuen Wan Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "D1",
+    "D2",
+    "D3",
+    "E1",
+    "E2"
+   ]
   },
   {
    "name": "Mong Kok East",
@@ -610,7 +902,11 @@
     "East Rail Line",
     "MTR East Rail Line"
    ],
-   "exits": []
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
   },
   {
    "name": "Nai Wai",
@@ -629,7 +925,13 @@
     "MTR Tuen Ma Line",
     "Tung Chung Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "B",
+    "D1",
+    "D2"
+   ]
   },
   {
    "name": "Ngan Wai",
@@ -644,7 +946,15 @@
    "lines": [
     "MTR Kwun Tong Line"
    ],
-   "exits": []
+   "exits": [
+    "B",
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6"
+   ]
   },
   {
    "name": "North Point",
@@ -652,21 +962,47 @@
     "MTR Island Line",
     "MTR Tseung Kwan O Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "B1",
+    "B2",
+    "B3",
+    "B4"
+   ]
   },
   {
    "name": "Ocean Park",
    "lines": [
     "South Island Line"
    ],
-   "exits": []
+   "exits": [
+    "B"
+   ]
   },
   {
    "name": "Olympic",
    "lines": [
     "Tung Chung Line"
    ],
-   "exits": []
+   "exits": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "D",
+    "D1",
+    "D2",
+    "D3",
+    "E"
+   ]
   },
   {
    "name": "On Ting",
@@ -694,7 +1030,15 @@
    "lines": [
     "MTR Tseung Kwan O Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "B",
+    "B1",
+    "B2",
+    "B3",
+    "C"
+   ]
   },
   {
    "name": "Prime View",
@@ -710,7 +1054,12 @@
     "MTR Kwun Tong Line",
     "MTR Tsuen Wan Line"
    ],
-   "exits": []
+   "exits": [
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+   ]
   },
   {
    "name": "Pui To",
@@ -733,21 +1082,30 @@
    "lines": [
     "MTR East Rail Line"
    ],
-   "exits": []
+   "exits": [
+    "B"
+   ]
   },
   {
    "name": "Sai Wan Ho",
    "lines": [
     "MTR Island Line"
    ],
-   "exits": []
+   "exits": [
+    "B"
+   ]
   },
   {
    "name": "Sai Ying Pun",
    "lines": [
     "MTR Island Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "B1",
+    "B2",
+    "C"
+   ]
   },
   {
    "name": "Sam Shing",
@@ -780,21 +1138,40 @@
     "East Rail Line",
     "MTR East Rail Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "B"
+   ]
   },
   {
    "name": "Sha Tin Wai",
    "lines": [
     "MTR Tuen Ma Line"
    ],
-   "exits": []
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
   },
   {
    "name": "Sham Shui Po",
    "lines": [
     "MTR Tsuen Wan Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2",
+    "D1",
+    "D2"
+   ]
   },
   {
    "name": "Shan King (North)",
@@ -815,21 +1192,43 @@
    "lines": [
     "MTR Island Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "A3",
+    "B",
+    "B1",
+    "B2",
+    "B3",
+    "C",
+    "D",
+    "D1",
+    "D2"
+   ]
   },
   {
    "name": "Shek Kip Mei",
    "lines": [
     "MTR Kwun Tong Line"
    ],
-   "exits": []
+   "exits": [
+    "A",
+    "B1",
+    "B2",
+    "C"
+   ]
   },
   {
    "name": "Shek Mun",
    "lines": [
     "MTR Tuen Ma Line"
    ],
-   "exits": []
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
   },
   {
    "name": "Shek Pai",
@@ -847,14 +1246,39 @@
     "East Rail Line",
     "MTR East Rail Line"
    ],
-   "exits": []
+   "exits": [
+    "A",
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "B",
+    "B1",
+    "B2",
+    "C",
+    "D",
+    "D1",
+    "D2",
+    "D3"
+   ]
   },
   {
    "name": "Sheung Wan",
    "lines": [
     "MTR Island Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5"
+   ]
   },
   {
    "name": "Shui Pin Wai",
@@ -888,7 +1312,17 @@
     "Line 751P",
     "MTR Tuen Ma Line"
    ],
-   "exits": []
+   "exits": [
+    "A",
+    "B1",
+    "B2",
+    "C1",
+    "C2",
+    "C3",
+    "D",
+    "E",
+    "F"
+   ]
   },
   {
    "name": "Siu Lun",
@@ -905,14 +1339,22 @@
    "lines": [
     "South Island Line"
    ],
-   "exits": []
+   "exits": [
+    "A",
+    "B",
+    "C"
+   ]
   },
   {
    "name": "Sung Wong Toi",
    "lines": [
     "MTR Tuen Ma Line"
    ],
-   "exits": []
+   "exits": [
+    "A",
+    "B1",
+    "D"
+   ]
   },
   {
    "name": "Sunny Bay",
@@ -943,7 +1385,17 @@
    "lines": [
     "MTR Island Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D1",
+    "D2",
+    "E1",
+    "E2",
+    "E3"
+   ]
   },
   {
    "name": "Tai Po Market",
@@ -951,14 +1403,21 @@
     "East Rail Line",
     "MTR East Rail Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "A3",
+    "B"
+   ]
   },
   {
    "name": "Tai Shui Hang",
    "lines": [
     "MTR Tuen Ma Line"
    ],
-   "exits": []
+   "exits": [
+    "B"
+   ]
   },
   {
    "name": "Tai Tong Road",
@@ -977,7 +1436,15 @@
     "MTR East Rail Line",
     "MTR Tuen Ma Line"
    ],
-   "exits": []
+   "exits": [
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+   ]
   },
   {
    "name": "Tai Wo",
@@ -985,14 +1452,18 @@
     "East Rail Line",
     "MTR East Rail Line"
    ],
-   "exits": []
+   "exits": [
+    "B"
+   ]
   },
   {
    "name": "Tai Wo Hau",
    "lines": [
     "MTR Tsuen Wan Line"
    ],
-   "exits": []
+   "exits": [
+    "B"
+   ]
   },
   {
    "name": "Tin Fu",
@@ -1010,7 +1481,11 @@
    "lines": [
     "MTR Island Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "B"
+   ]
   },
   {
    "name": "Tin Heng",
@@ -1056,7 +1531,14 @@
     "Line 751P",
     "MTR Tuen Ma Line"
    ],
-   "exits": []
+   "exits": [
+    "B",
+    "C",
+    "D",
+    "E1",
+    "E2",
+    "E3"
+   ]
   },
   {
    "name": "Tin Tsz",
@@ -1122,14 +1604,22 @@
     "MTR Kwun Tong Line",
     "MTR Tseung Kwan O Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "B"
+   ]
   },
   {
    "name": "To Kwa Wan",
    "lines": [
     "MTR Tuen Ma Line"
    ],
-   "exits": []
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
   },
   {
    "name": "Tong Fong Tsuen",
@@ -1157,14 +1647,44 @@
    "lines": [
     "MTR Tseung Kwan O Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C"
+   ]
   },
   {
    "name": "Tsim Sha Tsui",
    "lines": [
     "MTR Tsuen Wan Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2",
+    "D1",
+    "D2",
+    "D3",
+    "E",
+    "G",
+    "J4",
+    "J5",
+    "L1",
+    "L3",
+    "L4",
+    "L5",
+    "N1",
+    "N2",
+    "N3",
+    "N4",
+    "N5",
+    "R"
+   ]
   },
   {
    "name": "Tsing Shan Tsuen",
@@ -1190,21 +1710,47 @@
     "Airport Express",
     "Tung Chung Line"
    ],
-   "exits": []
+   "exits": [
+    "A",
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "F"
+   ]
   },
   {
    "name": "Tsuen Wan",
    "lines": [
     "MTR Tsuen Wan Line"
    ],
-   "exits": []
+   "exits": [
+    "A3",
+    "B",
+    "B1",
+    "B2",
+    "C",
+    "D"
+   ]
   },
   {
    "name": "Tsuen Wan West",
    "lines": [
     "MTR Tuen Ma Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "B1",
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "D",
+    "E1",
+    "E2"
+   ]
   },
   {
    "name": "Tuen Mun",
@@ -1214,7 +1760,16 @@
     "Line 751",
     "MTR Tuen Ma Line"
    ],
-   "exits": []
+   "exits": [
+    "A",
+    "B",
+    "C1",
+    "C2",
+    "C3",
+    "D",
+    "F1",
+    "F2"
+   ]
   },
   {
    "name": "Tuen Mun Ferry Pier",
@@ -1241,7 +1796,11 @@
    "lines": [
     "Tung Chung Line"
    ],
-   "exits": []
+   "exits": [
+    "A",
+    "B",
+    "D"
+   ]
   },
   {
    "name": "University",
@@ -1249,14 +1808,28 @@
     "East Rail Line",
     "MTR East Rail Line"
    ],
-   "exits": []
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
   },
   {
    "name": "Wan Chai",
    "lines": [
     "MTR Island Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "B1",
+    "B2",
+    "D"
+   ]
   },
   {
    "name": "Wetland Park",
@@ -1271,28 +1844,52 @@
    "lines": [
     "MTR Kwun Tong Line"
    ],
-   "exits": []
+   "exits": [
+    "B",
+    "C1",
+    "C2",
+    "D1",
+    "D2"
+   ]
   },
   {
    "name": "Wong Chuk Hang",
    "lines": [
     "South Island Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "B"
+   ]
   },
   {
    "name": "Wong Tai Sin",
    "lines": [
     "MTR Kwun Tong Line"
    ],
-   "exits": []
+   "exits": [
+    "B1",
+    "B2",
+    "B3",
+    "C1",
+    "C2",
+    "D1",
+    "D2",
+    "D3",
+    "E"
+   ]
   },
   {
    "name": "Wu Kai Sha",
    "lines": [
     "MTR Tuen Ma Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "B"
+   ]
   },
   {
    "name": "Yau Ma Tei",
@@ -1300,7 +1897,14 @@
     "MTR Kwun Tong Line",
     "MTR Tsuen Wan Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C",
+    "D"
+   ]
   },
   {
    "name": "Yau Oi",
@@ -1315,7 +1919,12 @@
     "MTR Kwun Tong Line",
     "MTR Tseung Kwan O Line"
    ],
-   "exits": []
+   "exits": [
+    "A1",
+    "A2",
+    "B1",
+    "B2"
+   ]
   },
   {
    "name": "Yuen Long",
@@ -1326,13 +1935,23 @@
     "Line 761P",
     "MTR Tuen Ma Line"
    ],
-   "exits": []
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "F",
+    "G1",
+    "G2",
+    "H",
+    "J",
+    "K"
+   ]
   }
  ],
  "stats": {
   "stations": 162,
-  "stations_with_exits": 0,
-  "exits": 0,
+  "stations_with_exits": 95,
+  "exits": 524,
   "exits_known": true,
   "lines": 23,
   "routes": 85,
