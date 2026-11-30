@@ -3,8 +3,14 @@
  "Shanghai": 508,
  "Guangzhou": 399,
  "Shenzhen": 432,
- "Hong Kong": 167,
- "Tianjin": 181,
+ "Hong Kong": [
+  160,
+  175
+ ],
+ "Tianjin": [
+  216,
+  296
+ ],
  "Chongqing": 350,
  "Chengdu": 373,
  "Wuhan": 282,

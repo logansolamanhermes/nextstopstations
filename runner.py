@@ -31,7 +31,8 @@ from cities import CITIES  # noqa: E402
 DATA = os.path.join(HERE, "data")
 STATE = os.path.join(HERE, "state.json")
 AREAS = os.path.join(HERE, "areas.json")
-REFS = os.path.join(HERE, "refs.json")
+REFS_PATH = os.path.join(HERE, "refs.json")
+REFS = {}   # loaded in main()
 MAX_ATTEMPTS = 4
 TOLERANCE = 0.35   # |extracted - official| / official
 
@@ -69,7 +70,15 @@ def validate(stats, city):
     if blank > 0.5:
         return False, f"{blank:.0%} of stations unmapped to a line"
     ref = REFS.get(city)
-    if ref and ref > 5:
+    if ref is None:
+        return True, "ok (no reference)"
+    # A reference is either a point value or [low, high] where published sources disagree.
+    if isinstance(ref, (list, tuple)):
+        low, high = ref
+        if low <= stats["stations"] <= high:
+            return True, f'ok ({stats["stations"]} in {low}-{high})'
+        return False, f'{stats["stations"]} stations outside official range {low}-{high}'
+    if ref > 5:
         diff = abs(stats["stations"] - ref) / ref
         if diff > TOLERANCE:
             return False, f'{stats["stations"]} stations vs official {ref} ({diff:.0%} off)'
@@ -108,7 +117,7 @@ def main():
     args = ap.parse_args()
 
     global REFS
-    REFS = load(REFS, {})
+    REFS = load(REFS_PATH, {})
     areas = load(AREAS, {})
     state = load(STATE, {})
 
@@ -135,9 +144,15 @@ def main():
         for country, city, bbox in queue:
             key = f"{country}|{city}"
             st = state.get(key, {"attempts": 0})
+            path_existing = os.path.join(DATA, slug(f"{country}-{city}") + ".json")
+            if st.get("status") == "ok" and os.path.exists(path_existing) and not args.retry_failed:
+                continue
             area = (areas.get(key) or {}).get("area_id")
             t0 = time.time()
             d, notes = run_city(country, city, bbox, area, st["attempts"])
+            if d and st.get("status") == "ok" and os.path.exists(path_existing) and \
+                    st.get("stats", {}).get("stations") == d["stats"]["stations"]:
+                continue
             st["attempts"] = st.get("attempts", 0) + 1
             st["last_notes"] = notes
             st["seconds"] = round(time.time() - t0)
