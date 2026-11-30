@@ -212,7 +212,7 @@ def extract(country, city, area_id=None, bbox=None):
                         continue
                     clusters[i].setdefault("exits", set()).add(lab)
     except Exception as exc:  # noqa: BLE001
-        print(f"  entrances unavailable for {city}: {type(exc).__name__}", flush=True)
+        print(f"  entrances unavailable for {city}: {type(exc).__name__}: {exc}", flush=True)
 
     out = [{"name": c["name"], "lines": sorted(c["lines"], key=natural_key),
             "exits": sorted(c.get("exits", set()), key=natural_key)} for c in clusters]

@@ -10,3 +10,25 @@ Shenzhen           OK   380st  22ln  1177ex [area] 193s
 Hong Kong          --  ['area: 162st/23ln 162 stations vs official 99 (64% off)', 'bbox: 477st/38ln 477 stations vs official 99 (382% off)'] (929s)
 Macau              OK    15st   3ln    17ex [area] 604s
 Tianjin            --  ['area: 255st/13ln 255 stations vs official 181 (41% off)', 'bbox: 245st/12ln 245 stations vs official 181 (35% off)'] (622s)
+Chongqing          OK   302st  20ln   290ex [area] 217s
+Chengdu            OK   369st  19ln   451ex [area] 416s
+Wuhan              OK   296st  13ln   157ex [area] 189s
+  entrances unavailable for Nanjing: TypeError
+Nanjing            OK   292st  17ln     0ex [area] 968s
+Hangzhou           OK   306st  13ln   856ex [area] 262s
+Suzhou             OK   286st   9ln   219ex [area] 558s
+  entrances unavailable for Xi'an: TypeError
+Xi'an              OK   262st  14ln     0ex [area] 1184s
+Zhengzhou          OK   232st  14ln   248ex [area] 165s
+Changsha           OK   160st  12ln   438ex [area] 606s
+Shenyang           OK   145st   6ln    64ex [area] 205s
+Harbin             OK    73st   4ln   110ex [area] 259s
+Dalian             OK   112st   7ln   224ex [area] 198s
+Qingdao            OK   179st   9ln   273ex [area] 255s
+Jinan              OK    91st   5ln    80ex [bbox] 954s
+Fuzhou             OK   106st   8ln    96ex [area] 168s
+Xiamen             OK    92st   5ln    13ex [bbox] 741s
+Kunming            OK   104st   6ln    83ex [area] 587s
+Nanning            OK    95st   5ln    97ex [area] 217s
+Guiyang            OK    93st   4ln    42ex [area] 183s
+Lanzhou            OK    26st   2ln    36ex [area] 254s

@@ -16,6 +16,7 @@ Failures are parked with an attempt counter and retried on later passes; a city 
 abandoned only after MAX_ATTEMPTS, and abandonment is recorded with the reason.
 """
 import argparse
+import fcntl
 import glob
 import json
 import os
@@ -35,6 +36,55 @@ REFS_PATH = os.path.join(HERE, "refs.json")
 REFS = {}   # loaded in main()
 MAX_ATTEMPTS = 4
 TOLERANCE = 0.35   # |extracted - official| / official
+LOCK = os.path.join(HERE, ".runner.lock")
+_LOCK_FH = None    # keep the fd open for the life of the process
+
+
+def acquire_lock():
+    """Take the single-writer lock. Returns (ok, holder_pid).
+
+    state.json is held in memory and rewritten whole via os.replace(), so two
+    runners on the same queue silently clobber each other's results. Only one
+    runner may write at a time; a second invocation reports and exits.
+    """
+    global _LOCK_FH
+    fh = open(LOCK, "a+")
+    try:
+        fcntl.flock(fh, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except OSError:
+        fh.seek(0)
+        holder = fh.read().strip() or "unknown"
+        fh.close()
+        return False, holder
+    fh.seek(0)
+    fh.truncate()
+    fh.write(str(os.getpid()))
+    fh.flush()
+    _LOCK_FH = fh
+    return True, str(os.getpid())
+
+
+def other_runner_pids():
+    """PIDs of any other live `runner.py` on this queue (legacy, unlocked ones too)."""
+    found = []
+    for entry in os.listdir("/proc"):
+        if not entry.isdigit() or int(entry) == os.getpid():
+            continue
+        try:
+            with open(f"/proc/{entry}/cmdline", "rb") as fh:
+                argv = fh.read().split(b"\0")
+        except OSError:
+            continue
+        if any(a.endswith(b"runner.py") for a in argv) and b"metro-exits" in _cwd_of(entry):
+            found.append(int(entry))
+    return found
+
+
+def _cwd_of(pid):
+    try:
+        return os.readlink(f"/proc/{pid}/cwd").encode()
+    except OSError:
+        return b""
 
 
 def slug(s):
@@ -116,6 +166,15 @@ def main():
     ap.add_argument("--passes", type=int, default=6)
     args = ap.parse_args()
 
+    locked, holder = acquire_lock()
+    others = [p for p in other_runner_pids() if int(holder) != p] if locked else []
+    if not locked or others:
+        live = others or ([int(holder)] if holder.isdigit() else [])
+        print(f"another runner is already working this queue (pid "
+              f"{', '.join(map(str, live)) or holder}); not starting a second writer",
+              flush=True)
+        return 0
+
     global REFS
     REFS = load(REFS_PATH, {})
     areas = load(AREAS, {})
@@ -148,6 +207,9 @@ def main():
             if st.get("status") == "ok" and os.path.exists(path_existing) and not args.retry_failed:
                 continue
             area = (areas.get(key) or {}).get("area_id")
+            # refs.json is edited between runs; reload per city so a long pass does
+            # not validate later cities against references that have since changed.
+            REFS = load(REFS_PATH, {})
             t0 = time.time()
             d, notes = run_city(country, city, bbox, area, st["attempts"])
             if d and st.get("status") == "ok" and os.path.exists(path_existing) and \

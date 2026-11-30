@@ -75,14 +75,13 @@
   "scope": "area"
  },
  "China|Hong Kong": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
    "area: 162st/23ln 162 stations vs official 99 (64% off)",
    "bbox: 477st/38ln 477 stations vs official 99 (382% off)"
   ],
   "seconds": 929,
-  "status": "failed",
-  "note": "re-queued after reference correction (ranges)"
+  "status": "failed"
  },
  "Macau|Macau": {
   "attempts": 1,
@@ -100,13 +99,284 @@
   "scope": "area"
  },
  "China|Tianjin": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
    "area: 255st/13ln 255 stations vs official 181 (41% off)",
    "bbox: 245st/12ln 245 stations vs official 181 (35% off)"
   ],
   "seconds": 622,
-  "status": "failed",
-  "note": "re-queued after reference correction (ranges)"
+  "status": "failed"
+ },
+ "China|Chongqing": {
+  "attempts": 1,
+  "last_notes": [
+   "area: 302st/20ln ok"
+  ],
+  "seconds": 217,
+  "status": "ok",
+  "stats": {
+   "stations": 302,
+   "stations_with_line": 302,
+   "exits": 290,
+   "lines": 20
+  },
+  "scope": "area"
+ },
+ "China|Chengdu": {
+  "attempts": 1,
+  "last_notes": [
+   "area: 369st/19ln ok"
+  ],
+  "seconds": 416,
+  "status": "ok",
+  "stats": {
+   "stations": 369,
+   "stations_with_line": 369,
+   "exits": 451,
+   "lines": 19
+  },
+  "scope": "area"
+ },
+ "China|Wuhan": {
+  "attempts": 1,
+  "last_notes": [
+   "area: 296st/13ln ok"
+  ],
+  "seconds": 189,
+  "status": "ok",
+  "stats": {
+   "stations": 296,
+   "stations_with_line": 296,
+   "exits": 157,
+   "lines": 13
+  },
+  "scope": "area"
+ },
+ "China|Hangzhou": {
+  "attempts": 1,
+  "last_notes": [
+   "area: 306st/13ln ok"
+  ],
+  "seconds": 262,
+  "status": "ok",
+  "stats": {
+   "stations": 306,
+   "stations_with_line": 306,
+   "exits": 856,
+   "lines": 13
+  },
+  "scope": "area"
+ },
+ "China|Suzhou": {
+  "attempts": 1,
+  "last_notes": [
+   "area: 286st/9ln ok"
+  ],
+  "seconds": 558,
+  "status": "ok",
+  "stats": {
+   "stations": 286,
+   "stations_with_line": 286,
+   "exits": 219,
+   "lines": 9
+  },
+  "scope": "area"
+ },
+ "China|Zhengzhou": {
+  "attempts": 1,
+  "last_notes": [
+   "area: 232st/14ln ok"
+  ],
+  "seconds": 165,
+  "status": "ok",
+  "stats": {
+   "stations": 232,
+   "stations_with_line": 232,
+   "exits": 248,
+   "lines": 14
+  },
+  "scope": "area"
+ },
+ "China|Changsha": {
+  "attempts": 1,
+  "last_notes": [
+   "area: 160st/12ln ok"
+  ],
+  "seconds": 606,
+  "status": "ok",
+  "stats": {
+   "stations": 160,
+   "stations_with_line": 160,
+   "exits": 438,
+   "lines": 12
+  },
+  "scope": "area"
+ },
+ "China|Shenyang": {
+  "attempts": 1,
+  "last_notes": [
+   "area: 145st/6ln ok"
+  ],
+  "seconds": 205,
+  "status": "ok",
+  "stats": {
+   "stations": 145,
+   "stations_with_line": 145,
+   "exits": 64,
+   "lines": 6
+  },
+  "scope": "area"
+ },
+ "China|Harbin": {
+  "attempts": 1,
+  "last_notes": [
+   "area: 73st/4ln ok"
+  ],
+  "seconds": 259,
+  "status": "ok",
+  "stats": {
+   "stations": 73,
+   "stations_with_line": 73,
+   "exits": 110,
+   "lines": 4
+  },
+  "scope": "area"
+ },
+ "China|Dalian": {
+  "attempts": 1,
+  "last_notes": [
+   "area: 112st/7ln ok"
+  ],
+  "seconds": 198,
+  "status": "ok",
+  "stats": {
+   "stations": 112,
+   "stations_with_line": 112,
+   "exits": 224,
+   "lines": 7
+  },
+  "scope": "area"
+ },
+ "China|Qingdao": {
+  "attempts": 1,
+  "last_notes": [
+   "area: 179st/9ln ok"
+  ],
+  "seconds": 255,
+  "status": "ok",
+  "stats": {
+   "stations": 179,
+   "stations_with_line": 179,
+   "exits": 273,
+   "lines": 9
+  },
+  "scope": "area"
+ },
+ "China|Jinan": {
+  "attempts": 1,
+  "last_notes": [
+   "area: 131st/8ln 131 stations vs official 76 (72% off)",
+   "bbox: 91st/5ln ok"
+  ],
+  "seconds": 954,
+  "status": "ok",
+  "stats": {
+   "stations": 91,
+   "stations_with_line": 91,
+   "exits": 80,
+   "lines": 5
+  },
+  "scope": "bbox"
+ },
+ "China|Fuzhou": {
+  "attempts": 1,
+  "last_notes": [
+   "area: 106st/8ln ok"
+  ],
+  "seconds": 168,
+  "status": "ok",
+  "stats": {
+   "stations": 106,
+   "stations_with_line": 106,
+   "exits": 96,
+   "lines": 8
+  },
+  "scope": "area"
+ },
+ "China|Xiamen": {
+  "attempts": 1,
+  "last_notes": [
+   "area failed: TypeError",
+   "bbox: 92st/5ln ok"
+  ],
+  "seconds": 741,
+  "status": "ok",
+  "stats": {
+   "stations": 92,
+   "stations_with_line": 92,
+   "exits": 13,
+   "lines": 5
+  },
+  "scope": "bbox"
+ },
+ "China|Kunming": {
+  "attempts": 1,
+  "last_notes": [
+   "area: 104st/6ln ok"
+  ],
+  "seconds": 587,
+  "status": "ok",
+  "stats": {
+   "stations": 104,
+   "stations_with_line": 104,
+   "exits": 83,
+   "lines": 6
+  },
+  "scope": "area"
+ },
+ "China|Nanning": {
+  "attempts": 1,
+  "last_notes": [
+   "area: 95st/5ln ok"
+  ],
+  "seconds": 217,
+  "status": "ok",
+  "stats": {
+   "stations": 95,
+   "stations_with_line": 95,
+   "exits": 97,
+   "lines": 5
+  },
+  "scope": "area"
+ },
+ "China|Guiyang": {
+  "attempts": 1,
+  "last_notes": [
+   "area: 93st/4ln ok"
+  ],
+  "seconds": 183,
+  "status": "ok",
+  "stats": {
+   "stations": 93,
+   "stations_with_line": 93,
+   "exits": 42,
+   "lines": 4
+  },
+  "scope": "area"
+ },
+ "China|Lanzhou": {
+  "attempts": 1,
+  "last_notes": [
+   "area: 26st/2ln ok"
+  ],
+  "seconds": 254,
+  "status": "ok",
+  "stats": {
+   "stations": 26,
+   "stations_with_line": 26,
+   "exits": 36,
+   "lines": 2
+  },
+  "scope": "area"
  }
 }

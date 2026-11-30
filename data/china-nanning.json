@@ -1,0 +1,826 @@
+{
+ "country": "China",
+ "city": "Nanning",
+ "scope": "area",
+ "area_id": 3602775778,
+ "stations": [
+  {
+   "name": "Advanced Business Park",
+   "lines": [
+    "Line 3, Nanning",
+    "Line 4"
+   ],
+   "exits": [
+    "L"
+   ]
+  },
+  {
+   "name": "Anji Coach Station",
+   "lines": [
+    "Line 2, Nanning",
+    "Line 3, Nanning"
+   ],
+   "exits": [
+    "B",
+    "D",
+    "E",
+    "F"
+   ]
+  },
+  {
+   "name": "ASEAN Business District",
+   "lines": [
+    "Line 1, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "BAICANGLING",
+   "lines": [
+    "Line 1, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "BAIHUALING",
+   "lines": [
+    "Line 1, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Beihubei Road",
+   "lines": [
+    "Line 3, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Beihunan Lu",
+   "lines": [
+    "Line 5, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Binhu Road",
+   "lines": [
+    "Line 3, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Changgang Road",
+   "lines": [
+    "Line 3, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Chaoyang Square",
+   "lines": [
+    "Line 1, Nanning",
+    "Line 2, Nanning"
+   ],
+   "exits": [
+    "D",
+    "F",
+    "I"
+   ]
+  },
+  {
+   "name": "Chuangye Road",
+   "lines": [
+    "Line 3, Nanning"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Convention & Exhibition Center",
+   "lines": [
+    "Line 1, Nanning"
+   ],
+   "exits": [
+    "A",
+    "D"
+   ]
+  },
+  {
+   "name": "Dajicun",
+   "lines": [
+    "Line 3, Nanning"
+   ],
+   "exits": [
+    "A1",
+    "B"
+   ]
+  },
+  {
+   "name": "DASHATIAN",
+   "lines": [
+    "Line 2, Nanning",
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dongfeng Lu",
+   "lines": [
+    "Line 2, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dongge Road",
+   "lines": [
+    "Line 3, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Donggouling",
+   "lines": [
+    "Line 3, Nanning"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "FEILONG LU",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "FENGLING",
+   "lines": [
+    "Line 1, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "FOZILING",
+   "lines": [
+    "Line 1, Nanning"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Fujianyuan",
+   "lines": [
+    "Line 2, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Guangxi Planning Exhibition Hall",
+   "lines": [
+    "Line 3, Nanning"
+   ],
+   "exits": [
+    "D"
+   ]
+  },
+  {
+   "name": "Guangxi Sports Center East",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Guangxi Sports Center West",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Guangxi University",
+   "lines": [
+    "Line 1, Nanning",
+    "Line 5, Nanning"
+   ],
+   "exits": [
+    "B1",
+    "D",
+    "F",
+    "K"
+   ]
+  },
+  {
+   "name": "Guangxi University for Nationalities",
+   "lines": [
+    "Line 1, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "GUOKAI DADAO",
+   "lines": [
+    "Line 5, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hongyun Lu",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "HUQIU",
+   "lines": [
+    "Line 5, Nanning"
+   ],
+   "exits": [
+    "A",
+    "C"
+   ]
+  },
+  {
+   "name": "Jiangnan Coach Station",
+   "lines": [
+    "Line 2, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "JIANGNAN Park",
+   "lines": [
+    "Line 5, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "JIANGQIAO",
+   "lines": [
+    "Line 5, Nanning"
+   ],
+   "exits": [
+    "B1",
+    "B2",
+    "C"
+   ]
+  },
+  {
+   "name": "Jianshe Lu",
+   "lines": [
+    "Line 2, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "JINHU Square",
+   "lines": [
+    "Line 1, Nanning",
+    "Line 3, Nanning"
+   ],
+   "exits": [
+    "B",
+    "C1",
+    "C2",
+    "D",
+    "F1",
+    "F2",
+    "G"
+   ]
+  },
+  {
+   "name": "JINKAI LU",
+   "lines": [
+    "Line 5, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "JINQIAO Coach Station",
+   "lines": [
+    "Line 5, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jinxiang",
+   "lines": [
+    "Line 2, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jinxiang Dadao",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "C"
+   ]
+  },
+  {
+   "name": "JINYANG LU",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Keyuan Dadao",
+   "lines": [
+    "Line 3, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "LANGDONG Coach Station",
+   "lines": [
+    "Line 1, Nanning"
+   ],
+   "exits": [
+    "B",
+    "E"
+   ]
+  },
+  {
+   "name": "Langxi",
+   "lines": [
+    "Line 3, Nanning"
+   ],
+   "exits": [
+    "E",
+    "F"
+   ]
+  },
+  {
+   "name": "Lengtangcun",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "LIANGQING Bridge South",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "LIANGQINGXU",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Longgang",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Luban Lu",
+   "lines": [
+    "Line 1, Nanning"
+   ],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "MACUN",
+   "lines": [
+    "Line 1, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "MINGXIU LU",
+   "lines": [
+    "Line 2, Nanning",
+    "Line 5, Nanning"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "MINZU Square",
+   "lines": [
+    "Line 1, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "NAFU LU",
+   "lines": [
+    "Line 2, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nahong Overpass",
+   "lines": [
+    "Line 4",
+    "Line 5, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "NALICUN",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "NANHU",
+   "lines": [
+    "Line 1, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nanning College for Vocational Technology",
+   "lines": [
+    "Line 1, Nanning"
+   ],
+   "exits": [
+    "D"
+   ]
+  },
+  {
+   "name": "Nanning East Railway Station",
+   "lines": [
+    "Line 1, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nanning Museum",
+   "lines": [
+    "Line 3, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nanning No. 33 Middle School",
+   "lines": [
+    "Line 2, Nanning"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Nanning Railway Station",
+   "lines": [
+    "Line 1, Nanning",
+    "Line 2, Nanning"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "H",
+    "J"
+   ]
+  },
+  {
+   "name": "Nanning Theater",
+   "lines": [
+    "Line 2, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nanning Zoo",
+   "lines": [
+    "Line 1, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pengfei Lu",
+   "lines": [
+    "Line 1, Nanning"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "PINGLIANG Overpass",
+   "lines": [
+    "Line 2, Nanning",
+    "Line 3, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Qing'ge Road",
+   "lines": [
+    "Line 3, Nanning"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "QINGCHUAN",
+   "lines": [
+    "Line 1, Nanning"
+   ],
+   "exits": [
+    "B",
+    "C1",
+    "C2",
+    "D"
+   ]
+  },
+  {
+   "name": "Qingpingpo",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Qingxiushan",
+   "lines": [
+    "Line 3, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Qingzhu Overpass",
+   "lines": [
+    "Line 3, Nanning"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Shibu",
+   "lines": [
+    "Line 1, Nanning"
+   ],
+   "exits": [
+    "A",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "SHISHAN Park",
+   "lines": [
+    "Line 5, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shizhuling",
+   "lines": [
+    "Line 2, Nanning"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Shizitang",
+   "lines": [
+    "Line 2, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sulu",
+   "lines": [
+    "Line 2, Nanning"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Tanze",
+   "lines": [
+    "Line 2, Nanning"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Tinghong Lu",
+   "lines": [
+    "Line 2, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "TONGYUAN LU",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "WANXIANGCHENG",
+   "lines": [
+    "Line 1, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wuxiang Lake",
+   "lines": [
+    "Line 3, Nanning"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "WUXIANGLING",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "WUYI Overpass",
+   "lines": [
+    "Line 5, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xiaojicun",
+   "lines": [
+    "Line 3, Nanning",
+    "Line 5, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xijin",
+   "lines": [
+    "Line 2, Nanning"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Xinggui Road",
+   "lines": [
+    "Line 3, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "XINMIN LU",
+   "lines": [
+    "Line 1, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "XINXIU Park",
+   "lines": [
+    "Line 5, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xiufeng Road",
+   "lines": [
+    "Line 3, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "XIULING LU",
+   "lines": [
+    "Line 5, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xiuxiang",
+   "lines": [
+    "Line 2, Nanning"
+   ],
+   "exits": [
+    "C"
+   ]
+  },
+  {
+   "name": "XIXIANGTANG Coach Station",
+   "lines": [
+    "Line 1, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "YONGBING Overpass",
+   "lines": [
+    "Line 5, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yongwu Road",
+   "lines": [
+    "Line 3, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yudong",
+   "lines": [
+    "Line 2, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "YULING LU",
+   "lines": [
+    "Line 2, Nanning"
+   ],
+   "exits": []
+  },
+  {
+   "name": "YUXIANG LU",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "ZHOUJIAPO",
+   "lines": [
+    "Line 5, Nanning"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 95,
+  "stations_with_exits": 37,
+  "exits": 97,
+  "lines": 5,
+  "routes": 10,
+  "stations_with_line": 95
+ }
+}
