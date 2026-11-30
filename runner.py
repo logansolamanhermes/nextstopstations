@@ -120,6 +120,8 @@ def validate(stats, city):
     if blank > 0.5:
         return False, f"{blank:.0%} of stations unmapped to a line"
     ref = REFS.get(city)
+    if not stats.get("exits_known", True):
+        return False, "entrance query failed; exits unknown"
     if ref is None:
         return True, "ok (no reference)"
     # A reference is either a point value or [low, high] where published sources disagree.

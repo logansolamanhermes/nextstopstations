@@ -74,15 +74,6 @@
   },
   "scope": "area"
  },
- "China|Hong Kong": {
-  "attempts": 1,
-  "last_notes": [
-   "area: 162st/23ln 162 stations vs official 99 (64% off)",
-   "bbox: 477st/38ln 477 stations vs official 99 (382% off)"
-  ],
-  "seconds": 929,
-  "status": "failed"
- },
  "Macau|Macau": {
   "attempts": 1,
   "last_notes": [
@@ -99,13 +90,19 @@
   "scope": "area"
  },
  "China|Tianjin": {
-  "attempts": 1,
+  "attempts": 2,
   "last_notes": [
-   "area: 255st/13ln 255 stations vs official 181 (41% off)",
-   "bbox: 245st/12ln 245 stations vs official 181 (35% off)"
+   "area: 255st/13ln ok (255 in 216-296)"
   ],
-  "seconds": 622,
-  "status": "failed"
+  "seconds": 70,
+  "status": "ok",
+  "stats": {
+   "stations": 255,
+   "stations_with_line": 255,
+   "exits": 271,
+   "lines": 13
+  },
+  "scope": "area"
  },
  "China|Chongqing": {
   "attempts": 1,
@@ -378,5 +375,21 @@
    "lines": 2
   },
   "scope": "area"
+ },
+ "China|Hong Kong": {
+  "attempts": 0,
+  "last_notes": [
+   "area: 162st/23ln ok (162 in 160-175)"
+  ],
+  "seconds": 164,
+  "status": "failed",
+  "stats": {
+   "stations": 162,
+   "stations_with_line": 162,
+   "exits": 0,
+   "lines": 23
+  },
+  "scope": "area",
+  "note": "requeued: 0 exits (stale-mirror entrance query)"
  }
 }

@@ -38,3 +38,9 @@ queue: 216 cities
 queue: 192 cities
 
 ===== pass 1: 192 cities
+Hong Kong          OK   162st  23ln     0ex [area] 303s
+Tianjin            OK   255st  13ln   271ex [area] 70s
+queue: 191 cities
+
+===== pass 1: 191 cities
+Hong Kong          OK   162st  23ln     0ex [area] 164s

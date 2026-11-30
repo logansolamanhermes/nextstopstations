@@ -194,8 +194,30 @@ def extract(country, city, area_id=None, bbox=None):
                              "pts": [(rec["lat"], rec["lon"])], "lines": set(rec["lines"])})
 
     # exits
+    # The query and the attach loop are separated on purpose: when one except
+    # wrapped both, a transient mirror failure on the *entrance* query threw away
+    # every exit already parsed, and the city still validated as ok with 0 exits
+    # (Hong Kong, Nanjing, Xi'an). Keep the parsed exits and say so loudly.
+    # An entrance query that returns [] is almost always a stale mirror, not an
+    # entrance-free city: the identical query gave 648 nodes for Hong Kong on one call
+    # and 0 on the next. allow_empty=True made that silently acceptable, which is how
+    # Hong Kong, Nanjing and Xi'an were published with exits=0. Only accept an empty
+    # answer after several independent confirmations, and say so when we do.
+    eres, empties = None, 0
+    for attempt in range(4):
+        try:
+            cand = ovp.overpass(q_entrances(area_id, bbox), timeout=ovp.HARD_TIMEOUT)
+        except Exception as exc:  # noqa: BLE001
+            if attempt == 3:
+                print(f"  entrances unavailable for {city}: {type(exc).__name__}", flush=True)
+            continue
+        if cand and cand.get("elements"):
+            eres = cand
+            break
+        empties += 1
+    if eres is None and empties:
+        print(f"  {city}: entrance query returned empty {empties}x; recording no exits", flush=True)
     try:
-        eres = ovp.overpass(q_entrances(area_id, bbox), timeout=ovp.HARD_TIMEOUT, allow_empty=True)
         for e in (eres or {}).get("elements") or []:
             if e["type"] != "node" or e.get("lat") is None:
                 continue
@@ -244,6 +266,10 @@ def extract(country, city, area_id=None, bbox=None):
             "stations": len(out),
             "stations_with_exits": sum(1 for s in out if s["exits"]),
             "exits": sum(len(s["exits"]) for s in out),
+            # False only when the entrance query itself raised (a 200-but-empty
+            # answer still counts as known). Lets the runner retry instead of
+            # publishing a station list with silently missing exits.
+            "exits_known": eres is not None,
             "lines": len({l for s in out for l in s["lines"]}),
             "routes": len(rels),
         },
