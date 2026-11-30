@@ -162,7 +162,10 @@ def run_city(country, city, bbox, area_id, attempts):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", nargs="*")
-    ap.add_argument("--retry-failed", action="store_true")
+    ap.add_argument("--retry-failed", action="store_true",
+                    help="re-open cities whose last attempt failed (never redoes verified cities)")
+    ap.add_argument("--redo", action="store_true",
+                    help="re-extract even cities already verified")
     ap.add_argument("--passes", type=int, default=6)
     args = ap.parse_args()
 
@@ -188,7 +191,9 @@ def main():
             st = state.get(f"{country}|{city}", {})
             if st.get("status") == "abandoned":
                 continue
-            if st.get("status") == "ok" and not args.retry_failed:
+            # An ok city is done and stays done. --retry-failed only re-opens cities
+            # that failed; --redo re-extracts verified ones on purpose.
+            if st.get("status") == "ok" and not args.redo:
                 path = os.path.join(DATA, slug(f"{country}-{city}") + ".json")
                 if os.path.exists(path):
                     continue
@@ -204,7 +209,7 @@ def main():
             key = f"{country}|{city}"
             st = state.get(key, {"attempts": 0})
             path_existing = os.path.join(DATA, slug(f"{country}-{city}") + ".json")
-            if st.get("status") == "ok" and os.path.exists(path_existing) and not args.retry_failed:
+            if st.get("status") == "ok" and os.path.exists(path_existing) and not args.redo:
                 continue
             area = (areas.get(key) or {}).get("area_id")
             # refs.json is edited between runs; reload per city so a long pass does

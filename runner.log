@@ -32,3 +32,9 @@ Kunming            OK   104st   6ln    83ex [area] 587s
 Nanning            OK    95st   5ln    97ex [area] 217s
 Guiyang            OK    93st   4ln    42ex [area] 183s
 Lanzhou            OK    26st   2ln    36ex [area] 254s
+queue: 216 cities
+
+===== pass 1: 216 cities
+queue: 192 cities
+
+===== pass 1: 192 cities
