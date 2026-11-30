@@ -2099,6 +2099,7 @@
   "stations": 292,
   "stations_with_exits": 0,
   "exits": 0,
+  "exits_known": true,
   "lines": 17,
   "routes": 36,
   "stations_with_line": 292

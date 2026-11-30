@@ -391,5 +391,21 @@
   },
   "scope": "area",
   "note": "requeued: 0 exits (stale-mirror entrance query)"
+ },
+ "China|Nanjing": {
+  "attempts": 0,
+  "last_notes": [
+   "area: 292st/17ln ok"
+  ],
+  "seconds": 714,
+  "status": "failed",
+  "stats": {
+   "stations": 292,
+   "stations_with_line": 292,
+   "exits": 0,
+   "lines": 17
+  },
+  "scope": "area",
+  "note": "requeued: 0 exits (stale-mirror entrance query)"
  }
 }

@@ -1,0 +1,6 @@
+stop nodes with names: 384
+entrance elements: 0
+attached=0 no_label=0 too_far=0 name_clash=0
+nearest attachable distance: 1000000000 m
+EXIT_NEAR = 260.0
+sample tags: []
