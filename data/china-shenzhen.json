@@ -1,12 +1,8 @@
 {
  "country": "China",
  "city": "Shenzhen",
- "bbox": [
-  22.45,
-  113.8,
-  22.8,
-  114.35
- ],
+ "scope": "area",
+ "area_id": 3603464353,
  "stations": [
   {
    "name": "Ailian",
@@ -18,7 +14,7 @@
   {
    "name": "Airport",
    "lines": [
-    "Line 12"
+    "Line 11"
    ],
    "exits": [
     "B",
@@ -39,9 +35,17 @@
    ]
   },
   {
+   "name": "Airport North",
+   "lines": [
+    "Line 11",
+    "Line 20"
+   ],
+   "exits": []
+  },
+  {
    "name": "Anliang",
    "lines": [
-    "Line 12"
+    "Line 16"
    ],
    "exits": [
     "B",
@@ -53,8 +57,8 @@
    "name": "Antuo Hill",
    "lines": [
     "Line 2",
-    "Line 7",
-    "Line 8"
+    "Line 2&8",
+    "Line 7"
    ],
    "exits": [
     "B",
@@ -66,7 +70,7 @@
   {
    "name": "Aobei",
    "lines": [
-    "Line 12"
+    "Line 14"
    ],
    "exits": [
     "C",
@@ -130,7 +134,7 @@
   {
    "name": "Baiwang",
    "lines": [
-    "Line 12"
+    "Line 13"
    ],
    "exits": [
     "C",
@@ -152,7 +156,7 @@
   {
    "name": "Bantian North",
    "lines": [
-    "Line 12"
+    "Line 10"
    ],
    "exits": [
     "C",
@@ -208,7 +212,7 @@
   {
    "name": "Baolong",
    "lines": [
-    "Line 12"
+    "Line 14"
    ],
    "exits": [
     "C",
@@ -218,7 +222,7 @@
   {
    "name": "Baolong Tongle",
    "lines": [
-    "Line 12"
+    "Line 16"
    ],
    "exits": [
     "C",
@@ -237,7 +241,7 @@
   {
    "name": "Bao’an",
    "lines": [
-    "Line 12"
+    "Line 11"
    ],
    "exits": [
     "C",
@@ -247,7 +251,7 @@
   {
    "name": "Bei'er Road",
    "lines": [
-    "Line 12"
+    "Line 10"
    ],
    "exits": [
     "C"
@@ -256,7 +260,7 @@
   {
    "name": "Bihaiwan",
    "lines": [
-    "Line 12"
+    "Line 11"
    ],
    "exits": [
     "D",
@@ -264,9 +268,17 @@
    ]
   },
   {
+   "name": "Bilan",
+   "lines": [
+    "1",
+    "2"
+   ],
+   "exits": []
+  },
+  {
    "name": "Bitou",
    "lines": [
-    "Line 12"
+    "Line 11"
    ],
    "exits": [
     "A",
@@ -278,12 +290,19 @@
   {
    "name": "Biyan",
    "lines": [
-    "SIAT"
+    "Line 6 Branch"
    ],
    "exits": [
     "C",
     "D"
    ]
+  },
+  {
+   "name": "Bonded Area",
+   "lines": [
+    "Pingshan Sky Shuttle Line 1"
+   ],
+   "exits": []
   },
   {
    "name": "Buchong",
@@ -299,7 +318,8 @@
    "name": "Buji",
    "lines": [
     "Line 3",
-    "Line 12"
+    "Line 5",
+    "Line 14"
    ],
    "exits": [
     "A"
@@ -314,6 +334,13 @@
     "A",
     "D"
    ]
+  },
+  {
+   "name": "BYD North",
+   "lines": [
+    "Pingshan Sky Shuttle Line 1"
+   ],
+   "exits": []
   },
   {
    "name": "Caopu",
@@ -343,13 +370,14 @@
     "Line 4"
    ],
    "exits": [
+    "B",
     "D",
     "E1",
     "E2"
    ]
   },
   {
-   "name": "Changlingpi",
+   "name": "Changlingbei",
    "lines": [
     "Line 5"
    ],
@@ -386,20 +414,15 @@
     "Line 1",
     "Line 7",
     "Line 9",
-    "Line 12"
+    "Line 11"
    ],
    "exits": [
+    "B",
     "D1",
     "D2",
-    "F"
+    "F",
+    "J1"
    ]
-  },
-  {
-   "name": "Chestwood",
-   "lines": [
-    "Line 705"
-   ],
-   "exits": []
   },
   {
    "name": "Children's Palace",
@@ -418,9 +441,8 @@
   {
    "name": "Chiwan",
    "lines": [
-    "Line 2",
-    "Line 5",
-    "Line 8"
+    "Line 2&8",
+    "Line 5"
    ],
    "exits": [
     "B",
@@ -439,18 +461,11 @@
    ]
   },
   {
-   "name": "Chung Fu",
-   "lines": [
-    "Line 705"
-   ],
-   "exits": []
-  },
-  {
    "name": "Civic Center",
    "lines": [
     "Line 2",
-    "Line 4",
-    "Line 8"
+    "Line 2&8",
+    "Line 4"
    ],
    "exits": [
     "3",
@@ -474,6 +489,13 @@
    ]
   },
   {
+   "name": "Convention & Exhibition City",
+   "lines": [
+    "Line 20"
+   ],
+   "exits": []
+  },
+  {
    "name": "Cuizhu",
    "lines": [
     "Line 3"
@@ -485,13 +507,27 @@
    ]
   },
   {
+   "name": "Culture Center",
+   "lines": [
+    "Pingshan Sky Shuttle Line 1"
+   ],
+   "exits": []
+  },
+  {
    "name": "Da'an",
    "lines": [
-    "Line 12"
+    "Line 16"
    ],
    "exits": [
     "B"
    ]
+  },
+  {
+   "name": "Dabutou",
+   "lines": [
+    "2"
+   ],
+   "exits": []
   },
   {
    "name": "Dafen",
@@ -504,9 +540,17 @@
    ]
   },
   {
+   "name": "Dahe",
+   "lines": [
+    "1",
+    "2"
+   ],
+   "exits": []
+  },
+  {
    "name": "Dakang",
    "lines": [
-    "Line 12"
+    "Line 16"
    ],
    "exits": [
     "B",
@@ -516,7 +560,8 @@
   {
    "name": "Dameisha",
    "lines": [
-    "Line 2",
+    "Dawn Express",
+    "Line 2&8",
     "Line 8"
    ],
    "exits": [
@@ -546,7 +591,7 @@
    "name": "Dengliang",
    "lines": [
     "Line 2",
-    "Line 8"
+    "Line 2&8"
    ],
    "exits": [
     "B",
@@ -556,7 +601,7 @@
   {
    "name": "Deya Road",
    "lines": [
-    "Line 12"
+    "Line 13"
    ],
    "exits": [
     "B",
@@ -564,9 +609,16 @@
    ]
   },
   {
+   "name": "Dong'an",
+   "lines": [
+    "1"
+   ],
+   "exits": []
+  },
+  {
    "name": "Donggualing",
    "lines": [
-    "Line 12"
+    "Line 10"
    ],
    "exits": [
     "B",
@@ -577,10 +629,18 @@
    ]
   },
   {
+   "name": "Dongjiang Column Memorial Hall",
+   "lines": [
+    "Line 16"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
    "name": "Dongjiaotou",
    "lines": [
-    "Line 2",
-    "Line 8"
+    "Line 2&8"
    ],
    "exits": [
     "B"
@@ -613,7 +673,19 @@
   {
    "name": "Fenghuang Town",
    "lines": [
-    "Line 6"
+    "Line 6",
+    "Line 13"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Fuhai West",
+   "lines": [
+    "Line 12"
    ],
    "exits": [
     "B",
@@ -624,7 +696,7 @@
   {
    "name": "Fukeng",
    "lines": [
-    "Line 12"
+    "Line 16"
    ],
    "exits": [
     "A",
@@ -638,7 +710,7 @@
    "lines": [
     "Line 4",
     "Line 7",
-    "Line 12"
+    "Line 10"
    ],
    "exits": [
     "B",
@@ -665,9 +737,11 @@
   {
    "name": "Futian",
    "lines": [
+    "Dawn Express",
     "Line 2",
-    "Line 8",
-    "Line 12"
+    "Line 2&8",
+    "Line 3",
+    "Line 11"
    ],
    "exits": [
     "2a",
@@ -704,12 +778,19 @@
    "name": "Futian Checkpoint",
    "lines": [
     "Line 4",
-    "Line 12"
+    "Line 10"
    ],
    "exits": [
     "B",
     "D1"
    ]
+  },
+  {
+   "name": "Future City",
+   "lines": [
+    "Pingshan Sky Shuttle Line 1"
+   ],
+   "exits": []
   },
   {
    "name": "Fuwei",
@@ -726,13 +807,14 @@
   {
    "name": "Fuxing",
    "lines": [
-    "Line 12"
+    "Line 11"
    ],
    "exits": []
   },
   {
    "name": "Fuyong",
    "lines": [
+    "Line 11",
     "Line 12"
    ],
    "exits": [
@@ -745,7 +827,7 @@
   {
    "name": "Gangtou",
    "lines": [
-    "Line 12"
+    "Line 10"
    ],
    "exits": [
     "B",
@@ -759,7 +841,7 @@
    "name": "Gangxia",
    "lines": [
     "Line 1",
-    "Line 12"
+    "Line 10"
    ],
    "exits": [
     "9",
@@ -774,18 +856,21 @@
   {
    "name": "Gangxia North",
    "lines": [
+    "Dawn Express",
     "Line 2",
-    "Line 8",
-    "Line 12"
+    "Line 2&8",
+    "Line 10",
+    "Line 11",
+    "Line 14"
    ],
    "exits": [
     "1",
     "2a",
     "6a",
     "7",
+    "11",
     "12",
     "13",
-    "14",
     "15",
     "16",
     "17",
@@ -796,7 +881,7 @@
   {
    "name": "Gankeng",
    "lines": [
-    "Line 12"
+    "Line 10"
    ],
    "exits": [
     "B",
@@ -804,17 +889,10 @@
    ]
   },
   {
-   "name": "Ginza",
-   "lines": [
-    "Line 705"
-   ],
-   "exits": []
-  },
-  {
    "name": "Gongming Square",
    "lines": [
     "Line 6",
-    "Line 12"
+    "Line 13"
    ],
    "exits": [
     "B",
@@ -826,10 +904,11 @@
   {
    "name": "Grand Theater",
    "lines": [
+    "Dawn Express",
     "Line 1",
     "Line 2",
-    "Line 5",
-    "Line 8"
+    "Line 2&8",
+    "Line 5"
    ],
    "exits": [
     "B",
@@ -837,10 +916,17 @@
    ]
   },
   {
+   "name": "Guancheng",
+   "lines": [
+    "2"
+   ],
+   "exits": []
+  },
+  {
    "name": "Guangming",
    "lines": [
-    "SIAT",
-    "Line 6"
+    "Line 6",
+    "Line 6 Branch"
    ],
    "exits": [
     "B",
@@ -862,8 +948,8 @@
   {
    "name": "Guangmingcheng",
    "lines": [
-    "SIAT",
-    "Line 12"
+    "Line 6 Branch",
+    "Line 13"
    ],
    "exits": [
     "B"
@@ -872,7 +958,7 @@
   {
    "name": "Guangyayuan",
    "lines": [
-    "Line 12"
+    "Line 10"
    ],
    "exits": [
     "A1",
@@ -941,8 +1027,8 @@
   {
    "name": "Haishan",
    "lines": [
-    "Line 2",
-    "Line 8"
+    "Dawn Express",
+    "Line 2&8"
    ],
    "exits": [
     "C"
@@ -952,7 +1038,7 @@
    "name": "Haiyue",
    "lines": [
     "Line 2",
-    "Line 8"
+    "Line 2&8"
    ],
    "exits": [
     "B",
@@ -972,6 +1058,17 @@
    ]
   },
   {
+   "name": "Haoxiang",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
    "name": "He'ao",
    "lines": [
     "Line 3"
@@ -979,9 +1076,16 @@
    "exits": []
   },
   {
+   "name": "Hedong",
+   "lines": [
+    "2"
+   ],
+   "exits": []
+  },
+  {
    "name": "Hehua",
    "lines": [
-    "Line 12"
+    "Line 10"
    ],
    "exits": [
     "B",
@@ -993,7 +1097,11 @@
    "lines": [
     "Line 3"
    ],
-   "exits": []
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
   },
   {
    "name": "Heshuikou",
@@ -1003,9 +1111,16 @@
    "exits": []
   },
   {
+   "name": "Hexi",
+   "lines": [
+    "2"
+   ],
+   "exits": []
+  },
+  {
    "name": "Hi-Tech Central",
    "lines": [
-    "Line 12"
+    "Line 13"
    ],
    "exits": [
     "B",
@@ -1015,7 +1130,7 @@
   {
    "name": "Hi-Tech North",
    "lines": [
-    "Line 12"
+    "Line 13"
    ],
    "exits": [
     "A1",
@@ -1048,7 +1163,7 @@
   {
    "name": "Hong'ao Park",
    "lines": [
-    "Line 12"
+    "Line 13"
    ],
    "exits": [
     "B",
@@ -1059,7 +1174,7 @@
   {
    "name": "Honganwei",
    "lines": [
-    "Line 2",
+    "Line 2&8",
     "Line 8"
    ],
    "exits": [
@@ -1141,8 +1256,7 @@
   {
    "name": "Hongling South",
    "lines": [
-    "Line 9",
-    "Line 12"
+    "Line 9"
    ],
    "exits": [
     "1",
@@ -1158,7 +1272,7 @@
   {
    "name": "Hongqiao Park",
    "lines": [
-    "SIAT"
+    "Line 6 Branch"
    ],
    "exits": [
     "B",
@@ -1181,7 +1295,7 @@
    "name": "Hongshuwan",
    "lines": [
     "Line 2",
-    "Line 8"
+    "Line 2&8"
    ],
    "exits": []
   },
@@ -1189,7 +1303,7 @@
    "name": "Hongshuwan South",
    "lines": [
     "Line 9",
-    "Line 12"
+    "Line 11"
    ],
    "exits": [
     "B",
@@ -1199,9 +1313,11 @@
   {
    "name": "Houhai",
    "lines": [
+    "Dawn Express",
     "Line 2",
-    "Line 8",
-    "Line 12"
+    "Line 2&8",
+    "Line 11",
+    "Line 13"
    ],
    "exits": [
     "D1",
@@ -1233,7 +1349,7 @@
   {
    "name": "Houting",
    "lines": [
-    "Line 12"
+    "Line 11"
    ],
    "exits": [
     "A",
@@ -1241,6 +1357,27 @@
     "C",
     "D"
    ]
+  },
+  {
+   "name": "HTIP",
+   "lines": [
+    "1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "HTIP East",
+   "lines": [
+    "1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "HTIP West",
+   "lines": [
+    "1"
+   ],
+   "exits": []
   },
   {
    "name": "Huaguoshan",
@@ -1267,7 +1404,7 @@
   {
    "name": "Huanancheng",
    "lines": [
-    "Line 12"
+    "Line 10"
    ],
    "exits": [
     "B",
@@ -1277,15 +1414,17 @@
   {
    "name": "Huangbeiling",
    "lines": [
+    "Dawn Express",
     "Line 2",
-    "Line 5",
-    "Line 8"
+    "Line 2&8",
+    "Line 5"
    ],
    "exits": [
     "C",
     "D",
     "F1",
     "F2",
+    "G1",
     "G2"
    ]
   },
@@ -1295,6 +1434,7 @@
     "Line 7"
    ],
    "exits": [
+    "B",
     "D",
     "F"
    ]
@@ -1316,7 +1456,7 @@
   {
    "name": "Huanggekeng",
    "lines": [
-    "Line 12"
+    "Line 16"
    ],
    "exits": [
     "A1",
@@ -1330,7 +1470,7 @@
    "name": "Huangmugang",
    "lines": [
     "Line 7",
-    "Line 12"
+    "Line 14"
    ],
    "exits": [
     "1",
@@ -1351,17 +1491,19 @@
    ],
    "exits": [
     "B",
-    "C"
+    "C",
+    "D"
    ]
   },
   {
    "name": "Huaqiang North",
    "lines": [
     "Line 2",
-    "Line 7",
-    "Line 8"
+    "Line 2&8",
+    "Line 7"
    ],
    "exits": [
+    "7",
     "9",
     "10",
     "11",
@@ -1393,7 +1535,7 @@
    "name": "Huaqiang South",
    "lines": [
     "Line 7",
-    "Line 12"
+    "Line 11"
    ],
    "exits": [
     "B",
@@ -1404,7 +1546,7 @@
   {
    "name": "Huawei",
    "lines": [
-    "Line 12"
+    "Line 10"
    ],
    "exits": [
     "B",
@@ -1423,6 +1565,7 @@
     "1",
     "2",
     "3",
+    "4",
     "A1",
     "A2",
     "B",
@@ -1436,8 +1579,8 @@
    "name": "Hubei",
    "lines": [
     "Line 2",
-    "Line 5",
-    "Line 8"
+    "Line 2&8",
+    "Line 5"
    ],
    "exits": [
     "A",
@@ -1450,7 +1593,7 @@
   {
    "name": "Huilongpu",
    "lines": [
-    "Line 12"
+    "Line 16"
    ],
    "exits": [
     "A",
@@ -1462,7 +1605,7 @@
   {
    "name": "Jiangwei",
    "lines": [
-    "Line 12"
+    "Line 13"
    ],
    "exits": [
     "B",
@@ -1472,8 +1615,9 @@
   {
    "name": "Jingtian",
    "lines": [
+    "Dawn Express",
     "Line 2",
-    "Line 8",
+    "Line 2&8",
     "Line 9"
    ],
    "exits": [
@@ -1484,9 +1628,16 @@
    ]
   },
   {
+   "name": "Jinli",
+   "lines": [
+    "2"
+   ],
+   "exits": []
+  },
+  {
    "name": "Jinlong",
    "lines": [
-    "Line 12"
+    "Line 14"
    ],
    "exits": [
     "A",
@@ -1499,16 +1650,18 @@
   {
    "name": "Jinyuan",
    "lines": [
-    "Line 12"
+    "Line 16"
    ],
    "exits": [
+    "B",
+    "C",
     "D"
    ]
   },
   {
    "name": "Jixi",
    "lines": [
-    "Line 12"
+    "Line 16"
    ],
    "exits": [
     "A",
@@ -1524,16 +1677,29 @@
    "exits": []
   },
   {
+   "name": "Kengzi",
+   "lines": [
+    "Line 14"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
    "name": "Keyuan",
    "lines": [
     "Line 2",
-    "Line 8",
-    "Line 12"
+    "Line 2&8",
+    "Line 13"
    ],
    "exits": [
     "B",
     "C",
     "D",
+    "E1",
     "E2",
     "F"
    ]
@@ -1566,7 +1732,7 @@
   {
    "name": "Liangmao Hill",
    "lines": [
-    "Line 12"
+    "Line 10"
    ],
    "exits": [
     "B",
@@ -1591,7 +1757,7 @@
    "name": "Lianhua West",
    "lines": [
     "Line 2",
-    "Line 8"
+    "Line 2&8"
    ],
    "exits": [
     "B"
@@ -1601,7 +1767,7 @@
    "name": "Lianhuacun",
    "lines": [
     "Line 3",
-    "Line 12"
+    "Line 10"
    ],
    "exits": [
     "A1",
@@ -1617,8 +1783,9 @@
   {
    "name": "Liantang",
    "lines": [
+    "Dawn Express",
     "Line 2",
-    "Line 8"
+    "Line 2&8"
    ],
    "exits": [
     "C",
@@ -1629,7 +1796,7 @@
    "name": "Liantang Checkpoint",
    "lines": [
     "Line 2",
-    "Line 8"
+    "Line 2&8"
    ],
    "exits": [
     "A1",
@@ -1665,6 +1832,17 @@
    ]
   },
   {
+   "name": "Lisonglang",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
    "name": "Litchi Orchards",
    "lines": [
     "Line 9"
@@ -1678,7 +1856,7 @@
   {
    "name": "Liuhe",
    "lines": [
-    "Line 12"
+    "Line 16"
    ],
    "exits": [
     "A1",
@@ -1705,7 +1883,7 @@
    "name": "Liuxiandong",
    "lines": [
     "Line 5",
-    "Line 12"
+    "Line 13"
    ],
    "exits": [
     "B",
@@ -1724,7 +1902,7 @@
   {
    "name": "Liuyue North",
    "lines": [
-    "Line 12"
+    "Line 14"
    ],
    "exits": [
     "A",
@@ -1762,25 +1940,16 @@
    "exits": []
   },
   {
-   "name": "Lo Wu",
-   "lines": [],
-   "exits": [
-    "A",
-    "A1",
-    "A2"
-   ]
-  },
-  {
-   "name": "Locwood",
+   "name": "Longbei",
    "lines": [
-    "Line 705"
+    "Pingshan Sky Shuttle Line 1"
    ],
    "exits": []
   },
   {
    "name": "Longcheng Park",
    "lines": [
-    "Line 12"
+    "Line 16"
    ],
    "exits": [
     "B",
@@ -1797,7 +1966,7 @@
   {
    "name": "Longdong",
    "lines": [
-    "Line 12"
+    "Line 16"
    ],
    "exits": [
     "A1",
@@ -1844,7 +2013,7 @@
   {
    "name": "Longyuan",
    "lines": [
-    "Line 12"
+    "Line 16"
    ],
    "exits": [
     "B",
@@ -1898,7 +2067,7 @@
   {
    "name": "Luohu North",
    "lines": [
-    "Line 12"
+    "Line 14"
    ],
    "exits": [
     "F",
@@ -1908,7 +2077,7 @@
   {
    "name": "Luozu",
    "lines": [
-    "Line 12"
+    "Line 13"
    ],
    "exits": [
     "A",
@@ -1922,7 +2091,7 @@
   {
    "name": "Ma'anshan",
    "lines": [
-    "Line 12"
+    "Line 11"
    ],
    "exits": [
     "B",
@@ -1934,7 +2103,7 @@
    "name": "Maling",
    "lines": [
     "Line 9",
-    "Line 12"
+    "Line 10"
    ],
    "exits": [
     "A2",
@@ -1991,6 +2160,14 @@
    ]
   },
   {
+   "name": "Meilong North",
+   "lines": [
+    "1",
+    "2"
+   ],
+   "exits": []
+  },
+  {
    "name": "Menghai",
    "lines": [
     "Line 9"
@@ -2003,8 +2180,7 @@
   {
    "name": "Minle",
    "lines": [
-    "Line 4",
-    "Line 6"
+    "Line 4"
    ],
    "exits": [
     "A",
@@ -2038,7 +2214,7 @@
   {
    "name": "Mugu",
    "lines": [
-    "Line 12"
+    "Line 10"
    ],
    "exits": [
     "A",
@@ -2074,7 +2250,7 @@
   {
    "name": "Nankeng",
    "lines": [
-    "Line 12"
+    "Line 10"
    ],
    "exits": [
     "B",
@@ -2092,6 +2268,7 @@
   {
    "name": "Nanshan",
    "lines": [
+    "Line 11",
     "Line 12"
    ],
    "exits": [
@@ -2158,13 +2335,20 @@
   {
    "name": "Nanyue",
    "lines": [
-    "Line 12"
+    "Line 14"
    ],
    "exits": [
     "B",
     "C",
     "D"
    ]
+  },
+  {
+   "name": "Natural History Museum West",
+   "lines": [
+    "Pingshan Sky Shuttle Line 1"
+   ],
+   "exits": []
   },
   {
    "name": "Nigang",
@@ -2177,8 +2361,12 @@
   },
   {
    "name": "Niuhu",
-   "lines": [],
+   "lines": [
+    "Line 4"
+   ],
    "exits": [
+    "A",
+    "B",
     "C",
     "D"
    ]
@@ -2226,7 +2414,7 @@
   {
    "name": "Pinghu",
    "lines": [
-    "Line 12"
+    "Line 10"
    ],
    "exits": [
     "A",
@@ -2238,7 +2426,7 @@
   {
    "name": "Pinghuan",
    "lines": [
-    "Line 12"
+    "Line 16"
    ],
    "exits": [
     "A1",
@@ -2259,7 +2447,8 @@
   {
    "name": "Pingshan",
    "lines": [
-    "Line 12"
+    "Line 16",
+    "Pingshan Sky Shuttle Line 1"
    ],
    "exits": [
     "B",
@@ -2270,7 +2459,8 @@
   {
    "name": "Pingshan Center",
    "lines": [
-    "Line 12"
+    "Line 14",
+    "Pingshan Sky Shuttle Line 1"
    ],
    "exits": [
     "B"
@@ -2279,7 +2469,7 @@
   {
    "name": "Pingshan Square",
    "lines": [
-    "Line 12"
+    "Line 14"
    ],
    "exits": [
     "B",
@@ -2292,13 +2482,15 @@
   {
    "name": "Pingshanwei",
    "lines": [
-    "Line 12"
+    "Line 14",
+    "Line 16"
    ],
    "exits": [
     "B",
     "C",
     "D",
-    "E1"
+    "E1",
+    "F"
    ]
   },
   {
@@ -2330,7 +2522,7 @@
    "lines": [
     "Line 1",
     "Line 5",
-    "Line 12"
+    "Line 11"
    ],
    "exits": [
     "B1",
@@ -2374,7 +2566,7 @@
    "name": "Qiaocheng North",
    "lines": [
     "Line 2",
-    "Line 8"
+    "Line 2&8"
    ],
    "exits": [
     "B",
@@ -2384,15 +2576,25 @@
   {
    "name": "Qiaotou",
    "lines": [
-    "Line 12"
+    "Line 11"
    ],
    "exits": []
+  },
+  {
+   "name": "Qiaotou West",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
   },
   {
    "name": "Qiaoxiang",
    "lines": [
     "Line 2",
-    "Line 8"
+    "Line 2&8"
    ],
    "exits": [
     "B",
@@ -2402,6 +2604,8 @@
   {
    "name": "Qinghu",
    "lines": [
+    "1",
+    "2",
     "Line 4"
    ],
    "exits": [
@@ -2419,8 +2623,26 @@
    "exits": []
   },
   {
+   "name": "Qinghu School",
+   "lines": [
+    "1",
+    "2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Qinglong",
+   "lines": [
+    "1",
+    "2"
+   ],
+   "exits": []
+  },
+  {
    "name": "Railway Park",
-   "lines": [],
+   "lines": [
+    "Line 5"
+   ],
    "exits": [
     "B",
     "C",
@@ -2430,7 +2652,6 @@
   {
    "name": "Renmin South",
    "lines": [
-    "Line 1",
     "Line 9"
    ],
    "exits": [
@@ -2438,7 +2659,8 @@
     "A2",
     "B",
     "C",
-    "D"
+    "D",
+    "E2"
    ]
   },
   {
@@ -2467,8 +2689,7 @@
   {
    "name": "Sea World",
    "lines": [
-    "Line 2",
-    "Line 8",
+    "Line 2&8",
     "Line 12"
    ],
    "exits": [
@@ -2477,6 +2698,27 @@
     "F",
     "G",
     "H"
+   ]
+  },
+  {
+   "name": "Shabo",
+   "lines": [
+    "Line 16"
+   ],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Shahao",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
    ]
   },
   {
@@ -2497,7 +2739,7 @@
   {
    "name": "Shajing",
    "lines": [
-    "Line 12"
+    "Line 11"
    ],
    "exits": [
     "B1",
@@ -2529,7 +2771,7 @@
   {
    "name": "Shangcun",
    "lines": [
-    "Line 12"
+    "Line 13"
    ],
    "exits": [
     "B"
@@ -2545,7 +2787,7 @@
   {
    "name": "Shangjing",
    "lines": [
-    "Line 12"
+    "Line 16"
    ],
    "exits": [
     "B",
@@ -2556,7 +2798,7 @@
   {
    "name": "Shanglilang",
    "lines": [
-    "Line 12"
+    "Line 10"
    ],
    "exits": [
     "B",
@@ -2614,7 +2856,7 @@
    "name": "Shangwu",
    "lines": [
     "Line 6",
-    "Line 12"
+    "Line 13"
    ],
    "exits": [
     "B",
@@ -2626,10 +2868,20 @@
    ]
   },
   {
+   "name": "Shatian",
+   "lines": [
+    "Line 14"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
    "name": "Shatoujiao",
    "lines": [
-    "Line 2",
-    "Line 8"
+    "Line 2&8"
    ],
    "exits": [
     "A1",
@@ -2652,8 +2904,7 @@
   {
    "name": "Shekou Port",
    "lines": [
-    "Line 2",
-    "Line 8"
+    "Line 2&8"
    ],
    "exits": [
     "C",
@@ -2663,7 +2914,7 @@
   {
    "name": "Shengping",
    "lines": [
-    "Line 12"
+    "Line 16"
    ],
    "exits": [
     "A",
@@ -2676,7 +2927,7 @@
    "name": "Shenkang",
    "lines": [
     "Line 2",
-    "Line 8"
+    "Line 2&8"
    ],
    "exits": [
     "B",
@@ -2686,7 +2937,7 @@
   {
    "name": "Shenwai Senior Campus",
    "lines": [
-    "Line 2",
+    "Line 2&8",
     "Line 8"
    ],
    "exits": []
@@ -2716,7 +2967,7 @@
   {
    "name": "Shenzhen Bay Checkpoint",
    "lines": [
-    "Line 12"
+    "Line 13"
    ],
    "exits": []
   },
@@ -2744,11 +2995,12 @@
    "name": "Shenzhen University",
    "lines": [
     "Line 1",
-    "Line 12"
+    "Line 13"
    ],
    "exits": [
     "A1",
     "A2",
+    "A3",
     "C",
     "D",
     "F",
@@ -2771,39 +3023,70 @@
    ]
   },
   {
-   "name": "Sheung Shui",
+   "name": "Shenzhen World",
    "lines": [
-    "East Rail Line"
+    "Line 12",
+    "Line 20"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shenzhen World North",
+   "lines": [
+    "Line 12",
+    "Line 20"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shenzhen World South",
+   "lines": [
+    "Line 20"
    ],
    "exits": [
     "A",
+    "C"
+   ]
+  },
+  {
+   "name": "Shigu",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
     "A1",
     "A2",
-    "A3",
-    "A4",
     "B",
-    "B1",
-    "B2",
     "C",
-    "D",
     "D1",
     "D2",
     "D3"
    ]
   },
   {
-   "name": "Shigu",
+   "name": "Shiji Square",
    "lines": [
-    "Line 12"
+    "2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shijiaotou",
+   "lines": [
+    "2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shijing",
+   "lines": [
+    "Line 16"
    ],
    "exits": [
-    "A1",
-    "A2",
+    "A",
     "B",
     "C",
-    "D1",
-    "D2",
-    "D3"
+    "D"
    ]
   },
   {
@@ -2822,7 +3105,7 @@
   {
    "name": "Shiyaling",
    "lines": [
-    "Line 12"
+    "Line 14"
    ],
    "exits": [
     "A1",
@@ -2837,7 +3120,7 @@
   {
    "name": "Shiyan",
    "lines": [
-    "Line 12"
+    "Line 13"
    ],
    "exits": [
     "B",
@@ -2857,6 +3140,7 @@
     "B2",
     "B3",
     "B4",
+    "B6",
     "C",
     "D"
    ]
@@ -2865,14 +3149,14 @@
    "name": "Shuanglong",
    "lines": [
     "Line 3",
-    "Line 12"
+    "Line 16"
    ],
    "exits": []
   },
   {
    "name": "Shuangyong Street",
    "lines": [
-    "Line 12"
+    "Line 10"
    ],
    "exits": [
     "B1",
@@ -2892,8 +3176,7 @@
   {
    "name": "Shuiwan",
    "lines": [
-    "Line 2",
-    "Line 8"
+    "Line 2&8"
    ],
    "exits": [
     "C",
@@ -2926,7 +3209,7 @@
   {
    "name": "Silian",
    "lines": [
-    "Line 12"
+    "Line 14"
    ],
    "exits": [
     "B",
@@ -2939,13 +3222,16 @@
    "name": "Songgang",
    "lines": [
     "Line 6",
+    "Line 11",
     "Line 12"
    ],
    "exits": [
     "C",
     "D",
     "E",
-    "F"
+    "F",
+    "H",
+    "L"
    ]
   },
   {
@@ -2987,12 +3273,25 @@
    ]
   },
   {
+   "name": "SUAT",
+   "lines": [
+    "Line 6 Branch"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "C1",
+    "C2"
+   ]
+  },
+  {
    "name": "Sun Yat-sen University",
    "lines": [
-    "SIAT"
+    "Line 6 Branch"
    ],
    "exits": [
     "B",
+    "C",
     "D",
     "F",
     "G"
@@ -3026,6 +3325,7 @@
     "Line 7"
    ],
    "exits": [
+    "B",
     "D",
     "E"
    ]
@@ -3045,7 +3345,7 @@
   {
    "name": "Talent Park",
    "lines": [
-    "Line 12"
+    "Line 13"
    ],
    "exits": [
     "B1",
@@ -3074,7 +3374,7 @@
   {
    "name": "Tangwei",
    "lines": [
-    "Line 12"
+    "Line 11"
    ],
    "exits": [
     "B",
@@ -3107,14 +3407,23 @@
    ]
   },
   {
-   "name": "Terminal 3",
-   "lines": [],
-   "exits": []
+   "name": "Technology University",
+   "lines": [
+    "Line 16"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "D1",
+    "D2",
+    "D3"
+   ]
   },
   {
    "name": "Tianbei",
    "lines": [
-    "Line 3"
+    "Line 3",
+    "Line 7"
    ],
    "exits": [
     "C",
@@ -3123,74 +3432,14 @@
    ]
   },
   {
-   "name": "Tin Fu",
+   "name": "Tianxin",
    "lines": [
-    "Line 705"
+    "Line 16"
    ],
-   "exits": []
-  },
-  {
-   "name": "Tin Heng",
-   "lines": [
-    "Line 705"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Tin Sau",
-   "lines": [
-    "Line 705"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Tin Shui",
-   "lines": [
-    "Line 705"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Tin Tsz",
-   "lines": [
-    "Line 705"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Tin Wing",
-   "lines": [
-    "Line 705"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Tin Wu",
-   "lines": [
-    "Line 705"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Tin Yat",
-   "lines": [
-    "Line 705"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Tin Yiu",
-   "lines": [
-    "Line 705"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Tin Yuet",
-   "lines": [
-    "Line 705"
-   ],
-   "exits": []
+   "exits": [
+    "B",
+    "C"
+   ]
   },
   {
    "name": "Tongle South",
@@ -3225,7 +3474,8 @@
    "name": "Universiade",
    "lines": [
     "Line 3",
-    "Line 12"
+    "Line 14",
+    "Line 16"
    ],
    "exits": [
     "1",
@@ -3239,7 +3489,7 @@
   {
    "name": "Universiade Center",
    "lines": [
-    "Line 12"
+    "Line 16"
    ],
    "exits": [
     "A1",
@@ -3261,13 +3511,33 @@
   {
    "name": "Wanxia",
    "lines": [
+    "Dawn Express",
     "Line 2",
-    "Line 8"
+    "Line 2&8"
    ],
    "exits": [
     "B",
     "C",
     "D"
+   ]
+  },
+  {
+   "name": "Waterlands Resort East",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Waterlands Resort South",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "C"
    ]
   },
   {
@@ -3283,23 +3553,20 @@
    ]
   },
   {
-   "name": "Wenti Park",
-   "lines": [],
-   "exits": []
-  },
-  {
-   "name": "Wetland Park",
+   "name": "Wenlan",
    "lines": [
-    "Line 705"
+    "1",
+    "2"
    ],
    "exits": []
   },
   {
    "name": "Window of the World",
    "lines": [
+    "Dawn Express",
     "Line 1",
     "Line 2",
-    "Line 8"
+    "Line 2&8"
    ],
    "exits": [
     "A",
@@ -3313,7 +3580,7 @@
    "name": "Wuhe",
    "lines": [
     "Line 5",
-    "Line 12"
+    "Line 10"
    ],
    "exits": [
     "A",
@@ -3325,8 +3592,7 @@
   {
    "name": "Wutong Mountain South",
    "lines": [
-    "Line 2",
-    "Line 8"
+    "Line 2&8"
    ],
    "exits": [
     "A1",
@@ -3340,7 +3606,7 @@
   {
    "name": "Xiacun",
    "lines": [
-    "Line 12"
+    "Line 13"
    ],
    "exits": [
     "B"
@@ -3375,7 +3641,7 @@
    "name": "Xiangmei North",
    "lines": [
     "Line 2",
-    "Line 8"
+    "Line 2&8"
    ],
    "exits": [
     "B1",
@@ -3388,7 +3654,7 @@
    "name": "Xiangmi",
    "lines": [
     "Line 2",
-    "Line 8"
+    "Line 2&8"
    ],
    "exits": [
     "B",
@@ -3423,7 +3689,7 @@
    "name": "Xianhu Road",
    "lines": [
     "Line 2",
-    "Line 8"
+    "Line 2&8"
    ],
    "exits": [
     "A1",
@@ -3434,7 +3700,8 @@
   {
    "name": "Xiaomeisha",
    "lines": [
-    "Line 2",
+    "Dawn Express",
+    "Line 2&8",
     "Line 8"
    ],
    "exits": [
@@ -3462,6 +3729,13 @@
    "exits": [
     "C"
    ]
+  },
+  {
+   "name": "Xiawei",
+   "lines": [
+    "1"
+   ],
+   "exits": []
   },
   {
    "name": "Xikeng",
@@ -3551,13 +3825,25 @@
   {
    "name": "Xinhe",
    "lines": [
-    "Line 12"
+    "Line 16"
    ],
    "exits": [
     "A",
     "B",
     "C",
     "D"
+   ]
+  },
+  {
+   "name": "Xinlan",
+   "lines": [
+    "2"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D",
+    "E"
    ]
   },
   {
@@ -3575,7 +3861,7 @@
   {
    "name": "Xintangwei",
    "lines": [
-    "Line 12"
+    "Line 16"
    ],
    "exits": [
     "B",
@@ -3587,7 +3873,7 @@
    "name": "Xinxiu",
    "lines": [
     "Line 2",
-    "Line 8"
+    "Line 2&8"
    ],
    "exits": [
     "A",
@@ -3597,7 +3883,7 @@
   {
    "name": "Xinzhuang",
    "lines": [
-    "Line 12"
+    "Line 13"
    ],
    "exits": [
     "B1",
@@ -3646,7 +3932,7 @@
   {
    "name": "Xuexiang",
    "lines": [
-    "Line 12"
+    "Line 10"
    ],
    "exits": [
     "B"
@@ -3655,7 +3941,7 @@
   {
    "name": "Yabao",
    "lines": [
-    "Line 12"
+    "Line 10"
    ],
    "exits": [
     "A1",
@@ -3690,7 +3976,7 @@
    "name": "Yannan",
    "lines": [
     "Line 2",
-    "Line 8"
+    "Line 2&8"
    ],
    "exits": [
     "B",
@@ -3700,8 +3986,7 @@
   {
    "name": "Yantian Port West",
    "lines": [
-    "Line 2",
-    "Line 8"
+    "Line 2&8"
    ],
    "exits": [
     "B",
@@ -3711,7 +3996,7 @@
   {
    "name": "Yantian Road",
    "lines": [
-    "Line 2",
+    "Line 2&8",
     "Line 8"
    ],
    "exits": [
@@ -3728,13 +4013,31 @@
   {
    "name": "Yantianxu",
    "lines": [
-    "Line 2",
+    "Line 2&8",
     "Line 8"
    ],
    "exits": [
     "B",
     "C"
    ]
+  },
+  {
+   "name": "Yanzihu",
+   "lines": [
+    "Line 16"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Yanziling",
+   "lines": [
+    "Pingshan Sky Shuttle Line 1"
+   ],
+   "exits": []
   },
   {
    "name": "Yihai",
@@ -3760,7 +4063,7 @@
   {
    "name": "Yingrenshi",
    "lines": [
-    "Line 12"
+    "Line 13"
    ],
    "exits": [
     "A",
@@ -3820,7 +4123,7 @@
   {
    "name": "Yuanshan",
    "lines": [
-    "Line 12"
+    "Line 16"
    ],
    "exits": [
     "A1",
@@ -3833,7 +4136,7 @@
   {
    "name": "Yuanshan Xikeng",
    "lines": [
-    "Line 12"
+    "Line 16"
    ],
    "exits": [
     "B",
@@ -3844,7 +4147,7 @@
    "name": "Yuehaimen",
    "lines": [
     "Line 9",
-    "Line 12"
+    "Line 13"
    ],
    "exits": [
     "C",
@@ -3858,7 +4161,7 @@
   {
    "name": "Yueliang Rd",
    "lines": [
-    "Line 12"
+    "Line 13"
    ],
    "exits": [
     "C"
@@ -3867,7 +4170,7 @@
   {
    "name": "Yuyuan",
    "lines": [
-    "Line 12"
+    "Line 16"
    ],
    "exits": [
     "B",
@@ -3878,14 +4181,21 @@
   {
    "name": "Zhangbei",
    "lines": [
-    "Line 12"
+    "Line 14"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhanqian Road East",
+   "lines": [
+    "Pingshan Sky Shuttle Line 1"
    ],
    "exits": []
   },
   {
    "name": "Zhenmei",
    "lines": [
-    "SIAT"
+    "Line 6 Branch"
    ],
    "exits": [
     "A1",
@@ -3919,6 +4229,13 @@
     "E1",
     "E2"
    ]
+  },
+  {
+   "name": "Zhongxinguoji",
+   "lines": [
+    "Pingshan Sky Shuttle Line 1"
+   ],
+   "exits": []
   },
   {
    "name": "Zhucun",
@@ -3963,9 +4280,11 @@
    "exits": []
   },
   {
-   "name": "平湖",
+   "name": "溪涌",
    "lines": [
-    "Line 12"
+    "Dawn Express",
+    "Line 2&8",
+    "Line 8"
    ],
    "exits": [
     "A",
@@ -3975,23 +4294,23 @@
    ]
   },
   {
-   "name": "禾花",
+   "name": "红岭南",
    "lines": [
-    "Line 12"
+    "Line 11"
    ],
    "exits": [
-    "A",
-    "B",
-    "C"
+    "C",
+    "E",
+    "G"
    ]
   }
  ],
  "stats": {
-  "stations": 350,
-  "stations_with_exits": 309,
-  "exits": 1118,
-  "lines": 13,
-  "routes": 49,
-  "entrance_candidates": 1534
+  "stations": 380,
+  "stations_with_exits": 326,
+  "exits": 1177,
+  "lines": 22,
+  "routes": 50,
+  "stations_with_line": 380
  }
 }

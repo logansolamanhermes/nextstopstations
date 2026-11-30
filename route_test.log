@@ -1,0 +1,3 @@
+subway only, area: 294 els / 54 rels / 240 nodes (42s)
+subway only, no area (bbox): 1095 els / 84 rels / 1011 nodes (106s)
+subway+lr+mono, area: 480 els / 85 rels / 395 nodes (38s)

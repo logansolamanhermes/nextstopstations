@@ -1,0 +1,9 @@
+  routes unavailable for Hong Kong: RuntimeError
+{"stations": 117, "stations_with_exits": 45, "exits": 264, "lines": 0, "routes": 0}
+  Chegongmiao: False
+  Civic Center: False
+  Bao'an Center: False
+  Central: False
+  Admiralty: False
+  Tsuen Wan: True
+  Mong Kok: False

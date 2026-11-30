@@ -1,12 +1,8 @@
 {
  "country": "Macau",
  "city": "Macau",
- "bbox": [
-  22.05,
-  113.5,
-  22.25,
-  113.65
- ],
+ "scope": "area",
+ "area_id": 3601867188,
  "stations": [
   {
    "name": "Airport",
@@ -74,8 +70,8 @@
   {
    "name": "Lotus",
    "lines": [
-    "Taipa Line",
-    "Hengqin line"
+    "Hengqin line",
+    "Taipa Line"
    ],
    "exits": [
     "A"
@@ -137,8 +133,8 @@
   {
    "name": "Union Hospital",
    "lines": [
-    "Taipa Line",
-    "Seac Pai Van Line"
+    "Seac Pai Van Line",
+    "Taipa Line"
    ],
    "exits": [
     "B",
@@ -152,6 +148,6 @@
   "exits": 17,
   "lines": 3,
   "routes": 6,
-  "entrance_candidates": 42
+  "stations_with_line": 15
  }
 }

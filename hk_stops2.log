@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "<stdin>", line 4, in <module>
+  File "/home/ubuntu/agents/carolina/tools/metro-exits/extract_stops.py", line 147, in extract
+    rres = ovp.overpass(q_routes(area_id, bbox), timeout=ovp.HARD_TIMEOUT)
+  File "/home/ubuntu/agents/carolina/tools/metro-exits/ovp.py", line 82, in overpass
+    raise RuntimeError(f"overpass failed after {attempts} attempts: {last}")
+RuntimeError: overpass failed after 10 attempts: https://overpass.kumi.systems/api/interpreter HTTP 400

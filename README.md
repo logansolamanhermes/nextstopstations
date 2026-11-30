@@ -12,6 +12,32 @@ rapid-transit network — one row per **(line, station, exit)**.
 | `coverage.csv` | Per-city station / exit counts so a thin city reads as thin |
 | `data/` | One JSON per city: stations, their lines, their exits |
 
+## Status: rebuild in progress
+
+The first published version of this dataset had a **contamination bug**: each city was
+extracted from a **bounding box**, and the boxes overlapped. Hong Kong's rectangle ran
+north to 22.57°N, straight into Shenzhen, so its file carried 131 Shenzhen stations
+(Bao'an Center, Chegongmiao, Civic Center, Chiwan…). Nine other city pairs overlapped
+the same way: Guangzhou/Dongguan, Guangzhou/Foshan, Suzhou/Wuxi, Delhi/Gurugram,
+Delhi/Noida, Mumbai/Navi Mumbai, Tokyo/Yokohama, Seoul/Gimpo, Taipei/New Taipei.
+
+The rebuild fixes the cause:
+
+1. **Administrative area, not bbox.** Every city is clipped to its OSM
+   `boundary=administrative` relation (`area(id)`), so neighbouring networks cannot
+   leak in. `boundaries.py` resolves and caches those ids in `areas.json`.
+2. **Route membership, not proximity.** A station's line now comes from being a member
+   of that line's route relation. The previous version guessed by distance, which is
+   why Hong Kong's Central, Admiralty and Mong Kok were missing entirely — HK tags its
+   core stations as `railway=stop` route members, not `railway=station` nodes.
+3. **Validated against official counts.** `refs.json` holds the operator's published
+   station count per city with its source in `refs-sources.csv`. A city is only marked
+   `ok` when the extraction is within 35% of that number.
+
+`runner.py` works the queue unattended, retries failures up to 4 passes, and records
+every outcome in `state.json`. Cities not yet re-verified are withheld from the site
+rather than shown wrong, and the page carries a banner saying so.
+
 ## Columns
 
 `Country, City, Line, Station, Exit`

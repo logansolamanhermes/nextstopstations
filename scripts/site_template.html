@@ -112,6 +112,11 @@ td.mono{font-family:var(--mono);font-size:.82rem}
 </div></header>
 
 <main class="shell">
+  <div id="buildbanner" class="hidden" style="margin:14px 0 0;padding:10px 13px;border:1px solid #f0c36d;background:#fff8e1;border-radius:var(--r-ui);font-size:.85rem">
+    <strong>Rebuild in progress.</strong>
+    <span id="bannertext"></span>
+  </div>
+
   <div class="stats" id="stats"></div>
 
   <section id="view-browse">
@@ -201,6 +206,15 @@ const statRows = [
 ];
 $('#stats').innerHTML = statRows.map(([v, l]) => `<div class="stat"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('');
 $('#built').textContent = 'payload ' + DATA.v;
+if (DATA.status && !DATA.status.complete) {
+  $('#buildbanner').classList.remove('hidden');
+  $('#bannertext').textContent =
+    'Only ' + DATA.status.verified + ' of ' + DATA.status.total +
+    ' cities have been re-extracted from OSM and checked against an official station count. ' +
+    'Earlier versions of this page used a bounding box per city, which let neighbouring ' +
+    'networks bleed in (Hong Kong had picked up 131 Shenzhen stations). Those cities are ' +
+    'withheld rather than shown wrong.';
+}
 
 /* ---------- city index ---------- */
 const cityIndex = [];
@@ -222,7 +236,9 @@ function renderTree(filter = '') {
     const items = cities.map(ci => {
       const url = '#' + encodeURIComponent(co.c) + '/' + encodeURIComponent(ci.c);
       return `<li><div class="node" data-city="${esc(co.c)}|${esc(ci.c)}" aria-current="${location.hash === url}">`
-        + `<span class="name">${esc(ci.c)}</span><span class="bubble">${ci.n.s}</span></div></li>`;
+        + `<span class="name">${esc(ci.c)}</span>`
+        + (ci.v === false ? '<span class="pill warn" style="font-size:.6rem">unverified</span>' : '')
+        + `<span class="bubble">${ci.n.s}</span></div></li>`;
     }).join('');
     if (expanded.has(co.c) || f) {
       return `<li><div class="node" data-toggle="${esc(co.c)}"><span class="caret">▾</span>`

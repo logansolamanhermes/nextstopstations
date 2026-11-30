@@ -99,6 +99,18 @@ def write_csvs(cities):
 def main():
     cities = load()
     payload = build_payload(cities)
+    # Surface provenance: only cities re-verified against an official station count are
+    # marked verified; the rest are flagged in the UI so nobody trusts an unverified row.
+    import os as _os
+    state = json.load(open(_os.path.join(HERE, "state.json"))) if _os.path.exists(
+        _os.path.join(HERE, "state.json")) else {}
+    total = len(json.load(open(_os.path.join(HERE, "refs.json")))) if _os.path.exists(
+        _os.path.join(HERE, "refs.json")) else 216
+    verified = sum(1 for v in state.values() if v.get("status") == "ok")
+    payload["status"] = {"verified": verified, "total": total, "complete": verified >= total}
+    for co in payload["countries"]:
+        for ci in co["cities"]:
+            ci["v"] = state.get(f'{co["c"]}|{ci["c"]}', {}).get("status") == "ok"
     ps = json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
     (DOCS / "data.json").write_text(ps, encoding="utf-8")
     tpl = (HERE / "scripts" / "site_template.html").read_text(encoding="utf-8")

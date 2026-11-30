@@ -1,0 +1,11 @@
+queue: 216 cities
+
+===== pass 1: 216 cities
+Dhaka              OK    16st   1ln     1ex [area] 183s
+Beijing            OK   426st  30ln   621ex [area] 286s
+Shanghai           OK   419st  21ln  1408ex [area] 595s
+Guangzhou          OK   325st  22ln   754ex [area] 174s
+Shenzhen           OK   380st  22ln  1177ex [area] 193s
+  entrances unavailable for Hong Kong: TypeError
+Hong Kong          --  ['area: 162st/23ln 162 stations vs official 99 (64% off)', 'bbox: 477st/38ln 477 stations vs official 99 (382% off)'] (929s)
+Macau              OK    15st   3ln    17ex [area] 604s

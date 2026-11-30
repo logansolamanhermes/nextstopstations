@@ -1,0 +1,6 @@
+rels 85
+   54 ('港鐵 MTR', 'subway')
+   23 ('輕鐵 Light Rail', 'light_rail')
+   8 (None, 'light_rail')
+Shenzhen-network rels: 0
+sample SZ names: []

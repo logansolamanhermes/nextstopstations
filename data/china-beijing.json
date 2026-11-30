@@ -1,12 +1,8 @@
 {
  "country": "China",
  "city": "Beijing",
- "bbox": [
-  39.75,
-  116.2,
-  40.1,
-  116.65
- ],
+ "scope": "area",
+ "area_id": 3600912940,
  "stations": [
   {
    "name": "Agricultural Exhibition Center",
@@ -45,13 +41,12 @@
   {
    "name": "Anhuaqiao",
    "lines": [
-    "Line 8",
-    "Line 12"
+    "Line 8"
    ],
    "exits": [
     "B",
     "C",
-    "D",
+    "D2",
     "E"
    ]
   },
@@ -67,13 +62,6 @@
     "C",
     "D"
    ]
-  },
-  {
-   "name": "Anzhen Qiao",
-   "lines": [
-    "Line 12"
-   ],
-   "exits": []
   },
   {
    "name": "Anzhenmen",
@@ -113,7 +101,7 @@
   {
    "name": "Baipenyao",
    "lines": [
-    "Line 25N"
+    "25N"
    ],
    "exits": []
   },
@@ -147,19 +135,10 @@
    ]
   },
   {
-   "name": "Bajiao Amusement Park (renovation)",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": [
-    "Bajiao Amusement Park Station"
-   ]
-  },
-  {
    "name": "Baliqiao",
    "lines": [
-    "Line 1",
-    "Line 1E"
+    "1E",
+    "Line 1"
    ],
    "exits": [
     "A1",
@@ -168,6 +147,13 @@
     "B2",
     "B3"
    ]
+  },
+  {
+   "name": "Beianhe",
+   "lines": [
+    "Line 16"
+   ],
+   "exits": []
   },
   {
    "name": "Beigongmen",
@@ -209,7 +195,7 @@
    ]
   },
   {
-   "name": "Beijing South",
+   "name": "Beijing South Railway Station",
    "lines": [
     "Line 4",
     "Line 14"
@@ -239,6 +225,13 @@
    "exits": []
   },
   {
+   "name": "Beishaowa",
+   "lines": [
+    "Changping Line"
+   ],
+   "exits": []
+  },
+  {
    "name": "Beishatan",
    "lines": [
     "Line 15"
@@ -247,17 +240,6 @@
     "B1",
     "B2",
     "C"
-   ]
-  },
-  {
-   "name": "Beishenshu",
-   "lines": [
-    "Line 17"
-   ],
-   "exits": [
-    "A",
-    "C",
-    "D"
    ]
   },
   {
@@ -283,10 +265,17 @@
    ]
   },
   {
+   "name": "Beixin'an",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": []
+  },
+  {
    "name": "Beixinqiao",
    "lines": [
-    "Line 5",
-    "Airport Express"
+    "Airport Express",
+    "Line 5"
    ],
    "exits": [
     "Beixinqiao Subway Line 5 Exit D",
@@ -308,24 +297,38 @@
    "exits": []
   },
   {
+   "name": "Beiyunhe East",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Beiyunhe West",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "A"
+   ]
+  },
+  {
+   "name": "Biomedical Base",
+   "lines": [
+    "Daxing Line",
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
    "name": "Caihuying",
    "lines": [
     "Line 14"
    ],
    "exits": []
-  },
-  {
-   "name": "Caishikou",
-   "lines": [
-    "Line 4",
-    "Line 7"
-   ],
-   "exits": [
-    "D",
-    "E",
-    "F",
-    "G"
-   ]
   },
   {
    "name": "Caofang",
@@ -340,9 +343,9 @@
   {
    "name": "Caoqiao",
    "lines": [
+    "Daxing Airport Express",
     "Line 10",
-    "Line 19",
-    "Daxing Airport Express"
+    "Line 19"
    ],
    "exits": [
     "B"
@@ -365,8 +368,8 @@
   {
    "name": "Capital University of Economics & Business",
    "lines": [
-    "Line 10",
-    "Line 25N"
+    "25N",
+    "Line 10"
    ],
    "exits": [
     "D"
@@ -400,11 +403,44 @@
    ]
   },
   {
-   "name": "Changyang",
+   "name": "Changping",
    "lines": [
-    "Line 25N"
+    "Changping Line"
    ],
    "exits": []
+  },
+  {
+   "name": "Changping Dongguan",
+   "lines": [
+    "Changping Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Changping Xishankou",
+   "lines": [
+    "Changping Line"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Changyang",
+   "lines": [
+    "25N"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Changying",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "E"
+   ]
   },
   {
    "name": "Chaoyang Park",
@@ -419,13 +455,6 @@
    ]
   },
   {
-   "name": "Chaoyang Railway Station",
-   "lines": [
-    "Line 3"
-   ],
-   "exits": []
-  },
-  {
    "name": "Chaoyangmen",
    "lines": [
     "Line 2",
@@ -437,7 +466,9 @@
   },
   {
    "name": "Chapeng",
-   "lines": [],
+   "lines": [
+    "西郊"
+   ],
    "exits": []
   },
   {
@@ -524,13 +555,6 @@
    ]
   },
   {
-   "name": "Ciqubei",
-   "lines": [
-    "Line 17"
-   ],
-   "exits": []
-  },
-  {
    "name": "Cishousi",
    "lines": [
     "Line 6",
@@ -541,8 +565,8 @@
   {
    "name": "Communication University of China",
    "lines": [
-    "Line 1",
-    "Line 1E"
+    "1E",
+    "Line 1"
    ],
    "exits": []
   },
@@ -556,7 +580,7 @@
   {
    "name": "Dabaotai",
    "lines": [
-    "Line 25N"
+    "25N"
    ],
    "exits": []
   },
@@ -590,6 +614,15 @@
    ]
   },
   {
+   "name": "Dahongmen Nan(South)",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
    "name": "Dajiaoting",
    "lines": [
     "Line 7"
@@ -617,6 +650,27 @@
    ]
   },
   {
+   "name": "Daotian",
+   "lines": [
+    "25N"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Daoxianghulu",
+   "lines": [
+    "Line 16"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dashihe East",
+   "lines": [
+    "25S"
+   ],
+   "exits": []
+  },
+  {
    "name": "Datunlu East",
    "lines": [
     "Line 5",
@@ -631,11 +685,14 @@
   {
    "name": "Dawanglu",
    "lines": [
+    "Line 1",
     "Line 14"
    ],
    "exits": [
     "B",
     "C",
+    "E",
+    "F",
     "H"
    ]
   },
@@ -649,9 +706,22 @@
    ]
   },
   {
+   "name": "Daxing Airport",
+   "lines": [
+    "Daxing Airport Express"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Daxing Xincheng",
+   "lines": [
+    "Daxing Airport Express"
+   ],
+   "exits": []
+  },
+  {
    "name": "Dazhongsi",
    "lines": [
-    "Line 12",
     "Line 13"
    ],
    "exits": [
@@ -714,6 +784,7 @@
   {
    "name": "Dongdan",
    "lines": [
+    "Line 1",
     "Line 5"
    ],
    "exits": [
@@ -759,6 +830,7 @@
   {
    "name": "Dongguantou South",
    "lines": [
+    "25N",
     "Line 16"
    ],
    "exits": [
@@ -781,6 +853,7 @@
   {
    "name": "Dongsi",
    "lines": [
+    "Line 5",
     "Line 6"
    ],
    "exits": [
@@ -801,12 +874,24 @@
    ]
   },
   {
-   "name": "Dongzhimen",
+   "name": "Dongxiayuan",
    "lines": [
-    "Line 13",
-    "Airport Express"
+    "Line 6"
    ],
    "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Dongzhimen",
+   "lines": [
+    "Airport Express",
+    "Line 2",
+    "Line 13"
+   ],
+   "exits": [
+    "A",
     "B1",
     "B2",
     "C"
@@ -819,7 +904,8 @@
    ],
    "exits": [
     "A2",
-    "B"
+    "B",
+    "C"
    ]
   },
   {
@@ -837,6 +923,13 @@
    ]
   },
   {
+   "name": "Fangshan Chengguan",
+   "lines": [
+    "25S"
+   ],
+   "exits": []
+  },
+  {
    "name": "Fangzhuang",
    "lines": [
     "Line 14"
@@ -850,6 +943,17 @@
    ],
    "exits": [
     "C"
+   ]
+  },
+  {
+   "name": "Fengbo",
+   "lines": [
+    "Line 15"
+   ],
+   "exits": [
+    "A",
+    "C1",
+    "C2"
    ]
   },
   {
@@ -870,7 +974,6 @@
   {
    "name": "Fengtai Railway Station",
    "lines": [
-    "Line 10",
     "Line 16"
    ],
    "exits": []
@@ -884,6 +987,13 @@
     "B",
     "D"
    ]
+  },
+  {
+   "name": "Fengtaizhan",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": []
   },
   {
    "name": "Fenzhongsi",
@@ -907,6 +1017,13 @@
     "C",
     "D"
    ]
+  },
+  {
+   "name": "Fragrant Hills",
+   "lines": [
+    "西郊"
+   ],
+   "exits": []
   },
   {
    "name": "Fuchengmen",
@@ -942,6 +1059,27 @@
    ]
   },
   {
+   "name": "Future Science City",
+   "lines": [
+    "Line 17"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Future Science City North",
+   "lines": [
+    "Line 17"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
    "name": "Fuxingmen",
    "lines": [
     "Line 1",
@@ -964,8 +1102,8 @@
   {
    "name": "Gaobeidian",
    "lines": [
-    "Line 1",
-    "Line 1E"
+    "1E",
+    "Line 1"
    ],
    "exits": []
   },
@@ -977,18 +1115,43 @@
    "exits": []
   },
   {
+   "name": "Gaoloujin",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": []
+  },
+  {
    "name": "Gaomidian North",
    "lines": [
-    "Line 4",
-    "Daxing Line"
+    "Daxing Line",
+    "Line 4"
    ],
    "exits": []
   },
   {
    "name": "Gaomidian South",
    "lines": [
-    "Line 4",
-    "Daxing Line"
+    "Daxing Line",
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Garden Expo Park",
+   "lines": [
+    "Line 14"
+   ],
+   "exits": [
+    "B1",
+    "B2",
+    "C"
+   ]
+  },
+  {
+   "name": "Gonghuacheng",
+   "lines": [
+    "Changping Line"
    ],
    "exits": []
   },
@@ -1010,8 +1173,8 @@
   {
    "name": "Guaanzhuang",
    "lines": [
-    "Line 1",
-    "Line 1E"
+    "1E",
+    "Line 1"
    ],
    "exits": [
     "A1",
@@ -1047,6 +1210,13 @@
    ]
   },
   {
+   "name": "Guangyangcheng",
+   "lines": [
+    "25N"
+   ],
+   "exits": []
+  },
+  {
    "name": "Guanzhuang",
    "lines": [
     "Line 15"
@@ -1054,6 +1224,17 @@
    "exits": [
     "B",
     "C"
+   ]
+  },
+  {
+   "name": "Gucheng",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "D"
    ]
   },
   {
@@ -1072,14 +1253,15 @@
   {
    "name": "Guogongzhuang",
    "lines": [
-    "Line 9",
-    "Line 25N"
+    "25N",
+    "Line 9"
    ],
    "exits": []
   },
   {
    "name": "Guomao",
    "lines": [
+    "Line 1",
     "Line 10"
    ],
    "exits": [
@@ -1087,6 +1269,7 @@
     "3",
     "B",
     "C",
+    "D",
     "E1",
     "E2",
     "F"
@@ -1095,8 +1278,8 @@
   {
    "name": "Guoyuan",
    "lines": [
-    "Line 1",
-    "Line 1E"
+    "1E",
+    "Line 1"
    ],
    "exits": []
   },
@@ -1120,11 +1303,32 @@
    ]
   },
   {
+   "name": "Haidian Wuluju",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
    "name": "Haihu Tun",
    "lines": [
     "Line 8"
    ],
    "exits": []
+  },
+  {
+   "name": "Haojiafu",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
   },
   {
    "name": "Heizhuanghu",
@@ -1199,16 +1403,16 @@
    "exits": []
   },
   {
-   "name": "Hongmiao",
+   "name": "Hongtaizhuang",
    "lines": [
-    "Line 14"
+    "Line 16"
    ],
    "exits": []
   },
   {
-   "name": "Hongtaizhuang",
+   "name": "Houshayu",
    "lines": [
-    "Line 16"
+    "Line 15"
    ],
    "exits": []
   },
@@ -1241,6 +1445,24 @@
    "exits": []
   },
   {
+   "name": "Huangcun Railway Station",
+   "lines": [
+    "Daxing Line",
+    "Line 4"
+   ],
+   "exits": [
+    "D"
+   ]
+  },
+  {
+   "name": "Huangcun Xidajie",
+   "lines": [
+    "Daxing Line",
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
    "name": "Huangqu",
    "lines": [
     "Line 6"
@@ -1254,7 +1476,7 @@
   {
    "name": "Huaxiang Dongqiao",
    "lines": [
-    "Line 25N"
+    "25N"
    ],
    "exits": []
   },
@@ -1272,6 +1494,19 @@
    ]
   },
   {
+   "name": "Huazhuang",
+   "lines": [
+    "1E",
+    "Line 1",
+    "Line 7"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
    "name": "Hufangqiao",
    "lines": [
     "Line 7"
@@ -1281,8 +1516,7 @@
   {
    "name": "Huilongguan",
    "lines": [
-    "Line 13",
-    "Beijing Suburban Railway Line S2 (from northeast)"
+    "Line 13"
    ],
    "exits": []
   },
@@ -1379,13 +1613,6 @@
    ]
   },
   {
-   "name": "Jiahuihu",
-   "lines": [
-    "Line 17"
-   ],
-   "exits": []
-  },
-  {
    "name": "Jiandemen",
    "lines": [
     "Line 10"
@@ -1463,14 +1690,25 @@
   {
    "name": "Jimenqiao",
    "lines": [
-    "Line 12",
     "Changping Line"
    ],
    "exits": [
     "B1",
     "B2",
-    "C",
     "D"
+   ]
+  },
+  {
+   "name": "Jin'anqiao",
+   "lines": [
+    "Line 6",
+    "Line 11",
+    "S1;26"
+   ],
+   "exits": [
+    "C",
+    "H",
+    "K"
    ]
   },
   {
@@ -1503,10 +1741,7 @@
    "lines": [
     "Line 10"
    ],
-   "exits": [
-    "C: South-East",
-    "D"
-   ]
+   "exits": []
   },
   {
    "name": "Jintailu",
@@ -1562,6 +1797,14 @@
    "exits": []
   },
   {
+   "name": "Jiukeshu",
+   "lines": [
+    "1E",
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
    "name": "Jiulongshan",
    "lines": [
     "Line 7",
@@ -1604,20 +1847,11 @@
    ]
   },
   {
-   "name": "Landianchang",
-   "lines": [
-    "Line 12"
-   ],
-   "exits": []
-  },
-  {
    "name": "Langxinzhuang",
    "lines": [
     "Line 7"
    ],
-   "exits": [
-    "Lanxinzhuang D"
-   ]
+   "exits": []
   },
   {
    "name": "Liangmaqiao",
@@ -1629,6 +1863,34 @@
     "C",
     "D"
    ]
+  },
+  {
+   "name": "Liangxiang Nanguan",
+   "lines": [
+    "25N"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Liangxiang University Town",
+   "lines": [
+    "25N"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Liangxiang University Town North",
+   "lines": [
+    "25N"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Liangxiang University Town West",
+   "lines": [
+    "25N"
+   ],
+   "exits": []
   },
   {
    "name": "Lianhuaqiao",
@@ -1649,6 +1911,13 @@
    "exits": []
   },
   {
+   "name": "Libafang",
+   "lines": [
+    "25N"
+   ],
+   "exits": []
+  },
+  {
    "name": "Life Science Park",
    "lines": [
     "Changping Line"
@@ -1662,6 +1931,7 @@
    ],
    "exits": [
     "C1",
+    "C2",
     "D"
    ]
   },
@@ -1676,6 +1946,14 @@
     "C",
     "D"
    ]
+  },
+  {
+   "name": "Linheli",
+   "lines": [
+    "1E",
+    "Line 1"
+   ],
+   "exits": []
   },
   {
    "name": "Lishuiqiao",
@@ -1698,8 +1976,8 @@
   {
    "name": "Liudaokou",
    "lines": [
-    "Line 15",
-    "Changping Line"
+    "Changping Line",
+    "Line 15"
    ],
    "exits": [
     "A1",
@@ -1733,6 +2011,7 @@
   {
    "name": "Liuliqiao",
    "lines": [
+    "Line 9",
     "Line 10"
    ],
    "exits": []
@@ -1743,6 +2022,23 @@
     "Line 9"
    ],
    "exits": []
+  },
+  {
+   "name": "Liyuan",
+   "lines": [
+    "1E",
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Liyuanzhuang",
+   "lines": [
+    "S1;26"
+   ],
+   "exits": [
+    "7"
+   ]
   },
   {
    "name": "Lize Business District",
@@ -1767,13 +2063,31 @@
    "exits": []
   },
   {
-   "name": "Madian Qiao",
+   "name": "Lucheng",
    "lines": [
-    "Line 12"
+    "Line 6"
    ],
    "exits": [
-    "B"
+    "B",
+    "D"
    ]
+  },
+  {
+   "name": "Luyang",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "B1",
+    "B2"
+   ]
+  },
+  {
+   "name": "Magezhuang",
+   "lines": [
+    "25S"
+   ],
+   "exits": []
   },
   {
    "name": "Majiapu",
@@ -1802,13 +2116,29 @@
   {
    "name": "Military Museum",
    "lines": [
-    "Line 1"
+    "Line 1",
+    "Line 9"
    ],
    "exits": [
     "B",
     "C1",
-    "C2"
+    "C2",
+    "D"
    ]
+  },
+  {
+   "name": "Ming Tombs",
+   "lines": [
+    "Changping Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Moshikou",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": []
   },
   {
    "name": "Mudanyuan",
@@ -1832,6 +2162,17 @@
     "Line 16"
    ],
    "exits": []
+  },
+  {
+   "name": "Nanfaxin",
+   "lines": [
+    "Line 15"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
   },
   {
    "name": "Nanlishi Lu",
@@ -1864,6 +2205,18 @@
    ]
   },
   {
+   "name": "Nanshao",
+   "lines": [
+    "Changping Line"
+   ],
+   "exits": [
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+   ]
+  },
+  {
    "name": "National Art Museum",
    "lines": [
     "Line 8"
@@ -1876,20 +2229,30 @@
   },
   {
    "name": "National Botanical Garden",
-   "lines": [],
+   "lines": [
+    "西郊"
+   ],
    "exits": []
   },
   {
    "name": "National Library",
    "lines": [
     "Line 4",
-    "Line 9"
+    "Line 9",
+    "Line 16"
    ],
    "exits": [
     "C",
     "D",
     "E"
    ]
+  },
+  {
+   "name": "Niujie",
+   "lines": [
+    "Line 19"
+   ],
+   "exits": []
   },
   {
    "name": "Niwa",
@@ -1910,6 +2273,7 @@
   {
    "name": "Olympic Park",
    "lines": [
+    "Line 8",
     "Line 15"
    ],
    "exits": [
@@ -1933,7 +2297,8 @@
   {
    "name": "Outer Yongdingmen",
    "lines": [
-    "Line 8"
+    "Line 8",
+    "Line 14"
    ],
    "exits": [
     "F"
@@ -1945,7 +2310,6 @@
     "Line 10"
    ],
    "exits": [
-    "A, Panjiayuan",
     "B",
     "C1"
    ]
@@ -1984,6 +2348,23 @@
    ]
   },
   {
+   "name": "Pingguoyuan",
+   "lines": [
+    "Line 1",
+    "Line 6",
+    "S1;26"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "H",
+    "J"
+   ]
+  },
+  {
    "name": "Pingleyuan",
    "lines": [
     "Line 14"
@@ -2009,7 +2390,8 @@
   {
    "name": "Puhuangyu",
    "lines": [
-    "Line 5"
+    "Line 5",
+    "Line 14"
    ],
    "exits": [
     "B",
@@ -2028,37 +2410,40 @@
     "C",
     "D",
     "E1",
-    "E2",
-    "E3",
-    "G"
+    "E3"
    ]
+  },
+  {
+   "name": "Qiaohuying",
+   "lines": [
+    "S1;26"
+   ],
+   "exits": []
   },
   {
    "name": "Qiaowan",
    "lines": [
     "Line 7"
    ],
-   "exits": [
-    "C"
-   ]
+   "exits": []
   },
   {
    "name": "Qilizhuang",
    "lines": [
-    "Line 9"
+    "Line 14"
    ],
    "exits": []
   },
   {
    "name": "Qinghe Railway Station",
    "lines": [
-    "Line 13",
-    "Changping Line"
+    "Changping Line",
+    "Line 13"
    ],
    "exits": []
   },
   {
-   "name": "Qinghe Xiaoyingqiao",
+   "name": "Qinghe Xiaoying Bridge",
    "lines": [
     "Changping Line"
    ],
@@ -2068,8 +2453,7 @@
     "B1",
     "B2",
     "B3",
-    "C",
-    "D"
+    "C"
    ]
   },
   {
@@ -2101,10 +2485,31 @@
    ]
   },
   {
+   "name": "Qingyuanlu",
+   "lines": [
+    "Daxing Line",
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Qunfang",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Raolefu",
+   "lines": [
+    "25S"
+   ],
+   "exits": []
+  },
+  {
    "name": "Renmin University",
    "lines": [
-    "Line 4",
-    "Line 12"
+    "Line 4"
    ],
    "exits": [
     "A1",
@@ -2130,15 +2535,30 @@
    "exits": []
   },
   {
-   "name": "Sanyuan Qiao",
+   "name": "Sanyuanqiao",
    "lines": [
+    "Airport Express",
     "Line 10",
-    "Airport Express"
+    "Line 12"
    ],
    "exits": [
     "C3",
     "D"
    ]
+  },
+  {
+   "name": "Shahe",
+   "lines": [
+    "Changping Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shahe University Park",
+   "lines": [
+    "Changping Line"
+   ],
+   "exits": []
   },
   {
    "name": "Shan'gezhuang",
@@ -2168,18 +2588,12 @@
   {
    "name": "Shaoyaoju",
    "lines": [
+    "Line 10",
     "Line 13"
    ],
    "exits": [
     "B"
    ]
-  },
-  {
-   "name": "Shibalidian",
-   "lines": [
-    "Line 17"
-   ],
-   "exits": []
   },
   {
    "name": "Shichahai",
@@ -2192,9 +2606,9 @@
    ]
   },
   {
-   "name": "Shifoying",
+   "name": "Shichang",
    "lines": [
-    "Line 3"
+    "S1;26"
    ],
    "exits": []
   },
@@ -2202,13 +2616,17 @@
    "name": "Shilihe",
    "lines": [
     "Line 10",
-    "Line 14"
+    "Line 14",
+    "Line 17"
    ],
    "exits": [
     "A",
     "B",
     "D",
-    "G"
+    "G",
+    "J",
+    "K1",
+    "K2"
    ]
   },
   {
@@ -2224,6 +2642,27 @@
     "Line 10"
    ],
    "exits": []
+  },
+  {
+   "name": "Shimen",
+   "lines": [
+    "Line 15"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Shougang Park",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "C"
+   ]
   },
   {
    "name": "Shuanghe",
@@ -2250,26 +2689,44 @@
   {
    "name": "Shuangqiao",
    "lines": [
-    "Line 1",
-    "Line 1E"
+    "1E",
+    "Line 1"
    ],
    "exits": [
     "B"
    ]
   },
   {
+   "name": "Shunyi",
+   "lines": [
+    "Line 15"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Sidaoqiao",
+   "lines": [
+    "S1;26"
+   ],
+   "exits": []
+  },
+  {
    "name": "Sihui",
    "lines": [
-    "Line 1",
-    "Line 1E"
+    "Line 1"
    ],
    "exits": []
   },
   {
    "name": "Sihui East",
    "lines": [
-    "Line 1",
-    "Line 1E"
+    "1E",
+    "Line 1"
    ],
    "exits": [
     "B"
@@ -2285,6 +2742,7 @@
   {
    "name": "Songjiazhuang",
    "lines": [
+    "24;L2",
     "Line 5",
     "Line 10"
    ],
@@ -2295,7 +2753,9 @@
   },
   {
    "name": "Summer Palace West Gate",
-   "lines": [],
+   "lines": [
+    "西郊"
+   ],
    "exits": []
   },
   {
@@ -2308,12 +2768,10 @@
   {
    "name": "Suzhou Qiao",
    "lines": [
-    "Line 12"
+    "Line 16"
    ],
    "exits": [
-    "B",
-    "C",
-    "D"
+    "B"
    ]
   },
   {
@@ -2332,9 +2790,9 @@
    ]
   },
   {
-   "name": "Taipingqiao",
+   "name": "Suzhuang",
    "lines": [
-    "Line 19"
+    "25N"
    ],
    "exits": []
   },
@@ -2348,18 +2806,14 @@
   {
    "name": "Taiyanggong",
    "lines": [
-    "Line 10"
+    "Line 10",
+    "Line 17"
    ],
    "exits": [
     "B",
     "C",
     "D"
    ]
-  },
-  {
-   "name": "Taoranqiao(under construction)",
-   "lines": [],
-   "exits": []
   },
   {
    "name": "Taoranting",
@@ -2378,16 +2832,6 @@
    ],
    "exits": [
     "B",
-    "D"
-   ]
-  },
-  {
-   "name": "Tian Qiao",
-   "lines": [
-    "Line 8"
-   ],
-   "exits": [
-    "C",
     "D"
    ]
   },
@@ -2411,6 +2855,24 @@
    ]
   },
   {
+   "name": "Tiangongyuan",
+   "lines": [
+    "Daxing Line",
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tianqiao",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
    "name": "Tiantongyuan",
    "lines": [
     "Line 5",
@@ -2420,6 +2882,13 @@
   },
   {
    "name": "Tiantongyuan North",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tiantongyuan South",
    "lines": [
     "Line 5"
    ],
@@ -2441,10 +2910,29 @@
    "exits": []
   },
   {
+   "name": "Tongyun Men",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "name": "Tongzhou Beiguan",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "C"
+   ]
+  },
+  {
    "name": "Tongzhou Beiyuan",
    "lines": [
-    "Line 1",
-    "Line 1E"
+    "1E",
+    "Line 1"
    ],
    "exits": []
   },
@@ -2478,8 +2966,27 @@
    "exits": []
   },
   {
+   "name": "Tuqiao",
+   "lines": [
+    "1E",
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Universal Resort",
+   "lines": [
+    "1E",
+    "Line 1",
+    "Line 7"
+   ],
+   "exits": []
+  },
+  {
    "name": "Wan'an",
-   "lines": [],
+   "lines": [
+    "西郊"
+   ],
    "exits": []
   },
   {
@@ -2518,9 +3025,22 @@
    ]
   },
   {
+   "name": "Wangjing South",
+   "lines": [
+    "Line 14"
+   ],
+   "exits": [
+    "B1",
+    "B2",
+    "C"
+   ]
+  },
+  {
    "name": "Wangjing West",
    "lines": [
-    "Line 13"
+    "Line 13",
+    "Line 15",
+    "Line 17"
    ],
    "exits": [
     "C",
@@ -2546,6 +3066,16 @@
    "exits": [
     "B",
     "C"
+   ]
+  },
+  {
+   "name": "Wansheng East",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "C",
+    "D"
    ]
   },
   {
@@ -2605,6 +3135,17 @@
    "exits": []
   },
   {
+   "name": "Wenyanglu",
+   "lines": [
+    "Line 16"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
    "name": "Workers' Stadium",
    "lines": [
     "Line 3",
@@ -2650,8 +3191,8 @@
   {
    "name": "Xi'erqi",
    "lines": [
-    "Line 13",
-    "Changping Line"
+    "Changping Line",
+    "Line 13"
    ],
    "exits": [
     "A1",
@@ -2679,9 +3220,17 @@
    ]
   },
   {
+   "name": "Xiaoyuan",
+   "lines": [
+    "S1;26"
+   ],
+   "exits": []
+  },
+  {
    "name": "Xibahe",
    "lines": [
-    "Line 12"
+    "Line 12",
+    "Line 17"
    ],
    "exits": []
   },
@@ -2697,15 +3246,12 @@
   {
    "name": "Xidan",
    "lines": [
+    "Line 1",
     "Line 4"
    ],
    "exits": [
     "B",
-    "F1",
-    "F2",
-    "H",
-    "J1",
-    "J2"
+    "C"
    ]
   },
   {
@@ -2720,8 +3266,8 @@
   {
    "name": "Xihongmen",
    "lines": [
-    "Line 4",
-    "Daxing Line"
+    "Daxing Line",
+    "Line 4"
    ],
    "exits": []
   },
@@ -2743,26 +3289,27 @@
    "exits": []
   },
   {
-   "name": "Xinfadi",
+   "name": "Xin'Gong",
    "lines": [
-    "Line 19"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Xingong",
-   "lines": [
+    "Daxing Line",
     "Line 4",
-    "Line 19",
-    "Daxing Line"
+    "Line 19"
    ],
    "exits": [
     "A",
     "B",
     "C",
     "D",
+    "E",
     "F"
    ]
+  },
+  {
+   "name": "Xingcheng",
+   "lines": [
+    "25S"
+   ],
+   "exits": []
   },
   {
    "name": "Xinjiekou",
@@ -2797,6 +3344,7 @@
   {
    "name": "Xitucheng",
    "lines": [
+    "Changping Line",
     "Line 10"
    ],
    "exits": [
@@ -2816,7 +3364,8 @@
   {
    "name": "Xiyuan",
    "lines": [
-    "Line 4"
+    "Line 4",
+    "Line 16"
    ],
    "exits": []
   },
@@ -2824,7 +3373,8 @@
    "name": "Xizhimen",
    "lines": [
     "Line 2",
-    "Line 4"
+    "Line 4",
+    "Line 13"
    ],
    "exits": [
     "A1",
@@ -2873,6 +3423,38 @@
    ]
   },
   {
+   "name": "Yancun",
+   "lines": [
+    "25S"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yancun East",
+   "lines": [
+    "25N",
+    "25S"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yang Zhuang",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yanshan",
+   "lines": [
+    "25S"
+   ],
+   "exits": [
+    "A2",
+    "B1"
+   ]
+  },
+  {
    "name": "Yaojiayuan",
    "lines": [
     "Line 3"
@@ -2881,6 +3463,14 @@
     "C",
     "D"
    ]
+  },
+  {
+   "name": "Yihezhuang",
+   "lines": [
+    "Daxing Line",
+    "Line 4"
+   ],
+   "exits": []
   },
   {
    "name": "Yinghai",
@@ -2928,6 +3518,13 @@
     "B2",
     "C"
    ]
+  },
+  {
+   "name": "Yongfeng",
+   "lines": [
+    "Line 16"
+   ],
+   "exits": []
   },
   {
    "name": "Yongfeng South",
@@ -2983,11 +3580,34 @@
    "exits": []
   },
   {
+   "name": "Yuxin",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
    "name": "Yuyuantan Park East Gate",
    "lines": [
     "Line 16"
    ],
    "exits": []
+  },
+  {
+   "name": "Yuzhilu",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "D"
+   ]
   },
   {
    "name": "Zaoying",
@@ -3001,8 +3621,15 @@
   {
    "name": "Zaoyuan",
    "lines": [
-    "Line 4",
-    "Daxing Line"
+    "Daxing Line",
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhangguozhuang",
+   "lines": [
+    "Line 14"
    ],
    "exits": []
   },
@@ -3019,6 +3646,7 @@
   {
    "name": "Zhichun Lu",
    "lines": [
+    "Line 10",
     "Line 13"
    ],
    "exits": [
@@ -3047,20 +3675,6 @@
    ]
   },
   {
-   "name": "Zhoujiazhuang",
-   "lines": [
-    "Line 17"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Zhufangbei",
-   "lines": [
-    "Changping Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "Zhushikou",
    "lines": [
     "Line 7",
@@ -3076,6 +3690,21 @@
    ]
   },
   {
+   "name": "Zhuxinzhuang",
+   "lines": [
+    "Changping Line",
+    "Line 8"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zicaowu",
+   "lines": [
+    "25S"
+   ],
+   "exits": []
+  },
+  {
    "name": "Zuojiazhuang",
    "lines": [
     "Line 17"
@@ -3086,48 +3715,260 @@
    ]
   },
   {
-   "name": "东直门",
+   "name": "七里庄",
    "lines": [
-    "Line 2",
-    "Airport Express"
+    "Line 9"
+   ],
+   "exits": []
+  },
+  {
+   "name": "上岸",
+   "lines": [
+    "S1;26"
+   ],
+   "exits": []
+  },
+  {
+   "name": "中国美术馆",
+   "lines": [
+    "Line 8"
    ],
    "exits": [
     "A",
+    "B",
+    "D1",
+    "D2"
+   ]
+  },
+  {
+   "name": "人民大学",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ]
+  },
+  {
+   "name": "北神树",
+   "lines": [
+    "Line 17"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "十八里店",
+   "lines": [
+    "Line 17"
+   ],
+   "exits": []
+  },
+  {
+   "name": "周家庄",
+   "lines": [
+    "Line 17"
+   ],
+   "exits": []
+  },
+  {
+   "name": "嘉会湖",
+   "lines": [
+    "Line 17"
+   ],
+   "exits": []
+  },
+  {
+   "name": "四惠",
+   "lines": [
+    "1E",
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "大钟寺",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "A"
+   ]
+  },
+  {
+   "name": "太平桥",
+   "lines": [
+    "Line 19"
+   ],
+   "exits": []
+  },
+  {
+   "name": "安华桥",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D2",
+    "E"
+   ]
+  },
+  {
+   "name": "安贞桥",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": []
+  },
+  {
+   "name": "巴沟",
+   "lines": [
+    "西郊"
+   ],
+   "exits": [
+    "A"
+   ]
+  },
+  {
+   "name": "新发地",
+   "lines": [
+    "Line 19"
+   ],
+   "exits": [
+    "A"
+   ]
+  },
+  {
+   "name": "朝阳站",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "朱房北",
+   "lines": [
+    "Changping Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "次渠北",
+   "lines": [
+    "Line 17"
+   ],
+   "exits": []
+  },
+  {
+   "name": "石佛营",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "苏州桥",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "菜市口",
+   "lines": [
+    "Line 4",
+    "Line 7"
+   ],
+   "exits": [
+    "A",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ]
+  },
+  {
+   "name": "蓝靛厂",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": []
+  },
+  {
+   "name": "蓟门桥",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "B1",
     "B2",
     "C",
     "D"
    ]
   },
   {
-   "name": "军事博物馆",
+   "name": "金融岛",
    "lines": [
-    "Line 9"
+    "Beijing Xiongan R1 Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "雄安",
+   "lines": [
+    "Beijing Xiongan R1 Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "雄安航站楼",
+   "lines": [
+    "Beijing Xiongan R1 Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "雄州站",
+   "lines": [
+    "Beijing Xiongan R1 Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "马甸桥",
+   "lines": [
+    "Line 12"
    ],
    "exits": [
     "A",
-    "D"
-   ]
-  },
-  {
-   "name": "十里河",
-   "lines": [
-    "Line 17"
-   ],
-   "exits": [
     "B",
-    "J",
-    "K1",
-    "K2",
-    "L"
+    "D"
    ]
   }
  ],
  "stats": {
-  "stations": 331,
-  "stations_with_exits": 188,
-  "exits": 523,
-  "lines": 26,
-  "routes": 27,
-  "entrance_candidates": 759
+  "stations": 426,
+  "stations_with_exits": 222,
+  "exits": 621,
+  "lines": 30,
+  "routes": 63,
+  "stations_with_line": 426
  }
 }

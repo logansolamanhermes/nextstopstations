@@ -1,0 +1,4 @@
+A station=subway only: 40
+   sample: ['AsiaWorld-Expo', 'Chai Wan', 'Cheung Sha Wan', 'Disneyland', 'East Tsim Sha Tsui', 'Exhibition Centre']
+B any railway=station: 0
+   sample: []

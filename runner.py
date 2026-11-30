@@ -1,0 +1,173 @@
+"""Unattended city-by-city pipeline with retry, resume and validation.
+
+Runs the whole queue itself and never asks for a nudge:
+
+    python3 runner.py            # work through every pending city, looping until done
+    python3 runner.py --only "Hong Kong" "Tokyo"
+    python3 runner.py --retry-failed
+
+Per city, in order:
+  1. area-scoped route-membership extraction (extract_stops)
+  2. if that fails -> bbox fallback, marked scope=bbox
+  3. validate: >= 2 stations, >= 1 line, and (when a reference count exists) within
+     tolerance of the official station count
+  4. write data/<country>-<city>.json, record the outcome in state.json
+Failures are parked with an attempt counter and retried on later passes; a city is
+abandoned only after MAX_ATTEMPTS, and abandonment is recorded with the reason.
+"""
+import argparse
+import glob
+import json
+import os
+import sys
+import time
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import extract_stops  # noqa: E402
+import ovp  # noqa: E402
+from cities import CITIES  # noqa: E402
+
+DATA = os.path.join(HERE, "data")
+STATE = os.path.join(HERE, "state.json")
+AREAS = os.path.join(HERE, "areas.json")
+REFS = os.path.join(HERE, "refs.json")
+MAX_ATTEMPTS = 4
+TOLERANCE = 0.35   # |extracted - official| / official
+
+
+def slug(s):
+    import re
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s).lower()
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+
+
+def load(path, default):
+    if os.path.exists(path):
+        try:
+            return json.load(open(path, encoding="utf-8"))
+        except Exception:  # noqa: BLE001
+            return default
+    return default
+
+
+def save(path, obj):
+    tmp = path + ".tmp"
+    json.dump(obj, open(tmp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    os.replace(tmp, path)
+
+
+def validate(stats, city):
+    """Return (ok, reason)."""
+    if stats["stations"] < 2:
+        return False, f'only {stats["stations"]} stations'
+    if stats["lines"] < 1:
+        return False, "no lines resolved"
+    blank = 1.0 - (stats.get("stations_with_line", 0) / max(stats["stations"], 1))
+    if blank > 0.5:
+        return False, f"{blank:.0%} of stations unmapped to a line"
+    ref = REFS.get(city)
+    if ref and ref > 5:
+        diff = abs(stats["stations"] - ref) / ref
+        if diff > TOLERANCE:
+            return False, f'{stats["stations"]} stations vs official {ref} ({diff:.0%} off)'
+    return True, "ok"
+
+
+def run_city(country, city, bbox, area_id, attempts):
+    notes = []
+    if area_id:
+        try:
+            d = extract_stops.extract(country, city, area_id=area_id)
+            d["stats"]["stations_with_line"] = sum(1 for s in d["stations"] if s["lines"])
+            ok, why = validate(d["stats"], city)
+            notes.append(f"area: {d['stats']['stations']}st/{d['stats']['lines']}ln {why}")
+            if ok:
+                return d, notes
+        except Exception as e:  # noqa: BLE001
+            notes.append(f"area failed: {type(e).__name__}")
+    try:
+        d = extract_stops.extract(country, city, area_id=None, bbox=bbox)
+        d["stats"]["stations_with_line"] = sum(1 for s in d["stations"] if s["lines"])
+        ok, why = validate(d["stats"], city)
+        notes.append(f"bbox: {d['stats']['stations']}st/{d['stats']['lines']}ln {why}")
+        if ok:
+            return d, notes
+    except Exception as e:  # noqa: BLE001
+        notes.append(f"bbox failed: {type(e).__name__}")
+    return None, notes
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--only", nargs="*")
+    ap.add_argument("--retry-failed", action="store_true")
+    ap.add_argument("--passes", type=int, default=6)
+    args = ap.parse_args()
+
+    global REFS
+    REFS = load(REFS, {})
+    areas = load(AREAS, {})
+    state = load(STATE, {})
+
+    if args.only:
+        queue = [c for c in CITIES if c[1] in args.only]
+    else:
+        queue = []
+        for country, city, bbox in CITIES:
+            st = state.get(f"{country}|{city}", {})
+            if st.get("status") == "abandoned":
+                continue
+            if st.get("status") == "ok" and not args.retry_failed:
+                path = os.path.join(DATA, slug(f"{country}-{city}") + ".json")
+                if os.path.exists(path):
+                    continue
+            queue.append((country, city, bbox))
+
+    print(f"queue: {len(queue)} cities", flush=True)
+    for p in range(args.passes):
+        if not queue:
+            break
+        print(f"\n===== pass {p + 1}: {len(queue)} cities", flush=True)
+        pending = []
+        for country, city, bbox in queue:
+            key = f"{country}|{city}"
+            st = state.get(key, {"attempts": 0})
+            area = (areas.get(key) or {}).get("area_id")
+            t0 = time.time()
+            d, notes = run_city(country, city, bbox, area, st["attempts"])
+            st["attempts"] = st.get("attempts", 0) + 1
+            st["last_notes"] = notes
+            st["seconds"] = round(time.time() - t0)
+            if d:
+                path = os.path.join(DATA, slug(f"{country}-{city}") + ".json")
+                save(path, d)
+                st["status"] = "ok"
+                st["stats"] = {k: d["stats"][k] for k in
+                               ("stations", "stations_with_line", "exits", "lines")}
+                st["scope"] = d["scope"]
+                print(f'{city:18} OK  {d["stats"]["stations"]:4}st '
+                      f'{d["stats"]["lines"]:3}ln {d["stats"]["exits"]:5}ex '
+                      f'[{d["scope"]}] {st["seconds"]}s', flush=True)
+            else:
+                st["status"] = "failed"
+                print(f'{city:18} --  {notes} ({st["seconds"]}s)', flush=True)
+                if st["attempts"] < MAX_ATTEMPTS:
+                    pending.append((country, city, bbox))
+                else:
+                    st["status"] = "abandoned"
+                    print(f"{city:18} abandoned after {st['attempts']} attempts", flush=True)
+            state[key] = st
+            save(STATE, state)
+            time.sleep(1)
+        queue = pending
+
+    ok = sum(1 for v in state.values() if v.get("status") == "ok")
+    bad = sum(1 for v in state.values() if v.get("status") == "abandoned")
+    print(f"\ndone: {ok} ok, {bad} abandoned, {len(queue)} still pending", flush=True)
+
+
+if __name__ == "__main__":
+    main()

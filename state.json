@@ -1,0 +1,101 @@
+{
+ "Bangladesh|Dhaka": {
+  "attempts": 1,
+  "last_notes": [
+   "area: 16st/1ln ok"
+  ],
+  "seconds": 183,
+  "status": "ok",
+  "stats": {
+   "stations": 16,
+   "stations_with_line": 16,
+   "exits": 1,
+   "lines": 1
+  },
+  "scope": "area"
+ },
+ "China|Beijing": {
+  "attempts": 1,
+  "last_notes": [
+   "area: 426st/30ln ok"
+  ],
+  "seconds": 286,
+  "status": "ok",
+  "stats": {
+   "stations": 426,
+   "stations_with_line": 426,
+   "exits": 621,
+   "lines": 30
+  },
+  "scope": "area"
+ },
+ "China|Shanghai": {
+  "attempts": 1,
+  "last_notes": [
+   "area: 419st/21ln ok"
+  ],
+  "seconds": 595,
+  "status": "ok",
+  "stats": {
+   "stations": 419,
+   "stations_with_line": 419,
+   "exits": 1408,
+   "lines": 21
+  },
+  "scope": "area"
+ },
+ "China|Guangzhou": {
+  "attempts": 1,
+  "last_notes": [
+   "area: 325st/22ln ok"
+  ],
+  "seconds": 174,
+  "status": "ok",
+  "stats": {
+   "stations": 325,
+   "stations_with_line": 325,
+   "exits": 754,
+   "lines": 22
+  },
+  "scope": "area"
+ },
+ "China|Shenzhen": {
+  "attempts": 1,
+  "last_notes": [
+   "area: 380st/22ln ok"
+  ],
+  "seconds": 193,
+  "status": "ok",
+  "stats": {
+   "stations": 380,
+   "stations_with_line": 380,
+   "exits": 1177,
+   "lines": 22
+  },
+  "scope": "area"
+ },
+ "China|Hong Kong": {
+  "attempts": 1,
+  "last_notes": [
+   "area: 162st/23ln 162 stations vs official 99 (64% off)",
+   "bbox: 477st/38ln 477 stations vs official 99 (382% off)"
+  ],
+  "seconds": 929,
+  "status": "failed"
+ },
+ "Macau|Macau": {
+  "attempts": 1,
+  "last_notes": [
+   "area: 15st/3ln ok"
+  ],
+  "seconds": 604,
+  "status": "ok",
+  "stats": {
+   "stations": 15,
+   "stations_with_line": 15,
+   "exits": 17,
+   "lines": 3
+  },
+  "scope": "area"
+ }
+}
