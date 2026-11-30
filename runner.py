@@ -119,7 +119,7 @@ def validate(stats, city):
     # A large network with zero exits is a failed entrance query, not a real result.
     # OSM may genuinely lack exits for a small system, so only large networks fail here.
     if stats.get("exits", 0) == 0 and stats["stations"] >= 40:
-        return False, f'{stats["stations"]} stations but 0 exits (entrance query failed)' if not stats.get("exits_confirmed_empty") else "ok (no exits mapped)"
+        return False, f'{stats["stations"]} stations but 0 exits (entrance query failed)'
     blank = 1.0 - (stats.get("stations_with_line", 0) / max(stats["stations"], 1))
     if blank > 0.5:
         return False, f"{blank:.0%} of stations unmapped to a line"
