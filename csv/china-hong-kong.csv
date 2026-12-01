@@ -1,0 +1,1079 @@
+Country,City,Line,Station,Exit
+China,Hong Kong,MTR East Rail Line,Admiralty,B
+China,Hong Kong,MTR East Rail Line,Admiralty,C1
+China,Hong Kong,MTR East Rail Line,Admiralty,C2
+China,Hong Kong,MTR East Rail Line,Admiralty,E
+China,Hong Kong,MTR East Rail Line,Admiralty,F
+China,Hong Kong,MTR Island Line,Admiralty,B
+China,Hong Kong,MTR Island Line,Admiralty,C1
+China,Hong Kong,MTR Island Line,Admiralty,C2
+China,Hong Kong,MTR Island Line,Admiralty,E
+China,Hong Kong,MTR Island Line,Admiralty,F
+China,Hong Kong,MTR Tsuen Wan Line,Admiralty,B
+China,Hong Kong,MTR Tsuen Wan Line,Admiralty,C1
+China,Hong Kong,MTR Tsuen Wan Line,Admiralty,C2
+China,Hong Kong,MTR Tsuen Wan Line,Admiralty,E
+China,Hong Kong,MTR Tsuen Wan Line,Admiralty,F
+China,Hong Kong,South Island Line,Admiralty,B
+China,Hong Kong,South Island Line,Admiralty,C1
+China,Hong Kong,South Island Line,Admiralty,C2
+China,Hong Kong,South Island Line,Admiralty,E
+China,Hong Kong,South Island Line,Admiralty,F
+China,Hong Kong,Line 610,Affluence,
+China,Hong Kong,Line 751,Affluence,
+China,Hong Kong,Airport Express,Airport,B
+China,Hong Kong,Airport Express,Airport,C
+China,Hong Kong,Airport Express,Airport,F
+China,Hong Kong,Airport Express,Airport,G
+China,Hong Kong,Airport Express,AsiaWorld-Expo,B
+China,Hong Kong,MTR Tuen Ma Line,Austin,B
+China,Hong Kong,MTR Tuen Ma Line,Austin,B1
+China,Hong Kong,MTR Tuen Ma Line,Austin,B2
+China,Hong Kong,MTR Tuen Ma Line,Austin,B3
+China,Hong Kong,MTR Tuen Ma Line,Austin,B4
+China,Hong Kong,MTR Tuen Ma Line,Austin,B5
+China,Hong Kong,MTR Tuen Ma Line,Austin,C
+China,Hong Kong,MTR Tuen Ma Line,Austin,D
+China,Hong Kong,MTR Tuen Ma Line,Austin,D1
+China,Hong Kong,MTR Tuen Ma Line,Austin,D2
+China,Hong Kong,MTR Tuen Ma Line,Austin,D3
+China,Hong Kong,MTR Tuen Ma Line,Austin,D4
+China,Hong Kong,MTR Tuen Ma Line,Austin,E
+China,Hong Kong,MTR Tuen Ma Line,Austin,F
+China,Hong Kong,MTR Tuen Ma Line,Austin,G
+China,Hong Kong,MTR Tuen Ma Line,Austin,H
+China,Hong Kong,MTR Tuen Ma Line,Austin,J
+China,Hong Kong,MTR Tuen Ma Line,Austin,K1
+China,Hong Kong,MTR Tuen Ma Line,Austin,K2
+China,Hong Kong,MTR Tuen Ma Line,Austin,K4
+China,Hong Kong,MTR Tuen Ma Line,Austin,L
+China,Hong Kong,Line 610,Butterfly,
+China,Hong Kong,Line 615,Butterfly,
+China,Hong Kong,Line 615P,Butterfly,
+China,Hong Kong,MTR Island Line,Causeway Bay,D
+China,Hong Kong,MTR Island Line,Causeway Bay,D1
+China,Hong Kong,MTR Island Line,Causeway Bay,D2
+China,Hong Kong,MTR Island Line,Causeway Bay,D3
+China,Hong Kong,MTR Island Line,Causeway Bay,D4
+China,Hong Kong,MTR Island Line,Causeway Bay,F1
+China,Hong Kong,MTR Island Line,Causeway Bay,F2
+China,Hong Kong,MTR Island Line,Central,B
+China,Hong Kong,MTR Island Line,Central,D1
+China,Hong Kong,MTR Island Line,Central,D2
+China,Hong Kong,MTR Island Line,Central,F
+China,Hong Kong,MTR Island Line,Central,G
+China,Hong Kong,MTR Island Line,Central,H
+China,Hong Kong,MTR Island Line,Central,J1
+China,Hong Kong,MTR Island Line,Central,K
+China,Hong Kong,MTR Tsuen Wan Line,Central,B
+China,Hong Kong,MTR Tsuen Wan Line,Central,D1
+China,Hong Kong,MTR Tsuen Wan Line,Central,D2
+China,Hong Kong,MTR Tsuen Wan Line,Central,F
+China,Hong Kong,MTR Tsuen Wan Line,Central,G
+China,Hong Kong,MTR Tsuen Wan Line,Central,H
+China,Hong Kong,MTR Tsuen Wan Line,Central,J1
+China,Hong Kong,MTR Tsuen Wan Line,Central,K
+China,Hong Kong,MTR Island Line,Chai Wan,B
+China,Hong Kong,MTR Island Line,Chai Wan,D
+China,Hong Kong,MTR Island Line,Chai Wan,E
+China,Hong Kong,MTR Tuen Ma Line,Che Kung Temple,A
+China,Hong Kong,MTR Tuen Ma Line,Che Kung Temple,B
+China,Hong Kong,MTR Tuen Ma Line,Che Kung Temple,D
+China,Hong Kong,MTR Tuen Ma Line,Che Kung Temple,F
+China,Hong Kong,Line 751,Chestwood,
+China,Hong Kong,Line 751P,Chestwood,
+China,Hong Kong,MTR Tsuen Wan Line,Cheung Sha Wan,A1
+China,Hong Kong,MTR Tsuen Wan Line,Cheung Sha Wan,A2
+China,Hong Kong,MTR Tsuen Wan Line,Cheung Sha Wan,A3
+China,Hong Kong,MTR Tsuen Wan Line,Cheung Sha Wan,B
+China,Hong Kong,MTR Tsuen Wan Line,Cheung Sha Wan,C1
+China,Hong Kong,MTR Tsuen Wan Line,Cheung Sha Wan,C2
+China,Hong Kong,Line 505,Ching Chung,
+China,Hong Kong,Line 615,Ching Chung,
+China,Hong Kong,Line 615P,Ching Chung,
+China,Hong Kong,MTR Kwun Tong Line,Choi Hung,A1
+China,Hong Kong,MTR Kwun Tong Line,Choi Hung,A2
+China,Hong Kong,MTR Kwun Tong Line,Choi Hung,A3
+China,Hong Kong,MTR Kwun Tong Line,Choi Hung,B
+China,Hong Kong,MTR Kwun Tong Line,Choi Hung,C2
+China,Hong Kong,Line 507,Choy Yee Bridge,
+China,Hong Kong,Line 751,Choy Yee Bridge,
+China,Hong Kong,705 (Tin Shui Wai Circular),Chung Fu,
+China,Hong Kong,706 (Tin Shui Wai Circular),Chung Fu,
+China,Hong Kong,Line 751,Chung Fu,
+China,Hong Kong,Line 751P,Chung Fu,
+China,Hong Kong,Line 761P,Chung Fu,
+China,Hong Kong,Line 610,Chung Uk Tsuen,
+China,Hong Kong,Line 614,Chung Uk Tsuen,
+China,Hong Kong,Line 615,Chung Uk Tsuen,
+China,Hong Kong,Line 751,Chung Uk Tsuen,
+China,Hong Kong,Line 751P,Chung Uk Tsuen,
+China,Hong Kong,MTR Tuen Ma Line,City One,A
+China,Hong Kong,MTR Tuen Ma Line,City One,B
+China,Hong Kong,MTR Tuen Ma Line,City One,D
+China,Hong Kong,MTR Kwun Tong Line,Diamond Hill,A1
+China,Hong Kong,MTR Kwun Tong Line,Diamond Hill,A2
+China,Hong Kong,MTR Kwun Tong Line,Diamond Hill,B
+China,Hong Kong,MTR Kwun Tong Line,Diamond Hill,C1
+China,Hong Kong,MTR Kwun Tong Line,Diamond Hill,C2
+China,Hong Kong,MTR Tuen Ma Line,Diamond Hill,A1
+China,Hong Kong,MTR Tuen Ma Line,Diamond Hill,A2
+China,Hong Kong,MTR Tuen Ma Line,Diamond Hill,B
+China,Hong Kong,MTR Tuen Ma Line,Diamond Hill,C1
+China,Hong Kong,MTR Tuen Ma Line,Diamond Hill,C2
+China,Hong Kong,MTR Disneyland Resort Line,Disneyland Resort,
+China,Hong Kong,MTR Tuen Ma Line,East Tsim Sha Tsui,J1
+China,Hong Kong,MTR Tuen Ma Line,East Tsim Sha Tsui,J2
+China,Hong Kong,MTR Tuen Ma Line,East Tsim Sha Tsui,K
+China,Hong Kong,MTR Tuen Ma Line,East Tsim Sha Tsui,L1
+China,Hong Kong,MTR Tuen Ma Line,East Tsim Sha Tsui,N1
+China,Hong Kong,MTR Tuen Ma Line,East Tsim Sha Tsui,N3
+China,Hong Kong,MTR Tuen Ma Line,East Tsim Sha Tsui,P1
+China,Hong Kong,MTR Tuen Ma Line,East Tsim Sha Tsui,P2
+China,Hong Kong,MTR Tuen Ma Line,East Tsim Sha Tsui,P3
+China,Hong Kong,MTR East Rail Line,Exhibition Centre,A1
+China,Hong Kong,MTR East Rail Line,Exhibition Centre,A2
+China,Hong Kong,MTR East Rail Line,Exhibition Centre,A3
+China,Hong Kong,MTR East Rail Line,Exhibition Centre,B1
+China,Hong Kong,MTR East Rail Line,Exhibition Centre,B2
+China,Hong Kong,MTR East Rail Line,Exhibition Centre,B3
+China,Hong Kong,East Rail Line,Fanling,A2
+China,Hong Kong,East Rail Line,Fanling,A3
+China,Hong Kong,East Rail Line,Fanling,B
+China,Hong Kong,East Rail Line,Fanling,C
+China,Hong Kong,MTR East Rail Line,Fanling,A2
+China,Hong Kong,MTR East Rail Line,Fanling,A3
+China,Hong Kong,MTR East Rail Line,Fanling,B
+China,Hong Kong,MTR East Rail Line,Fanling,C
+China,Hong Kong,East Rail Line,Fo Tan,B
+China,Hong Kong,East Rail Line,Fo Tan,C
+China,Hong Kong,East Rail Line,Fo Tan,D
+China,Hong Kong,MTR East Rail Line,Fo Tan,B
+China,Hong Kong,MTR East Rail Line,Fo Tan,C
+China,Hong Kong,MTR East Rail Line,Fo Tan,D
+China,Hong Kong,MTR Island Line,Fortress Hill,A
+China,Hong Kong,MTR Island Line,Fortress Hill,B
+China,Hong Kong,Line 610,Fung Nin Road,
+China,Hong Kong,Line 614,Fung Nin Road,
+China,Hong Kong,Line 615,Fung Nin Road,
+China,Hong Kong,Line 761P,Fung Nin Road,
+China,Hong Kong,Line 614,Fung Tei,
+China,Hong Kong,Line 614P,Fung Tei,
+China,Hong Kong,705 (Tin Shui Wai Circular),Ginza,
+China,Hong Kong,706 (Tin Shui Wai Circular),Ginza,
+China,Hong Kong,Line 751,Ginza,
+China,Hong Kong,Line 751P,Ginza,
+China,Hong Kong,Line 507,Goodview Garden,
+China,Hong Kong,Line 614,Goodview Garden,
+China,Hong Kong,Line 614P,Goodview Garden,
+China,Hong Kong,MTR Tseung Kwan O Line,Hang Hau,A1
+China,Hong Kong,MTR Tseung Kwan O Line,Hang Hau,A2
+China,Hong Kong,MTR Tseung Kwan O Line,Hang Hau,B1
+China,Hong Kong,MTR Tseung Kwan O Line,Hang Hau,B2
+China,Hong Kong,Line 751,Hang Mei Tsuen,
+China,Hong Kong,Line 751P,Hang Mei Tsuen,
+China,Hong Kong,Line 761P,Hang Mei Tsuen,
+China,Hong Kong,MTR Island Line,Heng Fa Chuen,
+China,Hong Kong,MTR Tuen Ma Line,Heng On,A
+China,Hong Kong,MTR Tuen Ma Line,Heng On,B
+China,Hong Kong,MTR Tuen Ma Line,Heng On,C
+China,Hong Kong,MTR Tuen Ma Line,Hin Keng,A
+China,Hong Kong,MTR Island Line,HKU,A1
+China,Hong Kong,MTR Island Line,HKU,A2
+China,Hong Kong,MTR Island Line,HKU,B1
+China,Hong Kong,MTR Island Line,HKU,B2
+China,Hong Kong,MTR Island Line,HKU,C1
+China,Hong Kong,MTR Kwun Tong Line,Ho Man Tin,A1
+China,Hong Kong,MTR Kwun Tong Line,Ho Man Tin,A2
+China,Hong Kong,MTR Kwun Tong Line,Ho Man Tin,A3
+China,Hong Kong,MTR Kwun Tong Line,Ho Man Tin,B
+China,Hong Kong,MTR Kwun Tong Line,Ho Man Tin,B1
+China,Hong Kong,MTR Kwun Tong Line,Ho Man Tin,B2
+China,Hong Kong,MTR Tuen Ma Line,Ho Man Tin,A1
+China,Hong Kong,MTR Tuen Ma Line,Ho Man Tin,A2
+China,Hong Kong,MTR Tuen Ma Line,Ho Man Tin,A3
+China,Hong Kong,MTR Tuen Ma Line,Ho Man Tin,B
+China,Hong Kong,MTR Tuen Ma Line,Ho Man Tin,B1
+China,Hong Kong,MTR Tuen Ma Line,Ho Man Tin,B2
+China,Hong Kong,Line 507,Ho Tin,E
+China,Hong Kong,Line 507,Ho Tin,F1
+China,Hong Kong,Line 507,Ho Tin,F2
+China,Hong Kong,Line 751,Ho Tin,E
+China,Hong Kong,Line 751,Ho Tin,F1
+China,Hong Kong,Line 751,Ho Tin,F2
+China,Hong Kong,Line 614,Hoh Fuk Tong,
+China,Hong Kong,Line 614P,Hoh Fuk Tong,
+China,Hong Kong,Line 507,Hoi Wong Road,
+China,Hong Kong,Line 614,Hoi Wong Road,
+China,Hong Kong,Line 614P,Hoi Wong Road,
+China,Hong Kong,Airport Express,Hong Kong,A
+China,Hong Kong,Airport Express,Hong Kong,B1
+China,Hong Kong,Airport Express,Hong Kong,B2
+China,Hong Kong,Airport Express,Hong Kong,C
+China,Hong Kong,Airport Express,Hong Kong,D
+China,Hong Kong,Airport Express,Hong Kong,E
+China,Hong Kong,Airport Express,Hong Kong,F
+China,Hong Kong,Tung Chung Line,Hong Kong,A
+China,Hong Kong,Tung Chung Line,Hong Kong,B1
+China,Hong Kong,Tung Chung Line,Hong Kong,B2
+China,Hong Kong,Tung Chung Line,Hong Kong,C
+China,Hong Kong,Tung Chung Line,Hong Kong,D
+China,Hong Kong,Tung Chung Line,Hong Kong,E
+China,Hong Kong,Tung Chung Line,Hong Kong,F
+China,Hong Kong,Line 610,Hong Lok Road,
+China,Hong Kong,Line 614,Hong Lok Road,
+China,Hong Kong,Line 615,Hong Lok Road,
+China,Hong Kong,Line 761P,Hong Lok Road,
+China,Hong Kong,MTR East Rail Line,Hung Hom,A2
+China,Hong Kong,MTR East Rail Line,Hung Hom,A3
+China,Hong Kong,MTR East Rail Line,Hung Hom,D1
+China,Hong Kong,MTR East Rail Line,Hung Hom,D2
+China,Hong Kong,MTR East Rail Line,Hung Hom,D3
+China,Hong Kong,MTR East Rail Line,Hung Hom,D6
+China,Hong Kong,MTR Tuen Ma Line,Hung Hom,A2
+China,Hong Kong,MTR Tuen Ma Line,Hung Hom,A3
+China,Hong Kong,MTR Tuen Ma Line,Hung Hom,D1
+China,Hong Kong,MTR Tuen Ma Line,Hung Hom,D2
+China,Hong Kong,MTR Tuen Ma Line,Hung Hom,D3
+China,Hong Kong,MTR Tuen Ma Line,Hung Hom,D6
+China,Hong Kong,Line 610,Hung Shui Kiu,
+China,Hong Kong,Line 614,Hung Shui Kiu,
+China,Hong Kong,Line 615,Hung Shui Kiu,
+China,Hong Kong,Line 751,Hung Shui Kiu,
+China,Hong Kong,Line 751P,Hung Shui Kiu,
+China,Hong Kong,MTR Tsuen Wan Line,Jordan,B1
+China,Hong Kong,MTR Tsuen Wan Line,Jordan,B2
+China,Hong Kong,MTR Tsuen Wan Line,Jordan,C1
+China,Hong Kong,MTR Tsuen Wan Line,Jordan,C2
+China,Hong Kong,MTR Tsuen Wan Line,Jordan,E
+China,Hong Kong,MTR Tuen Ma Line,Kai Tak,B1
+China,Hong Kong,MTR Tuen Ma Line,Kai Tak,B2
+China,Hong Kong,MTR Tuen Ma Line,Kai Tak,C
+China,Hong Kong,MTR Tuen Ma Line,Kai Tak,D
+China,Hong Kong,MTR Tuen Ma Line,Kam Sheung Road,B
+China,Hong Kong,MTR Tuen Ma Line,Kam Sheung Road,C
+China,Hong Kong,Line 505,Kei Lun,
+China,Hong Kong,Line 615P,Kei Lun,
+China,Hong Kong,MTR Island Line,Kennedy Town,A
+China,Hong Kong,MTR Island Line,Kennedy Town,B
+China,Hong Kong,MTR Island Line,Kennedy Town,C
+China,Hong Kong,Line 505,Kin On,
+China,Hong Kong,Line 505,Kin Sang,
+China,Hong Kong,Line 615,Kin Sang,
+China,Hong Kong,Line 615P,Kin Sang,
+China,Hong Kong,Airport Express,Kowloon,C
+China,Hong Kong,Airport Express,Kowloon,C1
+China,Hong Kong,Airport Express,Kowloon,C2
+China,Hong Kong,Airport Express,Kowloon,D1
+China,Hong Kong,Airport Express,Kowloon,D2
+China,Hong Kong,Airport Express,Kowloon,E4
+China,Hong Kong,Airport Express,Kowloon,E5
+China,Hong Kong,Tung Chung Line,Kowloon,C
+China,Hong Kong,Tung Chung Line,Kowloon,C1
+China,Hong Kong,Tung Chung Line,Kowloon,C2
+China,Hong Kong,Tung Chung Line,Kowloon,D1
+China,Hong Kong,Tung Chung Line,Kowloon,D2
+China,Hong Kong,Tung Chung Line,Kowloon,E4
+China,Hong Kong,Tung Chung Line,Kowloon,E5
+China,Hong Kong,MTR Kwun Tong Line,Kowloon Bay,C
+China,Hong Kong,East Rail Line,Kowloon Tong,A1
+China,Hong Kong,East Rail Line,Kowloon Tong,A2
+China,Hong Kong,East Rail Line,Kowloon Tong,B
+China,Hong Kong,East Rail Line,Kowloon Tong,C1
+China,Hong Kong,East Rail Line,Kowloon Tong,C2
+China,Hong Kong,East Rail Line,Kowloon Tong,D
+China,Hong Kong,East Rail Line,Kowloon Tong,E
+China,Hong Kong,East Rail Line,Kowloon Tong,F
+China,Hong Kong,East Rail Line,Kowloon Tong,G1
+China,Hong Kong,East Rail Line,Kowloon Tong,G2
+China,Hong Kong,East Rail Line,Kowloon Tong,H
+China,Hong Kong,MTR East Rail Line,Kowloon Tong,A1
+China,Hong Kong,MTR East Rail Line,Kowloon Tong,A2
+China,Hong Kong,MTR East Rail Line,Kowloon Tong,B
+China,Hong Kong,MTR East Rail Line,Kowloon Tong,C1
+China,Hong Kong,MTR East Rail Line,Kowloon Tong,C2
+China,Hong Kong,MTR East Rail Line,Kowloon Tong,D
+China,Hong Kong,MTR East Rail Line,Kowloon Tong,E
+China,Hong Kong,MTR East Rail Line,Kowloon Tong,F
+China,Hong Kong,MTR East Rail Line,Kowloon Tong,G1
+China,Hong Kong,MTR East Rail Line,Kowloon Tong,G2
+China,Hong Kong,MTR East Rail Line,Kowloon Tong,H
+China,Hong Kong,MTR Kwun Tong Line,Kowloon Tong,A1
+China,Hong Kong,MTR Kwun Tong Line,Kowloon Tong,A2
+China,Hong Kong,MTR Kwun Tong Line,Kowloon Tong,B
+China,Hong Kong,MTR Kwun Tong Line,Kowloon Tong,C1
+China,Hong Kong,MTR Kwun Tong Line,Kowloon Tong,C2
+China,Hong Kong,MTR Kwun Tong Line,Kowloon Tong,D
+China,Hong Kong,MTR Kwun Tong Line,Kowloon Tong,E
+China,Hong Kong,MTR Kwun Tong Line,Kowloon Tong,F
+China,Hong Kong,MTR Kwun Tong Line,Kowloon Tong,G1
+China,Hong Kong,MTR Kwun Tong Line,Kowloon Tong,G2
+China,Hong Kong,MTR Kwun Tong Line,Kowloon Tong,H
+China,Hong Kong,MTR Tsuen Wan Line,Kwai Fong,B
+China,Hong Kong,MTR Tsuen Wan Line,Kwai Fong,C
+China,Hong Kong,MTR Tsuen Wan Line,Kwai Fong,D
+China,Hong Kong,MTR Tsuen Wan Line,Kwai Fong,E
+China,Hong Kong,MTR Tsuen Wan Line,Kwai Hing,B
+China,Hong Kong,MTR Tsuen Wan Line,Kwai Hing,C
+China,Hong Kong,MTR Tsuen Wan Line,Kwai Hing,D
+China,Hong Kong,MTR Tsuen Wan Line,Kwai Hing,E
+China,Hong Kong,MTR Kwun Tong Line,Kwun Tong,A
+China,Hong Kong,MTR Kwun Tong Line,Kwun Tong,A1
+China,Hong Kong,MTR Kwun Tong Line,Kwun Tong,A2
+China,Hong Kong,MTR Kwun Tong Line,Kwun Tong,B
+China,Hong Kong,MTR Kwun Tong Line,Kwun Tong,B1
+China,Hong Kong,MTR Kwun Tong Line,Kwun Tong,B2
+China,Hong Kong,MTR Kwun Tong Line,Kwun Tong,B3
+China,Hong Kong,MTR Kwun Tong Line,Kwun Tong,C
+China,Hong Kong,MTR Kwun Tong Line,Kwun Tong,C1
+China,Hong Kong,MTR Kwun Tong Line,Kwun Tong,C2
+China,Hong Kong,MTR Kwun Tong Line,Kwun Tong,C3
+China,Hong Kong,MTR Kwun Tong Line,Kwun Tong,D
+China,Hong Kong,MTR Kwun Tong Line,Kwun Tong,D1
+China,Hong Kong,MTR Kwun Tong Line,Kwun Tong,D3
+China,Hong Kong,MTR Kwun Tong Line,Kwun Tong,D4
+China,Hong Kong,MTR Tsuen Wan Line,Lai Chi Kok,B1
+China,Hong Kong,MTR Tsuen Wan Line,Lai Chi Kok,B2
+China,Hong Kong,MTR Tsuen Wan Line,Lai Chi Kok,D1
+China,Hong Kong,MTR Tsuen Wan Line,Lai Chi Kok,D2
+China,Hong Kong,MTR Tsuen Wan Line,Lai Chi Kok,D3
+China,Hong Kong,MTR Tsuen Wan Line,Lai Chi Kok,D4
+China,Hong Kong,MTR Tsuen Wan Line,Lai King,A1
+China,Hong Kong,MTR Tsuen Wan Line,Lai King,A2
+China,Hong Kong,MTR Tsuen Wan Line,Lai King,A3
+China,Hong Kong,MTR Tsuen Wan Line,Lai King,B
+China,Hong Kong,MTR Tsuen Wan Line,Lai King,C
+China,Hong Kong,Tung Chung Line,Lai King,A1
+China,Hong Kong,Tung Chung Line,Lai King,A2
+China,Hong Kong,Tung Chung Line,Lai King,A3
+China,Hong Kong,Tung Chung Line,Lai King,B
+China,Hong Kong,Tung Chung Line,Lai King,C
+China,Hong Kong,Line 610,Lam Tei,
+China,Hong Kong,Line 614,Lam Tei,
+China,Hong Kong,Line 615,Lam Tei,
+China,Hong Kong,Line 751,Lam Tei,
+China,Hong Kong,Line 751P,Lam Tei,
+China,Hong Kong,MTR Kwun Tong Line,Lam Tin,B
+China,Hong Kong,MTR Kwun Tong Line,Lam Tin,C
+China,Hong Kong,MTR Kwun Tong Line,Lam Tin,D1
+China,Hong Kong,MTR Kwun Tong Line,Lam Tin,D2
+China,Hong Kong,South Island Line,Lei Tung,A1
+China,Hong Kong,South Island Line,Lei Tung,A2
+China,Hong Kong,South Island Line,Lei Tung,B
+China,Hong Kong,Line 505,Leung King,
+China,Hong Kong,Line 507,Leung King,
+China,Hong Kong,Line 615,Leung King,
+China,Hong Kong,Line 615P,Leung King,
+China,Hong Kong,Line 610,Light Rail Depot,
+China,Hong Kong,Line 615,Light Rail Depot,
+China,Hong Kong,Line 615P,Light Rail Depot,
+China,Hong Kong,MTR East Rail Line,Lo Wu,A
+China,Hong Kong,MTR East Rail Line,Lo Wu,A1
+China,Hong Kong,MTR East Rail Line,Lo Wu,A2
+China,Hong Kong,705 (Tin Shui Wai Circular),Locwood,
+China,Hong Kong,706 (Tin Shui Wai Circular),Locwood,
+China,Hong Kong,Line 761P,Locwood,
+China,Hong Kong,MTR Tseung Kwan O Line,LOHAS Park,B
+China,Hong Kong,MTR Tseung Kwan O Line,LOHAS Park,C1
+China,Hong Kong,MTR Tseung Kwan O Line,LOHAS Park,C2
+China,Hong Kong,MTR Kwun Tong Line,Lok Fu,A
+China,Hong Kong,MTR Kwun Tong Line,Lok Fu,B
+China,Hong Kong,East Rail Line,Lok Ma Chau,B
+China,Hong Kong,MTR East Rail Line,Lok Ma Chau,B
+China,Hong Kong,MTR Tuen Ma Line,Long Ping,A
+China,Hong Kong,MTR Tuen Ma Line,Long Ping,B1
+China,Hong Kong,MTR Tuen Ma Line,Long Ping,B2
+China,Hong Kong,MTR Tuen Ma Line,Long Ping,C
+China,Hong Kong,MTR Tuen Ma Line,Long Ping,D
+China,Hong Kong,MTR Tuen Ma Line,Long Ping,E
+China,Hong Kong,MTR Tuen Ma Line,Long Ping,F
+China,Hong Kong,Line 610,Lung Mun,
+China,Hong Kong,Line 615,Lung Mun,
+China,Hong Kong,Line 615P,Lung Mun,
+China,Hong Kong,MTR Tuen Ma Line,Ma On Shan,A1
+China,Hong Kong,MTR Tuen Ma Line,Ma On Shan,A2
+China,Hong Kong,MTR Tuen Ma Line,Ma On Shan,B
+China,Hong Kong,MTR Tsuen Wan Line,Mei Foo,A
+China,Hong Kong,MTR Tsuen Wan Line,Mei Foo,B
+China,Hong Kong,MTR Tsuen Wan Line,Mei Foo,C1
+China,Hong Kong,MTR Tsuen Wan Line,Mei Foo,C2
+China,Hong Kong,MTR Tsuen Wan Line,Mei Foo,D
+China,Hong Kong,MTR Tsuen Wan Line,Mei Foo,G
+China,Hong Kong,MTR Tuen Ma Line,Mei Foo,A
+China,Hong Kong,MTR Tuen Ma Line,Mei Foo,B
+China,Hong Kong,MTR Tuen Ma Line,Mei Foo,C1
+China,Hong Kong,MTR Tuen Ma Line,Mei Foo,C2
+China,Hong Kong,MTR Tuen Ma Line,Mei Foo,D
+China,Hong Kong,MTR Tuen Ma Line,Mei Foo,G
+China,Hong Kong,Line 610,Melody Garden,
+China,Hong Kong,Line 615,Melody Garden,
+China,Hong Kong,Line 615P,Melody Garden,
+China,Hong Kong,Line 505,Ming Kum,
+China,Hong Kong,Line 610,Ming Kum,
+China,Hong Kong,Line 615,Ming Kum,
+China,Hong Kong,Line 615P,Ming Kum,
+China,Hong Kong,MTR Kwun Tong Line,Mong Kok,A1
+China,Hong Kong,MTR Kwun Tong Line,Mong Kok,A2
+China,Hong Kong,MTR Kwun Tong Line,Mong Kok,B1
+China,Hong Kong,MTR Kwun Tong Line,Mong Kok,B2
+China,Hong Kong,MTR Kwun Tong Line,Mong Kok,B3
+China,Hong Kong,MTR Kwun Tong Line,Mong Kok,B4
+China,Hong Kong,MTR Kwun Tong Line,Mong Kok,C1
+China,Hong Kong,MTR Kwun Tong Line,Mong Kok,C2
+China,Hong Kong,MTR Kwun Tong Line,Mong Kok,C3
+China,Hong Kong,MTR Kwun Tong Line,Mong Kok,C4
+China,Hong Kong,MTR Kwun Tong Line,Mong Kok,D1
+China,Hong Kong,MTR Kwun Tong Line,Mong Kok,D2
+China,Hong Kong,MTR Kwun Tong Line,Mong Kok,D3
+China,Hong Kong,MTR Kwun Tong Line,Mong Kok,E1
+China,Hong Kong,MTR Kwun Tong Line,Mong Kok,E2
+China,Hong Kong,MTR Tsuen Wan Line,Mong Kok,A1
+China,Hong Kong,MTR Tsuen Wan Line,Mong Kok,A2
+China,Hong Kong,MTR Tsuen Wan Line,Mong Kok,B1
+China,Hong Kong,MTR Tsuen Wan Line,Mong Kok,B2
+China,Hong Kong,MTR Tsuen Wan Line,Mong Kok,B3
+China,Hong Kong,MTR Tsuen Wan Line,Mong Kok,B4
+China,Hong Kong,MTR Tsuen Wan Line,Mong Kok,C1
+China,Hong Kong,MTR Tsuen Wan Line,Mong Kok,C2
+China,Hong Kong,MTR Tsuen Wan Line,Mong Kok,C3
+China,Hong Kong,MTR Tsuen Wan Line,Mong Kok,C4
+China,Hong Kong,MTR Tsuen Wan Line,Mong Kok,D1
+China,Hong Kong,MTR Tsuen Wan Line,Mong Kok,D2
+China,Hong Kong,MTR Tsuen Wan Line,Mong Kok,D3
+China,Hong Kong,MTR Tsuen Wan Line,Mong Kok,E1
+China,Hong Kong,MTR Tsuen Wan Line,Mong Kok,E2
+China,Hong Kong,East Rail Line,Mong Kok East,B
+China,Hong Kong,East Rail Line,Mong Kok East,C
+China,Hong Kong,East Rail Line,Mong Kok East,D
+China,Hong Kong,MTR East Rail Line,Mong Kok East,B
+China,Hong Kong,MTR East Rail Line,Mong Kok East,C
+China,Hong Kong,MTR East Rail Line,Mong Kok East,D
+China,Hong Kong,Line 610,Nai Wai,
+China,Hong Kong,Line 614,Nai Wai,
+China,Hong Kong,Line 615,Nai Wai,
+China,Hong Kong,Line 751,Nai Wai,
+China,Hong Kong,Line 751P,Nai Wai,
+China,Hong Kong,MTR Tuen Ma Line,Nam Cheong,A1
+China,Hong Kong,MTR Tuen Ma Line,Nam Cheong,A2
+China,Hong Kong,MTR Tuen Ma Line,Nam Cheong,B
+China,Hong Kong,MTR Tuen Ma Line,Nam Cheong,D1
+China,Hong Kong,MTR Tuen Ma Line,Nam Cheong,D2
+China,Hong Kong,Tung Chung Line,Nam Cheong,A1
+China,Hong Kong,Tung Chung Line,Nam Cheong,A2
+China,Hong Kong,Tung Chung Line,Nam Cheong,B
+China,Hong Kong,Tung Chung Line,Nam Cheong,D1
+China,Hong Kong,Tung Chung Line,Nam Cheong,D2
+China,Hong Kong,Line 507,Ngan Wai,
+China,Hong Kong,Line 610,Ngan Wai,
+China,Hong Kong,MTR Kwun Tong Line,Ngau Tau Kok,B
+China,Hong Kong,MTR Kwun Tong Line,Ngau Tau Kok,B1
+China,Hong Kong,MTR Kwun Tong Line,Ngau Tau Kok,B2
+China,Hong Kong,MTR Kwun Tong Line,Ngau Tau Kok,B3
+China,Hong Kong,MTR Kwun Tong Line,Ngau Tau Kok,B4
+China,Hong Kong,MTR Kwun Tong Line,Ngau Tau Kok,B5
+China,Hong Kong,MTR Kwun Tong Line,Ngau Tau Kok,B6
+China,Hong Kong,MTR Island Line,North Point,A1
+China,Hong Kong,MTR Island Line,North Point,A2
+China,Hong Kong,MTR Island Line,North Point,A3
+China,Hong Kong,MTR Island Line,North Point,A4
+China,Hong Kong,MTR Island Line,North Point,B1
+China,Hong Kong,MTR Island Line,North Point,B2
+China,Hong Kong,MTR Island Line,North Point,B3
+China,Hong Kong,MTR Island Line,North Point,B4
+China,Hong Kong,MTR Tseung Kwan O Line,North Point,A1
+China,Hong Kong,MTR Tseung Kwan O Line,North Point,A2
+China,Hong Kong,MTR Tseung Kwan O Line,North Point,A3
+China,Hong Kong,MTR Tseung Kwan O Line,North Point,A4
+China,Hong Kong,MTR Tseung Kwan O Line,North Point,B1
+China,Hong Kong,MTR Tseung Kwan O Line,North Point,B2
+China,Hong Kong,MTR Tseung Kwan O Line,North Point,B3
+China,Hong Kong,MTR Tseung Kwan O Line,North Point,B4
+China,Hong Kong,South Island Line,Ocean Park,B
+China,Hong Kong,Tung Chung Line,Olympic,A
+China,Hong Kong,Tung Chung Line,Olympic,A1
+China,Hong Kong,Tung Chung Line,Olympic,A2
+China,Hong Kong,Tung Chung Line,Olympic,B
+China,Hong Kong,Tung Chung Line,Olympic,C1
+China,Hong Kong,Tung Chung Line,Olympic,C2
+China,Hong Kong,Tung Chung Line,Olympic,C3
+China,Hong Kong,Tung Chung Line,Olympic,C4
+China,Hong Kong,Tung Chung Line,Olympic,C5
+China,Hong Kong,Tung Chung Line,Olympic,D
+China,Hong Kong,Tung Chung Line,Olympic,D1
+China,Hong Kong,Tung Chung Line,Olympic,D2
+China,Hong Kong,Tung Chung Line,Olympic,D3
+China,Hong Kong,Tung Chung Line,Olympic,E
+China,Hong Kong,Line 505,On Ting,
+China,Hong Kong,Line 507,On Ting,
+China,Hong Kong,Line 614,On Ting,
+China,Hong Kong,Line 614P,On Ting,
+China,Hong Kong,Line 751,On Ting,
+China,Hong Kong,Line 610,Ping Shan,
+China,Hong Kong,Line 614,Ping Shan,
+China,Hong Kong,Line 615,Ping Shan,
+China,Hong Kong,Line 761P,Ping Shan,
+China,Hong Kong,MTR Tseung Kwan O Line,Po Lam,A1
+China,Hong Kong,MTR Tseung Kwan O Line,Po Lam,A2
+China,Hong Kong,MTR Tseung Kwan O Line,Po Lam,B
+China,Hong Kong,MTR Tseung Kwan O Line,Po Lam,B1
+China,Hong Kong,MTR Tseung Kwan O Line,Po Lam,B2
+China,Hong Kong,MTR Tseung Kwan O Line,Po Lam,B3
+China,Hong Kong,MTR Tseung Kwan O Line,Po Lam,C
+China,Hong Kong,Line 614,Prime View,
+China,Hong Kong,Line 614P,Prime View,
+China,Hong Kong,MTR Kwun Tong Line,Prince Edward,B1
+China,Hong Kong,MTR Kwun Tong Line,Prince Edward,B2
+China,Hong Kong,MTR Kwun Tong Line,Prince Edward,C1
+China,Hong Kong,MTR Kwun Tong Line,Prince Edward,C2
+China,Hong Kong,MTR Tsuen Wan Line,Prince Edward,B1
+China,Hong Kong,MTR Tsuen Wan Line,Prince Edward,B2
+China,Hong Kong,MTR Tsuen Wan Line,Prince Edward,C1
+China,Hong Kong,MTR Tsuen Wan Line,Prince Edward,C2
+China,Hong Kong,Line 614,Pui To,
+China,Hong Kong,Line 614P,Pui To,
+China,Hong Kong,MTR Island Line,Quarry Bay,
+China,Hong Kong,MTR Tseung Kwan O Line,Quarry Bay,
+China,Hong Kong,MTR East Rail Line,Racecourse,B
+China,Hong Kong,MTR Island Line,Sai Wan Ho,B
+China,Hong Kong,MTR Island Line,Sai Ying Pun,A1
+China,Hong Kong,MTR Island Line,Sai Ying Pun,B1
+China,Hong Kong,MTR Island Line,Sai Ying Pun,B2
+China,Hong Kong,MTR Island Line,Sai Ying Pun,C
+China,Hong Kong,Line 505,Sam Shing,
+China,Hong Kong,Line 614,San Hui,
+China,Hong Kong,Line 614P,San Hui,
+China,Hong Kong,Line 505,San Wai,
+China,Hong Kong,Line 507,San Wai,
+China,Hong Kong,Line 615,San Wai,
+China,Hong Kong,Line 615P,San Wai,
+China,Hong Kong,East Rail Line,Sha Tin,A1
+China,Hong Kong,East Rail Line,Sha Tin,A2
+China,Hong Kong,East Rail Line,Sha Tin,A3
+China,Hong Kong,East Rail Line,Sha Tin,A4
+China,Hong Kong,East Rail Line,Sha Tin,B
+China,Hong Kong,MTR East Rail Line,Sha Tin,A1
+China,Hong Kong,MTR East Rail Line,Sha Tin,A2
+China,Hong Kong,MTR East Rail Line,Sha Tin,A3
+China,Hong Kong,MTR East Rail Line,Sha Tin,A4
+China,Hong Kong,MTR East Rail Line,Sha Tin,B
+China,Hong Kong,MTR Tuen Ma Line,Sha Tin Wai,B
+China,Hong Kong,MTR Tuen Ma Line,Sha Tin Wai,C
+China,Hong Kong,MTR Tuen Ma Line,Sha Tin Wai,D
+China,Hong Kong,MTR Tsuen Wan Line,Sham Shui Po,A1
+China,Hong Kong,MTR Tsuen Wan Line,Sham Shui Po,A2
+China,Hong Kong,MTR Tsuen Wan Line,Sham Shui Po,B1
+China,Hong Kong,MTR Tsuen Wan Line,Sham Shui Po,B2
+China,Hong Kong,MTR Tsuen Wan Line,Sham Shui Po,C1
+China,Hong Kong,MTR Tsuen Wan Line,Sham Shui Po,C2
+China,Hong Kong,MTR Tsuen Wan Line,Sham Shui Po,D1
+China,Hong Kong,MTR Tsuen Wan Line,Sham Shui Po,D2
+China,Hong Kong,Line 505,Shan King (North),
+China,Hong Kong,Line 505,Shan King (South),
+China,Hong Kong,MTR Island Line,Shau Kei Wan,A1
+China,Hong Kong,MTR Island Line,Shau Kei Wan,A2
+China,Hong Kong,MTR Island Line,Shau Kei Wan,A3
+China,Hong Kong,MTR Island Line,Shau Kei Wan,B
+China,Hong Kong,MTR Island Line,Shau Kei Wan,B1
+China,Hong Kong,MTR Island Line,Shau Kei Wan,B2
+China,Hong Kong,MTR Island Line,Shau Kei Wan,B3
+China,Hong Kong,MTR Island Line,Shau Kei Wan,C
+China,Hong Kong,MTR Island Line,Shau Kei Wan,D
+China,Hong Kong,MTR Island Line,Shau Kei Wan,D1
+China,Hong Kong,MTR Island Line,Shau Kei Wan,D2
+China,Hong Kong,MTR Kwun Tong Line,Shek Kip Mei,A
+China,Hong Kong,MTR Kwun Tong Line,Shek Kip Mei,B1
+China,Hong Kong,MTR Kwun Tong Line,Shek Kip Mei,B2
+China,Hong Kong,MTR Kwun Tong Line,Shek Kip Mei,C
+China,Hong Kong,MTR Tuen Ma Line,Shek Mun,A
+China,Hong Kong,MTR Tuen Ma Line,Shek Mun,B
+China,Hong Kong,MTR Tuen Ma Line,Shek Mun,C
+China,Hong Kong,MTR Tuen Ma Line,Shek Mun,D
+China,Hong Kong,Line 505,Shek Pai,
+China,Hong Kong,Line 610,Shek Pai,
+China,Hong Kong,Line 615,Shek Pai,
+China,Hong Kong,Line 615P,Shek Pai,
+China,Hong Kong,East Rail Line,Sheung Shui,A
+China,Hong Kong,East Rail Line,Sheung Shui,A1
+China,Hong Kong,East Rail Line,Sheung Shui,A2
+China,Hong Kong,East Rail Line,Sheung Shui,A3
+China,Hong Kong,East Rail Line,Sheung Shui,A4
+China,Hong Kong,East Rail Line,Sheung Shui,B
+China,Hong Kong,East Rail Line,Sheung Shui,B1
+China,Hong Kong,East Rail Line,Sheung Shui,B2
+China,Hong Kong,East Rail Line,Sheung Shui,C
+China,Hong Kong,East Rail Line,Sheung Shui,D
+China,Hong Kong,East Rail Line,Sheung Shui,D1
+China,Hong Kong,East Rail Line,Sheung Shui,D2
+China,Hong Kong,East Rail Line,Sheung Shui,D3
+China,Hong Kong,MTR East Rail Line,Sheung Shui,A
+China,Hong Kong,MTR East Rail Line,Sheung Shui,A1
+China,Hong Kong,MTR East Rail Line,Sheung Shui,A2
+China,Hong Kong,MTR East Rail Line,Sheung Shui,A3
+China,Hong Kong,MTR East Rail Line,Sheung Shui,A4
+China,Hong Kong,MTR East Rail Line,Sheung Shui,B
+China,Hong Kong,MTR East Rail Line,Sheung Shui,B1
+China,Hong Kong,MTR East Rail Line,Sheung Shui,B2
+China,Hong Kong,MTR East Rail Line,Sheung Shui,C
+China,Hong Kong,MTR East Rail Line,Sheung Shui,D
+China,Hong Kong,MTR East Rail Line,Sheung Shui,D1
+China,Hong Kong,MTR East Rail Line,Sheung Shui,D2
+China,Hong Kong,MTR East Rail Line,Sheung Shui,D3
+China,Hong Kong,MTR Island Line,Sheung Wan,A1
+China,Hong Kong,MTR Island Line,Sheung Wan,A2
+China,Hong Kong,MTR Island Line,Sheung Wan,B
+China,Hong Kong,MTR Island Line,Sheung Wan,C
+China,Hong Kong,MTR Island Line,Sheung Wan,D
+China,Hong Kong,MTR Island Line,Sheung Wan,E1
+China,Hong Kong,MTR Island Line,Sheung Wan,E2
+China,Hong Kong,MTR Island Line,Sheung Wan,E3
+China,Hong Kong,MTR Island Line,Sheung Wan,E4
+China,Hong Kong,MTR Island Line,Sheung Wan,E5
+China,Hong Kong,Line 610,Shui Pin Wai,
+China,Hong Kong,Line 614,Shui Pin Wai,
+China,Hong Kong,Line 615,Shui Pin Wai,
+China,Hong Kong,Line 761P,Shui Pin Wai,
+China,Hong Kong,Line 507,Siu Hei,
+China,Hong Kong,Line 614,Siu Hei,
+China,Hong Kong,Line 614P,Siu Hei,
+China,Hong Kong,Line 505,Siu Hong,A
+China,Hong Kong,Line 505,Siu Hong,B1
+China,Hong Kong,Line 505,Siu Hong,B2
+China,Hong Kong,Line 505,Siu Hong,C1
+China,Hong Kong,Line 505,Siu Hong,C2
+China,Hong Kong,Line 505,Siu Hong,C3
+China,Hong Kong,Line 505,Siu Hong,D
+China,Hong Kong,Line 505,Siu Hong,E
+China,Hong Kong,Line 505,Siu Hong,F
+China,Hong Kong,Line 610,Siu Hong,A
+China,Hong Kong,Line 610,Siu Hong,B1
+China,Hong Kong,Line 610,Siu Hong,B2
+China,Hong Kong,Line 610,Siu Hong,C1
+China,Hong Kong,Line 610,Siu Hong,C2
+China,Hong Kong,Line 610,Siu Hong,C3
+China,Hong Kong,Line 610,Siu Hong,D
+China,Hong Kong,Line 610,Siu Hong,E
+China,Hong Kong,Line 610,Siu Hong,F
+China,Hong Kong,Line 614,Siu Hong,A
+China,Hong Kong,Line 614,Siu Hong,B1
+China,Hong Kong,Line 614,Siu Hong,B2
+China,Hong Kong,Line 614,Siu Hong,C1
+China,Hong Kong,Line 614,Siu Hong,C2
+China,Hong Kong,Line 614,Siu Hong,C3
+China,Hong Kong,Line 614,Siu Hong,D
+China,Hong Kong,Line 614,Siu Hong,E
+China,Hong Kong,Line 614,Siu Hong,F
+China,Hong Kong,Line 614P,Siu Hong,A
+China,Hong Kong,Line 614P,Siu Hong,B1
+China,Hong Kong,Line 614P,Siu Hong,B2
+China,Hong Kong,Line 614P,Siu Hong,C1
+China,Hong Kong,Line 614P,Siu Hong,C2
+China,Hong Kong,Line 614P,Siu Hong,C3
+China,Hong Kong,Line 614P,Siu Hong,D
+China,Hong Kong,Line 614P,Siu Hong,E
+China,Hong Kong,Line 614P,Siu Hong,F
+China,Hong Kong,Line 615,Siu Hong,A
+China,Hong Kong,Line 615,Siu Hong,B1
+China,Hong Kong,Line 615,Siu Hong,B2
+China,Hong Kong,Line 615,Siu Hong,C1
+China,Hong Kong,Line 615,Siu Hong,C2
+China,Hong Kong,Line 615,Siu Hong,C3
+China,Hong Kong,Line 615,Siu Hong,D
+China,Hong Kong,Line 615,Siu Hong,E
+China,Hong Kong,Line 615,Siu Hong,F
+China,Hong Kong,Line 615P,Siu Hong,A
+China,Hong Kong,Line 615P,Siu Hong,B1
+China,Hong Kong,Line 615P,Siu Hong,B2
+China,Hong Kong,Line 615P,Siu Hong,C1
+China,Hong Kong,Line 615P,Siu Hong,C2
+China,Hong Kong,Line 615P,Siu Hong,C3
+China,Hong Kong,Line 615P,Siu Hong,D
+China,Hong Kong,Line 615P,Siu Hong,E
+China,Hong Kong,Line 615P,Siu Hong,F
+China,Hong Kong,Line 751,Siu Hong,A
+China,Hong Kong,Line 751,Siu Hong,B1
+China,Hong Kong,Line 751,Siu Hong,B2
+China,Hong Kong,Line 751,Siu Hong,C1
+China,Hong Kong,Line 751,Siu Hong,C2
+China,Hong Kong,Line 751,Siu Hong,C3
+China,Hong Kong,Line 751,Siu Hong,D
+China,Hong Kong,Line 751,Siu Hong,E
+China,Hong Kong,Line 751,Siu Hong,F
+China,Hong Kong,Line 751P,Siu Hong,A
+China,Hong Kong,Line 751P,Siu Hong,B1
+China,Hong Kong,Line 751P,Siu Hong,B2
+China,Hong Kong,Line 751P,Siu Hong,C1
+China,Hong Kong,Line 751P,Siu Hong,C2
+China,Hong Kong,Line 751P,Siu Hong,C3
+China,Hong Kong,Line 751P,Siu Hong,D
+China,Hong Kong,Line 751P,Siu Hong,E
+China,Hong Kong,Line 751P,Siu Hong,F
+China,Hong Kong,MTR Tuen Ma Line,Siu Hong,A
+China,Hong Kong,MTR Tuen Ma Line,Siu Hong,B1
+China,Hong Kong,MTR Tuen Ma Line,Siu Hong,B2
+China,Hong Kong,MTR Tuen Ma Line,Siu Hong,C1
+China,Hong Kong,MTR Tuen Ma Line,Siu Hong,C2
+China,Hong Kong,MTR Tuen Ma Line,Siu Hong,C3
+China,Hong Kong,MTR Tuen Ma Line,Siu Hong,D
+China,Hong Kong,MTR Tuen Ma Line,Siu Hong,E
+China,Hong Kong,MTR Tuen Ma Line,Siu Hong,F
+China,Hong Kong,Line 505,Siu Lun,
+China,Hong Kong,Line 507,Siu Lun,
+China,Hong Kong,Line 614,Siu Lun,
+China,Hong Kong,Line 614P,Siu Lun,
+China,Hong Kong,South Island Line,South Horizons,A
+China,Hong Kong,South Island Line,South Horizons,B
+China,Hong Kong,South Island Line,South Horizons,C
+China,Hong Kong,MTR Tuen Ma Line,Sung Wong Toi,A
+China,Hong Kong,MTR Tuen Ma Line,Sung Wong Toi,B1
+China,Hong Kong,MTR Tuen Ma Line,Sung Wong Toi,D
+China,Hong Kong,MTR Disneyland Resort Line,Sunny Bay,
+China,Hong Kong,Tung Chung Line,Sunny Bay,
+China,Hong Kong,Line 507,Tai Hing (North),
+China,Hong Kong,Line 610,Tai Hing (North),
+China,Hong Kong,Line 507,Tai Hing (South),
+China,Hong Kong,Line 610,Tai Hing (South),
+China,Hong Kong,MTR Island Line,Tai Koo,A1
+China,Hong Kong,MTR Island Line,Tai Koo,A2
+China,Hong Kong,MTR Island Line,Tai Koo,B
+China,Hong Kong,MTR Island Line,Tai Koo,C
+China,Hong Kong,MTR Island Line,Tai Koo,D1
+China,Hong Kong,MTR Island Line,Tai Koo,D2
+China,Hong Kong,MTR Island Line,Tai Koo,E1
+China,Hong Kong,MTR Island Line,Tai Koo,E2
+China,Hong Kong,MTR Island Line,Tai Koo,E3
+China,Hong Kong,East Rail Line,Tai Po Market,A1
+China,Hong Kong,East Rail Line,Tai Po Market,A2
+China,Hong Kong,East Rail Line,Tai Po Market,A3
+China,Hong Kong,East Rail Line,Tai Po Market,B
+China,Hong Kong,MTR East Rail Line,Tai Po Market,A1
+China,Hong Kong,MTR East Rail Line,Tai Po Market,A2
+China,Hong Kong,MTR East Rail Line,Tai Po Market,A3
+China,Hong Kong,MTR East Rail Line,Tai Po Market,B
+China,Hong Kong,MTR Tuen Ma Line,Tai Shui Hang,B
+China,Hong Kong,Line 610,Tai Tong Road,
+China,Hong Kong,Line 614,Tai Tong Road,
+China,Hong Kong,Line 615,Tai Tong Road,
+China,Hong Kong,Line 761P,Tai Tong Road,
+China,Hong Kong,East Rail Line,Tai Wai,B
+China,Hong Kong,East Rail Line,Tai Wai,C
+China,Hong Kong,East Rail Line,Tai Wai,D
+China,Hong Kong,East Rail Line,Tai Wai,E
+China,Hong Kong,East Rail Line,Tai Wai,F
+China,Hong Kong,East Rail Line,Tai Wai,G
+China,Hong Kong,East Rail Line,Tai Wai,H
+China,Hong Kong,MTR East Rail Line,Tai Wai,B
+China,Hong Kong,MTR East Rail Line,Tai Wai,C
+China,Hong Kong,MTR East Rail Line,Tai Wai,D
+China,Hong Kong,MTR East Rail Line,Tai Wai,E
+China,Hong Kong,MTR East Rail Line,Tai Wai,F
+China,Hong Kong,MTR East Rail Line,Tai Wai,G
+China,Hong Kong,MTR East Rail Line,Tai Wai,H
+China,Hong Kong,MTR Tuen Ma Line,Tai Wai,B
+China,Hong Kong,MTR Tuen Ma Line,Tai Wai,C
+China,Hong Kong,MTR Tuen Ma Line,Tai Wai,D
+China,Hong Kong,MTR Tuen Ma Line,Tai Wai,E
+China,Hong Kong,MTR Tuen Ma Line,Tai Wai,F
+China,Hong Kong,MTR Tuen Ma Line,Tai Wai,G
+China,Hong Kong,MTR Tuen Ma Line,Tai Wai,H
+China,Hong Kong,East Rail Line,Tai Wo,B
+China,Hong Kong,MTR East Rail Line,Tai Wo,B
+China,Hong Kong,MTR Tsuen Wan Line,Tai Wo Hau,B
+China,Hong Kong,705 (Tin Shui Wai Circular),Tin Fu,
+China,Hong Kong,706 (Tin Shui Wai Circular),Tin Fu,
+China,Hong Kong,Line 751,Tin Fu,
+China,Hong Kong,Line 751P,Tin Fu,
+China,Hong Kong,Line 761P,Tin Fu,
+China,Hong Kong,MTR Island Line,Tin Hau,A1
+China,Hong Kong,MTR Island Line,Tin Hau,A2
+China,Hong Kong,MTR Island Line,Tin Hau,B
+China,Hong Kong,705 (Tin Shui Wai Circular),Tin Heng,
+China,Hong Kong,706 (Tin Shui Wai Circular),Tin Heng,
+China,Hong Kong,Line 505,Tin King,
+China,Hong Kong,Line 507,Tin King,
+China,Hong Kong,Line 615,Tin King,
+China,Hong Kong,Line 615P,Tin King,
+China,Hong Kong,705 (Tin Shui Wai Circular),Tin Sau,
+China,Hong Kong,706 (Tin Shui Wai Circular),Tin Sau,
+China,Hong Kong,705 (Tin Shui Wai Circular),Tin Shui,
+China,Hong Kong,706 (Tin Shui Wai Circular),Tin Shui,
+China,Hong Kong,Line 761P,Tin Shui,
+China,Hong Kong,705 (Tin Shui Wai Circular),Tin Shui Wai,B
+China,Hong Kong,705 (Tin Shui Wai Circular),Tin Shui Wai,C
+China,Hong Kong,705 (Tin Shui Wai Circular),Tin Shui Wai,D
+China,Hong Kong,705 (Tin Shui Wai Circular),Tin Shui Wai,E1
+China,Hong Kong,705 (Tin Shui Wai Circular),Tin Shui Wai,E2
+China,Hong Kong,705 (Tin Shui Wai Circular),Tin Shui Wai,E3
+China,Hong Kong,706 (Tin Shui Wai Circular),Tin Shui Wai,B
+China,Hong Kong,706 (Tin Shui Wai Circular),Tin Shui Wai,C
+China,Hong Kong,706 (Tin Shui Wai Circular),Tin Shui Wai,D
+China,Hong Kong,706 (Tin Shui Wai Circular),Tin Shui Wai,E1
+China,Hong Kong,706 (Tin Shui Wai Circular),Tin Shui Wai,E2
+China,Hong Kong,706 (Tin Shui Wai Circular),Tin Shui Wai,E3
+China,Hong Kong,Line 751,Tin Shui Wai,B
+China,Hong Kong,Line 751,Tin Shui Wai,C
+China,Hong Kong,Line 751,Tin Shui Wai,D
+China,Hong Kong,Line 751,Tin Shui Wai,E1
+China,Hong Kong,Line 751,Tin Shui Wai,E2
+China,Hong Kong,Line 751,Tin Shui Wai,E3
+China,Hong Kong,Line 751P,Tin Shui Wai,B
+China,Hong Kong,Line 751P,Tin Shui Wai,C
+China,Hong Kong,Line 751P,Tin Shui Wai,D
+China,Hong Kong,Line 751P,Tin Shui Wai,E1
+China,Hong Kong,Line 751P,Tin Shui Wai,E2
+China,Hong Kong,Line 751P,Tin Shui Wai,E3
+China,Hong Kong,MTR Tuen Ma Line,Tin Shui Wai,B
+China,Hong Kong,MTR Tuen Ma Line,Tin Shui Wai,C
+China,Hong Kong,MTR Tuen Ma Line,Tin Shui Wai,D
+China,Hong Kong,MTR Tuen Ma Line,Tin Shui Wai,E1
+China,Hong Kong,MTR Tuen Ma Line,Tin Shui Wai,E2
+China,Hong Kong,MTR Tuen Ma Line,Tin Shui Wai,E3
+China,Hong Kong,705 (Tin Shui Wai Circular),Tin Tsz,
+China,Hong Kong,706 (Tin Shui Wai Circular),Tin Tsz,
+China,Hong Kong,Line 751,Tin Tsz,
+China,Hong Kong,Line 751P,Tin Tsz,
+China,Hong Kong,705 (Tin Shui Wai Circular),Tin Wing,
+China,Hong Kong,706 (Tin Shui Wai Circular),Tin Wing,
+China,Hong Kong,Line 751,Tin Wing,
+China,Hong Kong,Line 751P,Tin Wing,
+China,Hong Kong,705 (Tin Shui Wai Circular),Tin Wu,
+China,Hong Kong,706 (Tin Shui Wai Circular),Tin Wu,
+China,Hong Kong,Line 751,Tin Wu,
+China,Hong Kong,Line 751P,Tin Wu,
+China,Hong Kong,705 (Tin Shui Wai Circular),Tin Yat,
+China,Hong Kong,706 (Tin Shui Wai Circular),Tin Yat,
+China,Hong Kong,Line 751,Tin Yat,
+China,Hong Kong,Line 751P,Tin Yat,
+China,Hong Kong,Line 761P,Tin Yat,
+China,Hong Kong,705 (Tin Shui Wai Circular),Tin Yiu,
+China,Hong Kong,706 (Tin Shui Wai Circular),Tin Yiu,
+China,Hong Kong,Line 761P,Tin Yiu,
+China,Hong Kong,705 (Tin Shui Wai Circular),Tin Yuet,
+China,Hong Kong,706 (Tin Shui Wai Circular),Tin Yuet,
+China,Hong Kong,MTR Kwun Tong Line,Tiu Keng Leng,A1
+China,Hong Kong,MTR Kwun Tong Line,Tiu Keng Leng,A2
+China,Hong Kong,MTR Kwun Tong Line,Tiu Keng Leng,B
+China,Hong Kong,MTR Tseung Kwan O Line,Tiu Keng Leng,A1
+China,Hong Kong,MTR Tseung Kwan O Line,Tiu Keng Leng,A2
+China,Hong Kong,MTR Tseung Kwan O Line,Tiu Keng Leng,B
+China,Hong Kong,MTR Tuen Ma Line,To Kwa Wan,B
+China,Hong Kong,MTR Tuen Ma Line,To Kwa Wan,C
+China,Hong Kong,MTR Tuen Ma Line,To Kwa Wan,D
+China,Hong Kong,Line 610,Tong Fong Tsuen,
+China,Hong Kong,Line 614,Tong Fong Tsuen,
+China,Hong Kong,Line 615,Tong Fong Tsuen,
+China,Hong Kong,Line 761P,Tong Fong Tsuen,
+China,Hong Kong,Line 505,Town Centre,
+China,Hong Kong,Line 507,Town Centre,
+China,Hong Kong,Line 614,Town Centre,
+China,Hong Kong,Line 614P,Town Centre,
+China,Hong Kong,Line 751,Town Centre,
+China,Hong Kong,MTR Tseung Kwan O Line,Tseung Kwan O,A1
+China,Hong Kong,MTR Tseung Kwan O Line,Tseung Kwan O,A2
+China,Hong Kong,MTR Tseung Kwan O Line,Tseung Kwan O,B1
+China,Hong Kong,MTR Tseung Kwan O Line,Tseung Kwan O,B2
+China,Hong Kong,MTR Tseung Kwan O Line,Tseung Kwan O,C
+China,Hong Kong,MTR Tsuen Wan Line,Tsim Sha Tsui,A1
+China,Hong Kong,MTR Tsuen Wan Line,Tsim Sha Tsui,A2
+China,Hong Kong,MTR Tsuen Wan Line,Tsim Sha Tsui,B1
+China,Hong Kong,MTR Tsuen Wan Line,Tsim Sha Tsui,B2
+China,Hong Kong,MTR Tsuen Wan Line,Tsim Sha Tsui,C1
+China,Hong Kong,MTR Tsuen Wan Line,Tsim Sha Tsui,C2
+China,Hong Kong,MTR Tsuen Wan Line,Tsim Sha Tsui,D1
+China,Hong Kong,MTR Tsuen Wan Line,Tsim Sha Tsui,D2
+China,Hong Kong,MTR Tsuen Wan Line,Tsim Sha Tsui,D3
+China,Hong Kong,MTR Tsuen Wan Line,Tsim Sha Tsui,E
+China,Hong Kong,MTR Tsuen Wan Line,Tsim Sha Tsui,G
+China,Hong Kong,MTR Tsuen Wan Line,Tsim Sha Tsui,J4
+China,Hong Kong,MTR Tsuen Wan Line,Tsim Sha Tsui,J5
+China,Hong Kong,MTR Tsuen Wan Line,Tsim Sha Tsui,L1
+China,Hong Kong,MTR Tsuen Wan Line,Tsim Sha Tsui,L3
+China,Hong Kong,MTR Tsuen Wan Line,Tsim Sha Tsui,L4
+China,Hong Kong,MTR Tsuen Wan Line,Tsim Sha Tsui,L5
+China,Hong Kong,MTR Tsuen Wan Line,Tsim Sha Tsui,N1
+China,Hong Kong,MTR Tsuen Wan Line,Tsim Sha Tsui,N2
+China,Hong Kong,MTR Tsuen Wan Line,Tsim Sha Tsui,N3
+China,Hong Kong,MTR Tsuen Wan Line,Tsim Sha Tsui,N4
+China,Hong Kong,MTR Tsuen Wan Line,Tsim Sha Tsui,N5
+China,Hong Kong,MTR Tsuen Wan Line,Tsim Sha Tsui,R
+China,Hong Kong,Line 610,Tsing Shan Tsuen,
+China,Hong Kong,Line 615,Tsing Shan Tsuen,
+China,Hong Kong,Line 615P,Tsing Shan Tsuen,
+China,Hong Kong,Line 610,Tsing Wun,
+China,Hong Kong,Line 615,Tsing Wun,
+China,Hong Kong,Line 615P,Tsing Wun,
+China,Hong Kong,Airport Express,Tsing Yi,A
+China,Hong Kong,Airport Express,Tsing Yi,A1
+China,Hong Kong,Airport Express,Tsing Yi,A2
+China,Hong Kong,Airport Express,Tsing Yi,B
+China,Hong Kong,Airport Express,Tsing Yi,C
+China,Hong Kong,Airport Express,Tsing Yi,F
+China,Hong Kong,Tung Chung Line,Tsing Yi,A
+China,Hong Kong,Tung Chung Line,Tsing Yi,A1
+China,Hong Kong,Tung Chung Line,Tsing Yi,A2
+China,Hong Kong,Tung Chung Line,Tsing Yi,B
+China,Hong Kong,Tung Chung Line,Tsing Yi,C
+China,Hong Kong,Tung Chung Line,Tsing Yi,F
+China,Hong Kong,MTR Tsuen Wan Line,Tsuen Wan,A3
+China,Hong Kong,MTR Tsuen Wan Line,Tsuen Wan,B
+China,Hong Kong,MTR Tsuen Wan Line,Tsuen Wan,B1
+China,Hong Kong,MTR Tsuen Wan Line,Tsuen Wan,B2
+China,Hong Kong,MTR Tsuen Wan Line,Tsuen Wan,C
+China,Hong Kong,MTR Tsuen Wan Line,Tsuen Wan,D
+China,Hong Kong,MTR Tuen Ma Line,Tsuen Wan West,A1
+China,Hong Kong,MTR Tuen Ma Line,Tsuen Wan West,A2
+China,Hong Kong,MTR Tuen Ma Line,Tsuen Wan West,B1
+China,Hong Kong,MTR Tuen Ma Line,Tsuen Wan West,C1
+China,Hong Kong,MTR Tuen Ma Line,Tsuen Wan West,C2
+China,Hong Kong,MTR Tuen Ma Line,Tsuen Wan West,C3
+China,Hong Kong,MTR Tuen Ma Line,Tsuen Wan West,C4
+China,Hong Kong,MTR Tuen Ma Line,Tsuen Wan West,C5
+China,Hong Kong,MTR Tuen Ma Line,Tsuen Wan West,D
+China,Hong Kong,MTR Tuen Ma Line,Tsuen Wan West,E1
+China,Hong Kong,MTR Tuen Ma Line,Tsuen Wan West,E2
+China,Hong Kong,Line 505,Tuen Mun,A
+China,Hong Kong,Line 505,Tuen Mun,B
+China,Hong Kong,Line 505,Tuen Mun,C1
+China,Hong Kong,Line 505,Tuen Mun,C2
+China,Hong Kong,Line 505,Tuen Mun,C3
+China,Hong Kong,Line 505,Tuen Mun,D
+China,Hong Kong,Line 505,Tuen Mun,F1
+China,Hong Kong,Line 505,Tuen Mun,F2
+China,Hong Kong,Line 507,Tuen Mun,A
+China,Hong Kong,Line 507,Tuen Mun,B
+China,Hong Kong,Line 507,Tuen Mun,C1
+China,Hong Kong,Line 507,Tuen Mun,C2
+China,Hong Kong,Line 507,Tuen Mun,C3
+China,Hong Kong,Line 507,Tuen Mun,D
+China,Hong Kong,Line 507,Tuen Mun,F1
+China,Hong Kong,Line 507,Tuen Mun,F2
+China,Hong Kong,Line 751,Tuen Mun,A
+China,Hong Kong,Line 751,Tuen Mun,B
+China,Hong Kong,Line 751,Tuen Mun,C1
+China,Hong Kong,Line 751,Tuen Mun,C2
+China,Hong Kong,Line 751,Tuen Mun,C3
+China,Hong Kong,Line 751,Tuen Mun,D
+China,Hong Kong,Line 751,Tuen Mun,F1
+China,Hong Kong,Line 751,Tuen Mun,F2
+China,Hong Kong,MTR Tuen Ma Line,Tuen Mun,A
+China,Hong Kong,MTR Tuen Ma Line,Tuen Mun,B
+China,Hong Kong,MTR Tuen Ma Line,Tuen Mun,C1
+China,Hong Kong,MTR Tuen Ma Line,Tuen Mun,C2
+China,Hong Kong,MTR Tuen Ma Line,Tuen Mun,C3
+China,Hong Kong,MTR Tuen Ma Line,Tuen Mun,D
+China,Hong Kong,MTR Tuen Ma Line,Tuen Mun,F1
+China,Hong Kong,MTR Tuen Ma Line,Tuen Mun,F2
+China,Hong Kong,Line 507,Tuen Mun Ferry Pier,
+China,Hong Kong,Line 610,Tuen Mun Ferry Pier,
+China,Hong Kong,Line 614,Tuen Mun Ferry Pier,
+China,Hong Kong,Line 614P,Tuen Mun Ferry Pier,
+China,Hong Kong,Line 615,Tuen Mun Ferry Pier,
+China,Hong Kong,Line 615P,Tuen Mun Ferry Pier,
+China,Hong Kong,Line 610,Tuen Mun Hospital,
+China,Hong Kong,Line 751,Tuen Mun Hospital,
+China,Hong Kong,Tung Chung Line,Tung Chung,A
+China,Hong Kong,Tung Chung Line,Tung Chung,B
+China,Hong Kong,Tung Chung Line,Tung Chung,D
+China,Hong Kong,East Rail Line,University,A
+China,Hong Kong,East Rail Line,University,B
+China,Hong Kong,East Rail Line,University,C
+China,Hong Kong,East Rail Line,University,D
+China,Hong Kong,MTR East Rail Line,University,A
+China,Hong Kong,MTR East Rail Line,University,B
+China,Hong Kong,MTR East Rail Line,University,C
+China,Hong Kong,MTR East Rail Line,University,D
+China,Hong Kong,MTR Island Line,Wan Chai,A1
+China,Hong Kong,MTR Island Line,Wan Chai,A2
+China,Hong Kong,MTR Island Line,Wan Chai,A3
+China,Hong Kong,MTR Island Line,Wan Chai,A4
+China,Hong Kong,MTR Island Line,Wan Chai,A5
+China,Hong Kong,MTR Island Line,Wan Chai,B1
+China,Hong Kong,MTR Island Line,Wan Chai,B2
+China,Hong Kong,MTR Island Line,Wan Chai,D
+China,Hong Kong,705 (Tin Shui Wai Circular),Wetland Park,
+China,Hong Kong,706 (Tin Shui Wai Circular),Wetland Park,
+China,Hong Kong,MTR Kwun Tong Line,Whampoa,B
+China,Hong Kong,MTR Kwun Tong Line,Whampoa,C1
+China,Hong Kong,MTR Kwun Tong Line,Whampoa,C2
+China,Hong Kong,MTR Kwun Tong Line,Whampoa,D1
+China,Hong Kong,MTR Kwun Tong Line,Whampoa,D2
+China,Hong Kong,South Island Line,Wong Chuk Hang,A1
+China,Hong Kong,South Island Line,Wong Chuk Hang,A2
+China,Hong Kong,South Island Line,Wong Chuk Hang,B
+China,Hong Kong,MTR Kwun Tong Line,Wong Tai Sin,B1
+China,Hong Kong,MTR Kwun Tong Line,Wong Tai Sin,B2
+China,Hong Kong,MTR Kwun Tong Line,Wong Tai Sin,B3
+China,Hong Kong,MTR Kwun Tong Line,Wong Tai Sin,C1
+China,Hong Kong,MTR Kwun Tong Line,Wong Tai Sin,C2
+China,Hong Kong,MTR Kwun Tong Line,Wong Tai Sin,D1
+China,Hong Kong,MTR Kwun Tong Line,Wong Tai Sin,D2
+China,Hong Kong,MTR Kwun Tong Line,Wong Tai Sin,D3
+China,Hong Kong,MTR Kwun Tong Line,Wong Tai Sin,E
+China,Hong Kong,MTR Tuen Ma Line,Wu Kai Sha,A1
+China,Hong Kong,MTR Tuen Ma Line,Wu Kai Sha,A2
+China,Hong Kong,MTR Tuen Ma Line,Wu Kai Sha,B
+China,Hong Kong,MTR Kwun Tong Line,Yau Ma Tei,A1
+China,Hong Kong,MTR Kwun Tong Line,Yau Ma Tei,A2
+China,Hong Kong,MTR Kwun Tong Line,Yau Ma Tei,B1
+China,Hong Kong,MTR Kwun Tong Line,Yau Ma Tei,B2
+China,Hong Kong,MTR Kwun Tong Line,Yau Ma Tei,C
+China,Hong Kong,MTR Kwun Tong Line,Yau Ma Tei,D
+China,Hong Kong,MTR Tsuen Wan Line,Yau Ma Tei,A1
+China,Hong Kong,MTR Tsuen Wan Line,Yau Ma Tei,A2
+China,Hong Kong,MTR Tsuen Wan Line,Yau Ma Tei,B1
+China,Hong Kong,MTR Tsuen Wan Line,Yau Ma Tei,B2
+China,Hong Kong,MTR Tsuen Wan Line,Yau Ma Tei,C
+China,Hong Kong,MTR Tsuen Wan Line,Yau Ma Tei,D
+China,Hong Kong,Line 751,Yau Oi,
+China,Hong Kong,MTR Kwun Tong Line,Yau Tong,A1
+China,Hong Kong,MTR Kwun Tong Line,Yau Tong,A2
+China,Hong Kong,MTR Kwun Tong Line,Yau Tong,B1
+China,Hong Kong,MTR Kwun Tong Line,Yau Tong,B2
+China,Hong Kong,MTR Tseung Kwan O Line,Yau Tong,A1
+China,Hong Kong,MTR Tseung Kwan O Line,Yau Tong,A2
+China,Hong Kong,MTR Tseung Kwan O Line,Yau Tong,B1
+China,Hong Kong,MTR Tseung Kwan O Line,Yau Tong,B2
+China,Hong Kong,Line 610,Yuen Long,A
+China,Hong Kong,Line 610,Yuen Long,B
+China,Hong Kong,Line 610,Yuen Long,C
+China,Hong Kong,Line 610,Yuen Long,F
+China,Hong Kong,Line 610,Yuen Long,G1
+China,Hong Kong,Line 610,Yuen Long,G2
+China,Hong Kong,Line 610,Yuen Long,H
+China,Hong Kong,Line 610,Yuen Long,J
+China,Hong Kong,Line 610,Yuen Long,K
+China,Hong Kong,Line 614,Yuen Long,A
+China,Hong Kong,Line 614,Yuen Long,B
+China,Hong Kong,Line 614,Yuen Long,C
+China,Hong Kong,Line 614,Yuen Long,F
+China,Hong Kong,Line 614,Yuen Long,G1
+China,Hong Kong,Line 614,Yuen Long,G2
+China,Hong Kong,Line 614,Yuen Long,H
+China,Hong Kong,Line 614,Yuen Long,J
+China,Hong Kong,Line 614,Yuen Long,K
+China,Hong Kong,Line 615,Yuen Long,A
+China,Hong Kong,Line 615,Yuen Long,B
+China,Hong Kong,Line 615,Yuen Long,C
+China,Hong Kong,Line 615,Yuen Long,F
+China,Hong Kong,Line 615,Yuen Long,G1
+China,Hong Kong,Line 615,Yuen Long,G2
+China,Hong Kong,Line 615,Yuen Long,H
+China,Hong Kong,Line 615,Yuen Long,J
+China,Hong Kong,Line 615,Yuen Long,K
+China,Hong Kong,Line 761P,Yuen Long,A
+China,Hong Kong,Line 761P,Yuen Long,B
+China,Hong Kong,Line 761P,Yuen Long,C
+China,Hong Kong,Line 761P,Yuen Long,F
+China,Hong Kong,Line 761P,Yuen Long,G1
+China,Hong Kong,Line 761P,Yuen Long,G2
+China,Hong Kong,Line 761P,Yuen Long,H
+China,Hong Kong,Line 761P,Yuen Long,J
+China,Hong Kong,Line 761P,Yuen Long,K
+China,Hong Kong,MTR Tuen Ma Line,Yuen Long,A
+China,Hong Kong,MTR Tuen Ma Line,Yuen Long,B
+China,Hong Kong,MTR Tuen Ma Line,Yuen Long,C
+China,Hong Kong,MTR Tuen Ma Line,Yuen Long,F
+China,Hong Kong,MTR Tuen Ma Line,Yuen Long,G1
+China,Hong Kong,MTR Tuen Ma Line,Yuen Long,G2
+China,Hong Kong,MTR Tuen Ma Line,Yuen Long,H
+China,Hong Kong,MTR Tuen Ma Line,Yuen Long,J
+China,Hong Kong,MTR Tuen Ma Line,Yuen Long,K

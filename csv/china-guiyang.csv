@@ -1,0 +1,123 @@
+Country,City,Line,Station,Exit
+China,Guiyang,Line 1,Bageyan,C
+China,Guiyang,Line 1,Bailuhu,C
+China,Guiyang,Line 1,Bailuhu,D
+China,Guiyang,Line 1,Beijing Road,C
+China,Guiyang,Line 1,Beijing Road,F
+China,Guiyang,Line 3,Beijing Road,C
+China,Guiyang,Line 3,Beijing Road,F
+China,Guiyang,Line 3,Chadian,
+China,Guiyang,Line 1,Changjiang Road,
+China,Guiyang,Line 3,Confucius Academy,
+China,Guiyang,Line S1,Dakecheng,
+China,Guiyang,Line S1,Dalongjing,
+China,Guiyang,Line 3,Dayingpo,
+China,Guiyang,Line 3,Dongfeng (Guiqian International General Hospital),
+China,Guiyang,Line 1,Douguan,
+China,Guiyang,Line 2,Fuyuanbeilu,
+China,Guiyang,Line 3,Ganyintang,
+China,Guiyang,Line 3,Gaoxin Road,
+China,Guiyang,Line 1,Guanshanhu Park,B
+China,Guiyang,Line 1,Guanshanhu Park,C
+China,Guiyang,Line 1,Guanshanhu Park,D
+China,Guiyang,Line S1,Gui'an,
+China,Guiyang,Line 2,Guigang,
+China,Guiyang,Line 1,Guiyang Railway Station,
+China,Guiyang,Line 1,Guiyangbei Railway Station,C
+China,Guiyang,Line 3,Guizhou Education University,
+China,Guiyang,Line 3,Guizhou Medical University,
+China,Guiyang,Line 3,Guizhou University,A
+China,Guiyang,Line 1,Hebin Park,
+China,Guiyang,Line 3,Huaguoyuan,
+China,Guiyang,Line 3,Huaxi Park,
+China,Guiyang,Line 3,Huaxinan Railway Station,
+China,Guiyang,Line 1,International Eco-Conference Center,B
+China,Guiyang,Line 1,International Eco-Conference Center,D
+China,Guiyang,Line 2,Jianlongdong,
+China,Guiyang,Line S1,Jinjiang Road,
+China,Guiyang,Line S1,Jinzhu,
+China,Guiyang,Line 3,Langfengguan,
+China,Guiyang,Line 1,Laowantang,B
+China,Guiyang,Line 2,Longdongbao International Airport,A1
+China,Guiyang,Line 2,Longdongbao International Airport,A2
+China,Guiyang,Line 3,Luowan,
+China,Guiyang,Line 2,Mawangmiao,
+China,Guiyang,Line 3,Mingzhu Avenue,
+China,Guiyang,Line 1,Nanya Road,B
+China,Guiyang,Line 1,Penshuichi,B
+China,Guiyang,Line 1,Penshuichi,D
+China,Guiyang,Line 2,Penshuichi,B
+China,Guiyang,Line 2,Penshuichi,D
+China,Guiyang,Line 3,Qianlingshan Park,
+China,Guiyang,Line 1,Qingshuijiang Road,
+China,Guiyang,Line 2,Senlingongyuan,
+China,Guiyang,Line 1,Shachong Road,
+China,Guiyang,Line 2,Shengyi,A
+China,Guiyang,Line 2,Shengyi,B
+China,Guiyang,Line S1,Shibanshao,
+China,Guiyang,Line 3,Shilihetan,
+China,Guiyang,Line S1,Shugu Avenue,
+China,Guiyang,Line 3,Shunhai,
+China,Guiyang,Line 3,Sifanghe (Guizhou Branch Hospital of Guangdong Provincial Hospital of Traditional Chinese Medicine),
+China,Guiyang,Line 3,Songhua Road,
+China,Guiyang,Line 3,Taiciqiao,
+China,Guiyang,Line S1,Tianhetan,
+China,Guiyang,Line 3,Tongmuling (Party School of the CPC Guizhou Provincial Committee),
+China,Guiyang,Line 1,Wangchengpo,
+China,Guiyang,Line S1,Wangchengpo,
+China,Guiyang,Line 1,West Lincheng Road,B
+China,Guiyang,Line 2,West Lincheng Road,B
+China,Guiyang,Line 2,West Yan'an Road,
+China,Guiyang,Line 3,West Yan'an Road,
+China,Guiyang,Line 1,West Zhongshan Road,
+China,Guiyang,Line 3,Wulichong,
+China,Guiyang,Line 1,Xiamaixi,B
+China,Guiyang,Line 2,Xiaobi,
+China,Guiyang,Line S1,Xiaohe,
+China,Guiyang,Line 1,Xiaomeng Industrial Park,
+China,Guiyang,Line S1,Xingyuehu,
+China,Guiyang,Line 2,Xingzhu Road,
+China,Guiyang,Line 3,Xintian,
+China,Guiyang,Line 1,Xinzhai,B
+China,Guiyang,Line 1,Xinzhai,C
+China,Guiyang,Line 1,Xinzhai,D
+China,Guiyang,Line 3,Xueshi Road,
+China,Guiyang,Line 1,Yaguan,
+China,Guiyang,Line 1,Yangguan,B
+China,Guiyang,Line 1,Yangguan,C
+China,Guiyang,Line 1,Yangguan,D
+China,Guiyang,Line 2,Yangmingci,
+China,Guiyang,Line 2,Youzhajie,
+China,Guiyang,Line 1,Yueshanhu Park,B
+China,Guiyang,Line 1,Yueshanhu Park,C
+China,Guiyang,Line 1,Yueshanhu Park,D
+China,Guiyang,Line 2,Yunpan,
+China,Guiyang,Line S1,Zaojiaoba,
+China,Guiyang,Line 3,Zaojiaojing,
+China,Guiyang,Line 3,Zhongcaosi,
+China,Guiyang,Line S1,Zhongcaosi,
+China,Guiyang,Line 2,Zhongxing Road,
+China,Guiyang,Line 1,Zhujiang Road,
+China,Guiyang,Line 2,Zilin'an,
+China,Guiyang,Line 2,云峰大道,
+China,Guiyang,Line 2,北京西路,A
+China,Guiyang,Line 2,北京西路,B
+China,Guiyang,Line 2,宝山南路,
+China,Guiyang,Line 2,改茶路,
+China,Guiyang,Line 2,枫林路,
+China,Guiyang,Line 2,泉湖公园,A
+China,Guiyang,Line 2,泉湖公园,B
+China,Guiyang,Line 2,白云中路,
+China,Guiyang,Line 2,白云北路,A
+China,Guiyang,Line 2,白云北路,B
+China,Guiyang,Line 2,白云北路,C
+China,Guiyang,Line 2,百花大道,
+China,Guiyang,Line 2,茶园,
+China,Guiyang,Line 2,观山西路,
+China,Guiyang,Line 2,诚信路,
+China,Guiyang,Line 2,金阳医院,A
+China,Guiyang,Line 2,金阳医院,B
+China,Guiyang,Line 2,金阳医院,C
+China,Guiyang,Line 2,金阳医院,D
+China,Guiyang,Line 2,金阳南路,
+China,Guiyang,Line 2,黔春路,

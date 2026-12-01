@@ -1,0 +1,863 @@
+Country,City,Line,Station,Exit
+China,Xi'an,Line 2,Administration Center,A1
+China,Xi'an,Line 2,Administration Center,A2
+China,Xi'an,Line 2,Administration Center,A3
+China,Xi'an,Line 2,Administration Center,B1
+China,Xi'an,Line 2,Administration Center,B2
+China,Xi'an,Line 2,Administration Center,B3
+China,Xi'an,Line 2,Administration Center,B6
+China,Xi'an,Line 2,Administration Center,C1
+China,Xi'an,Line 2,Administration Center,C2
+China,Xi'an,Line 2,Administration Center,C3
+China,Xi'an,Line 2,Administration Center,D1
+China,Xi'an,Line 2,Administration Center,D2
+China,Xi'an,Line 2,Administration Center,D3
+China,Xi'an,Line 4,Administration Center,A1
+China,Xi'an,Line 4,Administration Center,A2
+China,Xi'an,Line 4,Administration Center,A3
+China,Xi'an,Line 4,Administration Center,B1
+China,Xi'an,Line 4,Administration Center,B2
+China,Xi'an,Line 4,Administration Center,B3
+China,Xi'an,Line 4,Administration Center,B6
+China,Xi'an,Line 4,Administration Center,C1
+China,Xi'an,Line 4,Administration Center,C2
+China,Xi'an,Line 4,Administration Center,C3
+China,Xi'an,Line 4,Administration Center,D1
+China,Xi'an,Line 4,Administration Center,D2
+China,Xi'an,Line 4,Administration Center,D3
+China,Xi'an,Line 6,Andingmen,B
+China,Xi'an,Line 8,Anhuamen,B
+China,Xi'an,Line 8,Anhuamen,C
+China,Xi'an,Line 8,Anhuamen,D
+China,Xi'an,Line 2,Anyuanmen,B
+China,Xi'an,Line 2,Anyuanmen,C
+China,Xi'an,Line 2,Anyuanmen,D
+China,Xi'an,Line 8,Bachengmen,D
+China,Xi'an,Line 4,Baihuacun,D
+China,Xi'an,Line 8,Baijiakou,C
+China,Xi'an,Line 8,Baijiakou,E
+China,Xi'an,Line 2,Balicun,D
+China,Xi'an,Line 9,Baliu 2nd Road,C
+China,Xi'an,Line 1,Banpo,C
+China,Xi'an,Line 1,Banpo,D
+China,Xi'an,Line 3,Baoshuiqu,C
+China,Xi'an,Line 3,Baoshuiqu,D
+China,Xi'an,Xi`an Metro Line 3,Baoshuiqu,C
+China,Xi'an,Xi`an Metro Line 3,Baoshuiqu,D
+China,Xi'an,Line 14,Beichen,A
+China,Xi'an,Line 14,Beichen,D
+China,Xi'an,Line 8,Beichen East Road,
+China,Xi'an,Line 3,Beichitou,D
+China,Xi'an,Xi`an Metro Line 3,Beichitou,D
+China,Xi'an,Line 1,Beidajie,A1
+China,Xi'an,Line 1,Beidajie,A2
+China,Xi'an,Line 1,Beidajie,B1
+China,Xi'an,Line 1,Beidajie,C1
+China,Xi'an,Line 1,Beidajie,C2
+China,Xi'an,Line 2,Beidajie,A1
+China,Xi'an,Line 2,Beidajie,A2
+China,Xi'an,Line 2,Beidajie,B1
+China,Xi'an,Line 2,Beidajie,C1
+China,Xi'an,Line 2,Beidajie,C2
+China,Xi'an,Line 2,Beiyuan,C
+China,Xi'an,Line 2,Beiyuan,D
+China,Xi'an,Line 5,Bianjiacun,D
+China,Xi'an,Xi'an Gaoxin Sky Shuttle Line,Biyuan 2nd Road,
+China,Xi'an,Line 8,Botanical Garden,A1
+China,Xi'an,Line 8,Botanical Garden,A2
+China,Xi'an,Line 2,Caotan,B
+China,Xi'an,Line 2,Caotan,D
+China,Xi'an,Line 3,Chanbazhongxin,
+China,Xi'an,Xi`an Metro Line 3,Chanbazhongxin,
+China,Xi'an,Line 4,Chang'an East Street,B
+China,Xi'an,Line 4,Chang'an East Street,D
+China,Xi'an,Line 4,Chang'an East Street,F
+China,Xi'an,Line 15,Chang'an East Street,B
+China,Xi'an,Line 15,Chang'an East Street,D
+China,Xi'an,Line 15,Chang'an East Street,F
+China,Xi'an,Line 15,Chang'an Square,A1
+China,Xi'an,Line 15,Chang'an Square,A2
+China,Xi'an,Line 15,Chang'an Square,B1
+China,Xi'an,Line 15,Chang'an Square,B2
+China,Xi'an,Line 15,Chang'an Square,D
+China,Xi'an,Line 3,Changle Park,B1
+China,Xi'an,Line 3,Changle Park,B2
+China,Xi'an,Xi`an Metro Line 3,Changle Park,B1
+China,Xi'an,Xi`an Metro Line 3,Changle Park,B2
+China,Xi'an,Line 6,Changlemen,A1
+China,Xi'an,Line 6,Changlemen,A2
+China,Xi'an,Line 6,Changlemen,C2
+China,Xi'an,Line 6,Changlemen,D
+China,Xi'an,Line 1,Changlepo,D
+China,Xi'an,Line 2,Changninggong,B
+China,Xi'an,Line 2,Changninggong,D
+China,Xi'an,Line 4,Changqing Road,
+China,Xi'an,Line 1,Chanhe,A1
+China,Xi'an,Line 1,Chanhe,A2
+China,Xi'an,Line 1,Chanhe,B
+China,Xi'an,Line 1,Chaoyangmen,B
+China,Xi'an,Line 1,Chaoyangmen,D
+China,Xi'an,Line 10,Chonghuang,A1
+China,Xi'an,Line 10,Chonghuang,A2
+China,Xi'an,Line 10,Chonghuang,B1
+China,Xi'an,Line 10,Chonghuang,B2
+China,Xi'an,Line 5,Chuangxingang,B
+China,Xi'an,Line 4,Dachaishi,E
+China,Xi'an,Line 4,Dachaishi,F
+China,Xi'an,Line 6,Dachaishi,E
+China,Xi'an,Line 6,Dachaishi,F
+China,Xi'an,Line 8,Dafengge,C
+China,Xi'an,Line 4,Daming Palace,B
+China,Xi'an,Line 4,Daming Palace North,
+China,Xi'an,Line 2,Daming Palace West,B
+China,Xi'an,Line 8,Datang Everbright City,
+China,Xi'an,Line 6,Datangxishi,B
+China,Xi'an,Line 6,Datangxishi,B1
+China,Xi'an,Line 6,Datangxishi,C
+China,Xi'an,Line 2,Dianshita,A1
+China,Xi'an,Line 2,Dianshita,A2
+China,Xi'an,Line 2,Dianshita,B
+China,Xi'an,Line 2,Dianshita,C
+China,Xi'an,Line 2,Dianshita,E1
+China,Xi'an,Line 2,Dianshita,E2
+China,Xi'an,Line 2,Dianshita,F
+China,Xi'an,Line 8,Dianshita,A1
+China,Xi'an,Line 8,Dianshita,A2
+China,Xi'an,Line 8,Dianshita,B
+China,Xi'an,Line 8,Dianshita,C
+China,Xi'an,Line 8,Dianshita,E1
+China,Xi'an,Line 8,Dianshita,E2
+China,Xi'an,Line 8,Dianshita,F
+China,Xi'an,Line 5,Dongmafang,A1
+China,Xi'an,Line 5,Dongmafang,A2
+China,Xi'an,Line 5,Dongmafang,B1
+China,Xi'an,Line 5,Dongmafang,B2
+China,Xi'an,Line 9,Dongsancha,B1
+China,Xi'an,Line 9,Dongsancha,B2
+China,Xi'an,Xi'an Gaoxin Sky Shuttle Line,Dongtan,
+China,Xi'an,Line 8,Dongyi Road,B
+China,Xi'an,Line 8,Dongyi Road,C
+China,Xi'an,Line 15,Dongzhaoyu,B
+China,Xi'an,Line 15,Dongzhaoyu,C
+China,Xi'an,Line 5,Doumen,A
+China,Xi'an,Line 5,Doumen,B
+China,Xi'an,Line 5,E'pang Palace South,B
+China,Xi'an,Line 5,E'pang Palace South,D
+China,Xi'an,Line 8,East Dengjiapo,B
+China,Xi'an,Line 8,East Dengjiapo,C
+China,Xi'an,Line 6,Fang 2nd Road,B
+China,Xi'an,Line 6,Fang 6th Road,C
+China,Xi'an,Line 1,Fangzhicheng,B
+China,Xi'an,Line 6,Fangzhicheng,B
+China,Xi'an,Line 9,Fangzhicheng,B
+China,Xi'an,Xi'an Gaoxin Sky Shuttle Line,Fazhan Avenue,
+China,Xi'an,Line 4,Feitian Road,C
+China,Xi'an,Line 2,Fengcheng 5th Road,B
+China,Xi'an,Line 4,Fengcheng 9th Road,B
+China,Xi'an,Line 2,Fengcheng 10th Road,B
+China,Xi'an,Line 4,Fengcheng 12th Road,B
+China,Xi'an,Line 16,Fengdongchengshiguangchang,B
+China,Xi'an,Line 1,Fengdongzimaoyuan,C1
+China,Xi'an,Line 1,Fengdongzimaoyuan,C2
+China,Xi'an,Line 9,Fenghuangchi,D
+China,Xi'an,Line 5,Fengqing Park,C1
+China,Xi'an,Line 5,Fengqing Park,D
+China,Xi'an,Line 2,Fengqiyuan,B
+China,Xi'an,Line 2,Fengqiyuan,C
+China,Xi'an,Line 2,Fengqiyuan,D
+China,Xi'an,Line 5,Fengxi Culture Park,A1
+China,Xi'an,Line 5,Fengxi Culture Park,A2
+China,Xi'an,Line 5,Fengxi Culture Park,B1
+China,Xi'an,Line 5,Fengxi Culture Park,B2
+China,Xi'an,Xi'an Gaoxin Sky Shuttle Line,Fucun,
+China,Xi'an,Line 15,Fujunmiao,B
+China,Xi'an,Line 15,Fujunmiao,C
+China,Xi'an,Line 15,Fujunmiao,D
+China,Xi'an,Line 14,Gangwu Avenue,B
+China,Xi'an,Line 14,Gangwu Avenue,C
+China,Xi'an,Line 14,Gangwu Avenue,D
+China,Xi'an,Line 6,Ganjiazhai,B
+China,Xi'an,Line 6,Ganjiazhai,D
+China,Xi'an,Line 5,Gaoqiao,B1
+China,Xi'an,Line 5,Gaoqiao,B2
+China,Xi'an,Line 3,Great Wild Goose Pagoda,B
+China,Xi'an,Line 3,Great Wild Goose Pagoda,C
+China,Xi'an,Line 3,Great Wild Goose Pagoda,F
+China,Xi'an,Line 4,Great Wild Goose Pagoda,B
+China,Xi'an,Line 4,Great Wild Goose Pagoda,C
+China,Xi'an,Line 4,Great Wild Goose Pagoda,F
+China,Xi'an,Xi`an Metro Line 3,Great Wild Goose Pagoda,B
+China,Xi'an,Xi`an Metro Line 3,Great Wild Goose Pagoda,C
+China,Xi'an,Xi`an Metro Line 3,Great Wild Goose Pagoda,F
+China,Xi'an,Line 8,Guanghuamen,B
+China,Xi'an,Line 8,Guanghuamen,D
+China,Xi'an,Line 6,Guangjijie,A1
+China,Xi'an,Line 6,Guangjijie,C
+China,Xi'an,Line 6,Guangjijie,D1
+China,Xi'an,Line 6,Guangjijie,D2
+China,Xi'an,Line 3,Guangtaimen,B
+China,Xi'an,Line 3,Guangtaimen,C
+China,Xi'an,Line 3,Guangtaimen,D
+China,Xi'an,Line 3,Guangtaimen,F
+China,Xi'an,Line 8,Guangtaimen,B
+China,Xi'an,Line 8,Guangtaimen,C
+China,Xi'an,Line 8,Guangtaimen,D
+China,Xi'an,Line 8,Guangtaimen,F
+China,Xi'an,Xi`an Metro Line 3,Guangtaimen,B
+China,Xi'an,Xi`an Metro Line 3,Guangtaimen,C
+China,Xi'an,Xi`an Metro Line 3,Guangtaimen,D
+China,Xi'an,Xi`an Metro Line 3,Guangtaimen,F
+China,Xi'an,Line 15,Guodu,A
+China,Xi'an,Line 15,Guodu,B
+China,Xi'an,Line 15,Guodu,C
+China,Xi'an,Line 6,Guodu West,A
+China,Xi'an,Line 6,Guodu West,B
+China,Xi'an,Line 6,Guodu West,F
+China,Xi'an,Line 15,Guodu West,A
+China,Xi'an,Line 15,Guodu West,B
+China,Xi'an,Line 15,Guodu West,F
+China,Xi'an,Line 3,Guojigangwuqu,A1
+China,Xi'an,Line 3,Guojigangwuqu,A2
+China,Xi'an,Line 3,Guojigangwuqu,B1
+China,Xi'an,Line 3,Guojigangwuqu,B2
+China,Xi'an,Xi`an Metro Line 3,Guojigangwuqu,A1
+China,Xi'an,Xi`an Metro Line 3,Guojigangwuqu,A2
+China,Xi'an,Xi`an Metro Line 3,Guojigangwuqu,B1
+China,Xi'an,Xi`an Metro Line 3,Guojigangwuqu,B2
+China,Xi'an,Line 1,Hancheng Road,B
+China,Xi'an,Line 4,Hangtian Avenue,B
+China,Xi'an,Line 4,Hangtian Avenue,C
+China,Xi'an,Line 4,Hangtian Avenue,D
+China,Xi'an,Line 4,Hangtian East Road,B
+China,Xi'an,Line 4,Hangtian East Road,C
+China,Xi'an,Line 2,Hangtiancheng,B
+China,Xi'an,Line 2,Hangtiancheng,E口
+China,Xi'an,Line 2,Hangtiancheng,F
+China,Xi'an,Line 2,Hangtiancheng,G1
+China,Xi'an,Line 2,Hangtiancheng,G2
+China,Xi'an,Line 2,Hangtiancheng,G3
+China,Xi'an,Line 15,Hangtiancheng,B
+China,Xi'an,Line 15,Hangtiancheng,E口
+China,Xi'an,Line 15,Hangtiancheng,F
+China,Xi'an,Line 15,Hangtiancheng,G1
+China,Xi'an,Line 15,Hangtiancheng,G2
+China,Xi'an,Line 15,Hangtiancheng,G3
+China,Xi'an,Line 4,Hangtianxincheng,B
+China,Xi'an,Line 4,Hangtianxincheng,D
+China,Xi'an,Line 8,Hansenzhai,B
+China,Xi'an,Line 8,Hansenzhai,C
+China,Xi'an,Line 8,Hansenzhai,D
+China,Xi'an,Line 8,Hanyao,B1
+China,Xi'an,Line 8,Hanyao,B2
+China,Xi'an,Line 8,Hanyao,C
+China,Xi'an,Line 8,Hanyao,D
+China,Xi'an,Line 4,Hanyuan Hall,B
+China,Xi'an,Line 4,Hanyuan Hall,C1
+China,Xi'an,Line 4,Hanyuan Hall,D
+China,Xi'an,Line 5,Haojing,B
+China,Xi'an,Line 5,Haojing,C
+China,Xi'an,Line 5,Haojing,D
+China,Xi'an,Line 5,Happy Valley,B1
+China,Xi'an,Line 5,Happy Valley,B2
+China,Xi'an,Line 5,Happy Valley,C
+China,Xi'an,Line 5,Happy Valley,D
+China,Xi'an,Line 5,Happy Valley,F
+China,Xi'an,Line 16,Happy Valley,B1
+China,Xi'an,Line 16,Happy Valley,B2
+China,Xi'an,Line 16,Happy Valley,C
+China,Xi'an,Line 16,Happy Valley,D
+China,Xi'an,Line 16,Happy Valley,F
+China,Xi'an,Line 2,Hejiaying,B
+China,Xi'an,Line 2,Hejiaying,C
+China,Xi'an,Xi'an Gaoxin Sky Shuttle Line,Hengye Avenue,
+China,Xi'an,Line 4,Hepingmen,A
+China,Xi'an,Line 4,Hepingmen,B
+China,Xi'an,Line 4,Hepingmen,D
+China,Xi'an,Line 14,Heshao,B
+China,Xi'an,Line 14,Heshao,C
+China,Xi'an,Line 14,Heshao,D
+China,Xi'an,Line 2,Honghui Hospital North District,B
+China,Xi'an,Line 8,Hongmiaopo,B
+China,Xi'an,Line 8,Hongmiaopo,C
+China,Xi'an,Line 8,Hongmiaopo,D
+China,Xi'an,Line 10,Hongqichang,B
+China,Xi'an,Line 10,Hongqichang,D
+China,Xi'an,Line 9,Hongqing,A
+China,Xi'an,Line 9,Hongqing,C
+China,Xi'an,Line 9,Hongqing,D
+China,Xi'an,Line 1,Houweizhai,B
+China,Xi'an,Line 1,Houweizhai,D
+China,Xi'an,Line 5,Huangqutou,B
+China,Xi'an,Line 5,Huangqutou,C
+China,Xi'an,Line 5,Huangqutou,D
+China,Xi'an,Line 15,Huangzipo,B
+China,Xi'an,Line 15,Huangzipo,C
+China,Xi'an,Line 15,Huangzipo,D
+China,Xi'an,Line 9,Huaqing Pool,B
+China,Xi'an,Line 9,Huaqing Pool,C
+China,Xi'an,Line 9,Huaqing Pool,D
+China,Xi'an,Line 3,Hujiamiao,B
+China,Xi'an,Line 3,Hujiamiao,D
+China,Xi'an,Xi`an Metro Line 3,Hujiamiao,B
+China,Xi'an,Xi`an Metro Line 3,Hujiamiao,D
+China,Xi'an,Line 6,Jiaotong University·Xingqing Palace,B
+China,Xi'an,Line 6,Jiaotong University·Xingqing Palace,D
+China,Xi'an,Line 6,Jiaotong University·Xingqing Palace,F
+China,Xi'an,Line 5,Jin'guangmen,B
+China,Xi'an,Line 5,Jin'guangmen,C
+China,Xi'an,Line 5,Jin'guangmen,D
+China,Xi'an,Line 8,Jin'guangmen,B
+China,Xi'an,Line 8,Jin'guangmen,C
+China,Xi'an,Line 8,Jin'guangmen,D
+China,Xi'an,Line 10,Jingjiabu,C
+China,Xi'an,Line 10,Jingjiabu,D
+China,Xi'an,Line 8,Jingshangcun,B
+China,Xi'an,Line 8,Jingshangcun,E
+China,Xi'an,Line 8,Jingshangcun,F
+China,Xi'an,Line 10,Jingshangcun,B
+China,Xi'an,Line 10,Jingshangcun,E
+China,Xi'an,Line 10,Jingshangcun,F
+China,Xi'an,Line 10,Jingweibandao,A1
+China,Xi'an,Line 10,Jingweibandao,A2
+China,Xi'an,Line 10,Jingweibandao,B1
+China,Xi'an,Line 10,Jingweibandao,B2
+China,Xi'an,Line 8,Jingyaomen,D
+China,Xi'an,Line 4,Jinhutuo,A
+China,Xi'an,Line 4,Jinhutuo,B
+China,Xi'an,Line 4,Jinhutuo,C
+China,Xi'an,Line 4,Jinhutuo,D
+China,Xi'an,Xi'an Gaoxin Sky Shuttle Line,Jinye Road West,
+China,Xi'an,Line 3,JIXIANGCUN,A1
+China,Xi'an,Line 3,JIXIANGCUN,A2
+China,Xi'an,Line 3,JIXIANGCUN,A3
+China,Xi'an,Line 3,JIXIANGCUN,B
+China,Xi'an,Line 3,JIXIANGCUN,D
+China,Xi'an,Xi`an Metro Line 3,JIXIANGCUN,A1
+China,Xi'an,Xi`an Metro Line 3,JIXIANGCUN,A2
+China,Xi'an,Xi`an Metro Line 3,JIXIANGCUN,A3
+China,Xi'an,Xi`an Metro Line 3,JIXIANGCUN,B
+China,Xi'an,Xi`an Metro Line 3,JIXIANGCUN,D
+China,Xi'an,Line 10,Junzhuang,B
+China,Xi'an,Line 10,Junzhuang,C
+China,Xi'an,Line 1,Kaiyuanmen,B
+China,Xi'an,Line 1,Kaiyuanmen,D
+China,Xi'an,Line 1,Kaiyuanmen,F1
+China,Xi'an,Line 1,Kaiyuanmen,G
+China,Xi'an,Line 8,Kaiyuanmen,B
+China,Xi'an,Line 8,Kaiyuanmen,D
+China,Xi'an,Line 8,Kaiyuanmen,F1
+China,Xi'an,Line 8,Kaiyuanmen,G
+China,Xi'an,Line 1,Kangfu Road,B
+China,Xi'an,Line 8,Keji 2nd Road,B
+China,Xi'an,Line 8,Keji 2nd Road,C
+China,Xi'an,Line 3,Keji Road,C
+China,Xi'an,Line 3,Keji Road,F
+China,Xi'an,Line 6,Keji Road,C
+China,Xi'an,Line 6,Keji Road,F
+China,Xi'an,Xi`an Metro Line 3,Keji Road,C
+China,Xi'an,Xi`an Metro Line 3,Keji Road,F
+China,Xi'an,Line 1,Laodonglu,B
+China,Xi'an,Line 1,Laodonglu,C1
+China,Xi'an,Line 1,Laodonglu,C2
+China,Xi'an,Line 2,Longshouyuan,B
+China,Xi'an,Line 2,Longshouyuan,C
+China,Xi'an,Line 2,Longshouyuan,D
+China,Xi'an,Line 10,Luyuan Avenue,A1
+China,Xi'an,Line 10,Luyuan Avenue,A2
+China,Xi'an,Line 10,Luyuan Avenue,B
+China,Xi'an,Line 10,Mao'erzhong,B1
+China,Xi'an,Line 10,Mao'erzhong,B2
+China,Xi'an,Line 10,Mao'erzhong,C
+China,Xi'an,Line 10,Mao'erzhong,D
+China,Xi'an,Line 5,Matengkong,B
+China,Xi'an,Line 5,Matengkong,C
+China,Xi'an,Line 5,Matengkong,D
+China,Xi'an,Line 5,Matengkong,F
+China,Xi'an,Line 8,Matengkong,B
+China,Xi'an,Line 8,Matengkong,C
+China,Xi'an,Line 8,Matengkong,D
+China,Xi'an,Line 8,Matengkong,F
+China,Xi'an,Line 8,Miaojiazhai,B
+China,Xi'an,Line 8,Miaojiazhai,D
+China,Xi'an,Line 8,Mijiaya,B1
+China,Xi'an,Line 8,Mijiaya,B2
+China,Xi'an,Line 8,Mijiaya,C1
+China,Xi'an,Line 8,Mijiaya,C2
+China,Xi'an,Line 8,Mijiaya,D
+China,Xi'an,Line 6,Mujiangwang,B
+China,Xi'an,Line 6,Mujiangwang,C
+China,Xi'an,Line 6,Mujiangwang,D
+China,Xi'an,Line 6,Mutasi,C
+China,Xi'an,Line 6,Mutasi,D
+China,Xi'an,Line 6,Mutasi,E
+China,Xi'an,Line 8,Mutasi West,B
+China,Xi'an,Line 8,Mutasi West,D
+China,Xi'an,Line 2,Nanshaomen,B
+China,Xi'an,Line 2,Nanshaomen,C
+China,Xi'an,Line 2,Nanshaomen,D
+China,Xi'an,Line 2,Nanshaomen,F
+China,Xi'an,Line 2,Nanshaomen,G
+China,Xi'an,Line 5,Nanshaomen,B
+China,Xi'an,Line 5,Nanshaomen,C
+China,Xi'an,Line 5,Nanshaomen,D
+China,Xi'an,Line 5,Nanshaomen,F
+China,Xi'an,Line 5,Nanshaomen,G
+China,Xi'an,Line 5,Northwestern Polytechnical University,B
+China,Xi'an,Line 5,Northwestern Polytechnical University,D
+China,Xi'an,Line 6,Northwestern Polytechnical University,B
+China,Xi'an,Line 6,Northwestern Polytechnical University,D
+China,Xi'an,Line 14,Olympic Sports Center,A1
+China,Xi'an,Line 14,Olympic Sports Center,A2
+China,Xi'an,Line 14,Olympic Sports Center,B1
+China,Xi'an,Line 14,Olympic Sports Center,B2
+China,Xi'an,Line 14,Olympic Sports Center,D
+China,Xi'an,Line 6,Provincial Gymnasium,B
+China,Xi'an,Line 6,Provincial Gymnasium,D
+China,Xi'an,Line 8,Provincial Gymnasium,B
+China,Xi'an,Line 8,Provincial Gymnasium,D
+China,Xi'an,Line 5,Provincial Hospital·Huangyancun,B1
+China,Xi'an,Line 5,Provincial Hospital·Huangyancun,B2
+China,Xi'an,Line 5,Provincial Hospital·Huangyancun,D
+China,Xi'an,Xi'an Gaoxin Sky Shuttle Line,Provincial library Gaoxin Branch,
+China,Xi'an,Line 6,Qiaozikou,C
+China,Xi'an,Line 6,Qiaozikou,D1
+China,Xi'an,Line 6,Qiaozikou,D2
+China,Xi'an,Line 6,Qiaozikou,E
+China,Xi'an,Line 3,Qinglong Temple,A
+China,Xi'an,Line 3,Qinglong Temple,C
+China,Xi'an,Line 3,Qinglong Temple,F
+China,Xi'an,Line 3,Qinglong Temple,H
+China,Xi'an,Line 5,Qinglong Temple,A
+China,Xi'an,Line 5,Qinglong Temple,C
+China,Xi'an,Line 5,Qinglong Temple,F
+China,Xi'an,Line 5,Qinglong Temple,H
+China,Xi'an,Xi`an Metro Line 3,Qinglong Temple,A
+China,Xi'an,Xi`an Metro Line 3,Qinglong Temple,C
+China,Xi'an,Xi`an Metro Line 3,Qinglong Temple,F
+China,Xi'an,Xi`an Metro Line 3,Qinglong Temple,H
+China,Xi'an,Line 9,Qinling West,A
+China,Xi'an,Line 9,Qinling West,B
+China,Xi'an,Line 9,Qinling West,C
+China,Xi'an,Line 9,Qinling West,D
+China,Xi'an,Line 4,Qujiang Lake West,B
+China,Xi'an,Line 4,Qujiang Lake West,C
+China,Xi'an,Line 4,Qujiang Lake West,D
+China,Xi'an,Line 4,Qujiang Lake West,F
+China,Xi'an,Line 8,Qujiang Lake West,B
+China,Xi'an,Line 8,Qujiang Lake West,C
+China,Xi'an,Line 8,Qujiang Lake West,D
+China,Xi'an,Line 8,Qujiang Lake West,F
+China,Xi'an,Line 6,Rencun,A
+China,Xi'an,Line 6,Rencun,B
+China,Xi'an,Line 6,Rencun,D
+China,Xi'an,Xi'an Gaoxin Sky Shuttle Line,Ruanjianxincheng,
+China,Xi'an,Line 1,Sajinqiao,B
+China,Xi'an,Line 1,Sanqiao,B
+China,Xi'an,Line 1,Sanqiao,C
+China,Xi'an,Line 2,Sanyao,B
+China,Xi'an,Line 2,Sanyao,D
+China,Xi'an,Line 8,Shanmenkou,B
+China,Xi'an,Line 8,Shanmenkou,C
+China,Xi'an,Line 8,Shanmenkou,D
+China,Xi'an,Line 4,Shenzhou Avenue,B
+China,Xi'an,Line 4,Shenzhou Avenue,C
+China,Xi'an,Line 4,Shenzhou Avenue,D
+China,Xi'an,Xi'an Gaoxin Sky Shuttle Line,Shidaiguangchang,B
+China,Xi'an,Line 3,Shijiajie,B
+China,Xi'an,Line 3,Shijiajie,C1
+China,Xi'an,Line 3,Shijiajie,C2
+China,Xi'an,Xi`an Metro Line 3,Shijiajie,B
+China,Xi'an,Xi`an Metro Line 3,Shijiajie,C1
+China,Xi'an,Xi`an Metro Line 3,Shijiajie,C2
+China,Xi'an,Line 16,Shijingli,A
+China,Xi'an,Line 16,Shijingli,B
+China,Xi'an,Line 16,Shijingli,C
+China,Xi'an,Line 5,Shiqiaolijiao,B
+China,Xi'an,Line 5,Shiqiaolijiao,C
+China,Xi'an,Line 5,Shiqiaolijiao,D
+China,Xi'an,Line 3,Shuangzhai,A1
+China,Xi'an,Line 3,Shuangzhai,A2
+China,Xi'an,Line 3,Shuangzhai,B1
+China,Xi'an,Line 3,Shuangzhai,B2
+China,Xi'an,Line 3,Shuangzhai,C
+China,Xi'an,Line 3,Shuangzhai,D
+China,Xi'an,Line 3,Shuangzhai,E
+China,Xi'an,Line 3,Shuangzhai,F
+China,Xi'an,Line 14,Shuangzhai,A1
+China,Xi'an,Line 14,Shuangzhai,A2
+China,Xi'an,Line 14,Shuangzhai,B1
+China,Xi'an,Line 14,Shuangzhai,B2
+China,Xi'an,Line 14,Shuangzhai,C
+China,Xi'an,Line 14,Shuangzhai,D
+China,Xi'an,Line 14,Shuangzhai,E
+China,Xi'an,Line 14,Shuangzhai,F
+China,Xi'an,Xi`an Metro Line 3,Shuangzhai,A1
+China,Xi'an,Xi`an Metro Line 3,Shuangzhai,A2
+China,Xi'an,Xi`an Metro Line 3,Shuangzhai,B1
+China,Xi'an,Xi`an Metro Line 3,Shuangzhai,B2
+China,Xi'an,Xi`an Metro Line 3,Shuangzhai,C
+China,Xi'an,Xi`an Metro Line 3,Shuangzhai,D
+China,Xi'an,Xi`an Metro Line 3,Shuangzhai,E
+China,Xi'an,Xi`an Metro Line 3,Shuangzhai,F
+China,Xi'an,Line 10,Shuiliu,B
+China,Xi'an,Line 10,Shuiliu,C
+China,Xi'an,Line 10,Shuiliu,D
+China,Xi'an,Line 5,South Fuxing Avenue,B
+China,Xi'an,Line 5,South Fuxing Avenue,C
+China,Xi'an,Line 5,South Fuxing Avenue,D
+China,Xi'an,Line 6,South Gongyuan Road,B
+China,Xi'an,Line 6,South Gongyuan Road,C
+China,Xi'an,Line 5,South Hancheng Road,B
+China,Xi'an,Line 3,South Taibai Road,C1
+China,Xi'an,Line 3,South Taibai Road,C3
+China,Xi'an,Line 3,South Taibai Road,D1
+China,Xi'an,Line 3,South Taibai Road,D3
+China,Xi'an,Xi`an Metro Line 3,South Taibai Road,C1
+China,Xi'an,Xi`an Metro Line 3,South Taibai Road,C3
+China,Xi'an,Xi`an Metro Line 3,South Taibai Road,D1
+China,Xi'an,Xi`an Metro Line 3,South Taibai Road,D3
+China,Xi'an,Line 6,South Wanshou Road,C
+China,Xi'an,Line 6,South Wanshou Road,E
+China,Xi'an,Line 6,South Wanshou Road,F
+China,Xi'an,Line 8,South Wanshou Road,C
+China,Xi'an,Line 8,South Wanshou Road,E
+China,Xi'an,Line 8,South Wanshou Road,F
+China,Xi'an,Line 5,Taiyi Road,B
+China,Xi'an,Line 4,TangParadise,B
+China,Xi'an,Line 4,TangParadise,C
+China,Xi'an,Line 3,Taohuatan,A1
+China,Xi'an,Line 3,Taohuatan,A2
+China,Xi'an,Line 3,Taohuatan,B1
+China,Xi'an,Line 3,Taohuatan,B2
+China,Xi'an,Xi`an Metro Line 3,Taohuatan,A1
+China,Xi'an,Xi`an Metro Line 3,Taohuatan,A2
+China,Xi'an,Xi`an Metro Line 3,Taohuatan,B1
+China,Xi'an,Xi`an Metro Line 3,Taohuatan,B2
+China,Xi'an,Xi'an Gaoxin Sky Shuttle Line,Tiangu 4th Road,
+China,Xi'an,Line 6,Tianjiawan,B
+China,Xi'an,Line 6,Tianjiawan,D
+China,Xi'an,Line 9,Tianwang,C
+China,Xi'an,Line 9,Tianwang,D
+China,Xi'an,Line 2,Tiyuchang,B
+China,Xi'an,Line 2,Tiyuchang,D
+China,Xi'an,Line 1,Tonghuamen,B
+China,Xi'an,Line 1,Tonghuamen,C
+China,Xi'an,Line 1,Tonghuamen,D
+China,Xi'an,Line 3,Tonghuamen,B
+China,Xi'an,Line 3,Tonghuamen,C
+China,Xi'an,Line 3,Tonghuamen,D
+China,Xi'an,Xi`an Metro Line 3,Tonghuamen,B
+China,Xi'an,Xi`an Metro Line 3,Tonghuamen,C
+China,Xi'an,Xi`an Metro Line 3,Tonghuamen,D
+China,Xi'an,Line 10,Tuanjiecun,B
+China,Xi'an,Line 10,Tuanjiecun,D
+China,Xi'an,Line 8,Tumen,A
+China,Xi'an,Line 8,Tumen,B
+China,Xi'an,Line 8,Tumen,D
+China,Xi'an,Line 5,Wangsi,B
+China,Xi'an,Line 5,Wangsi,C
+China,Xi'an,Line 5,Wangsi,D
+China,Xi'an,Line 1,Wanshou Road,B
+China,Xi'an,Line 1,Wanshou Road,C
+China,Xi'an,Line 1,Wanshou Road,E
+China,Xi'an,Line 1,Wanshou Road,F
+China,Xi'an,Line 1,Wanshou Road,G
+China,Xi'an,Line 8,Wanshou Road,B
+China,Xi'an,Line 8,Wanshou Road,C
+China,Xi'an,Line 8,Wanshou Road,E
+China,Xi'an,Line 8,Wanshou Road,F
+China,Xi'an,Line 8,Wanshou Road,G
+China,Xi'an,Line 14,Weihenan,B
+China,Xi'an,Line 2,Weiqu South,A
+China,Xi'an,Line 2,Weiqu South,B
+China,Xi'an,Line 2,Weiqu South,D
+China,Xi'an,Line 6,Weixingcekongzhongxin,A
+China,Xi'an,Line 6,Weixingcekongzhongxin,B
+China,Xi'an,Line 6,Weixingcekongzhongxin,D
+China,Xi'an,Line 10,Weiyang Lake,C
+China,Xi'an,Line 10,Weiyang Lake,D
+China,Xi'an,Line 10,Weiyang Lake,F
+China,Xi'an,Line 5,Wenjiaoyuan,B
+China,Xi'an,Line 4,Wenjing Road,B
+China,Xi'an,Line 4,Wenjing Road,C
+China,Xi'an,Line 14,Wenjingshan Park,D
+China,Xi'an,Line 5,Wenyi Road,B
+China,Xi'an,Line 8,West Dengjiapo,B
+China,Xi'an,Line 1,Wulukou,A
+China,Xi'an,Line 1,Wulukou,B
+China,Xi'an,Line 1,Wulukou,C
+China,Xi'an,Line 1,Wulukou,D
+China,Xi'an,Line 1,Wulukou,E
+China,Xi'an,Line 1,Wulukou,F
+China,Xi'an,Line 4,Wulukou,A
+China,Xi'an,Line 4,Wulukou,B
+China,Xi'an,Line 4,Wulukou,C
+China,Xi'an,Line 4,Wulukou,D
+China,Xi'an,Line 4,Wulukou,E
+China,Xi'an,Line 4,Wulukou,F
+China,Xi'an,Line 3,Wuzhuang,A1
+China,Xi'an,Line 3,Wuzhuang,A2
+China,Xi'an,Line 3,Wuzhuang,B1
+China,Xi'an,Line 3,Wuzhuang,B2
+China,Xi'an,Xi`an Metro Line 3,Wuzhuang,A1
+China,Xi'an,Xi`an Metro Line 3,Wuzhuang,A2
+China,Xi'an,Xi`an Metro Line 3,Wuzhuang,B1
+China,Xi'an,Xi`an Metro Line 3,Wuzhuang,B2
+China,Xi'an,Line 4,XAUAT·Lijiacun,B
+China,Xi'an,Line 4,XAUAT·Lijiacun,D
+China,Xi'an,Line 4,XAUAT·Lijiacun,E
+China,Xi'an,Line 4,XAUAT·Lijiacun,F
+China,Xi'an,Line 5,XAUAT·Lijiacun,B
+China,Xi'an,Line 5,XAUAT·Lijiacun,D
+China,Xi'an,Line 5,XAUAT·Lijiacun,E
+China,Xi'an,Line 5,XAUAT·Lijiacun,F
+China,Xi'an,Line 5,XAUT Qujiang Campus,B
+China,Xi'an,Line 5,XAUT Qujiang Campus,D
+China,Xi'an,Line 6,XDU South Campus·Weilaizhitong,B
+China,Xi'an,Line 16,Xi 'an International Football Center,D
+China,Xi'an,Line 5,Xi'an East Railway Station,B
+China,Xi'an,Line 5,Xi'an East Railway Station,C
+China,Xi'an,Line 5,Xi'an East Railway Station,D
+China,Xi'an,Line 5,Xi'an East Railway Station,K
+China,Xi'an,Line 4,Xi'an Hospital Of Traditional Chinese Medicine,B
+China,Xi'an,Line 6,Xi'an International Medical Center Hospital,B
+China,Xi'an,Line 8,Xi'an No.3 Hospital,B
+China,Xi'an,Line 8,Xi'an No.3 Hospital,C
+China,Xi'an,Line 8,Xi'an No.3 Hospital,D
+China,Xi'an,Line 2,Xi'an North Railway Station,B
+China,Xi'an,Line 2,Xi'an North Railway Station,C
+China,Xi'an,Line 4,Xi'an North Railway Station,B
+China,Xi'an,Line 4,Xi'an North Railway Station,C
+China,Xi'an,Line 14,Xi'an North Railway Station,B
+China,Xi'an,Line 14,Xi'an North Railway Station,C
+China,Xi'an,Line 4,Xi'an Railway Station,B
+China,Xi'an,Line 4,Xi'an Railway Station,C
+China,Xi'an,Line 6,Xi'an South Railway Station,A1
+China,Xi'an,Line 6,Xi'an South Railway Station,A2
+China,Xi'an,Line 6,Xi'an South Railway Station,D
+China,Xi'an,Line 10,Xi'an Technological University·Wude Road,F
+China,Xi'an,Line 10,Xi'an Technological University·Wude Road,G1
+China,Xi'an,Line 14,Xi'an Technological University·Wude Road,F
+China,Xi'an,Line 14,Xi'an Technological University·Wude Road,G1
+China,Xi'an,Line 15,Xi'an University of Posts & Telecommunications,B
+China,Xi'an,Line 15,Xi'an University of Posts & Telecommunications,D
+China,Xi'an,Line 4,Xi'an University of Science and Technology,B
+China,Xi'an,Line 3,Xianghuwan,A1
+China,Xi'an,Line 3,Xianghuwan,A2
+China,Xi'an,Line 3,Xianghuwan,B1
+China,Xi'an,Line 3,Xianghuwan,B2
+China,Xi'an,Xi`an Metro Line 3,Xianghuwan,A1
+China,Xi'an,Xi`an Metro Line 3,Xianghuwan,A2
+China,Xi'an,Xi`an Metro Line 3,Xianghuwan,B1
+China,Xi'an,Xi`an Metro Line 3,Xianghuwan,B2
+China,Xi'an,Line 9,Xiangwang,B
+China,Xi'an,Line 9,Xiangwang,C
+China,Xi'an,Line 9,Xiangwang,D
+China,Xi'an,Line 3,Xianning Road,B2
+China,Xi'an,Line 3,Xianning Road,C
+China,Xi'an,Line 6,Xianning Road,B2
+China,Xi'an,Line 6,Xianning Road,C
+China,Xi'an,Xi`an Metro Line 3,Xianning Road,B2
+China,Xi'an,Xi`an Metro Line 3,Xianning Road,C
+China,Xi'an,Line 2,Xiaozhai,B
+China,Xi'an,Line 2,Xiaozhai,C
+China,Xi'an,Line 2,Xiaozhai,D
+China,Xi'an,Line 2,Xiaozhai,E
+China,Xi'an,Line 2,Xiaozhai,F
+China,Xi'an,Line 3,Xiaozhai,B
+China,Xi'an,Line 3,Xiaozhai,C
+China,Xi'an,Line 3,Xiaozhai,D
+China,Xi'an,Line 3,Xiaozhai,E
+China,Xi'an,Line 3,Xiaozhai,F
+China,Xi'an,Xi`an Metro Line 3,Xiaozhai,B
+China,Xi'an,Xi`an Metro Line 3,Xiaozhai,C
+China,Xi'an,Xi`an Metro Line 3,Xiaozhai,D
+China,Xi'an,Xi`an Metro Line 3,Xiaozhai,E
+China,Xi'an,Xi`an Metro Line 3,Xiaozhai,F
+China,Xi'an,Line 10,Xibu,A1
+China,Xi'an,Line 10,Xibu,A2
+China,Xi'an,Line 10,Xibu,B1
+China,Xi'an,Line 10,Xibu,B2
+China,Xi'an,Line 6,Xibu Avenue(Xitai Road Juction),A1
+China,Xi'an,Line 6,Xibu Avenue(Xitai Road Juction),A2
+China,Xi'an,Xi'an Gaoxin Sky Shuttle Line,Xichao,
+China,Xi'an,Line 9,Xihuayuan,B
+China,Xi'an,Line 9,Xihuayuan,C
+China,Xi'an,Line 9,Xihuayuan,D
+China,Xi'an,Line 15,Xiliu,A
+China,Xi'an,Line 15,Xiliu,B
+China,Xi'an,Line 15,Xiliu,C
+China,Xi'an,Line 15,Xiliu,D
+China,Xi'an,Line 16,Xiliuying,D
+China,Xi'an,Line 16,Xiliuying,E
+China,Xi'an,Line 8,Xingfulindai North,B
+China,Xi'an,Line 8,Xingfulindai North,C
+China,Xi'an,Line 10,Xingwang,A1
+China,Xi'an,Line 10,Xingwang,A2
+China,Xi'an,Line 10,Xingwang,B1
+China,Xi'an,Line 10,Xingwang,B2
+China,Xi'an,Line 3,Xinjiamiao,B
+China,Xi'an,Line 3,Xinjiamiao,C
+China,Xi'an,Line 3,Xinjiamiao,D
+China,Xi'an,Xi`an Metro Line 3,Xinjiamiao,B
+China,Xi'an,Xi`an Metro Line 3,Xinjiamiao,C
+China,Xi'an,Xi`an Metro Line 3,Xinjiamiao,D
+China,Xi'an,Line 8,Xinkaimen,C
+China,Xi'an,Line 8,Xinkaimen,D
+China,Xi'an,Line 14,Xinsi,A
+China,Xi'an,Line 14,Xinsi,B
+China,Xi'an,Line 14,Xinsi,C
+China,Xi'an,Line 14,Xinsi,D
+China,Xi'an,Line 3,Xinzhu,A1
+China,Xi'an,Line 3,Xinzhu,A2
+China,Xi'an,Line 3,Xinzhu,B1
+China,Xi'an,Line 3,Xinzhu,B2
+China,Xi'an,Xi`an Metro Line 3,Xinzhu,A1
+China,Xi'an,Xi`an Metro Line 3,Xinzhu,A2
+China,Xi'an,Xi`an Metro Line 3,Xinzhu,B1
+China,Xi'an,Xi`an Metro Line 3,Xinzhu,B2
+China,Xi'an,Xi'an Gaoxin Sky Shuttle Line,Xitai Road,
+China,Xi'an,Line 5,Xiyaotou,B
+China,Xi'an,Line 5,Xiyaotou,C
+China,Xi'an,Line 9,XPU·XUST Lingtong Campus,B
+China,Xi'an,Line 9,XPU·XUST Lingtong Campus,D
+China,Xi'an,Line 10,Yangguanzhai,B
+China,Xi'an,Line 10,Yangguanzhai,C
+China,Xi'an,Line 5,Yanming Lake,B
+China,Xi'an,Line 3,Yanpingmen,B
+China,Xi'an,Line 3,Yanpingmen,C1
+China,Xi'an,Line 3,Yanpingmen,C2
+China,Xi'an,Line 3,Yanpingmen,D1
+China,Xi'an,Line 3,Yanpingmen,D2
+China,Xi'an,Line 3,Yanpingmen,D3
+China,Xi'an,Line 3,Yanpingmen,F
+China,Xi'an,Line 8,Yanpingmen,B
+China,Xi'an,Line 8,Yanpingmen,C1
+China,Xi'an,Line 8,Yanpingmen,C2
+China,Xi'an,Line 8,Yanpingmen,D1
+China,Xi'an,Line 8,Yanpingmen,D2
+China,Xi'an,Line 8,Yanpingmen,D3
+China,Xi'an,Line 8,Yanpingmen,F
+China,Xi'an,Xi`an Metro Line 3,Yanpingmen,B
+China,Xi'an,Xi`an Metro Line 3,Yanpingmen,C1
+China,Xi'an,Xi`an Metro Line 3,Yanpingmen,C2
+China,Xi'an,Xi`an Metro Line 3,Yanpingmen,D1
+China,Xi'an,Xi`an Metro Line 3,Yanpingmen,D2
+China,Xi'an,Xi`an Metro Line 3,Yanpingmen,D3
+China,Xi'an,Xi`an Metro Line 3,Yanpingmen,F
+China,Xi'an,Line 5,Yanxiang Road North,B
+China,Xi'an,Line 5,Yanxiang Road North,C
+China,Xi'an,Line 3,Yanxingmen,B1
+China,Xi'an,Line 3,Yanxingmen,B2
+China,Xi'an,Line 3,Yanxingmen,C
+China,Xi'an,Line 3,Yanxingmen,D
+China,Xi'an,Xi`an Metro Line 3,Yanxingmen,B1
+China,Xi'an,Xi`an Metro Line 3,Yanxingmen,B2
+China,Xi'an,Xi`an Metro Line 3,Yanxingmen,C
+China,Xi'an,Xi`an Metro Line 3,Yanxingmen,D
+China,Xi'an,Line 15,Yinghua Square,B
+China,Xi'an,Line 15,Yinghua Square,C
+China,Xi'an,Line 15,Yinghua Square,D
+China,Xi'an,Line 9,Yingwusi Park,B
+China,Xi'an,Line 9,Yinqiao Avenue,B
+China,Xi'an,Line 9,Yinqiao Avenue,C
+China,Xi'an,Line 9,Yinqiao Avenue,D
+China,Xi'an,Line 2,Yongningmen,A1
+China,Xi'an,Line 2,Yongningmen,A2
+China,Xi'an,Line 2,Yongningmen,B
+China,Xi'an,Line 2,Yongningmen,C
+China,Xi'an,Line 2,Yongningmen,D1
+China,Xi'an,Line 2,Yongningmen,D2
+China,Xi'an,Line 2,Youth Center,A
+China,Xi'an,Line 2,Youth Center,B
+China,Xi'an,Line 2,Youth Center,D
+China,Xi'an,Line 2,Youth Center,F
+China,Xi'an,Line 8,Youth Center,A
+China,Xi'an,Line 8,Youth Center,B
+China,Xi'an,Line 8,Youth Center,D
+China,Xi'an,Line 8,Youth Center,F
+China,Xi'an,Line 4,Yuanding Road,B
+China,Xi'an,Line 4,Yuanding Road,C
+China,Xi'an,Line 10,Yuchu,A1
+China,Xi'an,Line 10,Yuchu,A2
+China,Xi'an,Line 10,Yuchu,B1
+China,Xi'an,Line 10,Yuchu,B2
+China,Xi'an,Line 5,Yuedengge,A
+China,Xi'an,Line 3,Yuhuazhai,B
+China,Xi'an,Line 3,Yuhuazhai,C
+China,Xi'an,Line 3,Yuhuazhai,D
+China,Xi'an,Line 3,Yuhuazhai,E
+China,Xi'an,Line 3,Yuhuazhai,F
+China,Xi'an,Xi'an Gaoxin Sky Shuttle Line,Yuhuazhai,B
+China,Xi'an,Xi'an Gaoxin Sky Shuttle Line,Yuhuazhai,C
+China,Xi'an,Xi'an Gaoxin Sky Shuttle Line,Yuhuazhai,D
+China,Xi'an,Xi'an Gaoxin Sky Shuttle Line,Yuhuazhai,E
+China,Xi'an,Xi'an Gaoxin Sky Shuttle Line,Yuhuazhai,F
+China,Xi'an,Xi`an Metro Line 3,Yuhuazhai,B
+China,Xi'an,Xi`an Metro Line 3,Yuhuazhai,C
+China,Xi'an,Xi`an Metro Line 3,Yuhuazhai,D
+China,Xi'an,Xi`an Metro Line 3,Yuhuazhai,E
+China,Xi'an,Xi`an Metro Line 3,Yuhuazhai,F
+China,Xi'an,Line 4,Yujiazhai,C
+China,Xi'an,Line 4,Yujiazhai,F
+China,Xi'an,Line 4,Yujiazhai,K
+China,Xi'an,Line 8,Yujiazhai,C
+China,Xi'an,Line 8,Yujiazhai,F
+China,Xi'an,Line 8,Yujiazhai,K
+China,Xi'an,Line 1,Yuxiangmen,B
+China,Xi'an,Line 1,Yuxiangmen,C
+China,Xi'an,Line 1,Yuxiangmen,D
+China,Xi'an,Line 1,Zaohe,C
+China,Xi'an,Line 1,Zaoyuan,B1
+China,Xi'an,Line 1,Zaoyuan,B2
+China,Xi'an,Line 1,Zaoyuan,C
+China,Xi'an,Line 1,Zaoyuan,D
+China,Xi'an,Line 6,Zaozitai,B
+China,Xi'an,Line 6,Zaozitai,C
+China,Xi'an,Line 6,Zaozitai,D
+China,Xi'an,Line 6,Zhangba 1st Road,C
+China,Xi'an,Line 6,Zhangba 4th Road,C
+China,Xi'an,Xi'an Gaoxin Sky Shuttle Line,Zhangba 4th Road,C
+China,Xi'an,Xi'an Gaoxin Sky Shuttle Line,Zhangba 5th Road,
+China,Xi'an,Line 6,Zhangba 6th Road,C
+China,Xi'an,Xi'an Gaoxin Sky Shuttle Line,Zhangba 7th Road,
+China,Xi'an,Line 3,Zhangba North Road,C
+China,Xi'an,Xi`an Metro Line 3,Zhangba North Road,C
+China,Xi'an,Line 10,Zhaohuiguangchang,A1
+China,Xi'an,Line 10,Zhaohuiguangchang,A2
+China,Xi'an,Line 10,Zhaohuiguangchang,B1
+China,Xi'an,Line 10,Zhaohuiguangchang,B2
+China,Xi'an,Line 9,Zhiyangguangchang,D
+China,Xi'an,Line 2,Zhonglou,A
+China,Xi'an,Line 2,Zhonglou,B
+China,Xi'an,Line 2,Zhonglou,C
+China,Xi'an,Line 2,Zhonglou,D
+China,Xi'an,Line 2,Zhonglou,E
+China,Xi'an,Line 2,Zhonglou,F
+China,Xi'an,Line 2,Zhonglou,G1
+China,Xi'an,Line 2,Zhonglou,G2
+China,Xi'an,Line 2,Zhonglou,J
+China,Xi'an,Line 2,Zhonglou,K
+China,Xi'an,Line 6,Zhonglou,A
+China,Xi'an,Line 6,Zhonglou,B
+China,Xi'an,Line 6,Zhonglou,C
+China,Xi'an,Line 6,Zhonglou,D
+China,Xi'an,Line 6,Zhonglou,E
+China,Xi'an,Line 6,Zhonglou,F
+China,Xi'an,Line 6,Zhonglou,G1
+China,Xi'an,Line 6,Zhonglou,G2
+China,Xi'an,Line 6,Zhonglou,J
+China,Xi'an,Line 6,Zhonglou,K
+China,Xi'an,Line 15,Zhucun,A
+China,Xi'an,Line 15,Zhucun,B
+China,Xi'an,Line 15,Zhucun,C1
+China,Xi'an,Line 15,Zhucun,D
+China,Xi'an,Xi'an Gaoxin Sky Shuttle Line,Zhucun,A
+China,Xi'an,Xi'an Gaoxin Sky Shuttle Line,Zhucun,B
+China,Xi'an,Xi'an Gaoxin Sky Shuttle Line,Zhucun,C1
+China,Xi'an,Xi'an Gaoxin Sky Shuttle Line,Zhucun,D
+China,Xi'an,Line 15,Zhucun West,A
+China,Xi'an,Line 15,Zhucun West,B
+China,Xi'an,Line 15,Zhucun West,D
+China,Xi'an,Xi'an Gaoxin Sky Shuttle Line,Ziweitianyuandushi,B
+China,Xi'an,Line 9,Zixia 3rd Road,B

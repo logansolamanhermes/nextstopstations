@@ -1,0 +1,256 @@
+Country,City,Line,Station,Exit
+China,Dalian,Line 3 (Jiuli Branch),China Railway 19th Bureau,
+China,Dalian,Line 2,Conference Center,A
+China,Dalian,Line 2,Conference Center,B
+China,Dalian,Line 2,Conference Center,D
+China,Dalian,Line 3,Dalian Development Area,B
+China,Dalian,Line 3 (Jiuli Branch),Dalian Development Area,B
+China,Dalian,Line 5,Dalian Railway Station,
+China,Dalian,Line 3,Dalianwan,B
+China,Dalian,Line 3,DD Port,A
+China,Dalian,Line 3,DD Port,B
+China,Dalian,Line 3 (Jiuli Branch),Dong Shan Road,
+China,Dalian,Line 2,Donggang,B
+China,Dalian,Line 2,Donggang,C
+China,Dalian,Line 2,Donghai,B
+China,Dalian,Line 2,Donghai,C
+China,Dalian,Line 3,Free Trade Zone,B
+China,Dalian,Line 5,Ganbei Road,C
+China,Dalian,Line 5,Ganjingzi Street,B
+China,Dalian,Line 5,Ganjingzi Street,D
+China,Dalian,Line 2,Gezhenpu,A
+China,Dalian,Line 2,Gezhenpu,B
+China,Dalian,Line 2,Gezhenpu,C
+China,Dalian,Line 3,Golden Pebble Beach,
+China,Dalian,Line 2,Haizhiyun,B
+China,Dalian,Line 2,Haizhiyun,C
+China,Dalian,Line 2,Haizhiyun,D
+China,Dalian,Line 2,Health Center,B
+China,Dalian,Line 2,Health Center,C1
+China,Dalian,Line 2,Health Center,C2
+China,Dalian,Line 1,Heishijiao,B
+China,Dalian,Line 1,Heishijiao,C
+China,Dalian,Line 1,Heishijiao,C1
+China,Dalian,Line 3 (Jiuli Branch),Heping Road,B
+China,Dalian,Line 2,Houge,A1
+China,Dalian,Line 2,Houge,A2
+China,Dalian,Line 2,Houge,B
+China,Dalian,Line 5,Houguan,B
+China,Dalian,Line 5,Houguan,C
+China,Dalian,Line 5,Houguan,D
+China,Dalian,Line 3,Houyan,B
+China,Dalian,Line 3,Houyan,D1
+China,Dalian,Line 5,Houyan,B
+China,Dalian,Line 5,Houyan,D1
+China,Dalian,Line 5,Hutan Park,C
+China,Dalian,Line 5,Hutan Park,D
+China,Dalian,Line 5,Hutan Xinqu,C
+China,Dalian,Line 5,Hutan Xinqu,D
+China,Dalian,Line 3,Jinjia Street,B
+China,Dalian,Line 3,Jinma Road,B
+China,Dalian,Line 3 (Jiuli Branch),Jiuli,A
+China,Dalian,Line 3 (Jiuli Branch),Jiuli,B
+China,Dalian,Line 13,Jiuli,A
+China,Dalian,Line 13,Jiuli,B
+China,Dalian,Line 5,Labor Park,C
+China,Dalian,Line 5,Longhua Road,B
+China,Dalian,Line 5,Longhua Road,C
+China,Dalian,Line 12,Longwangtang Station,
+China,Dalian,Line 12,Lüshun,
+China,Dalian,Line 12,Lüshun New Port,
+China,Dalian,Line 2,Nanguanling,B
+China,Dalian,Line 2,Nanguanling,C
+China,Dalian,Line 3 (Jiuli Branch),Phoenix Peak,B
+China,Dalian,Line 2,Qiange,C
+China,Dalian,Line 2,Qiange,D
+China,Dalian,Line 5,Qingniwaqiao,G1
+China,Dalian,Line 5,Qingniwaqiao,H2
+China,Dalian,Line 5,Qingyun Street,A
+China,Dalian,Line 5,Qingyun Street,C
+China,Dalian,Line 1,Qixianling,B1
+China,Dalian,Line 1,Qixianling,B2
+China,Dalian,Line 1,Qixianling,C
+China,Dalian,Line 3,Quanshui,
+China,Dalian,Line 5,Quanshui East,B
+China,Dalian,Line 5,Quanshui East,C
+China,Dalian,Line 5,Shikui Road,C
+China,Dalian,Line 2,Sports Center,A
+China,Dalian,Line 2,Sports Center,B
+China,Dalian,Line 2,Sports Center,D
+China,Dalian,Line 5,Suoyuwan,C1
+China,Dalian,Line 5,Suoyuwan,C2
+China,Dalian,Line 5,Suoyuwan,D
+China,Dalian,Line 5,Suoyuwan South,B
+China,Dalian,Line 5,Suoyuwan South,C
+China,Dalian,Line 5,Suoyuwan South,D
+China,Dalian,Line 5,Taoyuan,B
+China,Dalian,Line 5,Taoyuan,C
+China,Dalian,Line 5,Taoyuan,D
+China,Dalian,Line 12,Tieshan,
+China,Dalian,Line 3 (Jiuli Branch),Tostem,A
+China,Dalian,Line 3 (Jiuli Branch),Tostem,B
+China,Dalian,Line 3,Xianglujiao,B
+China,Dalian,Line 3,Xiaoyaowan,B
+China,Dalian,Line 5,Xiuyue Street,A
+China,Dalian,Line 5,Xiuyue Street,C
+China,Dalian,Line 5,Xiuyue Street,D
+China,Dalian,Line 1,Xueyuan Square,C
+China,Dalian,Line 1,Xueyuan Square,D
+China,Dalian,Line 1,Yaojia,B
+China,Dalian,Line 2,Zhongge,A
+China,Dalian,Line 2,Zhongge,B
+China,Dalian,Line 2,Zhongge,D
+China,Dalian,Line 5,Zhonghua East Road,B
+China,Dalian,Line 5,Zhonghua East Road,C
+China,Dalian,Line 2,Zhongshan Square,B
+China,Dalian,Line 2,Zhongshan Square,B1
+China,Dalian,Line 2,Zhongshan Square,B2
+China,Dalian,Line 2,Zhongshan Square,D
+China,Dalian,Line 2,Zhongshan Square,D1
+China,Dalian,Line 2,Zhongshan Square,D2
+China,Dalian,Line 2,一二九街,B
+China,Dalian,Line 1,七贤岭,B1
+China,Dalian,Line 1,七贤岭,B2
+China,Dalian,Line 1,七贤岭,C
+China,Dalian,Line 13,三十里堡,
+China,Dalian,Line 1,东纬路,B
+China,Dalian,Line 1,东纬路,C
+China,Dalian,Line 1,东纬路,D
+China,Dalian,Line 1,中长街,B
+China,Dalian,Line 1,中长街,C1
+China,Dalian,Line 1,中长街,C2
+China,Dalian,Line 1,中长街,D
+China,Dalian,Line 13,二十里堡,
+China,Dalian,Line 2,交通大学,A
+China,Dalian,Line 2,交通大学,B
+China,Dalian,Line 2,交通大学,C
+China,Dalian,Line 2,人民广场,A
+China,Dalian,Line 2,人民广场,B
+China,Dalian,Line 2,人民广场,C
+China,Dalian,Line 2,人民广场,D
+China,Dalian,Line 1,会展中心,A
+China,Dalian,Line 1,会展中心,B
+China,Dalian,Line 1,会展中心,D
+China,Dalian,Line 1,兴工街,A
+China,Dalian,Line 1,兴工街,B
+China,Dalian,Line 1,兴工街,C1
+China,Dalian,Line 1,兴工街,D
+China,Dalian,Line 13,十三里,
+China,Dalian,Line 1,千山路,B
+China,Dalian,Line 1,千山路,D
+China,Dalian,Line 1,华北路,A
+China,Dalian,Line 1,华北路,B
+China,Dalian,Line 1,华北路,C
+China,Dalian,Line 1,华北路,D
+China,Dalian,Line 1,华南北,A
+China,Dalian,Line 1,华南北,B
+China,Dalian,Line 1,华南北,D
+China,Dalian,Line 1,华南广场,C
+China,Dalian,Line 1,华南广场,D
+China,Dalian,Line 2,友好广场,A
+China,Dalian,Line 2,友好广场,C1
+China,Dalian,Line 2,友好广场,C2
+China,Dalian,Line 2,友好广场,D
+China,Dalian,Line 12,塔河湾,
+China,Dalian,Line 13,大医三院,
+China,Dalian,Line 1,大医二院,B
+China,Dalian,Line 1,大医二院,C
+China,Dalian,Line 1,大连北站（1号线）,A1
+China,Dalian,Line 1,大连北站（1号线）,A2
+China,Dalian,Line 1,大连北站（1号线）,B
+China,Dalian,Line 1,大连北站（1号线）,C
+China,Dalian,Line 2,大连北站（2号线）,A1
+China,Dalian,Line 2,大连北站（2号线）,A2
+China,Dalian,Line 2,大连北站（2号线）,B
+China,Dalian,Line 2,大连北站（2号线）,C
+China,Dalian,Line 3,大连站（3号线）,A
+China,Dalian,Line 3,大连站（3号线）,B
+China,Dalian,Line 1,姚家,A
+China,Dalian,Line 1,姚家,B
+China,Dalian,Line 1,学苑广场,A
+China,Dalian,Line 1,学苑广场,C
+China,Dalian,Line 1,学苑广场,D
+China,Dalian,Line 1,富国街,B
+China,Dalian,Line 1,富国街,C
+China,Dalian,Line 1,富国街,D
+China,Dalian,Line 12,旅顺新港,
+China,Dalian,Line 1,星海广场,A1
+China,Dalian,Line 1,星海广场,A2
+China,Dalian,Line 1,星海广场,C
+China,Dalian,Line 1,春柳,A1
+China,Dalian,Line 1,春柳,A2
+China,Dalian,Line 1,春柳,C
+China,Dalian,Line 13,普兰店开发区,
+China,Dalian,Line 13,普兰店振兴街,
+China,Dalian,Line 13,普湾体育场,
+China,Dalian,Line 2,机场,A
+China,Dalian,Line 2,机场,B
+China,Dalian,Line 2,机场,C
+China,Dalian,Line 1,松江路,A
+China,Dalian,Line 1,松江路,B
+China,Dalian,Line 1,松江路,D
+China,Dalian,Line 1,河口（1号线）,A
+China,Dalian,Line 1,河口（1号线）,B
+China,Dalian,Line 1,河口（1号线）,C
+China,Dalian,Line 12,河口（12号线）,A
+China,Dalian,Line 12,河口（12号线）,B
+China,Dalian,Line 12,河口（12号线）,C
+China,Dalian,Line 1,海事大学,C
+China,Dalian,Line 1,海事大学,D
+China,Dalian,Line 13,海湾高中,
+China,Dalian,Line 2,港湾广场,A
+China,Dalian,Line 2,港湾广场,D
+China,Dalian,Line 2,湾家,A
+China,Dalian,Line 2,湾家,B
+China,Dalian,Line 2,湾家,C
+China,Dalian,Line 13,石河北海,
+China,Dalian,Line 13,石河黄旗,
+China,Dalian,Line 2,红旗西路,A
+China,Dalian,Line 2,红旗西路,B
+China,Dalian,Line 2,红旗西路,C
+China,Dalian,Line 2,联合路,A
+China,Dalian,Line 2,联合路,B
+China,Dalian,Line 2,联合路,C
+China,Dalian,Line 12,蔡大岭,
+China,Dalian,Line 2,虹港路,A
+China,Dalian,Line 2,虹港路,B
+China,Dalian,Line 2,虹锦路,A
+China,Dalian,Line 2,虹锦路,B
+China,Dalian,Line 2,虹锦路,D
+China,Dalian,Line 1,西安路（1号线）,A
+China,Dalian,Line 1,西安路（1号线）,B1
+China,Dalian,Line 1,西安路（1号线）,B2
+China,Dalian,Line 1,西安路（1号线）,B2-1
+China,Dalian,Line 1,西安路（1号线）,D
+China,Dalian,Line 2,西安路（2号线）,A
+China,Dalian,Line 2,西安路（2号线）,B1
+China,Dalian,Line 2,西安路（2号线）,B2
+China,Dalian,Line 2,西安路（2号线）,B2-1
+China,Dalian,Line 2,西安路（2号线）,D
+China,Dalian,Line 2,辛寨子,A
+China,Dalian,Line 2,辛寨子,B
+China,Dalian,Line 2,辛寨子,C1
+China,Dalian,Line 2,辛寨子,C2
+China,Dalian,Line 2,辽师大,A
+China,Dalian,Line 2,辽师大,B
+China,Dalian,Line 12,铁山,
+China,Dalian,Line 13,长店堡,
+China,Dalian,Line 2,青泥洼桥（2号线）,A
+China,Dalian,Line 2,青泥洼桥（2号线）,C
+China,Dalian,Line 2,青泥洼桥（2号线）,E1
+China,Dalian,Line 2,青泥洼桥（2号线）,E2
+China,Dalian,Line 2,青泥洼桥（2号线）,E3
+China,Dalian,Line 2,青泥洼桥（2号线）,E4
+China,Dalian,Line 2,青泥洼桥（2号线）,H2
+China,Dalian,Line 1,香工街,B
+China,Dalian,Line 1,香工街,C
+China,Dalian,Line 1,香工街,D
+China,Dalian,Line 2,马栏广场,B
+China,Dalian,Line 2,马栏广场,C
+China,Dalian,Line 2,马栏广场,D
+China,Dalian,Line 12,黄泥川,
+China,Dalian,Line 1,黑石礁,A
+China,Dalian,Line 1,黑石礁,B
+China,Dalian,Line 1,黑石礁,C
+China,Dalian,Line 1,黑石礁,C1
+China,Dalian,Line 12,龙王塘,

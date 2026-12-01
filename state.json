@@ -451,12 +451,12 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Urumqi": {
-  "attempts": 1,
+  "attempts": 2,
   "last_notes": [
    "area: 32st/2ln 32 stations vs official 21 (52% over — foreign route members?)",
    "bbox: 28st/2ln 28 stations vs official 21 (33% over — foreign route members?)"
   ],
-  "seconds": 839,
+  "seconds": 624,
   "status": "failed",
   "stats": {
    "stations": 23,
@@ -534,12 +534,12 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Foshan": {
-  "attempts": 1,
+  "attempts": 2,
   "last_notes": [
-   "area failed: RuntimeError",
+   "area: 70st/4ln 70 stations vs official 120 (42% short)",
    "bbox: 164st/14ln 164 stations vs official 120 (37% over — foreign route members?)"
   ],
-  "seconds": 589,
+  "seconds": 233,
   "status": "failed",
   "stats": {
    "stations": 109,
@@ -663,19 +663,20 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Xuzhou": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
-   "area: 71st/4ln ok"
+   "area: 71st/4ln 71 stations vs official 54 (31% over — foreign route members?)",
+   "bbox: 51st/4ln ok"
   ],
-  "seconds": 520,
-  "status": "failed",
+  "seconds": 590,
+  "status": "ok",
   "stats": {
-   "stations": 71,
-   "stations_with_line": 71,
+   "stations": 51,
+   "stations_with_line": 51,
    "exits": 9,
    "lines": 4
   },
-  "scope": "area",
+  "scope": "bbox",
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Jinhua": {

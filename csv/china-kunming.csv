@@ -1,0 +1,160 @@
+Country,City,Line,Station,Exit
+China,Kunming,Line 6,Airport Front,
+China,Kunming,Line 1,Bailong Lake,
+China,Kunming,Line 4,Bailong Street,C
+China,Kunming,Line 5,Bailongsi,
+China,Kunming,Line 2,Baiyun Road,
+China,Kunming,Line 5,Baofeng,
+China,Kunming,Line 2,Beichen,
+China,Kunming,Line 6,Chajie,
+China,Kunming,Line 1,Changhong West Road,
+China,Kunming,Line 3,Changyuan Middle Road,B
+China,Kunming,Line 3,Chejiabi,
+China,Kunming,Line 5,Chuanjin Road,B
+China,Kunming,Line 2,Chuanxin Gulou,B
+China,Kunming,Line 1,Chunrong Street,A
+China,Kunming,Line 1,Chunrong Street,B
+China,Kunming,Line 1,Chunrong Street,D
+China,Kunming,Line 5,Daba,C
+China,Kunming,Line 6,Dabanqiao,
+China,Kunming,Line 4,Dahegeng,B
+China,Kunming,Line 4,Dahegeng,C
+China,Kunming,Line 3,Dashuying,B
+China,Kunming,Line 3,Dashuying,C
+China,Kunming,Line 4,Dashuying,B
+China,Kunming,Line 4,Dashuying,C
+China,Kunming,Line 3,Dayu Road,
+China,Kunming,Line 5,Dianchi International Convention and Exhibition Center,
+China,Kunming,Line 2,Dongfeng Square,B
+China,Kunming,Line 2,Dongfeng Square,H
+China,Kunming,Line 3,Dongfeng Square,B
+China,Kunming,Line 3,Dongfeng Square,H
+China,Kunming,Line 6,Dongjiao Road,
+China,Kunming,Line 1,Dounan,B
+China,Kunming,Line 4,Dounan,B
+China,Kunming,Line 3,East Coach Station,
+China,Kunming,Line 6,East Coach Station,
+China,Kunming,Line 1,Erji Road,
+China,Kunming,Line 5,Fubao,
+China,Kunming,Line 1,Fude,A
+China,Kunming,Line 5,Fuhai,
+China,Kunming,Line 5,Guangfuluxikou,B
+China,Kunming,Line 5,Guangfuluxikou,C
+China,Kunming,Line 5,Guangfuluxikou,D
+China,Kunming,Line 4,Guangwei,D2
+China,Kunming,Line 4,Gucheng,
+China,Kunming,Line 4,Haitun Road,B
+China,Kunming,Line 4,Haitun Road,E
+China,Kunming,Line 4,Hedianying,
+China,Kunming,Line 3,Hongqiao,B
+China,Kunming,Line 5,Huashan West Road,B
+China,Kunming,Line 2,Jiaosanqiao,B
+China,Kunming,Line 2,Jiaosanqiao,C
+China,Kunming,Line 4,Jinchuan Road,B
+China,Kunming,Line 4,Jindingshan North Road,C
+China,Kunming,Line 4,Jingui Street,
+China,Kunming,Line 5,Jinjia River,B
+China,Kunming,Line 5,Jinlan Road,B
+China,Kunming,Line 5,Jinlan Road,C
+China,Kunming,Line 5,Jinlan Road,E
+China,Kunming,Line 3,Jinma temple,
+China,Kunming,Line 2,Jinxing,C1
+China,Kunming,Line 2,Jinxing,C2
+China,Kunming,Line 4,Juhua,
+China,Kunming,Line 6,Juhua,
+China,Kunming,Line 4,Juhuacun,D
+China,Kunming,Line 4,Kelecun,
+China,Kunming,Line 6,Kunming Airport,
+China,Kunming,Line 2,Kunming North Railway Station,B
+China,Kunming,Line 2,Kunming North Railway Station,C
+China,Kunming,Line 2,Kunming North Railway Station,D
+China,Kunming,Line 1,Kunming Railway Station,B
+China,Kunming,Line 1,Kunming Railway Station,C
+China,Kunming,Line 1,Kunming South Railway Station,
+China,Kunming,Line 4,Kunming South Railway Station,
+China,Kunming,Line 1,Lianda Street,B
+China,Kunming,Line 1,Lianda Street,C
+China,Kunming,Line 1,Lianda Street,F
+China,Kunming,Line 4,Lianda Street,B
+China,Kunming,Line 4,Lianda Street,C
+China,Kunming,Line 4,Lianda Street,F
+China,Kunming,Line 3,Liangjiahe,D
+China,Kunming,Line 2,Linyu bridge,A
+China,Kunming,Line 2,Linyu bridge,C
+China,Kunming,Line 2,Longtou Street,
+China,Kunming,Line 4,Meizicun,
+China,Kunming,Line 3,Mianshan,D
+China,Kunming,Line 5,Milesi,G1
+China,Kunming,Line 1,Municipal Administration Center,B
+China,Kunming,Line 3,Municipal Gymnasium Station,B
+China,Kunming,Line 3,Municipal Gymnasium Station,F1
+China,Kunming,Line 1,New Asia Athletics Park,
+China,Kunming,Line 4,Niujiezhuang,B
+China,Kunming,Line 4,Niujiezhuang,D
+China,Kunming,Line 4,Niutoushan,
+China,Kunming,Line 2,North Coach Station,
+China,Kunming,Line 4,North Railway Station,E
+China,Kunming,Line 4,North Railway Station,F
+China,Kunming,Line 4,North Railway Station,G
+China,Kunming,Line 5,North Railway Station,E
+China,Kunming,Line 5,North Railway Station,F
+China,Kunming,Line 5,North Railway Station,G
+China,Kunming,Line 3,Panjiawan,B
+China,Kunming,Line 3,Panjiawan,C
+China,Kunming,Line 3,Pupingcun,
+China,Kunming,Line 1,Rixin Road,
+China,Kunming,Line 5,Shizha,
+China,Kunming,Line 3,Shizui,D
+China,Kunming,Line 3,Shizui,F
+China,Kunming,Line 2,Si jia ying,C
+China,Kunming,Line 2,Si jia ying,D
+China,Kunming,Line 1,South Coach Station,B
+China,Kunming,Line 1,South Ring Road,B
+China,Kunming,Line 2,South Ring Road,B
+China,Kunming,Line 4,Sujiatang,C
+China,Kunming,Line 3,Taipingcun,
+China,Kunming,Line 4,Tami,
+China,Kunming,Line 2,Tangzixiang,C
+China,Kunming,Line 2,Tangzixiang,D
+China,Kunming,Line 2,Tangzixiang,E
+China,Kunming,Line 2,Tangzixiang,H
+China,Kunming,Line 6,Tangzixiang,C
+China,Kunming,Line 6,Tangzixiang,D
+China,Kunming,Line 6,Tangzixiang,E
+China,Kunming,Line 6,Tangzixiang,H
+China,Kunming,Line 3,Tuodong Stadium,B
+China,Kunming,Line 1,Tuofeng Street,
+China,Kunming,Line 1,University Town,A
+China,Kunming,Line 1,University Town,D
+China,Kunming,Line 1,University Town South,A
+China,Kunming,Line 3,West Bus Station,
+China,Kunming,Line 3,Western Hills Park,
+China,Kunming,Line 5,World Horti-Expo Garden,
+China,Kunming,Line 1,Wujiaba,D
+China,Kunming,Line 4,Wujiaying,
+China,Kunming,Line 3,Wuyi Road,B
+China,Kunming,Line 3,Wuyi Road,C
+China,Kunming,Line 3,Wuyi Road,E
+China,Kunming,Line 5,Wuyi Road,B
+China,Kunming,Line 5,Wuyi Road,C
+China,Kunming,Line 5,Wuyi Road,E
+China,Kunming,Line 4,Xiangfeng Street,
+China,Kunming,Line 4,Xiaocaiyuan,
+China,Kunming,Line 1,Xiaodongcun,
+China,Kunming,Line 4,Xiaotun,B
+China,Kunming,Line 4,Xiaotun,C
+China,Kunming,Line 5,Xingti Road,
+China,Kunming,Line 1,Xingyao Road,
+China,Kunming,Line 3,Xiyuan,B
+China,Kunming,Line 2,Yangchangcun,
+China,Kunming,Line 4,Yangfutou,
+China,Kunming,Line 5,Yanjiadi,B
+China,Kunming,Line 1,Yihe Road,
+China,Kunming,Line 1,Yikang South Road,
+China,Kunming,Line 5,Yinghai Road,
+China,Kunming,Line 5,Yuantong Hill,B1
+China,Kunming,Line 5,Yuantong Hill,B2
+China,Kunming,Line 5,Yuhucun,
+China,Kunming,Line 4,Yuyuan Road,
+China,Kunming,Line 5,Zhuangjiatang Overpass,
+China,Kunming,Line 4,Zhujiacun,

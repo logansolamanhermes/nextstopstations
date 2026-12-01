@@ -505,7 +505,6 @@
   {
    "name": "East of Terminal 2 of Shuangliu International Airport",
    "lines": [
-    "19",
     "Line 19"
    ],
    "exits": []
@@ -2393,7 +2392,6 @@
   {
    "name": "Terminal 1 & 2 of Tianfu International Airport",
    "lines": [
-    "19",
     "Line 18",
     "Line 18 Express",
     "Line 19"
@@ -2410,7 +2408,6 @@
   {
    "name": "Terminal 2 of Shuangliu International Airport",
    "lines": [
-    "19",
     "Line 10",
     "Line 19",
     "Line 30"
@@ -3244,8 +3241,14 @@
   "stations_with_exits": 143,
   "exits": 451,
   "exits_known": true,
-  "lines": 19,
+  "lines": 18,
   "routes": 49,
   "stations_with_line": 364
+ },
+ "provenance": {
+  "station_source": "osm",
+  "exit_source": "osm",
+  "osm_scope": "area",
+  "official_stations": null
  }
 }

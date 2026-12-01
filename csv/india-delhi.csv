@@ -1,0 +1,595 @@
+Country,City,Line,Station,Exit
+India,Delhi,Yellow Line,A.I.I.M.S.,1
+India,Delhi,Yellow Line,A.I.I.M.S.,2
+India,Delhi,Yellow Line,A.I.I.M.S.,3
+India,Delhi,Yellow Line,A.I.I.M.S.,4
+India,Delhi,Yellow Line,Adarsh Nagar,1
+India,Delhi,Yellow Line,Adarsh Nagar,2
+India,Delhi,Yellow Line,Adarsh Nagar,3
+India,Delhi,Yellow Line,Adarsh Nagar,4
+India,Delhi,Blue Line,Akshardham,1
+India,Delhi,Blue Line,Anand Vihar (Blue Line),1
+India,Delhi,Blue Line,Anand Vihar (Blue Line),3
+India,Delhi,Delhi–Meerut RRTS,Anand Vihar (Blue Line),1
+India,Delhi,Delhi–Meerut RRTS,Anand Vihar (Blue Line),3
+India,Delhi,Pink Line,Anand Vihar (Pink Line),1
+India,Delhi,Pink Line,Anand Vihar (Pink Line),2
+India,Delhi,Pink Line,Anand Vihar (Pink Line),3
+India,Delhi,Yellow Line,Arjan Garh,1
+India,Delhi,Yellow Line,Arjan Garh,2
+India,Delhi,Red Line,Arthala,
+India,Delhi,Green Line,Ashok Park Main,
+India,Delhi,Pink Line,Ashram,1
+India,Delhi,Pink Line,Ashram,2
+India,Delhi,Pink Line,Ashram,3
+India,Delhi,Pink Line,Azadpur (Pink Line),3
+India,Delhi,Pink Line,Azadpur (Pink Line),4
+India,Delhi,Yellow Line,Azadpur (Yellow Line),1
+India,Delhi,Yellow Line,Azadpur (Yellow Line),2
+India,Delhi,Violet Line,Badarpur,
+India,Delhi,Violet Line,Badhkal Mor,
+India,Delhi,Green Line,Bahadurgarh City,
+India,Delhi,Blue Line,Barakhambha Road,1
+India,Delhi,Blue Line,Barakhambha Road,2
+India,Delhi,Blue Line,Barakhambha Road,3
+India,Delhi,Blue Line,Barakhambha Road,4
+India,Delhi,Blue Line,Barakhambha Road,5
+India,Delhi,Blue Line,Barakhambha Road,6
+India,Delhi,Violet Line,Bata Chowk,
+India,Delhi,Delhi–Meerut RRTS,Begumpul,
+India,Delhi,Pink Line,Bhajanpura,
+India,Delhi,Magenta Line,Bhalaswa,
+India,Delhi,Pink Line,Bhikaji Cama Place,1
+India,Delhi,Pink Line,Bhikaji Cama Place,2
+India,Delhi,Pink Line,Bhikaji Cama Place,3
+India,Delhi,Blue Line,Botanical Garden,
+India,Delhi,Magenta Line,Botanical Garden,
+India,Delhi,Green Line,Brigadier Hoshiyar Singh,
+India,Delhi,Pink Line,Burari,
+India,Delhi,Violet Line,Central Secretariat,1
+India,Delhi,Violet Line,Central Secretariat,2
+India,Delhi,Violet Line,Central Secretariat,3
+India,Delhi,Violet Line,Central Secretariat,4
+India,Delhi,Violet Line,Central Secretariat,5
+India,Delhi,Yellow Line,Central Secretariat,1
+India,Delhi,Yellow Line,Central Secretariat,2
+India,Delhi,Yellow Line,Central Secretariat,3
+India,Delhi,Yellow Line,Central Secretariat,4
+India,Delhi,Yellow Line,Central Secretariat,5
+India,Delhi,Yellow Line,Chandni Chowk,1
+India,Delhi,Yellow Line,Chandni Chowk,2
+India,Delhi,Yellow Line,Chandni Chowk,3
+India,Delhi,Yellow Line,Chandni Chowk,5
+India,Delhi,Yellow Line,Chawri Bazaar,1
+India,Delhi,Yellow Line,Chawri Bazaar,2
+India,Delhi,Yellow Line,Chawri Bazaar,3
+India,Delhi,Yellow Line,Chhatarpur,1
+India,Delhi,Yellow Line,Chhatarpur,2
+India,Delhi,Yellow Line,Chhatarpur,3
+India,Delhi,Magenta Line,Chirag Delhi,1
+India,Delhi,Magenta Line,Chirag Delhi,2
+India,Delhi,Magenta Line,Chirag Delhi,4
+India,Delhi,Magenta Line,Chirag Delhi,5
+India,Delhi,Yellow Line,Civil Lines,1
+India,Delhi,Yellow Line,Civil Lines,2
+India,Delhi,Yellow Line,Civil Lines,3
+India,Delhi,Magenta Line,Dabri Mor - Janakpuri South,1
+India,Delhi,Magenta Line,Dabri Mor - Janakpuri South,2
+India,Delhi,Magenta Line,Dabri Mor - Janakpuri South,3
+India,Delhi,Magenta Line,Dashrath Puri,1
+India,Delhi,Magenta Line,Dashrath Puri,2
+India,Delhi,Magenta Line,Dashrath Puri,3
+India,Delhi,Magenta Line,Deepali Chowk,
+India,Delhi,Airport Express Line,Delhi Aerocity,
+India,Delhi,Pink Line,Delhi Cantt,1
+India,Delhi,Pink Line,Delhi Cantt,2
+India,Delhi,Pink Line,Delhi Cantt,3
+India,Delhi,Pink Line,Delhi Cantt,4
+India,Delhi,Violet Line,Delhi Gate,1
+India,Delhi,Violet Line,Delhi Gate,2
+India,Delhi,Violet Line,Delhi Gate,3
+India,Delhi,Violet Line,Delhi Gate,4
+India,Delhi,Violet Line,Delhi Gate,5
+India,Delhi,Grey Line,Dhansa Bus Stand,1
+India,Delhi,Grey Line,Dhansa Bus Stand,2
+India,Delhi,Grey Line,Dhansa Bus Stand,3
+India,Delhi,Airport Express Line,Dhaula Kuan,1
+India,Delhi,Airport Express Line,Dhaula Kuan,2
+India,Delhi,Airport Express Line,Dhaula Kuan,3
+India,Delhi,Pink Line,Dilli Haat - INA,1
+India,Delhi,Pink Line,Dilli Haat - INA,2
+India,Delhi,Pink Line,Dilli Haat - INA,3
+India,Delhi,Pink Line,Dilli Haat - INA,5
+India,Delhi,Pink Line,Dilli Haat - INA,6
+India,Delhi,Pink Line,Dilli Haat - INA,Gate No. 4
+India,Delhi,Pink Line,Dilli Haat - INA,INA (Yellow Line)
+India,Delhi,Yellow Line,Dilli Haat - INA,1
+India,Delhi,Yellow Line,Dilli Haat - INA,2
+India,Delhi,Yellow Line,Dilli Haat - INA,3
+India,Delhi,Yellow Line,Dilli Haat - INA,5
+India,Delhi,Yellow Line,Dilli Haat - INA,6
+India,Delhi,Yellow Line,Dilli Haat - INA,Gate No. 4
+India,Delhi,Yellow Line,Dilli Haat - INA,INA (Yellow Line)
+India,Delhi,Red Line,Dilshad Garden,
+India,Delhi,Delhi–Meerut RRTS,Duhai,
+India,Delhi,Delhi–Meerut RRTS,Duhai Depot Station,
+India,Delhi,Pink Line,Durgabai Deshmukh South Campus,1
+India,Delhi,Pink Line,Durgabai Deshmukh South Campus,2
+India,Delhi,Pink Line,Durgabai Deshmukh South Campus,3
+India,Delhi,Pink Line,Durgabai Deshmukh South Campus,4
+India,Delhi,Blue Line,Dwarka - Kakrola (Blue Line),
+India,Delhi,Grey Line,Dwarka - Kakrola (Grey Line),
+India,Delhi,Blue Line,Dwarka Mor,1
+India,Delhi,Blue Line,Dwarka Mor,2
+India,Delhi,Blue Line,Dwarka Sector 8,1
+India,Delhi,Blue Line,Dwarka Sector 8,2
+India,Delhi,Blue Line,Dwarka Sector 9,1
+India,Delhi,Blue Line,Dwarka Sector 9,2
+India,Delhi,Blue Line,Dwarka Sector 10,2
+India,Delhi,Blue Line,Dwarka Sector 11,2
+India,Delhi,Blue Line,Dwarka Sector 12,
+India,Delhi,Blue Line,Dwarka Sector 13,2
+India,Delhi,Blue Line,Dwarka Sector 14,2
+India,Delhi,Airport Express Line,Dwarka Sector 21,
+India,Delhi,Blue Line,Dwarka Sector 21,
+India,Delhi,Pink Line,East Azad Nagar,1
+India,Delhi,Pink Line,East Azad Nagar,2
+India,Delhi,Pink Line,East Vinod Nagar - Mayur Vihar - II,1
+India,Delhi,Pink Line,East Vinod Nagar - Mayur Vihar - II,2
+India,Delhi,Violet Line,Escorts Mujesar,
+India,Delhi,Pink Line,ESI - Basaidarapur,1
+India,Delhi,Pink Line,ESI - Basaidarapur,2
+India,Delhi,Delhi–Meerut RRTS,Ghaziabad,
+India,Delhi,Green Line,Ghevra,
+India,Delhi,Yellow Line,Ghitorni,1
+India,Delhi,Yellow Line,Ghitorni,2
+India,Delhi,Pink Line,Gokulpuri,2
+India,Delhi,Violet Line,Govind Puri,
+India,Delhi,Magenta Line,Greater Kailash,1
+India,Delhi,Magenta Line,Greater Kailash,2
+India,Delhi,Magenta Line,Greater Kailash,3
+India,Delhi,Yellow Line,Green Park,1
+India,Delhi,Yellow Line,Green Park,2
+India,Delhi,Yellow Line,Green Park,3
+India,Delhi,Yellow Line,Green Park,4
+India,Delhi,Yellow Line,GTB Nagar,1
+India,Delhi,Yellow Line,GTB Nagar,2
+India,Delhi,Yellow Line,GTB Nagar,3
+India,Delhi,Yellow Line,GTB Nagar,4
+India,Delhi,Yellow Line,GTB Nagar,5
+India,Delhi,Delhi–Meerut RRTS,Guldhar,
+India,Delhi,Yellow Line,Guru Dronacharya,
+India,Delhi,Magenta Line,Haiderpur Badli Mor,1
+India,Delhi,Magenta Line,Haiderpur Badli Mor,2
+India,Delhi,Yellow Line,Haiderpur Badli Mor,1
+India,Delhi,Yellow Line,Haiderpur Badli Mor,2
+India,Delhi,Magenta Line,Haiderpur Village,
+India,Delhi,Violet Line,Harkesh Nagar Okhla,1
+India,Delhi,Violet Line,Harkesh Nagar Okhla,2
+India,Delhi,Violet Line,Harkesh Nagar Okhla,3
+India,Delhi,Violet Line,Harkesh Nagar Okhla,4
+India,Delhi,Magenta Line,Hauz Khas (Magenta Line),1
+India,Delhi,Magenta Line,Hauz Khas (Magenta Line),2
+India,Delhi,Magenta Line,Hauz Khas (Magenta Line),4
+India,Delhi,Yellow Line,Hauz Khas (Yellow Line),1
+India,Delhi,Yellow Line,Hauz Khas (Yellow Line),2
+India,Delhi,Yellow Line,Hauz Khas (Yellow Line),3
+India,Delhi,Red Line,Hindon River,
+India,Delhi,Yellow Line,IFFCO Chowk,
+India,Delhi,Airport Express Line,IGI Airport,
+India,Delhi,Magenta Line,IIT Delhi,1
+India,Delhi,Magenta Line,IIT Delhi,2
+India,Delhi,Magenta Line,IIT Delhi,3
+India,Delhi,Green Line,Inderlok (Red Line),
+India,Delhi,Red Line,Inderlok (Red Line),
+India,Delhi,Blue Line,Indraprastha,
+India,Delhi,Pink Line,IP Extension,1
+India,Delhi,Pink Line,IP Extension,2
+India,Delhi,Violet Line,ITO,1
+India,Delhi,Violet Line,ITO,2
+India,Delhi,Violet Line,ITO,3
+India,Delhi,Violet Line,ITO,5
+India,Delhi,Violet Line,ITO,6
+India,Delhi,Pink Line,Jaffrabad,
+India,Delhi,Pink Line,Jagatpur - Wazirabad,
+India,Delhi,Yellow Line,Jahangirpuri,1
+India,Delhi,Yellow Line,Jahangirpuri,2
+India,Delhi,Yellow Line,Jahangirpuri,3
+India,Delhi,Yellow Line,Jahangirpuri,4
+India,Delhi,Violet Line,Jama Masjid,1
+India,Delhi,Violet Line,Jama Masjid,2
+India,Delhi,Violet Line,Jama Masjid,3
+India,Delhi,Violet Line,Jama Masjid,4
+India,Delhi,Magenta Line,Jamia Millia Islamia,
+India,Delhi,Blue Line,Janakpuri East,
+India,Delhi,Blue Line,Janakpuri West,1
+India,Delhi,Blue Line,Janakpuri West,2
+India,Delhi,Blue Line,Janakpuri West,3
+India,Delhi,Magenta Line,Janakpuri West,1
+India,Delhi,Magenta Line,Janakpuri West,2
+India,Delhi,Magenta Line,Janakpuri West,3
+India,Delhi,Violet Line,Jangpura,1
+India,Delhi,Violet Line,Jangpura,2
+India,Delhi,Violet Line,Jangpura,3
+India,Delhi,Violet Line,Janpath,3
+India,Delhi,Violet Line,Janpath,4
+India,Delhi,Violet Line,Jasola Apollo,
+India,Delhi,Magenta Line,Jasola Vihar Shaheen Bagh,1
+India,Delhi,Magenta Line,Jasola Vihar Shaheen Bagh,2
+India,Delhi,Magenta Line,Jasola Vihar Shaheen Bagh,3
+India,Delhi,Magenta Line,Jasola Vihar Shaheen Bagh,4
+India,Delhi,Magenta Line,Jasola Vihar Shaheen Bagh,5
+India,Delhi,Violet Line,Jawaharlal Nehru Stadium,2
+India,Delhi,Violet Line,Jawaharlal Nehru Stadium,4
+India,Delhi,Blue Line,Jhandewalan,1
+India,Delhi,Blue Line,Jhandewalan,1A
+India,Delhi,Blue Line,Jhandewalan,2
+India,Delhi,Blue Line,Jhandewalan,3
+India,Delhi,Blue Line,Jhandewalan,4
+India,Delhi,Pink Line,Jharoda Majra,
+India,Delhi,Red Line,Jhilmil,1
+India,Delhi,Red Line,Jhilmil,2
+India,Delhi,Pink Line,Johri Enclave,
+India,Delhi,Yellow Line,Jor Bagh,1
+India,Delhi,Yellow Line,Jor Bagh,2
+India,Delhi,Yellow Line,Jor Bagh,3
+India,Delhi,Yellow Line,Jor Bagh,Jor Bagh (Elevator)
+India,Delhi,Violet Line,Kailash Colony,1
+India,Delhi,Violet Line,Kailash Colony,2
+India,Delhi,Violet Line,Kailash Colony,4
+India,Delhi,Magenta Line,Kalindi Kunj,
+India,Delhi,Magenta Line,Kalkaji Mandir,1
+India,Delhi,Magenta Line,Kalkaji Mandir,2
+India,Delhi,Magenta Line,Kalkaji Mandir,3
+India,Delhi,Magenta Line,Kalkaji Mandir,4
+India,Delhi,Violet Line,Kalkaji Mandir,1
+India,Delhi,Violet Line,Kalkaji Mandir,2
+India,Delhi,Violet Line,Kalkaji Mandir,3
+India,Delhi,Violet Line,Kalkaji Mandir,4
+India,Delhi,Red Line,Kanhaiya Nagar,
+India,Delhi,Blue Line,Karkarduma (Blue Line),
+India,Delhi,Pink Line,Karkarduma (Pink Line),
+India,Delhi,Pink Line,Karkarduma Court,
+India,Delhi,Blue Line,Karol Bagh,3
+India,Delhi,Blue Line,Karol Bagh,4
+India,Delhi,Blue Line,Karol Bagh,5
+India,Delhi,Blue Line,Karol Bagh,6
+India,Delhi,Blue Line,Karol Bagh,7
+India,Delhi,Blue Line,Karol Bagh,8
+India,Delhi,Red Line,Kashmere Gate,1
+India,Delhi,Red Line,Kashmere Gate,3
+India,Delhi,Red Line,Kashmere Gate,4
+India,Delhi,Red Line,Kashmere Gate,5
+India,Delhi,Red Line,Kashmere Gate,6
+India,Delhi,Red Line,Kashmere Gate,7
+India,Delhi,Red Line,Kashmere Gate,8
+India,Delhi,Violet Line,Kashmere Gate,1
+India,Delhi,Violet Line,Kashmere Gate,3
+India,Delhi,Violet Line,Kashmere Gate,4
+India,Delhi,Violet Line,Kashmere Gate,5
+India,Delhi,Violet Line,Kashmere Gate,6
+India,Delhi,Violet Line,Kashmere Gate,7
+India,Delhi,Violet Line,Kashmere Gate,8
+India,Delhi,Yellow Line,Kashmere Gate,1
+India,Delhi,Yellow Line,Kashmere Gate,3
+India,Delhi,Yellow Line,Kashmere Gate,4
+India,Delhi,Yellow Line,Kashmere Gate,5
+India,Delhi,Yellow Line,Kashmere Gate,6
+India,Delhi,Yellow Line,Kashmere Gate,7
+India,Delhi,Yellow Line,Kashmere Gate,8
+India,Delhi,Blue Line,Kaushambi,
+India,Delhi,Red Line,Keshav Puram,
+India,Delhi,Pink Line,Khajuri Khas,
+India,Delhi,Violet Line,Khan Market,1
+India,Delhi,Violet Line,Khan Market,2
+India,Delhi,Violet Line,Khan Market,3
+India,Delhi,Violet Line,Khan Market,4
+India,Delhi,Blue Line,Kirti Nagar (Blue Line),
+India,Delhi,Green Line,Kirti Nagar (Blue Line),
+India,Delhi,Red Line,Kohat Enclave,
+India,Delhi,Pink Line,Krishna Nagar,2
+India,Delhi,Magenta Line,Krishna Park Extension,1
+India,Delhi,Magenta Line,Krishna Park Extension,2
+India,Delhi,Pink Line,Lajpat Nagar (Pink Line),5
+India,Delhi,Violet Line,Lajpat Nagar (Violet Line),1
+India,Delhi,Violet Line,Lajpat Nagar (Violet Line),2
+India,Delhi,Violet Line,Lajpat Nagar (Violet Line),3
+India,Delhi,Violet Line,Lajpat Nagar (Violet Line),4
+India,Delhi,Violet Line,Lal Quila,1
+India,Delhi,Violet Line,Lal Quila,2
+India,Delhi,Violet Line,Lal Quila,3
+India,Delhi,Violet Line,Lal Quila,4
+India,Delhi,Blue Line,Laxmi Nagar,1
+India,Delhi,Blue Line,Laxmi Nagar,2
+India,Delhi,Blue Line,Laxmi Nagar,3
+India,Delhi,Blue Line,Laxmi Nagar,4
+India,Delhi,Blue Line,Laxmi Nagar,5
+India,Delhi,Yellow Line,Lok Kalyan Marg,1
+India,Delhi,Yellow Line,Lok Kalyan Marg,2
+India,Delhi,Yellow Line,M G Road,
+India,Delhi,Magenta Line,Madhuban Chowk,1
+India,Delhi,Magenta Line,Madhuban Chowk,3
+India,Delhi,Red Line,Madhuban Chowk,1
+India,Delhi,Red Line,Madhuban Chowk,3
+India,Delhi,Green Line,Madipur,
+India,Delhi,Magenta Line,Majlis Park,
+India,Delhi,Pink Line,Majlis Park,
+India,Delhi,Yellow Line,Malviya Nagar,1
+India,Delhi,Yellow Line,Malviya Nagar,2
+India,Delhi,Yellow Line,Malviya Nagar,3
+India,Delhi,Yellow Line,Malviya Nagar,4
+India,Delhi,Yellow Line,Malviya Nagar,5
+India,Delhi,Pink Line,Mandawali - West Vinod Nagar,1
+India,Delhi,Blue Line,Mandi House,1
+India,Delhi,Blue Line,Mandi House,2
+India,Delhi,Blue Line,Mandi House,3
+India,Delhi,Blue Line,Mandi House,4
+India,Delhi,Violet Line,Mandi House,1
+India,Delhi,Violet Line,Mandi House,2
+India,Delhi,Violet Line,Mandi House,3
+India,Delhi,Violet Line,Mandi House,4
+India,Delhi,Red Line,Mansarovar Park,
+India,Delhi,Pink Line,Maujpur-Babarpur,4
+India,Delhi,Pink Line,Mayapuri,1
+India,Delhi,Pink Line,Mayapuri,2
+India,Delhi,Pink Line,Mayapuri,3
+India,Delhi,Pink Line,Mayapuri,4
+India,Delhi,Blue Line,Mayur Vihar - I (Blue Line),1
+India,Delhi,Blue Line,Mayur Vihar - I (Blue Line),2
+India,Delhi,Blue Line,Mayur Vihar - I (Blue Line),3
+India,Delhi,Blue Line,Mayur Vihar - I (Blue Line),6A
+India,Delhi,Pink Line,Mayur Vihar - I (Pink Line),1
+India,Delhi,Pink Line,Mayur Vihar - I (Pink Line),2
+India,Delhi,Pink Line,Mayur Vihar - I (Pink Line),3
+India,Delhi,Pink Line,Mayur Vihar - I (Pink Line),4
+India,Delhi,Pink Line,Mayur Vihar - I (Pink Line),4A
+India,Delhi,Pink Line,Mayur Vihar - I (Pink Line),6A
+India,Delhi,Blue Line,Mayur Vihar Extension,
+India,Delhi,Delhi–Meerut RRTS,Meerut South,
+India,Delhi,Violet Line,Mewala Maharajpur,
+India,Delhi,Yellow Line,Millennium City Centre Gurugram,
+India,Delhi,Yellow Line,Model Town,1
+India,Delhi,Yellow Line,Model Town,2
+India,Delhi,Yellow Line,Model Town,3
+India,Delhi,Yellow Line,Model Town,4
+India,Delhi,Delhi–Meerut RRTS,Modinagar North,
+India,Delhi,Delhi–Meerut RRTS,Modinagar South,
+India,Delhi,Delhi–Meerut RRTS,Modipuram,
+India,Delhi,Violet Line,Mohan Estate,
+India,Delhi,Red Line,Mohan Nagar,
+India,Delhi,Violet Line,Moolchand,
+India,Delhi,Blue Line,Moti Nagar,
+India,Delhi,Green Line,Mundka,
+India,Delhi,Green Line,Mundka Industrial Area,
+India,Delhi,Magenta Line,Munirka,1
+India,Delhi,Magenta Line,Munirka,2
+India,Delhi,Magenta Line,Munirka,3
+India,Delhi,Delhi–Meerut RRTS,Murad Nagar,
+India,Delhi,Violet Line,N.H.P.C. Chowk,
+India,Delhi,Grey Line,Najafgarh,1
+India,Delhi,Grey Line,Najafgarh,2
+India,Delhi,Grey Line,Najafgarh,3
+India,Delhi,Pink Line,Nanaksar - Sonia Vihar,
+India,Delhi,Grey Line,Nangli,
+India,Delhi,Green Line,Nangloi,
+India,Delhi,Green Line,Nangloi Railway Station,
+India,Delhi,Pink Line,Naraina Vihar,1
+India,Delhi,Pink Line,Naraina Vihar,2
+India,Delhi,Blue Line,Nawada,
+India,Delhi,Violet Line,Neelam Chowk Ajronda,
+India,Delhi,Magenta Line,Nehru Enclave,1
+India,Delhi,Magenta Line,Nehru Enclave,2
+India,Delhi,Magenta Line,Nehru Enclave,3
+India,Delhi,Magenta Line,Nehru Enclave,4
+India,Delhi,Magenta Line,Nehru Enclave,5
+India,Delhi,Violet Line,Nehru Place,1
+India,Delhi,Violet Line,Nehru Place,2
+India,Delhi,Violet Line,Nehru Place,3
+India,Delhi,Red Line,Netaji Subhash Place,2
+India,Delhi,Pink Line,Netaji Subhash Place (Pink Line),2
+India,Delhi,Blue Line,New Ashok Nagar,
+India,Delhi,Delhi–Meerut RRTS,New Ashok Nagar,
+India,Delhi,Airport Express Line,New Delhi,1
+India,Delhi,Airport Express Line,New Delhi,2
+India,Delhi,Airport Express Line,New Delhi,3
+India,Delhi,Airport Express Line,New Delhi,4
+India,Delhi,Airport Express Line,New Delhi,New Delhi Metro Station
+India,Delhi,Airport Express Line,New Delhi,New Delhi Metro Station Airport Line
+India,Delhi,Yellow Line,New Delhi,1
+India,Delhi,Yellow Line,New Delhi,2
+India,Delhi,Yellow Line,New Delhi,3
+India,Delhi,Yellow Line,New Delhi,4
+India,Delhi,Yellow Line,New Delhi,New Delhi Metro Station
+India,Delhi,Yellow Line,New Delhi,New Delhi Metro Station Airport Line
+India,Delhi,Blue Line,Nirman Vihar,1
+India,Delhi,Blue Line,Nirman Vihar,2
+India,Delhi,Blue Line,Nirman Vihar,3
+India,Delhi,Blue Line,Nirman Vihar,4
+India,Delhi,Blue Line,Nirman Vihar,5
+India,Delhi,Blue Line,Noida City Centre,
+India,Delhi,Blue Line,Noida Electronic City,
+India,Delhi,Blue Line,Noida Golf Course,
+India,Delhi,Blue Line,Noida Sector 15,
+India,Delhi,Blue Line,Noida Sector 16,
+India,Delhi,Blue Line,Noida Sector 18,
+India,Delhi,Blue Line,Noida Sector 34,
+India,Delhi,Blue Line,Noida Sector 52,
+India,Delhi,Blue Line,Noida Sector 59,
+India,Delhi,Blue Line,Noida Sector 61,
+India,Delhi,Blue Line,Noida Sector 62,
+India,Delhi,Magenta Line,North Pitampura - Prashant Vihar,
+India,Delhi,Magenta Line,Okhla Bird Sanctuary,
+India,Delhi,Magenta Line,Okhla NSIC,2
+India,Delhi,Magenta Line,Okhla Vihar,
+India,Delhi,Violet Line,Old Faridabad,
+India,Delhi,Magenta Line,Palam,1
+India,Delhi,Magenta Line,Palam,2
+India,Delhi,Magenta Line,Palam,3
+India,Delhi,Magenta Line,Panchsheel Park,1
+India,Delhi,Magenta Line,Panchsheel Park,2
+India,Delhi,Magenta Line,Panchsheel Park,3
+India,Delhi,Green Line,Pandit Shree Ram Sharma,
+India,Delhi,Green Line,Paschim Vihar East,
+India,Delhi,Green Line,Paschim Vihar West,
+India,Delhi,Yellow Line,Patel Chowk,3
+India,Delhi,Blue Line,Patel Nagar,
+India,Delhi,Green Line,Peeragarhi,
+India,Delhi,Red Line,Pratap Nagar,
+India,Delhi,Blue Line,Preet Vihar,1
+India,Delhi,Blue Line,Preet Vihar,2
+India,Delhi,Blue Line,Preet Vihar,3
+India,Delhi,Red Line,Pul Bangash,
+India,Delhi,Green Line,Punjabi Bagh,
+India,Delhi,Green Line,Punjabi Bagh West,1
+India,Delhi,Green Line,Punjabi Bagh West,2
+India,Delhi,Pink Line,Punjabi Bagh West,1
+India,Delhi,Pink Line,Punjabi Bagh West,2
+India,Delhi,Yellow Line,Qutab Minar,1
+India,Delhi,Magenta Line,R. K. Puram,1
+India,Delhi,Magenta Line,R. K. Puram,2
+India,Delhi,Magenta Line,R. K. Puram,3
+India,Delhi,Magenta Line,R. K. Puram,4
+India,Delhi,Magenta Line,R. K. Puram,5
+India,Delhi,Red Line,Raj Bagh,
+India,Delhi,Violet Line,Raja Nahar Singh,
+India,Delhi,Green Line,Rajdhani Park,
+India,Delhi,Red Line,Rajendra Nagar,
+India,Delhi,Blue Line,Rajendra Place,1
+India,Delhi,Blue Line,Rajendra Place,2
+India,Delhi,Blue Line,Rajendra Place,4
+India,Delhi,Blue Line,Rajiv Chowk,1
+India,Delhi,Blue Line,Rajiv Chowk,2
+India,Delhi,Blue Line,Rajiv Chowk,3
+India,Delhi,Blue Line,Rajiv Chowk,4
+India,Delhi,Blue Line,Rajiv Chowk,5
+India,Delhi,Blue Line,Rajiv Chowk,6
+India,Delhi,Blue Line,Rajiv Chowk,7
+India,Delhi,Blue Line,Rajiv Chowk,8
+India,Delhi,Yellow Line,Rajiv Chowk,1
+India,Delhi,Yellow Line,Rajiv Chowk,2
+India,Delhi,Yellow Line,Rajiv Chowk,3
+India,Delhi,Yellow Line,Rajiv Chowk,4
+India,Delhi,Yellow Line,Rajiv Chowk,5
+India,Delhi,Yellow Line,Rajiv Chowk,6
+India,Delhi,Yellow Line,Rajiv Chowk,7
+India,Delhi,Yellow Line,Rajiv Chowk,8
+India,Delhi,Blue Line,Rajouri Garden (Blue Line),5
+India,Delhi,Pink Line,Rajouri Garden (Pink Line),
+India,Delhi,Blue Line,Ramakrishna Ashram Marg,2
+India,Delhi,Blue Line,Ramakrishna Ashram Marg,3
+India,Delhi,Blue Line,Ramakrishna Ashram Marg,4
+India,Delhi,Blue Line,Ramakrishna Ashram Marg,5
+India,Delhi,Blue Line,Ramesh Nagar,
+India,Delhi,Red Line,Rithala,1
+India,Delhi,Red Line,Rithala,2
+India,Delhi,Red Line,Rithala,3
+India,Delhi,Red Line,Rohini East,1
+India,Delhi,Red Line,Rohini East,2
+India,Delhi,Red Line,Rohini East,3
+India,Delhi,Red Line,Rohini East,4
+India,Delhi,Yellow Line,"Rohini Sector 18, 19",2
+India,Delhi,Red Line,Rohini West,
+India,Delhi,Magenta Line,Sadar Bazar Cantonment,1
+India,Delhi,Magenta Line,Sadar Bazar Cantonment,1A
+India,Delhi,Magenta Line,Sadar Bazar Cantonment,2
+India,Delhi,Magenta Line,Sadar Bazar Cantonment,3
+India,Delhi,Delhi–Meerut RRTS,Sahibabad,
+India,Delhi,Yellow Line,Saket,1
+India,Delhi,Yellow Line,Saket,2
+India,Delhi,Yellow Line,Saket,3
+India,Delhi,Yellow Line,Samaypur Badli,1
+India,Delhi,Violet Line,Sant Surdas (Sihi),
+India,Delhi,Violet Line,Sarai,
+India,Delhi,Delhi–Meerut RRTS,Sarai Kale Khan - Nizamuddin,1
+India,Delhi,Delhi–Meerut RRTS,Sarai Kale Khan - Nizamuddin,2
+India,Delhi,Delhi–Meerut RRTS,Sarai Kale Khan - Nizamuddin,3
+India,Delhi,Pink Line,Sarai Kale Khan - Nizamuddin,1
+India,Delhi,Pink Line,Sarai Kale Khan - Nizamuddin,2
+India,Delhi,Pink Line,Sarai Kale Khan - Nizamuddin,3
+India,Delhi,Violet Line,Sarita Vihar,
+India,Delhi,Pink Line,Sarojini Nagar,1
+India,Delhi,Pink Line,Sarojini Nagar,2
+India,Delhi,Green Line,Satguru Ramsingh Marg,
+India,Delhi,Violet Line,Sector 28,
+India,Delhi,Red Line,Seelampur,
+India,Delhi,Yellow Line,Seva Teerth,1
+India,Delhi,Yellow Line,Seva Teerth,2
+India,Delhi,Yellow Line,Seva Teerth,3
+India,Delhi,Yellow Line,Seva Teerth,4
+India,Delhi,Blue Line,Shadipur,1
+India,Delhi,Blue Line,Shadipur,4
+India,Delhi,Blue Line,Shadipur,6
+India,Delhi,Blue Line,Shadipur,7
+India,Delhi,Red Line,Shahdara,
+India,Delhi,Red Line,Shaheed Nagar,
+India,Delhi,Red Line,Shaheed Sthal,
+India,Delhi,Pink Line,Shakurpur,
+India,Delhi,Pink Line,Shalimar Bagh,1
+India,Delhi,Pink Line,Shalimar Bagh,2
+India,Delhi,Pink Line,Shalimar Bagh,3
+India,Delhi,Pink Line,Shalimar Bagh,4
+India,Delhi,Pink Line,Shalimar Bagh,5
+India,Delhi,Magenta Line,Shankar Vihar,
+India,Delhi,Red Line,Shastri Nagar,Gate Number 1
+India,Delhi,Red Line,Shastri Nagar,Gate Number 2
+India,Delhi,Red Line,Shastri Park,
+India,Delhi,Delhi–Meerut RRTS,Shatabdi Nagar,
+India,Delhi,Pink Line,Shiv Vihar,
+India,Delhi,Green Line,Shivaji Park,
+India,Delhi,Airport Express Line,Shivaji Stadium,
+India,Delhi,Pink Line,Shree Ram Mandir Mayur Vihar,1
+India,Delhi,Pink Line,Shree Ram Mandir Mayur Vihar,2
+India,Delhi,Red Line,Shyam Park,
+India,Delhi,Yellow Line,Sikanderpur,
+India,Delhi,Pink Line,Sir M. Vishweshwaraiah Moti Bagh,1
+India,Delhi,Pink Line,Sir M. Vishweshwaraiah Moti Bagh,2
+India,Delhi,Pink Line,Sir M. Vishweshwaraiah Moti Bagh,3
+India,Delhi,Pink Line,Sir M. Vishweshwaraiah Moti Bagh,4
+India,Delhi,Pink Line,Sir M. Vishweshwaraiah Moti Bagh,5
+India,Delhi,Pink Line,Soorghat,
+India,Delhi,Pink Line,South Extension,1
+India,Delhi,Pink Line,South Extension,3
+India,Delhi,Pink Line,South Extension,4
+India,Delhi,Blue Line,Subhash Nagar,1
+India,Delhi,Blue Line,Subhash Nagar,2
+India,Delhi,Magenta Line,Sukhdev Vihar,1
+India,Delhi,Magenta Line,Sukhdev Vihar,2
+India,Delhi,Magenta Line,Sukhdev Vihar,3
+India,Delhi,Magenta Line,Sukhdev Vihar,4
+India,Delhi,Yellow Line,Sultanpur,1
+India,Delhi,Yellow Line,Sultanpur,2
+India,Delhi,Blue Line,Supreme Court,
+India,Delhi,Green Line,Surajmal Stadium,
+India,Delhi,Blue Line,Tagore Garden,
+India,Delhi,Magenta Line,Terminal 1 IGI Airport,2
+India,Delhi,Magenta Line,Terminal 1 IGI Airport,3
+India,Delhi,Magenta Line,Terminal 1 IGI Airport,4
+India,Delhi,Magenta Line,Terminal 1 IGI Airport,5
+India,Delhi,Green Line,Tikri Border,
+India,Delhi,Green Line,Tikri Kalan,
+India,Delhi,Blue Line,Tilak Nagar,4
+India,Delhi,Red Line,Tis Hazari,
+India,Delhi,Pink Line,Trilokpuri Sanjay Lake,2
+India,Delhi,Violet Line,Tughlakabad,
+India,Delhi,Green Line,Udyog Nagar,
+India,Delhi,Blue Line,Uttam Nagar East,1
+India,Delhi,Blue Line,Uttam Nagar West,
+India,Delhi,Blue Line,Vaishali,
+India,Delhi,Magenta Line,Vasant Vihar,1
+India,Delhi,Magenta Line,Vasant Vihar,2
+India,Delhi,Magenta Line,Vasant Vihar,3
+India,Delhi,Magenta Line,Vasant Vihar,4
+India,Delhi,Yellow Line,Vidhan Sabha,1
+India,Delhi,Yellow Line,Vidhan Sabha,2
+India,Delhi,Yellow Line,Vidhan Sabha,3
+India,Delhi,Pink Line,Vinobapuri,1
+India,Delhi,Pink Line,Vinobapuri,2
+India,Delhi,Yellow Line,Vishwa Vidyalaya,1
+India,Delhi,Yellow Line,Vishwa Vidyalaya,2
+India,Delhi,Yellow Line,Vishwa Vidyalaya,3
+India,Delhi,Yellow Line,Vishwa Vidyalaya,4
+India,Delhi,Pink Line,Welcome,
+India,Delhi,Red Line,Welcome,
+India,Delhi,Blue Line,Yamuna Bank,
+India,Delhi,Pink Line,Yamuna Vihar,
+India,Delhi,Airport Express Line,Yashobhoomi Dwarka Sector 25,

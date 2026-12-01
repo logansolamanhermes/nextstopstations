@@ -1,0 +1,932 @@
+Country,City,Line,Station,Exit
+China,Chengdu,Line 5,2nd Beizhan West Road,C
+China,Chengdu,Line 5,2nd Beizhan West Road,E1
+China,Chengdu,Line 5,2nd Beizhan West Road,E2
+China,Chengdu,Line 5,2nd Beizhan West Road,F
+China,Chengdu,Line 7,2nd Beizhan West Road,C
+China,Chengdu,Line 7,2nd Beizhan West Road,E1
+China,Chengdu,Line 7,2nd Beizhan West Road,E2
+China,Chengdu,Line 7,2nd Beizhan West Road,F
+China,Chengdu,Line 1,3rd Tianfu Street,
+China,Chengdu,Line 1,5th Tianfu Street,B
+China,Chengdu,Line 1,5th Tianfu Street,C1
+China,Chengdu,Line 1,5th Tianfu Street,C2
+China,Chengdu,Line 2,Baicao Road,
+China,Chengdu,Line 17,Baifoqiao,
+China,Chengdu,Line 2,Baiguolin,D
+China,Chengdu,Line 5,Baishuichang,
+China,Chengdu,Line 7,Balizhuang,C
+China,Chengdu,Line 7,Balizhuang,D
+China,Chengdu,Line 7,Balizhuang,F
+China,Chengdu,Line 5,Beibu Shopping Mall,
+China,Chengdu,Line 3,Botanical Garden,
+China,Chengdu,Line 4,Caiqiao,B1
+China,Chengdu,Line 4,Caiqiao,B2
+China,Chengdu,Line 4,Caotang North Road,
+China,Chengdu,Line 1,Century City,B
+China,Chengdu,Line 18,Century City,B
+China,Chengdu,Line 7,Chadianzi,B
+China,Chengdu,Line 7,Chadianzi,D1
+China,Chengdu,Line 7,Chadianzi,D2
+China,Chengdu,Line 2,Chadianzi Bus Terminal Station,
+China,Chengdu,Line 6,Changgongyan,
+China,Chengdu,Line 2,Chengdu Academy of Governance,
+China,Chengdu,Line 2,Chengdu East Railway Station,
+China,Chengdu,Line 7,Chengdu East Railway Station,
+China,Chengdu,Line 19,Chengdu Fifth People's Hospital,
+China,Chengdu,Line 5,Chengdu First People's Hospital,
+China,Chengdu,Line 30,Chengdu First People's Hospital,
+China,Chengdu,Line 3,Chengdu Junqu General Hospital,B
+China,Chengdu,Line 3,Chengdu Medical College,
+China,Chengdu,Line 3,Chengdu Second People's Hospital,F
+China,Chengdu,Line 4,Chengdu Second People's Hospital,F
+China,Chengdu,Line 4,Chengdu University,
+China,Chengdu,Line 2,Chengdu University of TCM & Sichuan Provincial People's Hospital,B
+China,Chengdu,Line 2,Chengdu University of TCM & Sichuan Provincial People's Hospital,J
+China,Chengdu,Line 2,Chengdu University of TCM & Sichuan Provincial People's Hospital,K
+China,Chengdu,Line 4,Chengdu University of TCM & Sichuan Provincial People's Hospital,B
+China,Chengdu,Line 4,Chengdu University of TCM & Sichuan Provincial People's Hospital,J
+China,Chengdu,Line 4,Chengdu University of TCM & Sichuan Provincial People's Hospital,K
+China,Chengdu,Line 5,Chengdu University of TCM & Sichuan Provincial People's Hospital,B
+China,Chengdu,Line 5,Chengdu University of TCM & Sichuan Provincial People's Hospital,J
+China,Chengdu,Line 5,Chengdu University of TCM & Sichuan Provincial People's Hospital,K
+China,Chengdu,Line 7,Chengdu University of Technology,A1
+China,Chengdu,Line 7,Chengdu University of Technology,A2
+China,Chengdu,Line 7,Chengdu University of Technology,B1
+China,Chengdu,Line 7,Chengdu University of Technology,B2
+China,Chengdu,Line 8,Chengdu University of Technology,A1
+China,Chengdu,Line 8,Chengdu University of Technology,A2
+China,Chengdu,Line 8,Chengdu University of Technology,B1
+China,Chengdu,Line 8,Chengdu University of Technology,B2
+China,Chengdu,Line 4,Chengdu West Railway Station,A1
+China,Chengdu,Line 4,Chengdu West Railway Station,A2
+China,Chengdu,Line 4,Chengdu West Railway Station,B
+China,Chengdu,Line 4,Chengdu West Railway Station,F1
+China,Chengdu,Line 4,Chengdu West Railway Station,F2
+China,Chengdu,Line 9,Chengdu West Railway Station,A1
+China,Chengdu,Line 9,Chengdu West Railway Station,A2
+China,Chengdu,Line 9,Chengdu West Railway Station,B
+China,Chengdu,Line 9,Chengdu West Railway Station,F1
+China,Chengdu,Line 9,Chengdu West Railway Station,F2
+China,Chengdu,Line 3,Chengdu Zoo,
+China,Chengdu,Line 17,Chenghuangmiao,
+China,Chengdu,Line 2,Chengyu Flyover,A
+China,Chengdu,Line 2,Chengyu Flyover,B
+China,Chengdu,Line 2,Chengyu Flyover,D
+China,Chengdu,Line 3,Chuanzang Flyover,
+China,Chengdu,Line 2,Chunxi Road,E1
+China,Chengdu,Line 2,Chunxi Road,E2
+China,Chengdu,Line 3,Chunxi Road,E1
+China,Chengdu,Line 3,Chunxi Road,E2
+China,Chengdu,Line 27,Ciyi,
+China,Chengdu,Line 3,Clock Tower,
+China,Chengdu,Line 7,Cuijiadian,F
+China,Chengdu,Line 7,Cuijiadian,G
+China,Chengdu,Line 10,Cujin,B
+China,Chengdu,Line 4,Cultural Palace,A1
+China,Chengdu,Line 4,Cultural Palace,A2
+China,Chengdu,Line 4,Cultural Palace,B
+China,Chengdu,Line 4,Cultural Palace,C1
+China,Chengdu,Line 4,Cultural Palace,C2
+China,Chengdu,Line 4,Cultural Palace,C3
+China,Chengdu,Line 4,Cultural Palace,C4
+China,Chengdu,Line 4,Cultural Palace,D1
+China,Chengdu,Line 4,Cultural Palace,D2
+China,Chengdu,Line 7,Cultural Palace,A1
+China,Chengdu,Line 7,Cultural Palace,A2
+China,Chengdu,Line 7,Cultural Palace,B
+China,Chengdu,Line 7,Cultural Palace,C1
+China,Chengdu,Line 7,Cultural Palace,C2
+China,Chengdu,Line 7,Cultural Palace,C3
+China,Chengdu,Line 7,Cultural Palace,C4
+China,Chengdu,Line 7,Cultural Palace,D1
+China,Chengdu,Line 7,Cultural Palace,D2
+China,Chengdu,Line 9,Cuqiao,B
+China,Chengdu,Line 9,Cuqiao,D1
+China,Chengdu,Line 9,Cuqiao,D2
+China,Chengdu,Line 9,Cuqiao,D3
+China,Chengdu,Line 9,Cuqiao,E
+China,Chengdu,Line 5,Dafeng,B1
+China,Chengdu,Line 5,Dafeng,B2
+China,Chengdu,Line 5,Dafeng,C1
+China,Chengdu,Line 5,Dafeng,C2
+China,Chengdu,Line 7,Daguan,B
+China,Chengdu,Line 7,Daguan,C
+China,Chengdu,Line 2,Damianpu,
+China,Chengdu,Line 30,Datong,
+China,Chengdu,Line 5,Dayuan,
+China,Chengdu,Line 6,Diaoyuzui,B
+China,Chengdu,Line 6,Diaoyuzui,C
+China,Chengdu,Line 2,Dongdalu Road,
+China,Chengdu,Line 8,Dongdalu Road,
+China,Chengdu,Line 6,Dongguang,
+China,Chengdu,Line 8,Dongguang,
+China,Chengdu,Line 8,Donghu Park,B1
+China,Chengdu,Line 8,Donghu Park,B2
+China,Chengdu,Line 8,Donghu Park,B3
+China,Chengdu,Line 8,Dongjiao Memory,B1
+China,Chengdu,Line 8,Dongjiao Memory,B2
+China,Chengdu,Line 2,Dongmen Bridge,
+China,Chengdu,Line 7,Dongpo Road,B
+China,Chengdu,Line 7,Dongpo Road,C
+China,Chengdu,Line 7,Dongpo Road,F
+China,Chengdu,Line 13,Dongpo Road,B
+China,Chengdu,Line 13,Dongpo Road,C
+China,Chengdu,Line 13,Dongpo Road,F
+China,Chengdu,Line 3,Dongsheng,
+China,Chengdu,Line 5,Dongzikou,A1
+China,Chengdu,Line 5,Dongzikou,A2
+China,Chengdu,Line 5,Dongzikou,B
+China,Chengdu,Line 5,Dongzikou,D1
+China,Chengdu,Line 27,Dongzikou,A1
+China,Chengdu,Line 27,Dongzikou,A2
+China,Chengdu,Line 27,Dongzikou,B
+China,Chengdu,Line 27,Dongzikou,D1
+China,Chengdu,Line 13,Du Fu Thatched Cottage,
+China,Chengdu,Line 5,Dujianian,A1
+China,Chengdu,Line 5,Dujianian,A2
+China,Chengdu,Line 5,Dujianian,B
+China,Chengdu,Line 5,Dujianian,C
+China,Chengdu,Line 5,Dujianian,D1
+China,Chengdu,Line 5,Dujianian,D2
+China,Chengdu,Line 19,East of Terminal 2 of Shuangliu International Airport,
+China,Chengdu,Line 5,Erjiang Temple,
+China,Chengdu,Line 7,Erxianqiao,C1
+China,Chengdu,Line 7,Erxianqiao,C2
+China,Chengdu,Line 7,Erxianqiao,D
+China,Chengdu,Line 17,Erxianqiao,C1
+China,Chengdu,Line 17,Erxianqiao,C2
+China,Chengdu,Line 17,Erxianqiao,D
+China,Chengdu,Line 8,Fangcao Street,B
+China,Chengdu,Line 8,Fangcao Street,C1
+China,Chengdu,Line 8,Fangcao Street,C2
+China,Chengdu,Line 8,Fangcao Street,D
+China,Chengdu,Line 27,Fanjia Alley,
+China,Chengdu,Line 4,Fenghuang Avenue,C1
+China,Chengdu,Line 4,Fenghuang Avenue,C2
+China,Chengdu,Line 4,Fenghuang Avenue,C3
+China,Chengdu,Line 4,Fenghuang Avenue,D
+China,Chengdu,Line 4,Fengxihe,A
+China,Chengdu,Line 4,Fengxihe,B
+China,Chengdu,Line 4,Fengxihe,D
+China,Chengdu,Line 4,Fengxihe,F1
+China,Chengdu,Line 4,Fengxihe,F2
+China,Chengdu,Line 19,Fengxihe,A
+China,Chengdu,Line 19,Fengxihe,B
+China,Chengdu,Line 19,Fengxihe,D
+China,Chengdu,Line 19,Fengxihe,F1
+China,Chengdu,Line 19,Fengxihe,F2
+China,Chengdu,Line 1,Financial City,
+China,Chengdu,Line 6,Financial City East,B
+China,Chengdu,Line 9,Financial City East,B
+China,Chengdu,Line 30,Financial City North,
+China,Chengdu,Line 30,Fucheng Bridge,
+China,Chengdu,Line 5,Funing Road,C1
+China,Chengdu,Line 5,Funing Road,C2
+China,Chengdu,Line 5,Funing Road,C3
+China,Chengdu,Line 5,Funing Road,D1
+China,Chengdu,Line 5,Funing Road,D2
+China,Chengdu,Line 5,Funing Road,E
+China,Chengdu,Line 5,Fuqin,A
+China,Chengdu,Line 5,Fuqin,B1
+China,Chengdu,Line 5,Fuqin,C1
+China,Chengdu,Line 5,Fuqin,D
+China,Chengdu,Line 7,Fuqing Road,B
+China,Chengdu,Line 7,Fuqing Road,C2
+China,Chengdu,Line 7,Fuqing Road,C3
+China,Chengdu,Chengdu Intercity Railway Line S3 (Ziyang Line),Futian,
+China,Chengdu,Line 18,Futian,
+China,Chengdu,Line 19,Futian,
+China,Chengdu,Line 17,Gaohong,B
+China,Chengdu,Line 17,Gaohong,C
+China,Chengdu,Line 7,Gaopeng Avenue,
+China,Chengdu,Line 8,Gaopeng Avenue,
+China,Chengdu,Line 3,Gaoshengqiao,J
+China,Chengdu,Line 3,Gaoshengqiao,K
+China,Chengdu,Line 3,Gaoshengqiao,L1
+China,Chengdu,Line 3,Gaoshengqiao,L2
+China,Chengdu,Line 3,Gaoshengqiao,M1
+China,Chengdu,Line 3,Gaoshengqiao,M2
+China,Chengdu,Line 5,Gaoshengqiao,J
+China,Chengdu,Line 5,Gaoshengqiao,K
+China,Chengdu,Line 5,Gaoshengqiao,L1
+China,Chengdu,Line 5,Gaoshengqiao,L2
+China,Chengdu,Line 5,Gaoshengqiao,M1
+China,Chengdu,Line 5,Gaoshengqiao,M2
+China,Chengdu,Line 10,Gaoshengqiao,J
+China,Chengdu,Line 10,Gaoshengqiao,K
+China,Chengdu,Line 10,Gaoshengqiao,L1
+China,Chengdu,Line 10,Gaoshengqiao,L2
+China,Chengdu,Line 10,Gaoshengqiao,M1
+China,Chengdu,Line 10,Gaoshengqiao,M2
+China,Chengdu,Line 6,Guandong,B
+China,Chengdu,Line 6,Guandong,C
+China,Chengdu,Line 1,Guangdu,B
+China,Chengdu,Line 1,Guangdu,C
+China,Chengdu,Line 1,Guangfu,A1
+China,Chengdu,Line 4,Guanghua Park,G1
+China,Chengdu,Line 4,Guanghua Park,G2
+China,Chengdu,Line 4,Guanghua Park,J
+China,Chengdu,Line 13,Guanghuacun,
+China,Chengdu,Line 30,Guangming,
+China,Chengdu,Line 1,Guangzhou Road,
+China,Chengdu,Line 8,Guilin,
+China,Chengdu,Line 8,Guilong Road,
+China,Chengdu,Line 1,Haichang Road,B
+China,Chengdu,Line 1,Haichang Road,D1
+China,Chengdu,Line 1,Haichang Road,D2
+China,Chengdu,Line 1,Haichang Road,E
+China,Chengdu,Line 1,Haichang Road,F
+China,Chengdu,Line 18,Haichang Road,B
+China,Chengdu,Line 18,Haichang Road,D1
+China,Chengdu,Line 18,Haichang Road,D2
+China,Chengdu,Line 18,Haichang Road,E
+China,Chengdu,Line 18,Haichang Road,F
+China,Chengdu,Line 30,Haitong Street,
+China,Chengdu,Line 3,Hangdu Street,
+China,Chengdu,Line 30,Hangtian Flyover,
+China,Chengdu,Line 17,Hangtian Road,
+China,Chengdu,Line 6,Hangzhou Road,B1
+China,Chengdu,Line 6,Hangzhou Road,B2
+China,Chengdu,Line 6,Hangzhou Road,C1
+China,Chengdu,Line 6,Hangzhou Road,C2
+China,Chengdu,Line 6,Heping Street,A
+China,Chengdu,Line 6,Heping Street,B
+China,Chengdu,Line 6,Heping Street,C
+China,Chengdu,Line 6,Heping Street,D1
+China,Chengdu,Line 6,Heping Street,D2
+China,Chengdu,Line 1,Hi-Tech Zone,A
+China,Chengdu,Line 1,Hi-Tech Zone,B
+China,Chengdu,Line 1,Hi-Tech Zone,D
+China,Chengdu,Line 6,Honggao Road,
+China,Chengdu,Line 2,Honghe,A2
+China,Chengdu,Line 3,Hongpailou,
+China,Chengdu,Line 10,Hongpailou,
+China,Chengdu,Line 1,Hongshi Park,B
+China,Chengdu,Line 1,Hongshi Park,C
+China,Chengdu,Line 1,Hongshi Park,D
+China,Chengdu,Line 17,Hongxing Bridge,
+China,Chengdu,Line 3,Hongxingqiao,B
+China,Chengdu,Line 6,Houjiaqiao,
+China,Chengdu,Line 1,Huafu Avenue,C1
+China,Chengdu,Line 1,Huafu Avenue,C2
+China,Chengdu,Line 5,Huagui Road,
+China,Chengdu,Line 4,Huaishudian,A1
+China,Chengdu,Line 4,Huaishudian,A2
+China,Chengdu,Line 4,Huaishudian,B
+China,Chengdu,Line 4,Huaishudian,C
+China,Chengdu,Line 4,Huaishudian,E
+China,Chengdu,Line 4,Huaishudian,F
+China,Chengdu,Line 4,Huaishudian,G
+China,Chengdu,Line 4,Huaishudian,K
+China,Chengdu,Line 7,Huaishudian,A1
+China,Chengdu,Line 7,Huaishudian,A2
+China,Chengdu,Line 7,Huaishudian,B
+China,Chengdu,Line 7,Huaishudian,C
+China,Chengdu,Line 7,Huaishudian,E
+China,Chengdu,Line 7,Huaishudian,F
+China,Chengdu,Line 7,Huaishudian,G
+China,Chengdu,Line 7,Huaishudian,K
+China,Chengdu,Line 5,Huanghuayuan,B1
+China,Chengdu,Line 5,Huanghuayuan,B2
+China,Chengdu,Line 5,Huanghuayuan,C
+China,Chengdu,Line 5,Huanghuayuan,D
+China,Chengdu,Line 19,Huangshi,
+China,Chengdu,Line 10,Huangshui,
+China,Chengdu,Line 9,Huangtianba,C
+China,Chengdu,Line 9,Huangtianba,D
+China,Chengdu,Line 17,Huanhua Lane,B
+China,Chengdu,Line 17,Huanhua Lane,C
+China,Chengdu,Line 17,Huanhua Lane,D
+China,Chengdu,Line 5,Huapaifang,
+China,Chengdu,Line 10,Huaqiao,
+China,Chengdu,Line 1,Huaxiba,C
+China,Chengdu,Line 1,Huaxiba,F
+China,Chengdu,Line 13,Huaxiba,C
+China,Chengdu,Line 13,Huaxiba,F
+China,Chengdu,Line 9,Huaxing,B
+China,Chengdu,Line 9,Huaxing,C
+China,Chengdu,Line 9,Huaxing,D
+China,Chengdu,Line 9,Huaxing,E
+China,Chengdu,Line 9,Huaxing,F
+China,Chengdu,Line 10,Huaxing,B
+China,Chengdu,Line 10,Huaxing,C
+China,Chengdu,Line 10,Huaxing,D
+China,Chengdu,Line 10,Huaxing,E
+China,Chengdu,Line 10,Huaxing,F
+China,Chengdu,Line 1,Huayang,B
+China,Chengdu,Line 10,Huayuan,
+China,Chengdu,Line 7,Huazhaobi,A1
+China,Chengdu,Line 7,Huazhaobi,A2
+China,Chengdu,Line 7,Huazhaobi,C
+China,Chengdu,Line 27,Huazhaobi North,
+China,Chengdu,Line 5,Huilong,A
+China,Chengdu,Line 5,Huilong,B
+China,Chengdu,Line 5,Huilong,C
+China,Chengdu,Line 5,Huilong,D
+China,Chengdu,Line 5,Huilong,F
+China,Chengdu,Line 5,Huilong,H1
+China,Chengdu,Line 5,Huilong,H2
+China,Chengdu,Line 6,Huilong,A
+China,Chengdu,Line 6,Huilong,B
+China,Chengdu,Line 6,Huilong,C
+China,Chengdu,Line 6,Huilong,D
+China,Chengdu,Line 6,Huilong,F
+China,Chengdu,Line 6,Huilong,H1
+China,Chengdu,Line 6,Huilong,H2
+China,Chengdu,Line 2,Huiwangling,C
+China,Chengdu,Line 2,Huiwangling,D
+China,Chengdu,Line 30,Huiwangling,C
+China,Chengdu,Line 30,Huiwangling,D
+China,Chengdu,Line 1,Incubation Park,E1
+China,Chengdu,Line 1,Incubation Park,E2
+China,Chengdu,Line 1,Incubation Park,F
+China,Chengdu,Line 1,Incubation Park,G
+China,Chengdu,Line 1,Incubation Park,H
+China,Chengdu,Line 1,Incubation Park,J
+China,Chengdu,Line 1,Incubation Park,L
+China,Chengdu,Line 9,Incubation Park,E1
+China,Chengdu,Line 9,Incubation Park,E2
+China,Chengdu,Line 9,Incubation Park,F
+China,Chengdu,Line 9,Incubation Park,G
+China,Chengdu,Line 9,Incubation Park,H
+China,Chengdu,Line 9,Incubation Park,J
+China,Chengdu,Line 9,Incubation Park,L
+China,Chengdu,Line 18,Incubation Park,E1
+China,Chengdu,Line 18,Incubation Park,E2
+China,Chengdu,Line 18,Incubation Park,F
+China,Chengdu,Line 18,Incubation Park,G
+China,Chengdu,Line 18,Incubation Park,H
+China,Chengdu,Line 18,Incubation Park,J
+China,Chengdu,Line 18,Incubation Park,L
+China,Chengdu,Line 4,Intangible Cultural Heritage Park,D
+China,Chengdu,Line 6,Jianshe North Road,A1
+China,Chengdu,Line 6,Jianshe North Road,A2
+China,Chengdu,Line 6,Jianshe North Road,B
+China,Chengdu,Line 6,Jianshe North Road,C
+China,Chengdu,Line 17,Jianshe North Road,A1
+China,Chengdu,Line 17,Jianshe North Road,A2
+China,Chengdu,Line 17,Jianshe North Road,B
+China,Chengdu,Line 17,Jianshe North Road,C
+China,Chengdu,Line 5,Jiaozi Avenue,
+China,Chengdu,Line 13,Jiaozi Flyover,
+China,Chengdu,Line 30,Jiaozi Flyover,
+China,Chengdu,Line 17,Jichechang,
+China,Chengdu,Line 2,Jiepai,
+China,Chengdu,Line 5,Jincheng Avenue,
+China,Chengdu,Line 9,Jincheng Avenue,
+China,Chengdu,Line 5,Jincheng Lake,B
+China,Chengdu,Line 5,Jincheng Lake,D
+China,Chengdu,Line 1,Jincheng Plaza,
+China,Chengdu,Line 18,Jincheng Plaza East,
+China,Chengdu,Line 6,Jinfu,
+China,Chengdu,Line 27,Jinfu,
+China,Chengdu,Line 8,Jingjusi,
+China,Chengdu,Line 13,Jingjusi,
+China,Chengdu,Line 10,Jinhua,
+China,Chengdu,Line 3,Jinhuasi East Road,
+China,Chengdu,Line 1,Jinjiang Hotel,B
+China,Chengdu,Line 2,Jinke North Road,
+China,Chengdu,Line 27,Jinniu Park,
+China,Chengdu,Line 27,Jinsha Binhe Park,
+China,Chengdu,Line 7,Jinsha Site Museum,B
+China,Chengdu,Line 7,Jinsha Site Museum,C
+China,Chengdu,Line 7,Jinsha Site Museum,D
+China,Chengdu,Line 6,Jinshi Road,
+China,Chengdu,Line 30,Jinshi Road,
+China,Chengdu,Line 3,Jinshuihe,
+China,Chengdu,Line 19,Jinxing,
+China,Chengdu,Line 30,Jinyi,
+China,Chengdu,Line 2,Jinzhou Road,B
+China,Chengdu,Line 2,Jinzhou Road,C
+China,Chengdu,Line 9,Jitouqiao,
+China,Chengdu,Line 17,Jitouqiao,
+China,Chengdu,Line 5,Jiudiaoyan,
+China,Chengdu,Line 17,Jiujiang North,
+China,Chengdu,Line 19,Jiujiang North,
+China,Chengdu,Line 7,Jiulidi,A1
+China,Chengdu,Line 7,Jiulidi,A2
+China,Chengdu,Line 7,Jiulidi,B
+China,Chengdu,Line 7,Jiulidi,C
+China,Chengdu,Line 5,Jiuxing Avenue,
+China,Chengdu,Line 8,Jiuxing Avenue,
+China,Chengdu,Line 13,Jiuyan Bridge,
+China,Chengdu,Line 30,Juanzishu,
+China,Chengdu,Line 5,Keyuan,
+China,Chengdu,Line 4,Kuanzhaixiangzi Alleys,B
+China,Chengdu,Line 4,Kuanzhaixiangzi Alleys,D
+China,Chengdu,Line 27,Laijiadian,
+China,Chengdu,Line 4,Lailong,
+China,Chengdu,Line 6,Lanjiagou,
+China,Chengdu,Line 6,Liangjiaxiang,
+China,Chengdu,Line 8,Lianhua,
+China,Chengdu,Line 2,Lianshanpo,
+China,Chengdu,Line 5,Liaojiawan,
+China,Chengdu,Line 3,Lijiatuo,
+China,Chengdu,Line 10,Liujianian,
+China,Chengdu,Line 6,Liulichang,
+China,Chengdu,Line 7,Liulichang,
+China,Chengdu,Line 6,Liusan Road,
+China,Chengdu,Line 27,Liyuwan,
+China,Chengdu,Line 13,Long'an,D
+China,Chengdu,Line 6,Longdengshan,
+China,Chengdu,Line 8,Longgang,
+China,Chengdu,Line 13,Longhuasi,
+China,Chengdu,Line 5,Longma Road,
+China,Chengdu,Line 2,Longping Road,B
+China,Chengdu,Line 2,Longping Road,C
+China,Chengdu,Line 3,Longqiao Road,
+China,Chengdu,Line 2,Longquanyi,D2
+China,Chengdu,Line 30,Longquanyi Railway Station South,
+China,Chengdu,Line 8,Longtan Flyover,
+China,Chengdu,Line 8,Longtan Temple,
+China,Chengdu,Line 7,Longzhuayan,B
+China,Chengdu,Line 7,Longzhuayan,C1
+China,Chengdu,Line 7,Longzhuayan,C2
+China,Chengdu,Line 7,Longzhuayan,D
+China,Chengdu,Line 17,Longzhuayan,B
+China,Chengdu,Line 17,Longzhuayan,C1
+China,Chengdu,Line 17,Longzhuayan,C2
+China,Chengdu,Line 17,Longzhuayan,D
+China,Chengdu,Line 1,Luhu Lake,B
+China,Chengdu,Line 1,Luhu Lake,C
+China,Chengdu,Line 1,Luhu Lake,D
+China,Chengdu,Line 6,Lujiao,
+China,Chengdu,Line 5,Lujiaqiao,B
+China,Chengdu,Line 5,Lujiaqiao,C
+China,Chengdu,Line 5,Lujiaqiao,D
+China,Chengdu,Line 1,Luomashi,D
+China,Chengdu,Line 1,Luomashi,E
+China,Chengdu,Line 1,Luomashi,F
+China,Chengdu,Line 1,Luomashi,G
+China,Chengdu,Line 4,Luomashi,D
+China,Chengdu,Line 4,Luomashi,E
+China,Chengdu,Line 4,Luomashi,F
+China,Chengdu,Line 4,Luomashi,G
+China,Chengdu,Line 6,Lushan Avenue,
+China,Chengdu,Line 6,Luxiao,
+China,Chengdu,Line 4,Machangba,D
+China,Chengdu,Line 3,Machao West Road,
+China,Chengdu,Line 6,Mengzi,A
+China,Chengdu,Line 6,Mengzi,B
+China,Chengdu,Line 6,Mengzi,C1
+China,Chengdu,Line 6,Mengzi,C2
+China,Chengdu,Line 6,Mengzi,D
+China,Chengdu,Line 19,Mingguang,
+China,Chengdu,Line 4,Mingshuwangling,
+China,Chengdu,Line 5,Minle,D
+China,Chengdu,Line 3,Moziqiao,D
+China,Chengdu,Line 5,Nanhu Flyover,
+China,Chengdu,Line 4,Nanxun Avenue,B
+China,Chengdu,Line 4,Nanxun Avenue,C
+China,Chengdu,Line 4,Nanxun Avenue,D
+China,Chengdu,Line 1,Nijiaqiao,B
+China,Chengdu,Line 1,Nijiaqiao,C
+China,Chengdu,Line 1,Nijiaqiao,D
+China,Chengdu,Line 1,Nijiaqiao,E
+China,Chengdu,Line 1,Nijiaqiao,F
+China,Chengdu,Line 8,Nijiaqiao,B
+China,Chengdu,Line 8,Nijiaqiao,C
+China,Chengdu,Line 8,Nijiaqiao,D
+China,Chengdu,Line 8,Nijiaqiao,E
+China,Chengdu,Line 8,Nijiaqiao,F
+China,Chengdu,Line 2,Niushikou,
+China,Chengdu,Line 2,Niuwangmiao,D
+China,Chengdu,Line 6,Niuwangmiao,D
+China,Chengdu,Line 1,North Railway Station,C
+China,Chengdu,Line 1,North Railway Station,F
+China,Chengdu,Line 7,North Railway Station,C
+China,Chengdu,Line 7,North Railway Station,F
+China,Chengdu,Line 3,Panda Avenue,Panda Shuttle Bus
+China,Chengdu,Line 9,Peifeng,
+China,Chengdu,Line 13,Peifeng,
+China,Chengdu,Line 2,People's Park,
+China,Chengdu,Line 17,People's Park,
+China,Chengdu,Line 6,Pitong,A
+China,Chengdu,Line 6,Pitong,B
+China,Chengdu,Line 6,Pitong,C
+China,Chengdu,Line 6,Pitong,D
+China,Chengdu,Line 5,Provincial Orthopaedics Hospital,B
+China,Chengdu,Line 17,Provincial Orthopaedics Hospital,B
+China,Chengdu,Line 6,Pucaotang,
+China,Chengdu,Line 3,Qianfeng Road,
+China,Chengdu,Line 6,Qianfeng Road,
+China,Chengdu,Line 5,Qilong,
+China,Chengdu,Line 8,Qing'an,
+China,Chengdu,Line 6,Qingdao Road,B
+China,Chengdu,Line 6,Qingdao Road,C
+China,Chengdu,Line 6,Qinggang,
+China,Chengdu,Line 4,Qingjiang West Road,B
+China,Chengdu,Line 17,Qingshuihe Bridge,A
+China,Chengdu,Line 17,Qingshuihe Bridge,B1
+China,Chengdu,Line 17,Qingshuihe Bridge,B2
+China,Chengdu,Line 17,Qingshuihe Bridge,C
+China,Chengdu,Line 5,Qingyang Taoist Temple,B
+China,Chengdu,Line 5,Qingyang Taoist Temple,C
+China,Chengdu,Line 5,Qingyang Taoist Temple,D
+China,Chengdu,Line 5,Qingyang Taoist Temple,G3
+China,Chengdu,Line 13,Qingyang Taoist Temple,B
+China,Chengdu,Line 13,Qingyang Taoist Temple,C
+China,Chengdu,Line 13,Qingyang Taoist Temple,D
+China,Chengdu,Line 13,Qingyang Taoist Temple,G3
+China,Chengdu,Line 6,Qinhuangsi,
+China,Chengdu,Line 5,Quanshui Road,B
+China,Chengdu,Line 5,Quanshui Road,C
+China,Chengdu,Line 1,Renmin North Road,
+China,Chengdu,Line 6,Renmin North Road,
+China,Chengdu,Line 17,Renmintang,
+China,Chengdu,Line 10,Rulin Road,
+China,Chengdu,Line 5,Saiyuntai,
+China,Chengdu,Line 18,Sancha,
+China,Chengdu,Line 19,Sancha,
+China,Chengdu,Line 6,Sanguantang,
+China,Chengdu,Line 13,Sanguantang,
+China,Chengdu,Line 3,Sanhechang,
+China,Chengdu,Line 3,Sanliba,
+China,Chengdu,Line 13,Sansheng Flower Town,
+China,Chengdu,Line 27,Sanshengsi,
+China,Chengdu,Line 7,Sanwayao,B
+China,Chengdu,Line 7,Sanwayao,C
+China,Chengdu,Line 8,Sanyuan,F
+China,Chengdu,Line 9,Sanyuan,F
+China,Chengdu,Line 1,Science City,A1
+China,Chengdu,Line 1,Science City,A2
+China,Chengdu,Line 1,Science City,B
+China,Chengdu,Line 27,Shaheyuan,
+China,Chengdu,Line 8,Shanbanqiao,C
+China,Chengdu,Line 8,Shanbanqiao,D
+China,Chengdu,Line 6,Shangjin Road,
+China,Chengdu,Line 7,Shaungdian Road,B
+China,Chengdu,Line 6,Shawan,
+China,Chengdu,Line 8,Shengdeng Park,
+China,Chengdu,Line 1,Shengxian Lake,B
+China,Chengdu,Line 5,Shenxianshu,C1
+China,Chengdu,Line 5,Shenxianshu,C2
+China,Chengdu,Line 5,Shenxianshu,D
+China,Chengdu,Line 5,Shenxianshu,F
+China,Chengdu,Line 7,Shenxianshu,C1
+China,Chengdu,Line 7,Shenxianshu,C2
+China,Chengdu,Line 7,Shenxianshu,D
+China,Chengdu,Line 7,Shenxianshu,F
+China,Chengdu,Line 6,Shenyang Road,B
+China,Chengdu,Line 27,Shifo,
+China,Chengdu,Line 8,Shilidian,A1
+China,Chengdu,Line 8,Shilidian,A2
+China,Chengdu,Line 8,Shilidian,B
+China,Chengdu,Line 8,Shilidian,C
+China,Chengdu,Line 4,Shiling,B
+China,Chengdu,Line 27,Shimenkan,
+China,Chengdu,Line 5,Shixi Park,A1
+China,Chengdu,Line 5,Shixi Park,A2
+China,Chengdu,Line 5,Shixi Park,B1
+China,Chengdu,Line 5,Shixi Park,B2
+China,Chengdu,Line 5,Shixi Park,C
+China,Chengdu,Line 5,Shixi Park,D1
+China,Chengdu,Line 5,Shixi Park,D2
+China,Chengdu,Line 8,Shiyang,
+China,Chengdu,Line 5,Shiyang Flyover,
+China,Chengdu,Line 30,Shiyangdong,
+China,Chengdu,Line 7,Shizishan,A1
+China,Chengdu,Line 7,Shizishan,A2
+China,Chengdu,Line 7,Shizishan,B
+China,Chengdu,Line 7,Shizishan,C
+China,Chengdu,Line 7,Shizishan,D
+China,Chengdu,Line 3,Shuangfengqiao,
+China,Chengdu,Line 3,Shuangliu Square,
+China,Chengdu,Line 3,Shuangliu West Railway Station,
+China,Chengdu,Line 10,Shuangliu West Railway Station,
+China,Chengdu,Line 4,Shuangqiao Road,
+China,Chengdu,Line 8,Shuangqiao Road,
+China,Chengdu,Line 27,Shuangshuinian,
+China,Chengdu,Line 2,Shufang,
+China,Chengdu,Line 2,Shuhan Road East,
+China,Chengdu,Line 8,Shunfeng,A
+China,Chengdu,Line 8,Shunfeng,B
+China,Chengdu,Line 8,Shunfeng,C
+China,Chengdu,Line 8,Shunfeng,D
+China,Chengdu,Line 6,Shunjiang Road,
+China,Chengdu,Line 6,Shuxin Avenue,B
+China,Chengdu,Line 6,Shuxin Avenue,C1
+China,Chengdu,Line 6,Shuxin Avenue,C2
+China,Chengdu,Line 6,Shuxin Avenue,D
+China,Chengdu,Line 27,Shuxin Road,
+China,Chengdu,Line 1,Sichuan Gymnasium,B1
+China,Chengdu,Line 1,Sichuan Gymnasium,B2
+China,Chengdu,Line 1,Sichuan Gymnasium,D1
+China,Chengdu,Line 1,Sichuan Gymnasium,D2
+China,Chengdu,Line 1,Sichuan Gymnasium,F1
+China,Chengdu,Line 1,Sichuan Gymnasium,F2
+China,Chengdu,Line 3,Sichuan Gymnasium,B1
+China,Chengdu,Line 3,Sichuan Gymnasium,B2
+China,Chengdu,Line 3,Sichuan Gymnasium,D1
+China,Chengdu,Line 3,Sichuan Gymnasium,D2
+China,Chengdu,Line 3,Sichuan Gymnasium,F1
+China,Chengdu,Line 3,Sichuan Gymnasium,F2
+China,Chengdu,Line 7,Sichuan Normal University,B
+China,Chengdu,Line 7,Sichuan Normal University,C1
+China,Chengdu,Line 7,Sichuan Normal University,C2
+China,Chengdu,Line 7,Sichuan Normal University,D1
+China,Chengdu,Line 7,Sichuan Normal University,D3
+China,Chengdu,Line 13,Sichuan Normal University,B
+China,Chengdu,Line 13,Sichuan Normal University,C1
+China,Chengdu,Line 13,Sichuan Normal University,C2
+China,Chengdu,Line 13,Sichuan Normal University,D1
+China,Chengdu,Line 13,Sichuan Normal University,D3
+China,Chengdu,Line 8,Sichuan University Jiang'an Campus,
+China,Chengdu,Line 8,Sichuan University Wangjiang Campus,
+China,Chengdu,Line 1,Sihe,A
+China,Chengdu,Line 1,Sihe,B
+China,Chengdu,Line 1,Sihe,C
+China,Chengdu,Line 1,Sihe,D
+China,Chengdu,Line 3,Sima Bridge,C
+China,Chengdu,Line 7,Sima Bridge,C
+China,Chengdu,Line 30,Sisheng,
+China,Chengdu,Line 6,Songlin,
+China,Chengdu,Line 1,South Railway Station,B
+China,Chengdu,Line 1,South Railway Station,D
+China,Chengdu,Line 1,South Railway Station,E
+China,Chengdu,Line 1,South Railway Station,F
+China,Chengdu,Line 1,South Railway Station,G1
+China,Chengdu,Line 1,South Railway Station,G2
+China,Chengdu,Line 1,South Railway Station,H1
+China,Chengdu,Line 1,South Railway Station,H4
+China,Chengdu,Line 1,South Railway Station,J
+China,Chengdu,Line 1,South Railway Station,K1
+China,Chengdu,Line 7,South Railway Station,B
+China,Chengdu,Line 7,South Railway Station,D
+China,Chengdu,Line 7,South Railway Station,E
+China,Chengdu,Line 7,South Railway Station,F
+China,Chengdu,Line 7,South Railway Station,G1
+China,Chengdu,Line 7,South Railway Station,G2
+China,Chengdu,Line 7,South Railway Station,H1
+China,Chengdu,Line 7,South Railway Station,H4
+China,Chengdu,Line 7,South Railway Station,J
+China,Chengdu,Line 7,South Railway Station,K1
+China,Chengdu,Line 18,South Railway Station,B
+China,Chengdu,Line 18,South Railway Station,D
+China,Chengdu,Line 18,South Railway Station,E
+China,Chengdu,Line 18,South Railway Station,F
+China,Chengdu,Line 18,South Railway Station,G1
+China,Chengdu,Line 18,South Railway Station,G2
+China,Chengdu,Line 18,South Railway Station,H1
+China,Chengdu,Line 18,South Railway Station,H4
+China,Chengdu,Line 18,South Railway Station,J
+China,Chengdu,Line 18,South Railway Station,K1
+China,Chengdu,Line 18 Express,South Railway Station,B
+China,Chengdu,Line 18 Express,South Railway Station,D
+China,Chengdu,Line 18 Express,South Railway Station,E
+China,Chengdu,Line 18 Express,South Railway Station,F
+China,Chengdu,Line 18 Express,South Railway Station,G1
+China,Chengdu,Line 18 Express,South Railway Station,G2
+China,Chengdu,Line 18 Express,South Railway Station,H1
+China,Chengdu,Line 18 Express,South Railway Station,H4
+China,Chengdu,Line 18 Express,South Railway Station,J
+China,Chengdu,Line 18 Express,South Railway Station,K1
+China,Chengdu,Line 6,Southwest Jiaotong University,C1
+China,Chengdu,Line 6,Southwest Jiaotong University,C2
+China,Chengdu,Line 6,Southwest Jiaotong University,C3
+China,Chengdu,Line 6,Southwest Jiaotong University,D
+China,Chengdu,Line 6,Southwest Jiaotong University,F
+China,Chengdu,Line 7,Southwest Jiaotong University,C1
+China,Chengdu,Line 7,Southwest Jiaotong University,C2
+China,Chengdu,Line 7,Southwest Jiaotong University,C3
+China,Chengdu,Line 7,Southwest Jiaotong University,D
+China,Chengdu,Line 7,Southwest Jiaotong University,F
+China,Chengdu,Line 3,Southwest Petroleum University,
+China,Chengdu,Line 4,Southwestern University of Finance and Economics,
+China,Chengdu,Line 9,Taiping Temple,
+China,Chengdu,Line 4,Taisheng South Road,
+China,Chengdu,Line 3,Tapingyuan,B
+China,Chengdu,Line 3,Tapingyuan,C
+China,Chengdu,Line 3,Tapingyuan,D
+China,Chengdu,Line 3,Tapingyuan,E
+China,Chengdu,Line 3,Tapingyuan,F
+China,Chengdu,Line 7,Tapingyuan,B
+China,Chengdu,Line 7,Tapingyuan,C
+China,Chengdu,Line 7,Tapingyuan,D
+China,Chengdu,Line 7,Tapingyuan,E
+China,Chengdu,Line 7,Tapingyuan,F
+China,Chengdu,Line 10,Tapingyuan,B
+China,Chengdu,Line 10,Tapingyuan,C
+China,Chengdu,Line 10,Tapingyuan,D
+China,Chengdu,Line 10,Tapingyuan,E
+China,Chengdu,Line 10,Tapingyuan,F
+China,Chengdu,Line 17,Tashui Bridge,
+China,Chengdu,Line 2,Tazishan Park,
+China,Chengdu,Line 18,Terminal 1 & 2 of Tianfu International Airport,
+China,Chengdu,Line 18 Express,Terminal 1 & 2 of Tianfu International Airport,
+China,Chengdu,Line 19,Terminal 1 & 2 of Tianfu International Airport,
+China,Chengdu,Line 10,Terminal 1 of Shuangliu International Airport,
+China,Chengdu,Line 10,Terminal 2 of Shuangliu International Airport,
+China,Chengdu,Line 19,Terminal 2 of Shuangliu International Airport,
+China,Chengdu,Line 30,Terminal 2 of Shuangliu International Airport,
+China,Chengdu,Line 5,The Police College,
+China,Chengdu,Line 6,Tianfu Commercial District,
+China,Chengdu,Line 18,Tianfu International Airport North,A1
+China,Chengdu,Line 18,Tianfu International Airport North,B
+China,Chengdu,Line 18,Tianfu International Airport North,C
+China,Chengdu,Line 18,Tianfu International Airport North,D1
+China,Chengdu,Line 18 Express,Tianfu International Airport North,A1
+China,Chengdu,Line 18 Express,Tianfu International Airport North,B
+China,Chengdu,Line 18 Express,Tianfu International Airport North,C
+China,Chengdu,Line 18 Express,Tianfu International Airport North,D1
+China,Chengdu,Line 19,Tianfu International Airport North,A1
+China,Chengdu,Line 19,Tianfu International Airport North,B
+China,Chengdu,Line 19,Tianfu International Airport North,C
+China,Chengdu,Line 19,Tianfu International Airport North,D1
+China,Chengdu,Line 1,Tianfu Park,
+China,Chengdu,Line 18,Tianfu Railway Station,
+China,Chengdu,Line 19,Tianfu Railway Station,
+China,Chengdu,Line 1,Tianfu Square,B
+China,Chengdu,Line 1,Tianfu Square,D
+China,Chengdu,Line 1,Tianfu Square,东1（北）
+China,Chengdu,Line 1,Tianfu Square,东1（南）
+China,Chengdu,Line 1,Tianfu Square,西1（北）
+China,Chengdu,Line 2,Tianfu Square,B
+China,Chengdu,Line 2,Tianfu Square,D
+China,Chengdu,Line 2,Tianfu Square,东1（北）
+China,Chengdu,Line 2,Tianfu Square,东1（南）
+China,Chengdu,Line 2,Tianfu Square,西1（北）
+China,Chengdu,Line 2,Tianhe Road,
+China,Chengdu,Line 6,Tianyu Road,
+China,Chengdu,Line 2,Tonghuimen,A
+China,Chengdu,Line 2,Tonghuimen,C
+China,Chengdu,Line 2,Tonghuimen,D
+China,Chengdu,Line 8,Tongle,
+China,Chengdu,Line 1,Tongzilin,D
+China,Chengdu,Line 3,Tuanjiexinqu,
+China,Chengdu,Line 6,Wan'an,
+China,Chengdu,Line 6,Wangcong Temple,B
+China,Chengdu,Line 6,Wangcong Temple,D
+China,Chengdu,Line 27,Wangjiaqiao,
+China,Chengdu,Line 13,Wanjiawan,
+China,Chengdu,Line 8,Wannian Road,B
+China,Chengdu,Line 8,Wannian Road,C
+China,Chengdu,Line 4,Wannianchang,
+China,Chengdu,Line 4,Wansheng,B
+China,Chengdu,Line 4,Wansheng,C
+China,Chengdu,Line 4,Wansheng,D
+China,Chengdu,Line 13,Wanshou Bridge,
+China,Chengdu,Line 13,Wayaotan,
+China,Chengdu,Line 1,Weijianian,B
+China,Chengdu,Line 1,Weijianian,C
+China,Chengdu,Line 1,Weijianian,D
+China,Chengdu,Line 1,Weijianian,G
+China,Chengdu,Line 27,Weijianian,B
+China,Chengdu,Line 27,Weijianian,C
+China,Chengdu,Line 27,Weijianian,D
+China,Chengdu,Line 27,Weijianian,G
+China,Chengdu,Line 17,Weiling,
+China,Chengdu,Line 19,Wenquan Avenue,
+China,Chengdu,Line 1,Wenshu Monastery,B
+China,Chengdu,Line 1,Wenshu Monastery,C
+China,Chengdu,Line 1,Wenshu Monastery,G
+China,Chengdu,Line 1,Wenshu Monastery,K
+China,Chengdu,Line 13,Wenweng Shishi,
+China,Chengdu,Line 8,Wenxing,A
+China,Chengdu,Line 8,Wenxing,B2
+China,Chengdu,Line 8,Wenxing,C
+China,Chengdu,Line 8,Wenxing,D
+China,Chengdu,Line 1,Western China Int'l Expo City,D
+China,Chengdu,Line 6,Western China Int'l Expo City,D
+China,Chengdu,Line 18,Western China Int'l Expo City,D
+China,Chengdu,Line 10,Wohou Shrine,
+China,Chengdu,Line 1,Wugensong,A
+China,Chengdu,Line 1,Wugensong,B
+China,Chengdu,Line 1,Wugensong,C
+China,Chengdu,Line 1,Wuhan Road,A1
+China,Chengdu,Line 1,Wuhan Road,A2
+China,Chengdu,Line 1,Wuhan Road,B1
+China,Chengdu,Line 1,Wuhan Road,B2
+China,Chengdu,Line 1,Wuhan Road,B5
+China,Chengdu,Line 1,Wuhan Road,C
+China,Chengdu,Line 7,Wuhou Avenue,A1
+China,Chengdu,Line 7,Wuhou Avenue,A2
+China,Chengdu,Line 7,Wuhou Avenue,B
+China,Chengdu,Line 7,Wuhou Avenue,J1
+China,Chengdu,Line 7,Wuhou Avenue,J2
+China,Chengdu,Line 7,Wuhou Avenue,J3
+China,Chengdu,Line 3,Wuhou Flyover,
+China,Chengdu,Line 10,Wujin,
+China,Chengdu,Line 5,Wukuaishi,
+China,Chengdu,Line 3,Wuqing South Road,B
+China,Chengdu,Line 3,Wuqing South Road,C
+China,Chengdu,Line 3,Wuqing South Road,D1
+China,Chengdu,Line 3,Wuqing South Road,D2
+China,Chengdu,Line 3,Wuqing South Road,E
+China,Chengdu,Line 3,Wuqing South Road,F
+China,Chengdu,Line 9,Wuqing South Road,B
+China,Chengdu,Line 9,Wuqing South Road,C
+China,Chengdu,Line 9,Wuqing South Road,D1
+China,Chengdu,Line 9,Wuqing South Road,D2
+China,Chengdu,Line 9,Wuqing South Road,E
+China,Chengdu,Line 9,Wuqing South Road,F
+China,Chengdu,Line 13,Xiaonan Street,
+China,Chengdu,Line 17,Xiaonan Street,
+China,Chengdu,Line 5,Xibei Bridge,
+China,Chengdu,Line 6,Xibei Bridge,
+China,Chengdu,Line 17,Xidajie Street,A1
+China,Chengdu,Line 17,Xidajie Street,A2
+China,Chengdu,Line 17,Xidajie Street,B
+China,Chengdu,Line 17,Xidajie Street,C
+China,Chengdu,Line 17,Xidajie Street,F
+China,Chengdu,Line 17,Xidajie Street,F1
+China,Chengdu,Line 17,Xidajie Street,F2
+China,Chengdu,Line 30,Xiejiadu,
+China,Chengdu,Line 4,Xihe,
+China,Chengdu,Line 6,Xihua Avenue,B
+China,Chengdu,Line 6,Xihua Avenue,D
+China,Chengdu,Line 6,Xinchuan Road,
+China,Chengdu,Line 9,Xindao,
+China,Chengdu,Line 27,Xingcheng Avenue,
+China,Chengdu,Line 13,Xingfu Meilin,
+China,Chengdu,Line 5,Xingfuqiao,
+China,Chengdu,Line 6,Xinghe,
+China,Chengdu,Line 18,Xinglong,A
+China,Chengdu,Line 18,Xinglong,C1
+China,Chengdu,Line 18,Xinglong,C2
+China,Chengdu,Line 18,Xinglong,C3
+China,Chengdu,Line 1,Xinglong Lake,B
+China,Chengdu,Line 1,Xinglong Lake,C
+China,Chengdu,Line 1,Xinglong Lake,D
+China,Chengdu,Line 6,Xingsheng,
+China,Chengdu,Line 6,Xingye North Street,A
+China,Chengdu,Line 6,Xingye North Street,B
+China,Chengdu,Line 6,Xingye North Street,C
+China,Chengdu,Line 6,Xingye North Street,D1
+China,Chengdu,Line 6,Xingye North Street,D2
+China,Chengdu,Line 30,Xingyue,
+China,Chengdu,Line 6,Xinhong Road,
+China,Chengdu,Line 10,Xinjin Railway Station,
+China,Chengdu,Line 3,Xinnanmen,C
+China,Chengdu,Line 13,Xinnanmen,C
+China,Chengdu,Line 10,Xinping,
+China,Chengdu,Line 27,Xinqiao,C
+China,Chengdu,Line 6,Xintong Avenue,B
+China,Chengdu,Line 6,Xintong Avenue,C
+China,Chengdu,Line 6,Xintong Avenue,D
+China,Chengdu,Line 30,Xinyuan Avenue,
+China,Chengdu,Line 2,Xipu Railway Station,
+China,Chengdu,Line 6,Xipu Railway Station,
+China,Chengdu,Line 17,Yanggongqiao,
+China,Chengdu,Line 4,Yangliuhe,B
+China,Chengdu,Line 4,Yangliuhe,C
+China,Chengdu,Line 4,Yangliuhe,D
+China,Chengdu,Line 2,Yangxi Flyover,
+China,Chengdu,Line 27,Yangxi Flyover,
+China,Chengdu,Line 3,Yiguanmiao,
+China,Chengdu,Line 2,Yingbin Avenue,
+China,Chengdu,Line 3,Yingchunqiao,
+China,Chengdu,Line 7,Yinghui Road,B
+China,Chengdu,Line 7,Yinghui Road,C
+China,Chengdu,Line 10,Yingtian Temple,
+China,Chengdu,Line 8,Yinjialin,B
+China,Chengdu,Line 8,Yinjialin,C
+China,Chengdu,Line 8,Yinjialin,D
+China,Chengdu,Line 2,Yipintianxia,B
+China,Chengdu,Line 2,Yipintianxia,D
+China,Chengdu,Line 2,Yipintianxia,E
+China,Chengdu,Line 2,Yipintianxia,F1
+China,Chengdu,Line 2,Yipintianxia,F2
+China,Chengdu,Line 2,Yipintianxia,G
+China,Chengdu,Line 7,Yipintianxia,B
+China,Chengdu,Line 7,Yipintianxia,D
+China,Chengdu,Line 7,Yipintianxia,E
+China,Chengdu,Line 7,Yipintianxia,F1
+China,Chengdu,Line 7,Yipintianxia,F2
+China,Chengdu,Line 7,Yipintianxia,G
+China,Chengdu,Line 5,Yixin Lake,
+China,Chengdu,Line 30,Yizhou Avenue,
+China,Chengdu,Line 8,Yongfeng,
+China,Chengdu,Line 4,Yongquan,C1
+China,Chengdu,Line 4,Yongquan,C2
+China,Chengdu,Line 4,Yongquan,C3
+China,Chengdu,Line 4,Yongquan,D
+China,Chengdu,Line 30,Yushi,
+China,Chengdu,Line 4,Yushuang Road,
+China,Chengdu,Line 6,Yushuang Road,
+China,Chengdu,Line 6,Zhangjiasi,A1
+China,Chengdu,Line 6,Zhangjiasi,A2
+China,Chengdu,Line 6,Zhangjiasi,B
+China,Chengdu,Line 6,Zhangjiasi,E
+China,Chengdu,Line 27,Zhantan Temple,
+China,Chengdu,Line 3,Zhaojuesi South Road,
+China,Chengdu,Line 19,Zhengxingwan,B
+China,Chengdu,Line 19,Zhengxingwan,C
+China,Chengdu,Line 4,Zhongba,D
+China,Chengdu,Line 6,Zhonghe,
+China,Chengdu,Line 8,Zhujiang Road,
+China,Chengdu,Line 30,Zhujiang Road,
+China,Chengdu,Line 6,Zitonggong,
+China,Chengdu,Line 19,天府商务区,
+China,Chengdu,Line 19,怡心湖,
+China,Chengdu,Line 19,温家山,
+China,Chengdu,Line 19,牧华路,A
+China,Chengdu,Line 19,牧华路,B
+China,Chengdu,Line 19,红莲,
+China,Chengdu,Line 19,蓝家店,
+China,Chengdu,Line 27,黄忠,
+China,Chengdu,Line 3,龙桥路,
+China,Chengdu,Line 19,龙桥路,
+China,Chengdu,Line 2,龙泉驿火车站,
+China,Chengdu,Line 19,龙港,

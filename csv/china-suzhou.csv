@@ -1,0 +1,562 @@
+Country,City,Line,Station,Exit
+China,Suzhou,Line 8,Baidang North,
+China,Suzhou,Line 11,Baihetan,
+China,Suzhou,Line 11,Baimajing,
+China,Suzhou,Line 6,Baiyangwangongyuan,
+China,Suzhou,Line 8,Baiyangwangongyuan,
+China,Suzhou,Line 3,Baodai Lu,1
+China,Suzhou,Line 3,Baodai Lu,2
+China,Suzhou,Line 3,Baodai Lu,3
+China,Suzhou,Line 3,Baodai Lu,4
+China,Suzhou,Line 3,Baodai Lu,5
+China,Suzhou,Line 3,Baodai Lu,6
+China,Suzhou,Line 3,Baodai Lu,10
+China,Suzhou,Line 3,Baodai Lu,11
+China,Suzhou,Line 3,Baodai Lu,13
+China,Suzhou,Line 4,Baodai Lu,1
+China,Suzhou,Line 4,Baodai Lu,2
+China,Suzhou,Line 4,Baodai Lu,3
+China,Suzhou,Line 4,Baodai Lu,4
+China,Suzhou,Line 4,Baodai Lu,5
+China,Suzhou,Line 4,Baodai Lu,6
+China,Suzhou,Line 4,Baodai Lu,10
+China,Suzhou,Line 4,Baodai Lu,11
+China,Suzhou,Line 4,Baodai Lu,13
+China,Suzhou,Line 11,Baodai Lu,1
+China,Suzhou,Line 11,Baodai Lu,2
+China,Suzhou,Line 11,Baodai Lu,3
+China,Suzhou,Line 11,Baodai Lu,4
+China,Suzhou,Line 11,Baodai Lu,5
+China,Suzhou,Line 11,Baodai Lu,6
+China,Suzhou,Line 11,Baodai Lu,10
+China,Suzhou,Line 11,Baodai Lu,11
+China,Suzhou,Line 11,Baodai Lu,13
+China,Suzhou,Line 3,Beiganglu,1
+China,Suzhou,Line 3,Beiganglu,2
+China,Suzhou,Line 3,Beiganglu,3
+China,Suzhou,Line 3,Beiganglu,4
+China,Suzhou,Line 11,Beiganglu,1
+China,Suzhou,Line 11,Beiganglu,2
+China,Suzhou,Line 11,Beiganglu,3
+China,Suzhou,Line 11,Beiganglu,4
+China,Suzhou,Line 4,Beisita,
+China,Suzhou,Line 6,Beixiebu,
+China,Suzhou,Line 11,Bingxi,
+China,Suzhou,Line 1,Binhe Lu,
+China,Suzhou,Line 11,Caoxieshan,
+China,Suzhou,Line 1,Central Park,
+China,Suzhou,Line 3,Changting,
+China,Suzhou,Line 4,Chayuanchang,1a
+China,Suzhou,Line 4,Chayuanchang,1b
+China,Suzhou,Line 4,Chayuanchang,2
+China,Suzhou,Line 4,Chayuanchang,3
+China,Suzhou,Line 4,Chayuanchang,4
+China,Suzhou,Line 4,Chayuanchang,5
+China,Suzhou,Line 8,Chefang,
+China,Suzhou,Line 2,Dawan,
+China,Suzhou,Line 5,Dazhiqiao,
+China,Suzhou,Line 1,Dongfangzhimen,1
+China,Suzhou,Line 1,Dongfangzhimen,2
+China,Suzhou,Line 1,Dongfangzhimen,3
+China,Suzhou,Line 1,Dongfangzhimen,5
+China,Suzhou,Line 1,Dongfangzhimen,6
+China,Suzhou,Line 1,Dongfangzhimen,7
+China,Suzhou,Line 1,Dongfangzhimen,8
+China,Suzhou,Line 1,Dongfangzhimen,9
+China,Suzhou,Line 1,Dongfangzhimen,10
+China,Suzhou,Line 3,Dongfangzhimen,1
+China,Suzhou,Line 3,Dongfangzhimen,2
+China,Suzhou,Line 3,Dongfangzhimen,3
+China,Suzhou,Line 3,Dongfangzhimen,5
+China,Suzhou,Line 3,Dongfangzhimen,6
+China,Suzhou,Line 3,Dongfangzhimen,7
+China,Suzhou,Line 3,Dongfangzhimen,8
+China,Suzhou,Line 3,Dongfangzhimen,9
+China,Suzhou,Line 3,Dongfangzhimen,10
+China,Suzhou,Line 11,Dongfangzhimen,1
+China,Suzhou,Line 11,Dongfangzhimen,2
+China,Suzhou,Line 11,Dongfangzhimen,3
+China,Suzhou,Line 11,Dongfangzhimen,5
+China,Suzhou,Line 11,Dongfangzhimen,6
+China,Suzhou,Line 11,Dongfangzhimen,7
+China,Suzhou,Line 11,Dongfangzhimen,8
+China,Suzhou,Line 11,Dongfangzhimen,9
+China,Suzhou,Line 11,Dongfangzhimen,10
+China,Suzhou,Line 1,Donghuan Lu,1
+China,Suzhou,Line 1,Donghuan Lu,2
+China,Suzhou,Line 1,Donghuan Lu,3a
+China,Suzhou,Line 1,Donghuan Lu,3b
+China,Suzhou,Line 1,Donghuan Lu,4
+China,Suzhou,Line 5,Dongshahu,2
+China,Suzhou,Line 5,Dongshahu,3
+China,Suzhou,Line 5,Dongshahu,4
+China,Suzhou,Line 3,Dongzhenlu,
+China,Suzhou,Line 11,Dongzhenlu,
+China,Suzhou,Line 5,Duchuanqiao,
+China,Suzhou,Line 3,Fangwanjie,
+China,Suzhou,Line 11,Fangwanjie,
+China,Suzhou,Line 5,Fangzhougongyuan,
+China,Suzhou,Line 3,Fenghelu,
+China,Suzhou,Line 11,Fenghelu,
+China,Suzhou,Line 3,Fengting Avenue,
+China,Suzhou,Line 5,Fengting Avenue,
+China,Suzhou,Line 11,Fengting Avenue,
+China,Suzhou,Line 1,Fenhu Road,
+China,Suzhou,Line 2,Fuxiang Lu,
+China,Suzhou,Line 2,Fuyuan Lu,
+China,Suzhou,Line 11,Gexiangjie,
+China,Suzhou,Line 11,Gongqing,
+China,Suzhou,Line 1,Guangjinan Lu,
+China,Suzhou,Line 2,Guangjinan Lu,
+China,Suzhou,Line 11,Guangming Road,1
+China,Suzhou,Line 11,Guangming Road,2
+China,Suzhou,Line 4,Gujiadang,
+China,Suzhou,Line 8,Gulou,
+China,Suzhou,Line 2,Guoxiang,1
+China,Suzhou,Line 2,Guoxiang,2
+China,Suzhou,Line 2,Guoxiang,3
+China,Suzhou,Line 2,Guoxiang,4
+China,Suzhou,Line 7,Guoxiang,1
+China,Suzhou,Line 7,Guoxiang,2
+China,Suzhou,Line 7,Guoxiang,3
+China,Suzhou,Line 7,Guoxiang,4
+China,Suzhou,Line 8,Guxiangwei,
+China,Suzhou,Line 6,Hanqingqiao,
+China,Suzhou,Line 5,Hehuadang,
+China,Suzhou,Line 3,Hengshan,
+China,Suzhou,Line 11,Hengshan,
+China,Suzhou,Line 3,Hengtang,
+China,Suzhou,Line 11,Hengtang,
+China,Suzhou,Line 3,Heshan,
+China,Suzhou,Line 4,Hongzhuang,
+China,Suzhou,Line 7,Hongzhuang,
+China,Suzhou,Line 8,Huachibang,
+China,Suzhou,Line 5,Huadun,
+China,Suzhou,Line 4,Huagang,
+China,Suzhou,Line 5,Hualian,
+China,Suzhou,Line 5,Huangtiandang,
+China,Suzhou,Line 11,Huaqiao,1
+China,Suzhou,Line 11,Huaqiao,2
+China,Suzhou,Line 11,Huaqiao Bolanzhongxin,
+China,Suzhou,Line 11,Huaxigongyuan,
+China,Suzhou,Line 8,Hubeilu,
+China,Suzhou,Line 3,Huichanglu,
+China,Suzhou,Line 4,Huolidao,
+China,Suzhou,Line 6,Huqiuu,
+China,Suzhou,Line 8,Huquishidigongyuan,
+China,Suzhou,Line 4,Jiangling Xilu,
+China,Suzhou,Line 11,Jiangpu,
+China,Suzhou,Line 4,Jiangxing Xilu,
+China,Suzhou,Line 6,Jiangxingqiao South,
+China,Suzhou,Line 1,Jinfeng Lu,
+China,Suzhou,Line 2,Jingu Lu,1
+China,Suzhou,Line 2,Jingu Lu,2
+China,Suzhou,Line 2,Jingu Lu,4
+China,Suzhou,Line 5,Jinhu,
+China,Suzhou,Line 6,Jinjiayan,
+China,Suzhou,Line 11,Jinpudaqiao East,
+China,Suzhou,Line 5,Jinqiao,
+China,Suzhou,Line 2,Jinshang Lu,1
+China,Suzhou,Line 2,Jinshang Lu,2
+China,Suzhou,Line 2,Jinshang Lu,3
+China,Suzhou,Line 2,Jinshang Lu,4
+China,Suzhou,Line 2,Jinshang Lu,5a
+China,Suzhou,Line 2,Jinshang Lu,5b
+China,Suzhou,Line 6,Jinshang Lu,1
+China,Suzhou,Line 6,Jinshang Lu,2
+China,Suzhou,Line 6,Jinshang Lu,3
+China,Suzhou,Line 6,Jinshang Lu,4
+China,Suzhou,Line 6,Jinshang Lu,5a
+China,Suzhou,Line 6,Jinshang Lu,5b
+China,Suzhou,Line 3,Jinsheqiao,
+China,Suzhou,Line 5,Jinsheqiao,
+China,Suzhou,Line 11,Jinsheqiao,
+China,Suzhou,Line 11,Jishan,
+China,Suzhou,Line 3,Kuatang,
+China,Suzhou,Line 11,Kuatang,
+China,Suzhou,Line 11,Kunshan Chengshiguangchang,
+China,Suzhou,Line 11,Kunshan Wenhuayishuzhongxin,
+China,Suzhou,Line 2,Laodong Lu,1
+China,Suzhou,Line 2,Laodong Lu,2
+China,Suzhou,Line 2,Laodong Lu,3
+China,Suzhou,Line 2,Laodong Lu,4
+China,Suzhou,Line 2,Laodong Lu,5
+China,Suzhou,Line 2,Laodong Lu,6
+China,Suzhou,Line 2,Laodong Lu,9
+China,Suzhou,Line 2,Laodong Lu,12
+China,Suzhou,Line 5,Laodong Lu,1
+China,Suzhou,Line 5,Laodong Lu,2
+China,Suzhou,Line 5,Laodong Lu,3
+China,Suzhou,Line 5,Laodong Lu,4
+China,Suzhou,Line 5,Laodong Lu,5
+China,Suzhou,Line 5,Laodong Lu,6
+China,Suzhou,Line 5,Laodong Lu,9
+China,Suzhou,Line 5,Laodong Lu,12
+China,Suzhou,Line 1,Leqiao,1
+China,Suzhou,Line 1,Leqiao,4
+China,Suzhou,Line 1,Leqiao,5
+China,Suzhou,Line 1,Leqiao,6
+China,Suzhou,Line 1,Leqiao,7
+China,Suzhou,Line 1,Leqiao,8
+China,Suzhou,Line 4,Leqiao,1
+China,Suzhou,Line 4,Leqiao,4
+China,Suzhou,Line 4,Leqiao,5
+China,Suzhou,Line 4,Leqiao,6
+China,Suzhou,Line 4,Leqiao,7
+China,Suzhou,Line 4,Leqiao,8
+China,Suzhou,Line 8,Lianchiqiao,
+China,Suzhou,Line 11,Lianhugongyuan,
+China,Suzhou,Line 3,Ligongdi West,
+China,Suzhou,Line 6,Ligongdi West,
+China,Suzhou,Line 11,Ligongdi West,
+China,Suzhou,Line 1,Lindun Lu,1
+China,Suzhou,Line 1,Lindun Lu,2（封闭）
+China,Suzhou,Line 1,Lindun Lu,3
+China,Suzhou,Line 1,Lindun Lu,4
+China,Suzhou,Line 5,Lingyanshan,
+China,Suzhou,Line 4,Lishu,
+China,Suzhou,Line 4,Liuhong Lu,
+China,Suzhou,Line 4,Lize Lu,
+China,Suzhou,Line 4,Longdaobang,1
+China,Suzhou,Line 4,Longdaobang,2
+China,Suzhou,Line 5,Longdun,
+China,Suzhou,Line 11,Lujia,
+China,Suzhou,Line 2,Lumu,
+China,Suzhou,Line 8,Lumu Guxiang,
+China,Suzhou,Line 5,Luoxingqiao,
+China,Suzhou,Line 5,Maopenglu East,
+China,Suzhou,Line 3,Mayunlu,
+China,Suzhou,Line 6,Meixiang,
+China,Suzhou,Line 1,Mudu,
+China,Suzhou,Line 4,Muli,
+China,Suzhou,Line 4,Nanmen,1
+China,Suzhou,Line 4,Nanmen,3
+China,Suzhou,Line 5,Nanmen,1
+China,Suzhou,Line 5,Nanmen,3
+China,Suzhou,Line 1,Nanshi Jie,1
+China,Suzhou,Line 1,Nanshi Jie,2
+China,Suzhou,Line 1,Nanshi Jie,3
+China,Suzhou,Line 1,Nanshi Jie,4
+China,Suzhou,Line 6,Nanshigongyuan South,
+China,Suzhou,Line 6,Nanxiebu,
+China,Suzhou,Line 5,Nanyuanbeilu,
+China,Suzhou,Line 8,Nanzezhuang,
+China,Suzhou,Line 3,Nibang,
+China,Suzhou,Line 11,Nibang,
+China,Suzhou,Line 4,Pangjin Lu,
+China,Suzhou,Line 2,Panlilu,1
+China,Suzhou,Line 2,Panlilu,2
+China,Suzhou,Line 2,Panlilu,3
+China,Suzhou,Line 2,Panlilu,4
+China,Suzhou,Line 2,Panlilu,7
+China,Suzhou,Line 2,Panlilu,8
+China,Suzhou,Line 2,Panlilu,9a
+China,Suzhou,Line 2,Panlilu,10
+China,Suzhou,Line 2,Panlilu,11
+China,Suzhou,Line 3,Panlilu,1
+China,Suzhou,Line 3,Panlilu,2
+China,Suzhou,Line 3,Panlilu,3
+China,Suzhou,Line 3,Panlilu,4
+China,Suzhou,Line 3,Panlilu,7
+China,Suzhou,Line 3,Panlilu,8
+China,Suzhou,Line 3,Panlilu,9a
+China,Suzhou,Line 3,Panlilu,10
+China,Suzhou,Line 3,Panlilu,11
+China,Suzhou,Line 11,Panlilu,1
+China,Suzhou,Line 11,Panlilu,2
+China,Suzhou,Line 11,Panlilu,3
+China,Suzhou,Line 11,Panlilu,4
+China,Suzhou,Line 11,Panlilu,7
+China,Suzhou,Line 11,Panlilu,8
+China,Suzhou,Line 11,Panlilu,9a
+China,Suzhou,Line 11,Panlilu,10
+China,Suzhou,Line 11,Panlilu,11
+China,Suzhou,Line 2,Pinghe Lu,
+China,Suzhou,Line 2,Pinglonglu East,
+China,Suzhou,Line 4,Pinglonglu West,
+China,Suzhou,Line 2,Qihe,
+China,Suzhou,Line 4,Qingshuwan,
+China,Suzhou,Line 6,Qiongjidun,
+China,Suzhou,Line 8,Qiongjidun,
+China,Suzhou,Line 6,Qiutangbang,
+China,Suzhou,Line 4,Renminqiao South,2a
+China,Suzhou,Line 4,Renminqiao South,2b
+China,Suzhou,Line 8,Ren‘ ailu,
+China,Suzhou,Line 2,Sangtian Dao,
+China,Suzhou,Line 6,Sangtian Dao,
+China,Suzhou,Line 2,Sanxiang Square,1
+China,Suzhou,Line 2,Sanxiang Square,2
+China,Suzhou,Line 2,Sanxiang Square,3
+China,Suzhou,Line 4,Sanyuanfang,1
+China,Suzhou,Line 4,Sanyuanfang,2
+China,Suzhou,Line 4,Sanyuanfang,3
+China,Suzhou,Line 4,Sanyuanfang,4
+China,Suzhou,Line 3,Shajinqiao,
+China,Suzhou,Line 2,Shantang Jie,1
+China,Suzhou,Line 2,Shantang Jie,3
+China,Suzhou,Line 2,Shantang Jie,4
+China,Suzhou,Line 11,Shengzhuang,
+China,Suzhou,Line 11,Shentongjing,
+China,Suzhou,Line 2,Shi Lu,1
+China,Suzhou,Line 2,Shi Lu,2
+China,Suzhou,Line 2,Shi Lu,5
+China,Suzhou,Line 2,Shi Lu,9
+China,Suzhou,Line 2,Shi Lu,10
+China,Suzhou,Line 2,Shi Lu,12
+China,Suzhou,Line 5,Shicheng,
+China,Suzhou,Line 1,Shidaiguangchang,1
+China,Suzhou,Line 1,Shidaiguangchang,2
+China,Suzhou,Line 1,Shidaiguangchang,3
+China,Suzhou,Line 1,Shidaiguangchang,4
+China,Suzhou,Line 8,Shidaiguangchang,1
+China,Suzhou,Line 8,Shidaiguangchang,2
+China,Suzhou,Line 8,Shidaiguangchang,3
+China,Suzhou,Line 8,Shidaiguangchang,4
+China,Suzhou,Line 4,Shihu Donglu,1
+China,Suzhou,Line 4,Shihu Donglu,2
+China,Suzhou,Line 4,Shihu Donglu,3
+China,Suzhou,Line 4,Shihu Donglu,4
+China,Suzhou,Line 4,Shihu Donglu,5
+China,Suzhou,Line 4,Shihu Donglu,6
+China,Suzhou,Line 4,Shihu Moshe,
+China,Suzhou,Line 3,Shihu North,
+China,Suzhou,Line 11,Shihu North,
+China,Suzhou,Line 8,Shijiaqiao,
+China,Suzhou,Line 3,Shishanlu,
+China,Suzhou,Line 1,Shizishan,
+China,Suzhou,Line 3,Shizishan,
+China,Suzhou,Line 3,Shuangmajie,1
+China,Suzhou,Line 3,Shuangmajie,2
+China,Suzhou,Line 3,Shuangmajie,3
+China,Suzhou,Line 11,Shuangmajie,1
+China,Suzhou,Line 11,Shuangmajie,2
+China,Suzhou,Line 11,Shuangmajie,3
+China,Suzhou,Line 5,Shuangqiao,
+China,Suzhou,Line 11,Shunfan Beilu,
+China,Suzhou,Line 3,Shupulu North,1
+China,Suzhou,Line 3,Shupulu North,2
+China,Suzhou,Line 3,Shupulu North,3
+China,Suzhou,Line 3,Shupulu North,4a
+China,Suzhou,Line 3,Shupulu North,4b
+China,Suzhou,Line 11,Shupulu North,1
+China,Suzhou,Line 11,Shupulu North,2
+China,Suzhou,Line 11,Shupulu North,3
+China,Suzhou,Line 11,Shupulu North,4a
+China,Suzhou,Line 11,Shupulu North,4b
+China,Suzhou,Line 4,Songling Dadao,
+China,Suzhou,Line 2,Songtao Jie,1
+China,Suzhou,Line 2,Songtao Jie,2
+China,Suzhou,Line 2,Songtao Jie,3
+China,Suzhou,Line 2,Songtao Jie,4
+China,Suzhou,Line 2,Songtao Jie,5
+China,Suzhou,Line 2,Songtao Jie,7
+China,Suzhou,Line 2,Songtao Jie,8
+China,Suzhou,Line 8,Songtao Jie,1
+China,Suzhou,Line 8,Songtao Jie,2
+China,Suzhou,Line 8,Songtao Jie,3
+China,Suzhou,Line 8,Songtao Jie,4
+China,Suzhou,Line 8,Songtao Jie,5
+China,Suzhou,Line 8,Songtao Jie,7
+China,Suzhou,Line 8,Songtao Jie,8
+China,Suzhou,Line 5,South Ligongdi,
+China,Suzhou,Line 4,Sujin,
+China,Suzhou,Line 4,Sunwu Jinianyuan,
+China,Suzhou,Line 3,Suoshanqiao West,
+China,Suzhou,Line 5,Suoshanqiao West,
+China,Suzhou,Line 8,Suzhou Museum of Contemporary Art,
+China,Suzhou,Line 2,Suzhou North Railway Station,
+China,Suzhou,Line 5,Suzhou Olympic Sports Center,
+China,Suzhou,Line 2,Suzhou Railway Station,
+China,Suzhou,Line 4,Suzhou Railway Station,
+China,Suzhou,Line 3,Suzhou Xinqu Railway Station,1
+China,Suzhou,Line 3,Suzhou Xinqu Railway Station,3
+China,Suzhou,Line 3,Suzhou Yuanqu Railway Station,
+China,Suzhou,Line 8,Suzhou Yuanqu Railway Station,
+China,Suzhou,Line 11,Suzhou Yuanqu Railway Station,
+China,Suzhou,Line 4,Suzhouwan East,
+China,Suzhou,Line 4,Suzhouwan North,
+China,Suzhou,Line 5,Taihu Xiangshan,
+China,Suzhou,Line 3,Tangzhuang,
+China,Suzhou,Line 8,Tangzhuang,
+China,Suzhou,Line 11,Tangzhuang,
+China,Suzhou,Line 1,Tayuan Road,
+China,Suzhou,Line 4,Tian'edang Lu,
+China,Suzhou,Line 3,Tongdun,
+China,Suzhou,Line 2,Tongjing Park,1
+China,Suzhou,Line 2,Tongjing Park,2
+China,Suzhou,Line 2,Tongjing Park,3
+China,Suzhou,Line 2,Tongjing Park,4
+China,Suzhou,Line 1,Tongjingbei Lu,
+China,Suzhou,Line 4,Tongli,2
+China,Suzhou,Line 4,Tongli,9
+China,Suzhou,Line 4,Tongli,10
+China,Suzhou,Line 3,Tongyuanlu South,
+China,Suzhou,Line 11,Tongyuanlu South,
+China,Suzhou,Line 4,Tuanjie Qiao,
+China,Suzhou,Line 11,Weiting,
+China,Suzhou,Line 3,Wenchanglu,
+China,Suzhou,Line 1,Wenhuabolanzhongxin,2
+China,Suzhou,Line 1,Wenhuabolanzhongxin,4
+China,Suzhou,Line 4,Wenxi Lu,
+China,Suzhou,Line 8,Wucongjing,
+China,Suzhou,Line 4,Wujiang Coach Station,
+China,Suzhou,Line 4,Wujiang Renmin Guangchang,
+China,Suzhou,Line 11,Xiajiahegongyuan,
+China,Suzhou,Line 1,Xiangmen,1
+China,Suzhou,Line 1,Xiangmen,3
+China,Suzhou,Line 11,Xiaqiao,
+China,Suzhou,Line 8,Xiawei,
+China,Suzhou,Line 5,Xietang,
+China,Suzhou,Line 8,Xietang,
+China,Suzhou,Line 1,Xihuan Lu,
+China,Suzhou,Line 3,Xijinqiao,
+China,Suzhou,Line 8,Xijinqiao,
+China,Suzhou,Line 5,Xikuatang,
+China,Suzhou,Line 5,Xingbo Jie,
+China,Suzhou,Line 1,Xinghai Square,3
+China,Suzhou,Line 1,Xinghu Jie,1
+China,Suzhou,Line 1,Xinghu Jie,2
+China,Suzhou,Line 1,Xinghu Jie,3
+China,Suzhou,Line 1,Xinghu Jie,4
+China,Suzhou,Line 1,Xingtang Jie,1c
+China,Suzhou,Line 1,Xingtang Jie,2
+China,Suzhou,Line 1,Xingtang Jie,3
+China,Suzhou,Line 1,Xingtang Jie,4
+China,Suzhou,Line 1,Xingtang Jie,5
+China,Suzhou,Line 5,Xingtang Jie,1c
+China,Suzhou,Line 5,Xingtang Jie,2
+China,Suzhou,Line 5,Xingtang Jie,3
+China,Suzhou,Line 5,Xingtang Jie,4
+China,Suzhou,Line 5,Xingtang Jie,5
+China,Suzhou,Line 3,Xinguo,
+China,Suzhou,Line 11,Xinguo,
+China,Suzhou,Line 5,Xinshiqiao,
+China,Suzhou,Line 8,Xinyuan,
+China,Suzhou,Line 11,Xiuyi,
+China,Suzhou,Line 6,Xujiabang,
+China,Suzhou,Line 2,Xujiang Lu,1
+China,Suzhou,Line 2,Xujiang Lu,2
+China,Suzhou,Line 2,Xujiang Lu,3
+China,Suzhou,Line 5,Xujiaqiao,
+China,Suzhou,Line 5,Xukou,
+China,Suzhou,Line 11,Yangchenghu East,
+China,Suzhou,Line 5,Yangchenghu South,
+China,Suzhou,Line 2,Yangchenghu Zhonglu,
+China,Suzhou,Line 8,Yangchenghuzhonglu,
+China,Suzhou,Line 1,Yangyu Xiang,
+China,Suzhou,Line 3,Yanyuqiao,
+China,Suzhou,Line 11,Yanyuqiao,
+China,Suzhou,Line 4,Yaoxiang,
+China,Suzhou,Line 3,Yingchunlu,1
+China,Suzhou,Line 3,Yingchunlu,3
+China,Suzhou,Line 3,Yingchunlu,4
+China,Suzhou,Line 11,Yingchunlu,1
+China,Suzhou,Line 11,Yingchunlu,3
+China,Suzhou,Line 11,Yingchunlu,4
+China,Suzhou,Line 2,Youlian,1
+China,Suzhou,Line 2,Youlian,2
+China,Suzhou,Line 2,Youlian,3
+China,Suzhou,Line 11,Yuchijing,
+China,Suzhou,Line 4,Yuexi,
+China,Suzhou,Line 1,Yushan Road,
+China,Suzhou,Line 11,Yushanguangchang,
+China,Suzhou,Line 8,Yuxinlu,
+China,Suzhou,Line 8,Yuyao,
+China,Suzhou,Line 11,Zhangjilu South,
+China,Suzhou,Line 4,Zhangzhuang,
+China,Suzhou,Line 11,Zhaofeng Road,1
+China,Suzhou,Line 11,Zhaofeng Road,2
+China,Suzhou,Line 11,Zhengyi,
+China,Suzhou,Line 1,Zhongnan Jie,1
+China,Suzhou,Line 1,Zhongnan Jie,2
+China,Suzhou,Line 1,Zhongnan Jie,3
+China,Suzhou,Line 1,Zhongnan Jie,4
+China,Suzhou,Line 5,Zhuhuiqiao,
+China,Suzhou,Line 11,Zuchongzhigongyuan,
+China,Suzhou,Line 7,东兴路西,
+China,Suzhou,Line 6,临顿路,3
+China,Suzhou,Line 6,临顿路,4
+China,Suzhou,Line 8,仁爱路,
+China,Suzhou,Line 6,保丰,
+China,Suzhou,Line 6,儿童医院总院,
+China,Suzhou,Line 7,华元路东,
+China,Suzhou,Line 7,娄葑,
+China,Suzhou,Line 8,孙武纪念园,
+China,Suzhou,Line 2,宝带桥南,0
+China,Suzhou,Line 2,宝带桥南,1
+China,Suzhou,Line 2,宝带桥南,3
+China,Suzhou,Line 2,宝带桥南,4
+China,Suzhou,Line 6,富强,
+China,Suzhou,Line 2,尹中路,2
+China,Suzhou,Line 2,尹中路,3
+China,Suzhou,Line 2,尹中路,4
+China,Suzhou,Line 7,尹山,
+China,Suzhou,Line 2,尹山湖,1
+China,Suzhou,Line 2,尹山湖,2
+China,Suzhou,Line 2,尹山湖,3
+China,Suzhou,Line 2,尹山湖,4
+China,Suzhou,Line 2,尹山湖,5
+China,Suzhou,Line 2,尹山湖,6
+China,Suzhou,Line 2,尹山湖,7
+China,Suzhou,Line 7,常楼,
+China,Suzhou,Line 6,平河路,
+China,Suzhou,Line 2,徐图港,
+China,Suzhou,Line 6,悬桥巷,
+China,Suzhou,Line 6,惹云桥,
+China,Suzhou,Line 7,惹云桥,
+China,Suzhou,Line 6,拙政园苏博,
+China,Suzhou,Line 8,斜塘,
+China,Suzhou,Line 2,新家桥,1
+China,Suzhou,Line 2,新家桥,2
+China,Suzhou,Line 2,新家桥,3
+China,Suzhou,Line 2,新家桥,5
+China,Suzhou,Line 7,春申湖东路,
+China,Suzhou,Line 2,月亮湾,1
+China,Suzhou,Line 2,月亮湾,2
+China,Suzhou,Line 2,月亮湾,3
+China,Suzhou,Line 2,月亮湾,4
+China,Suzhou,Line 2,月亮湾,5
+China,Suzhou,Line 2,月亮湾,6
+China,Suzhou,Line 2,月亮湾,7
+China,Suzhou,Line 6,望星桥苏大,
+China,Suzhou,Line 7,板泾,
+China,Suzhou,Line 7,林家潭,
+China,Suzhou,Line 7,枫津路,
+China,Suzhou,Line 7,洋泾,
+China,Suzhou,Line 2,独墅湖南,1
+China,Suzhou,Line 2,独墅湖南,2
+China,Suzhou,Line 2,独墅湖南,3
+China,Suzhou,Line 2,独墅湖邻里中心,1
+China,Suzhou,Line 2,独墅湖邻里中心,2
+China,Suzhou,Line 2,独墅湖邻里中心,3
+China,Suzhou,Line 2,独墅湖邻里中心,4
+China,Suzhou,Line 7,白荡北,
+China,Suzhou,Line 7,白荡南,
+China,Suzhou,Line 2,石湖东路,1
+China,Suzhou,Line 2,石湖东路,2
+China,Suzhou,Line 2,石湖东路,3
+China,Suzhou,Line 2,石湖东路,4
+China,Suzhou,Line 2,石湖东路,5
+China,Suzhou,Line 2,石湖东路,6
+China,Suzhou,Line 7,积翠桥,
+China,Suzhou,Line 6,苏州奥体中心,
+China,Suzhou,Line 8,苏州当代美术馆,
+China,Suzhou,Line 6,苏州新区火车站,6
+China,Suzhou,Line 6,苏州新区火车站,7
+China,Suzhou,Line 6,苏锦,
+China,Suzhou,Line 8,莲池桥,
+China,Suzhou,Line 2,蠡口,
+China,Suzhou,Line 7,蠡塘河路,
+China,Suzhou,Line 8,裕新路,
+China,Suzhou,Line 7,通园路南,
+China,Suzhou,Line 2,郭苑路,1
+China,Suzhou,Line 2,郭苑路,2
+China,Suzhou,Line 2,郭苑路,3
+China,Suzhou,Line 2,郭苑路,4
+China,Suzhou,Line 7,金家桥南,
+China,Suzhou,Line 6,金鸡墩,
+China,Suzhou,Line 6,长泾,
+China,Suzhou,Line 6,青山桥浜,1
+China,Suzhou,Line 6,青山桥浜,2
+China,Suzhou,Line 6,青山桥浜,3
+China,Suzhou,Line 6,青山桥浜,4

@@ -1,0 +1,1165 @@
+Country,City,Line,Station,Exit
+China,Guangzhou,Line 3,Airport North,
+China,Guangzhou,Line 13,Baijiang,C
+China,Guangzhou,Line 13,Baijiang,D1
+China,Guangzhou,Line 13,Baijiang,D2
+China,Guangzhou,Line 2,Baiyun Culture Square,D
+China,Guangzhou,Line 12,Baiyun Culture Square,D
+China,Guangzhou,Line 3,Baiyun Dadaobei,A1
+China,Guangzhou,Line 3,Baiyun Dadaobei,A2
+China,Guangzhou,Line 3,Baiyun Dadaobei,C1
+China,Guangzhou,Line 3,Baiyun Dadaobei,C2
+China,Guangzhou,Line 14,Baiyun Dongping,E
+China,Guangzhou,Line 14,Baiyun Dongping,F
+China,Guangzhou,Line 14 Express,Baiyun Dongping,E
+China,Guangzhou,Line 14 Express,Baiyun Dongping,F
+China,Guangzhou,Line 2,Baiyun Park,C
+China,Guangzhou,Line 2,Baiyun Park,D
+China,Guangzhou,Line 3,Bangjiang,C
+China,Guangzhou,Line 3,Bangjiang,D
+China,Guangzhou,Line 7,Banqiao,C
+China,Guangzhou,Line 7,Banqiao,D
+China,Guangzhou,Line 8,Baogang Dadao,C
+China,Guangzhou,Line 5,Baoying Dadao,C
+China,Guangzhou,Line 6,Beijing Lu,A1
+China,Guangzhou,Line 6,Beijing Lu,A2
+China,Guangzhou,Line 12,Beishan,B1
+China,Guangzhou,Line 12,Beishan,B2
+China,Guangzhou,Line 12,Beishan,B3
+China,Guangzhou,Line 12,Beishan,C
+China,Guangzhou,Line 10,Binjiang East Road,
+China,Guangzhou,Line 6,Botanical Garden,F
+China,Guangzhou,Line 8,Caihong Bridge,F
+China,Guangzhou,Line 11,Caihong Bridge,F
+China,Guangzhou,Line 3,Canton Tower,B
+China,Guangzhou,Line 6,Changban,
+China,Guangzhou,Line 2,Changgang,B
+China,Guangzhou,Line 2,Changgang,C2
+China,Guangzhou,Line 2,Changgang,D
+China,Guangzhou,Line 2,Changgang,E
+China,Guangzhou,Line 8,Changgang,B
+China,Guangzhou,Line 8,Changgang,C2
+China,Guangzhou,Line 8,Changgang,D
+China,Guangzhou,Line 8,Changgang,E
+China,Guangzhou,Line 21,Changping,B1
+China,Guangzhou,Line 21,Changping,B2
+China,Guangzhou,Line 21,Changping,C1
+China,Guangzhou,Line 21,Changping,C3
+China,Guangzhou,Line 21,Changping,D
+China,Guangzhou,Line 1,Changshou Lu,B
+China,Guangzhou,Line 1,Changshou Lu,D2
+China,Guangzhou,Line 7,Changzhou,B
+China,Guangzhou,Line 7,Changzhou,E
+China,Guangzhou,Line 4,Chebei,A
+China,Guangzhou,Line 4,Chebei,D
+China,Guangzhou,Line 13,Chebei,A
+China,Guangzhou,Line 13,Chebei,D
+China,Guangzhou,Line 4,Chebeinan,
+China,Guangzhou,Line 5,Chebeinan,
+China,Guangzhou,Line 1,Chen Clan Academy,B
+China,Guangzhou,Line 1,Chen Clan Academy,F
+China,Guangzhou,Line 1,Chen Clan Academy,G
+China,Guangzhou,Line 8,Chen Clan Academy,B
+China,Guangzhou,Line 8,Chen Clan Academy,F
+China,Guangzhou,Line 8,Chen Clan Academy,G
+China,Guangzhou,Line 22,Chentougang,A1
+China,Guangzhou,Line 22,Chentougang,A2
+China,Guangzhou,Line 22,Chentougang,B
+China,Guangzhou,Line 22,Chentougang,D
+China,Guangzhou,Line 14,Chicao,B
+China,Guangzhou,Line 8,Chigang,C1
+China,Guangzhou,Line 8,Chigang,C2
+China,Guangzhou,Line 8,Chigang,D2
+China,Guangzhou,Line 12,Chigang,C1
+China,Guangzhou,Line 12,Chigang,C2
+China,Guangzhou,Line 12,Chigang,D2
+China,Guangzhou,Line 12,Chigang Pagoda,B
+China,Guangzhou,Line 11,Chisha,B
+China,Guangzhou,Line 11,Chisha,D
+China,Guangzhou,Line 12,Chisha,B
+China,Guangzhou,Line 12,Chisha,D
+China,Guangzhou,Line 12,Chisha North,D
+China,Guangzhou,Line 14,Conghua Coach Terminal,B
+China,Guangzhou,Line 14,Conghua Coach Terminal,C1
+China,Guangzhou,Line 14,Conghua Coach Terminal,C2
+China,Guangzhou,Line 14 Express,Conghua Coach Terminal,B
+China,Guangzhou,Line 14 Express,Conghua Coach Terminal,C1
+China,Guangzhou,Line 14 Express,Conghua Coach Terminal,C2
+China,Guangzhou,Line 6,Cultural Park,B
+China,Guangzhou,Line 6,Cultural Park,D
+China,Guangzhou,Line 6,Cultural Park,E
+China,Guangzhou,Line 8,Cultural Park,B
+China,Guangzhou,Line 8,Cultural Park,D
+China,Guangzhou,Line 8,Cultural Park,E
+China,Guangzhou,Line 4,Dachong,B
+China,Guangzhou,Line 11,Dachongkou,B
+China,Guangzhou,Line 10,Daganwei,B
+China,Guangzhou,Line 21,Daguan Nanlu,B
+China,Guangzhou,Line 11,Dajinzhong Road,B
+China,Guangzhou,Line 11,Dajinzhong Road,C
+China,Guangzhou,Line 5,Dashadi,C
+China,Guangzhou,Line 5,Dashadong,C
+China,Guangzhou,Line 5,Dashadong,E
+China,Guangzhou,Line 5,Dashadong,F
+China,Guangzhou,Line 7,Dashadong,C
+China,Guangzhou,Line 7,Dashadong,E
+China,Guangzhou,Line 7,Dashadong,F
+China,Guangzhou,Line 3,Dashi,B
+China,Guangzhou,Line 3,Dashi,C
+China,Guangzhou,Line 3,Dashi,E
+China,Guangzhou,Line 3,Datang,B
+China,Guangzhou,Line 3,Datang,C
+China,Guangzhou,Line 3,Datang,E
+China,Guangzhou,Line 11,Datang,B
+China,Guangzhou,Line 11,Datang,C
+China,Guangzhou,Line 11,Datang,E
+China,Guangzhou,Line 7,Dazhou,B
+China,Guangzhou,Line 4,Dichong,A
+China,Guangzhou,Line 4,Dichong,B
+China,Guangzhou,Line 11,Diyuan,B
+China,Guangzhou,Line 11,Diyuan,C
+China,Guangzhou,Line 4,Dongchong,A
+China,Guangzhou,Line 4,Dongchong,B
+China,Guangzhou,Line 14,Dongfeng,B
+China,Guangzhou,Line 14,Dongfeng,C
+China,Guangzhou,Line 14 Express,Dongfeng,B
+China,Guangzhou,Line 14 Express,Dongfeng,C
+China,Guangzhou,Line 6,Donghu,A
+China,Guangzhou,Line 6,Donghu,B1
+China,Guangzhou,Line 6,Donghu,B2
+China,Guangzhou,Line 6,Donghu,B3
+China,Guangzhou,Line 6,Donghu,C
+China,Guangzhou,Line 10,Donghu,A
+China,Guangzhou,Line 10,Donghu,B1
+China,Guangzhou,Line 10,Donghu,B2
+China,Guangzhou,Line 10,Donghu,B3
+China,Guangzhou,Line 10,Donghu,C
+China,Guangzhou,Line 5,Dongpu,A
+China,Guangzhou,Line 5,Dongpu,B
+China,Guangzhou,Line 10,Dongsha,B
+China,Guangzhou,Line 10,Dongsha,C
+China,Guangzhou,Line 1,Dongshankou,C
+China,Guangzhou,Line 1,Dongshankou,E
+China,Guangzhou,Line 1,Dongshankou,F
+China,Guangzhou,Line 6,Dongshankou,C
+China,Guangzhou,Line 6,Dongshankou,E
+China,Guangzhou,Line 6,Dongshankou,F
+China,Guangzhou,Line 2,Dongxiao South,B
+China,Guangzhou,Line 2,Dongxiao South,E1
+China,Guangzhou,Line 2,Dongxiao South,E2
+China,Guangzhou,Line 10,Dongxiao South,B
+China,Guangzhou,Line 10,Dongxiao South,E1
+China,Guangzhou,Line 10,Dongxiao South,E2
+China,Guangzhou,Line 12,Ersha Island,B
+China,Guangzhou,Line 12,Ersha Island,C
+China,Guangzhou,Line 8,Ezhangtan,D
+China,Guangzhou,Line 1,Fangcun,A1
+China,Guangzhou,Line 1,Fangcun,A2
+China,Guangzhou,Line 1,Fangcun,B1
+China,Guangzhou,Line 1,Fangcun,D
+China,Guangzhou,Line 1,Fangcun,E
+China,Guangzhou,Line 1,Fangcun,H
+China,Guangzhou,Line 11,Fangcun,A1
+China,Guangzhou,Line 11,Fangcun,A2
+China,Guangzhou,Line 11,Fangcun,B1
+China,Guangzhou,Line 11,Fangcun,D
+China,Guangzhou,Line 11,Fangcun,E
+China,Guangzhou,Line 11,Fangcun,H
+China,Guangzhou,Line 22,Fangcun,A1
+China,Guangzhou,Line 22,Fangcun,A2
+China,Guangzhou,Line 22,Fangcun,B1
+China,Guangzhou,Line 22,Fangcun,D
+China,Guangzhou,Line 22,Fangcun,E
+China,Guangzhou,Line 22,Fangcun,H
+China,Guangzhou,Line 9,Fei'eling,A
+China,Guangzhou,Line 9,Fei'eling,B
+China,Guangzhou,Line 9,Fei'eling,C
+China,Guangzhou,Line 9,Fei'eling,D
+China,Guangzhou,Line 4,Feishajiao,B
+China,Guangzhou,Line 2,Feixiang Park,C
+China,Guangzhou,Line 21,Fenggang,B
+China,Guangzhou,Line 21,Fenggang,C
+China,Guangzhou,Line 21,Fenggang,D
+China,Guangzhou,Line 21 Express,Fenggang,B
+China,Guangzhou,Line 21 Express,Fenggang,C
+China,Guangzhou,Line 21 Express,Fenggang,D
+China,Guangzhou,Line 8,Fenghuang Xincun,B
+China,Guangzhou,Line 8,Fenghuang Xincun,D
+China,Guangzhou,Line 14,Fengxia,B
+China,Guangzhou,Line 14,Fengxia,C1
+China,Guangzhou,Line 14,Fengxia,C2
+China,Guangzhou,Line 3,Gangding,C
+China,Guangzhou,Line 6,Gaotangshi,B
+China,Guangzhou,Line 6,Gaotangshi,D
+China,Guangzhou,Line 3,Gaozeng,B
+China,Guangzhou,Line 3,Gaozeng,C
+China,Guangzhou,Line 3,Gaozeng,D
+China,Guangzhou,Line 9,Gaozeng,B
+China,Guangzhou,Line 9,Gaozeng,C
+China,Guangzhou,Line 9,Gaozeng,D
+China,Guangzhou,Line 10,Gongye Avenue South,B
+China,Guangzhou,Line 10,Gongye Avenue South,C
+China,Guangzhou,Line 1,Gongyuanqian,B1
+China,Guangzhou,Line 1,Gongyuanqian,B2
+China,Guangzhou,Line 1,Gongyuanqian,C
+China,Guangzhou,Line 1,Gongyuanqian,D
+China,Guangzhou,Line 1,Gongyuanqian,F
+China,Guangzhou,Line 1,Gongyuanqian,H
+China,Guangzhou,Line 1,Gongyuanqian,I1
+China,Guangzhou,Line 1,Gongyuanqian,I2
+China,Guangzhou,Line 1,Gongyuanqian,J
+China,Guangzhou,Line 2,Gongyuanqian,B1
+China,Guangzhou,Line 2,Gongyuanqian,B2
+China,Guangzhou,Line 2,Gongyuanqian,C
+China,Guangzhou,Line 2,Gongyuanqian,D
+China,Guangzhou,Line 2,Gongyuanqian,F
+China,Guangzhou,Line 2,Gongyuanqian,H
+China,Guangzhou,Line 2,Gongyuanqian,I1
+China,Guangzhou,Line 2,Gongyuanqian,I2
+China,Guangzhou,Line 2,Gongyuanqian,J
+China,Guangzhou,Line 4,Guanglong,B
+China,Guangzhou,Line 4,Guanglong,C
+China,Guangzhou,Line 4,Guanglong,D
+China,Guangzhou,Line 4,Guanglong,E
+China,Guangzhou,Line 12,Guangzhou Baiyun Railway Station,B1
+China,Guangzhou,Line 12,Guangzhou Baiyun Railway Station,B2
+China,Guangzhou,Line 12,Guangzhou Baiyun Railway Station,C
+China,Guangzhou,Line 1,Guangzhou East Railway Station,B1
+China,Guangzhou,Line 1,Guangzhou East Railway Station,B2
+China,Guangzhou,Line 1,Guangzhou East Railway Station,D
+China,Guangzhou,Line 1,Guangzhou East Railway Station,F
+China,Guangzhou,Line 1,Guangzhou East Railway Station,J
+China,Guangzhou,Line 3,Guangzhou East Railway Station,B1
+China,Guangzhou,Line 3,Guangzhou East Railway Station,B2
+China,Guangzhou,Line 3,Guangzhou East Railway Station,D
+China,Guangzhou,Line 3,Guangzhou East Railway Station,F
+China,Guangzhou,Line 3,Guangzhou East Railway Station,J
+China,Guangzhou,Line 11,Guangzhou East Railway Station,B1
+China,Guangzhou,Line 11,Guangzhou East Railway Station,B2
+China,Guangzhou,Line 11,Guangzhou East Railway Station,D
+China,Guangzhou,Line 11,Guangzhou East Railway Station,F
+China,Guangzhou,Line 11,Guangzhou East Railway Station,J
+China,Guangzhou,Line 12,Guangzhou Gymnasium,B1
+China,Guangzhou,Line 12,Guangzhou Gymnasium,B2
+China,Guangzhou,Line 9,Guangzhou North Railway Station,B
+China,Guangzhou,Line 9,Guangzhou North Railway Station,C
+China,Guangzhou,Line 9,Guangzhou North Railway Station,D
+China,Guangzhou,Line 2,Guangzhou Railway Station,B
+China,Guangzhou,Line 2,Guangzhou Railway Station,C
+China,Guangzhou,Line 2,Guangzhou Railway Station,D1
+China,Guangzhou,Line 2,Guangzhou Railway Station,D2
+China,Guangzhou,Line 2,Guangzhou Railway Station,D3
+China,Guangzhou,Line 2,Guangzhou Railway Station,D4
+China,Guangzhou,Line 5,Guangzhou Railway Station,B
+China,Guangzhou,Line 5,Guangzhou Railway Station,C
+China,Guangzhou,Line 5,Guangzhou Railway Station,D1
+China,Guangzhou,Line 5,Guangzhou Railway Station,D2
+China,Guangzhou,Line 5,Guangzhou Railway Station,D3
+China,Guangzhou,Line 5,Guangzhou Railway Station,D4
+China,Guangzhou,Line 2,Guangzhou South Railway Station,B
+China,Guangzhou,Line 2,Guangzhou South Railway Station,C
+China,Guangzhou,Line 2,Guangzhou South Railway Station,D
+China,Guangzhou,Line 2,Guangzhou South Railway Station,E
+China,Guangzhou,Line 2,Guangzhou South Railway Station,F
+China,Guangzhou,Line 2,Guangzhou South Railway Station,H2
+China,Guangzhou,Line 2,Guangzhou South Railway Station,J
+China,Guangzhou,Line 2,Guangzhou South Railway Station,K
+China,Guangzhou,Line 2,Guangzhou South Railway Station,M
+China,Guangzhou,Line 2,Guangzhou South Railway Station,P
+China,Guangzhou,Line 2,Guangzhou South Railway Station,Q
+China,Guangzhou,Line 7,Guangzhou South Railway Station,B
+China,Guangzhou,Line 7,Guangzhou South Railway Station,C
+China,Guangzhou,Line 7,Guangzhou South Railway Station,D
+China,Guangzhou,Line 7,Guangzhou South Railway Station,E
+China,Guangzhou,Line 7,Guangzhou South Railway Station,F
+China,Guangzhou,Line 7,Guangzhou South Railway Station,H2
+China,Guangzhou,Line 7,Guangzhou South Railway Station,J
+China,Guangzhou,Line 7,Guangzhou South Railway Station,K
+China,Guangzhou,Line 7,Guangzhou South Railway Station,M
+China,Guangzhou,Line 7,Guangzhou South Railway Station,P
+China,Guangzhou,Line 7,Guangzhou South Railway Station,Q
+China,Guangzhou,Line 22,Guangzhou South Railway Station,B
+China,Guangzhou,Line 22,Guangzhou South Railway Station,C
+China,Guangzhou,Line 22,Guangzhou South Railway Station,D
+China,Guangzhou,Line 22,Guangzhou South Railway Station,E
+China,Guangzhou,Line 22,Guangzhou South Railway Station,F
+China,Guangzhou,Line 22,Guangzhou South Railway Station,H2
+China,Guangzhou,Line 22,Guangzhou South Railway Station,J
+China,Guangzhou,Line 22,Guangzhou South Railway Station,K
+China,Guangzhou,Line 22,Guangzhou South Railway Station,M
+China,Guangzhou,Line 22,Guangzhou South Railway Station,P
+China,Guangzhou,Line 22,Guangzhou South Railway Station,Q
+China,Guangzhou,Line 11,Guangzhou University of Chinese Medicine,A1
+China,Guangzhou,Line 11,Guangzhou University of Chinese Medicine,D1
+China,Guangzhou,Line 11,Guangzhou University of Chinese Medicine,D2
+China,Guangzhou,Line 13,Guanhu,B
+China,Guangzhou,Line 4,Guanzhou,B
+China,Guangzhou,Line 4,Guanzhou,D
+China,Guangzhou,Line 12,Guanzhou,B
+China,Guangzhou,Line 12,Guanzhou,D
+China,Guangzhou,Line 3,Haibang,C
+China,Guangzhou,Line 3,Haibang,E
+China,Guangzhou,Line 3,Haibang,F
+China,Guangzhou,Line 4,Haibang,C
+China,Guangzhou,Line 4,Haibang,E
+China,Guangzhou,Line 4,Haibang,F
+China,Guangzhou,Line 3,Haichong Lu,B
+China,Guangzhou,Line 3,Haichong Lu,D
+China,Guangzhou,Line 2,Haizhu Square,B1
+China,Guangzhou,Line 2,Haizhu Square,B2
+China,Guangzhou,Line 2,Haizhu Square,B3
+China,Guangzhou,Line 2,Haizhu Square,D
+China,Guangzhou,Line 2,Haizhu Square,F
+China,Guangzhou,Line 6,Haizhu Square,B1
+China,Guangzhou,Line 6,Haizhu Square,B2
+China,Guangzhou,Line 6,Haizhu Square,B3
+China,Guangzhou,Line 6,Haizhu Square,D
+China,Guangzhou,Line 6,Haizhu Square,F
+China,Guangzhou,Line 3,Hanxi Changlong,D
+China,Guangzhou,Line 3,Hanxi Changlong,E
+China,Guangzhou,Line 3,Hanxi Changlong,F
+China,Guangzhou,Line 7,Hanxi Changlong,D
+China,Guangzhou,Line 7,Hanxi Changlong,E
+China,Guangzhou,Line 7,Hanxi Changlong,F
+China,Guangzhou,Line 14,Hebian,
+China,Guangzhou,Line 14 Express,Hebian,
+China,Guangzhou,Guangfo Line,Hedong,B
+China,Guangzhou,Guangfo Line,Hedong,C
+China,Guangzhou,Line 11,Hedong East,B
+China,Guangzhou,Line 11,Hedong East,C
+China,Guangzhou,Line 14,Helong,C
+China,Guangzhou,Line 14,Helong,D
+China,Guangzhou,Line 14 Express,Helong,C
+China,Guangzhou,Line 14 Express,Helong,D
+China,Guangzhou,Line 18,Hengli,A
+China,Guangzhou,Line 18,Hengli,D
+China,Guangzhou,Line 18 Express,Hengli,A
+China,Guangzhou,Line 18 Express,Hengli,D
+China,Guangzhou,Line 6,Hengsha,B
+China,Guangzhou,Line 6,Hengsha,C
+China,Guangzhou,Line 6,Hesha,B
+China,Guangzhou,Line 14,Hetangxia,B
+China,Guangzhou,Line 14,Hetangxia,C
+China,Guangzhou,Line 14,Hetangxia,D
+China,Guangzhou,Line 4,Higher Education Mega Center North,E1
+China,Guangzhou,Line 4,Higher Education Mega Center North,E2
+China,Guangzhou,Line 12,Higher Education Mega Center North,E1
+China,Guangzhou,Line 12,Higher Education Mega Center North,E2
+China,Guangzhou,Line 4,Higher Education Mega Center South,B
+China,Guangzhou,Line 4,Higher Education Mega Center South,F
+China,Guangzhou,Line 7,Higher Education Mega Center South,B
+China,Guangzhou,Line 7,Higher Education Mega Center South,F
+China,Guangzhou,Line 12,Higher Education Mega Center South,B
+China,Guangzhou,Line 12,Higher Education Mega Center South,F
+China,Guangzhou,Line 14,Hongwei,A
+China,Guangzhou,Line 14,Hongwei,B1
+China,Guangzhou,Line 14,Hongwei,B2
+China,Guangzhou,Line 9,Huachenglu,D
+China,Guangzhou,Line 1,Huadiwan,B
+China,Guangzhou,Line 1,Huadiwan,C
+China,Guangzhou,Line 9,Huadu Auto City,B
+China,Guangzhou,Line 9,Huadu Square,B
+China,Guangzhou,Line 9,Huadu Square,C
+China,Guangzhou,Line 9,Huaguoshan Park,A1
+China,Guangzhou,Line 9,Huaguoshan Park,A2
+China,Guangzhou,Line 9,Huaguoshan Park,C
+China,Guangzhou,Line 11,Huajing Road,B1
+China,Guangzhou,Line 11,Huajing Road,C
+China,Guangzhou,Line 8,Hualinsi Buddhist Temple,C1
+China,Guangzhou,Line 8,Hualinsi Buddhist Temple,C2
+China,Guangzhou,Line 6,Huangbei,C
+China,Guangzhou,Line 6,Huangbei,D
+China,Guangzhou,Line 2,Huangbian,C
+China,Guangzhou,Line 2,Huangbian,D
+China,Guangzhou,Line 4,Huangcun,B
+China,Guangzhou,Line 4,Huangcun,D
+China,Guangzhou,Line 4,Huangcun,E
+China,Guangzhou,Line 4,Huangcun,F
+China,Guangzhou,Line 21,Huangcun,B
+China,Guangzhou,Line 21,Huangcun,D
+China,Guangzhou,Line 21,Huangcun,E
+China,Guangzhou,Line 21,Huangcun,F
+China,Guangzhou,Line 21 Express,Huangcun,B
+China,Guangzhou,Line 21 Express,Huangcun,D
+China,Guangzhou,Line 21 Express,Huangcun,E
+China,Guangzhou,Line 21 Express,Huangcun,F
+China,Guangzhou,Line 4,Huangge,
+China,Guangzhou,Line 4,Huangge Auto Town,B
+China,Guangzhou,Line 6,Huanghuagang,B
+China,Guangzhou,Line 5,Huangpu New Port,B
+China,Guangzhou,Line 5,Huangpu New Port,C
+China,Guangzhou,Line 1,Huangsha,B
+China,Guangzhou,Line 1,Huangsha,C
+China,Guangzhou,Line 1,Huangsha,D
+China,Guangzhou,Line 1,Huangsha,E
+China,Guangzhou,Line 1,Huangsha,F
+China,Guangzhou,Line 6,Huangsha,B
+China,Guangzhou,Line 6,Huangsha,C
+China,Guangzhou,Line 6,Huangsha,D
+China,Guangzhou,Line 6,Huangsha,E
+China,Guangzhou,Line 6,Huangsha,F
+China,Guangzhou,Line 10,Huawei,B
+China,Guangzhou,Line 10,Huawei,C
+China,Guangzhou,Line 10,Huawei,D
+China,Guangzhou,Line 2,Huijiang,C
+China,Guangzhou,Line 2,Jiahewanggang,C
+China,Guangzhou,Line 2,Jiahewanggang,D
+China,Guangzhou,Line 2,Jiahewanggang,F
+China,Guangzhou,Line 3,Jiahewanggang,C
+China,Guangzhou,Line 3,Jiahewanggang,D
+China,Guangzhou,Line 3,Jiahewanggang,F
+China,Guangzhou,Line 14,Jiahewanggang,C
+China,Guangzhou,Line 14,Jiahewanggang,D
+China,Guangzhou,Line 14,Jiahewanggang,F
+China,Guangzhou,Line 14 Express,Jiahewanggang,C
+China,Guangzhou,Line 14 Express,Jiahewanggang,D
+China,Guangzhou,Line 14 Express,Jiahewanggang,F
+China,Guangzhou,Line 2,Jiangnanxi,
+China,Guangzhou,Line 2,Jiangtai Road,B1
+China,Guangzhou,Line 2,Jiangtai Road,B2
+China,Guangzhou,Line 2,Jiangtai Road,C
+China,Guangzhou,Line 2,Jiangtai Road,E1
+China,Guangzhou,Line 2,Jiangtai Road,E2
+China,Guangzhou,Line 2,Jiangtai Road,F
+China,Guangzhou,Line 2,Jiangtai Road,H1
+China,Guangzhou,Line 2,Jiangtai Road,H2
+China,Guangzhou,Line 11,Jiangtai Road,B1
+China,Guangzhou,Line 11,Jiangtai Road,B2
+China,Guangzhou,Line 11,Jiangtai Road,C
+China,Guangzhou,Line 11,Jiangtai Road,E1
+China,Guangzhou,Line 11,Jiangtai Road,E2
+China,Guangzhou,Line 11,Jiangtai Road,F
+China,Guangzhou,Line 11,Jiangtai Road,H1
+China,Guangzhou,Line 11,Jiangtai Road,H2
+China,Guangzhou,Line 2,Jiangxia,B
+China,Guangzhou,Line 2,Jiangxia,C
+China,Guangzhou,Line 2,Jiangxia,D
+China,Guangzhou,Line 5,Jiaokou,A1
+China,Guangzhou,Line 5,Jiaokou,A2
+China,Guangzhou,Line 5,Jiaokou,B1
+China,Guangzhou,Line 5,Jiaokou,B2
+China,Guangzhou,Line 4,Jiaomen,B
+China,Guangzhou,Line 4,Jiaomen,C1
+China,Guangzhou,Line 4,Jiaomen,C2
+China,Guangzhou,Line 8,Jiaoxin,B
+China,Guangzhou,Line 8,Jiaoxin,C
+China,Guangzhou,Line 8,Jiaoxin,D
+China,Guangzhou,Line 7,Jiazhuang,B
+China,Guangzhou,Line 7,Jiazhuang,C
+China,Guangzhou,Line 7,Jiazhuang,D
+China,Guangzhou,Line 6,Jinfeng,A
+China,Guangzhou,Line 6,Jinfeng,B
+China,Guangzhou,Line 6,Jinfeng,C
+China,Guangzhou,Line 6,Jinfeng,D
+China,Guangzhou,Line 3,Jingxi Nanfang Hospital,C
+China,Guangzhou,Line 3,Jingxi Nanfang Hospital,D
+China,Guangzhou,Line 4,Jinzhou,A
+China,Guangzhou,Line 4,Jinzhou,B
+China,Guangzhou,Line 7,Jitang,B
+China,Guangzhou,Line 7,Jitang,D
+China,Guangzhou,Line 7,Jitang,E
+China,Guangzhou,Line 8,Julong,A
+China,Guangzhou,Line 8,Julong,B
+China,Guangzhou,Line 8,Julong,D
+China,Guangzhou,Line 8,Julong,H
+China,Guangzhou,Line 12,Julong,A
+China,Guangzhou,Line 12,Julong,B
+China,Guangzhou,Line 12,Julong,D
+China,Guangzhou,Line 12,Julong,H
+China,Guangzhou,Guangfo Line,Jushu,A
+China,Guangzhou,Guangfo Line,Jushu,B
+China,Guangzhou,Guangfo Line,Jushu,C
+China,Guangzhou,Guangfo Line,Jushu,D
+China,Guangzhou,Line 3,Kecun,A
+China,Guangzhou,Line 3,Kecun,B
+China,Guangzhou,Line 3,Kecun,D
+China,Guangzhou,Line 8,Kecun,A
+China,Guangzhou,Line 8,Kecun,B
+China,Guangzhou,Line 8,Kecun,D
+China,Guangzhou,Line 7,Kefeng Road,C
+China,Guangzhou,Line 6,Kemulang,B
+China,Guangzhou,Line 6,Kemulang,C1
+China,Guangzhou,Line 6,Kemulang,C2
+China,Guangzhou,Line 21,Kengbei,A
+China,Guangzhou,Line 21,Kengbei,C
+China,Guangzhou,Line 1,Kengkou,
+China,Guangzhou,Line 5,Keyun Lu,A
+China,Guangzhou,Line 5,Keyun Lu,B
+China,Guangzhou,Line 5,Keyun Lu,C
+China,Guangzhou,Line 14,Lejia Road,B
+China,Guangzhou,Line 14,Lejia Road,C
+China,Guangzhou,Line 14 Express,Lejia Road,B
+China,Guangzhou,Line 14 Express,Lejia Road,C
+China,Guangzhou,Line 9,Liantang,A1
+China,Guangzhou,Line 9,Liantang,A2
+China,Guangzhou,Line 9,Liantang,B
+China,Guangzhou,Line 9,Liantang,C
+China,Guangzhou,Line 5,Liede,A
+China,Guangzhou,Line 5,Liede,B
+China,Guangzhou,Line 5,Liede,C
+China,Guangzhou,Guangfo Line,Lijiao,B
+China,Guangzhou,Guangfo Line,Lijiao,E
+China,Guangzhou,Guangfo Line,Lijiao,F
+China,Guangzhou,Line 3,Lijiao,B
+China,Guangzhou,Line 3,Lijiao,E
+China,Guangzhou,Line 3,Lijiao,F
+China,Guangzhou,Line 3,Linhexi,A
+China,Guangzhou,Line 3,Linhexi,B
+China,Guangzhou,Line 3,Linhexi,C
+China,Guangzhou,Line 3,Linhexi,D
+China,Guangzhou,Line 11,Liuhua,B
+China,Guangzhou,Line 11,Liuhua,D
+China,Guangzhou,Line 6,Longdong,A
+China,Guangzhou,Line 6,Longdong,B
+China,Guangzhou,Line 3,Longgui,A
+China,Guangzhou,Line 3,Longgui,B1
+China,Guangzhou,Line 3,Longgui,B2
+China,Guangzhou,Line 11,Longkouxi,A
+China,Guangzhou,Line 11,Longkouxi,B
+China,Guangzhou,Line 11,Longkouxi,C
+China,Guangzhou,Line 11,Longkouxi,D
+China,Guangzhou,Line 11,Longtan,B
+China,Guangzhou,Line 11,Longtan,C
+China,Guangzhou,Line 11,Longtan,D
+China,Guangzhou,Line 11,Longtan,E
+China,Guangzhou,Line 11,Longtan,F
+China,Guangzhou,Line 18,Longtan,B
+China,Guangzhou,Line 18,Longtan,C
+China,Guangzhou,Line 18,Longtan,D
+China,Guangzhou,Line 18,Longtan,E
+China,Guangzhou,Line 18,Longtan,F
+China,Guangzhou,Guangfo Line,Longxi,A
+China,Guangzhou,Guangfo Line,Longxi,C
+China,Guangzhou,Line 8,Lujiang,D
+China,Guangzhou,Line 6,Luogang,C
+China,Guangzhou,Line 6,Luogang,D
+China,Guangzhou,Line 6,Luogang,E
+China,Guangzhou,Line 6,Luogang,F
+China,Guangzhou,Line 7,Luogang,C
+China,Guangzhou,Line 7,Luogang,D
+China,Guangzhou,Line 7,Luogang,E
+China,Guangzhou,Line 7,Luogang,F
+China,Guangzhou,Line 2,Luoxi,A
+China,Guangzhou,Line 2,Luoxi,C
+China,Guangzhou,Line 9,Ma'anshan Park,C
+China,Guangzhou,Line 9,Ma'anshan Park,D
+China,Guangzhou,Line 14,Mali,B
+China,Guangzhou,Line 1,Martyrs' Park,B1 (停用)
+China,Guangzhou,Line 1,Martyrs' Park,B2 (停用)
+China,Guangzhou,Line 1,Martyrs' Park,C
+China,Guangzhou,Line 1,Martyrs' Park,D
+China,Guangzhou,Line 1,Martyrs' Park,E1(在建)
+China,Guangzhou,Line 1,Martyrs' Park,E2(在建)
+China,Guangzhou,Line 1,Martyrs' Park,E3(待建)
+China,Guangzhou,Line 1,Martyrs' Park,F(在建)
+China,Guangzhou,Line 14,Mawu,C
+China,Guangzhou,Line 14 Express,Mawu,C
+China,Guangzhou,Line 3,Meihuayuan,B
+China,Guangzhou,Line 3,Meihuayuan,D
+China,Guangzhou,Line 5,Miaotou,B1
+China,Guangzhou,Line 5,Miaotou,B2
+China,Guangzhou,Line 5,Miaotou,C
+China,Guangzhou,Line 8,Modiesha,B
+China,Guangzhou,Line 8,Modiesha,C
+China,Guangzhou,Line 8,Modiesha,E1
+China,Guangzhou,Line 8,Modiesha,E2
+China,Guangzhou,Line 8,Modiesha,J1
+China,Guangzhou,Line 8,Modiesha,J2
+China,Guangzhou,Line 18,Modiesha,B
+China,Guangzhou,Line 18,Modiesha,C
+China,Guangzhou,Line 18,Modiesha,E1
+China,Guangzhou,Line 18,Modiesha,E2
+China,Guangzhou,Line 18,Modiesha,J1
+China,Guangzhou,Line 18,Modiesha,J2
+China,Guangzhou,Line 18 Express,Modiesha,B
+China,Guangzhou,Line 18 Express,Modiesha,C
+China,Guangzhou,Line 18 Express,Modiesha,E1
+China,Guangzhou,Line 18 Express,Modiesha,E2
+China,Guangzhou,Line 18 Express,Modiesha,J1
+China,Guangzhou,Line 18 Express,Modiesha,J2
+China,Guangzhou,Line 7,Nancun Wanbo,D
+China,Guangzhou,Line 7,Nancun Wanbo,E1
+China,Guangzhou,Line 7,Nancun Wanbo,E2
+China,Guangzhou,Line 7,Nancun Wanbo,G
+China,Guangzhou,Line 18,Nancun Wanbo,D
+China,Guangzhou,Line 18,Nancun Wanbo,E1
+China,Guangzhou,Line 18,Nancun Wanbo,E2
+China,Guangzhou,Line 18,Nancun Wanbo,G
+China,Guangzhou,Line 18 Express,Nancun Wanbo,D
+China,Guangzhou,Line 18 Express,Nancun Wanbo,E1
+China,Guangzhou,Line 18 Express,Nancun Wanbo,E2
+China,Guangzhou,Line 18 Express,Nancun Wanbo,G
+China,Guangzhou,Line 13,Nangang,B
+China,Guangzhou,Line 13,Nangang,C
+China,Guangzhou,Line 13,Nangang,D
+China,Guangzhou,Line 13,Nangang,E
+China,Guangzhou,Line 13,Nanhai God Temple,
+China,Guangzhou,Line 4,Nanheng,B
+China,Guangzhou,Line 4,Nanheng,C
+China,Guangzhou,Line 4,Nanheng,D
+China,Guangzhou,Line 22,Nanjiao,A1
+China,Guangzhou,Line 22,Nanjiao,A2
+China,Guangzhou,Line 22,Nanjiao,B
+China,Guangzhou,Line 22,Nanjiao,C
+China,Guangzhou,Line 2,Nanpu,B
+China,Guangzhou,Line 2,Nanpu,C
+China,Guangzhou,Line 2,Nanpu,D
+China,Guangzhou,Line 22,Nanpu West,B
+China,Guangzhou,Line 22,Nanpu West,C
+China,Guangzhou,Line 4,Nansha Passenger Port,B
+China,Guangzhou,Line 4,Nansha Passenger Port,C
+China,Guangzhou,Line 4,Nansha Passenger Port,D
+China,Guangzhou,Line 4,Nansha Passenger Port,F
+China,Guangzhou,Guangfo Line,Nanzhou,B
+China,Guangzhou,Guangfo Line,Nanzhou,C1
+China,Guangzhou,Guangfo Line,Nanzhou,C2
+China,Guangzhou,Guangfo Line,Nanzhou,D
+China,Guangzhou,Line 2,Nanzhou,B
+China,Guangzhou,Line 2,Nanzhou,C1
+China,Guangzhou,Line 2,Nanzhou,C2
+China,Guangzhou,Line 2,Nanzhou,D
+China,Guangzhou,Line 5,Ouzhuang,B1
+China,Guangzhou,Line 5,Ouzhuang,B2
+China,Guangzhou,Line 5,Ouzhuang,C
+China,Guangzhou,Line 5,Ouzhuang,D
+China,Guangzhou,Line 5,Ouzhuang,E
+China,Guangzhou,Line 6,Ouzhuang,B1
+China,Guangzhou,Line 6,Ouzhuang,B2
+China,Guangzhou,Line 6,Ouzhuang,C
+China,Guangzhou,Line 6,Ouzhuang,D
+China,Guangzhou,Line 6,Ouzhuang,E
+China,Guangzhou,Line 3,Panyu Square,C
+China,Guangzhou,Line 3,Panyu Square,D
+China,Guangzhou,Line 3,Panyu Square,F
+China,Guangzhou,Line 3,Panyu Square,G1
+China,Guangzhou,Line 3,Panyu Square,H
+China,Guangzhou,Line 18,Panyu Square,C
+China,Guangzhou,Line 18,Panyu Square,D
+China,Guangzhou,Line 18,Panyu Square,F
+China,Guangzhou,Line 18,Panyu Square,G1
+China,Guangzhou,Line 18,Panyu Square,H
+China,Guangzhou,Line 18 Express,Panyu Square,C
+China,Guangzhou,Line 18 Express,Panyu Square,D
+China,Guangzhou,Line 18 Express,Panyu Square,F
+China,Guangzhou,Line 18 Express,Panyu Square,G1
+China,Guangzhou,Line 18 Express,Panyu Square,H
+China,Guangzhou,Line 22,Panyu Square,C
+China,Guangzhou,Line 22,Panyu Square,D
+China,Guangzhou,Line 22,Panyu Square,F
+China,Guangzhou,Line 22,Panyu Square,G1
+China,Guangzhou,Line 22,Panyu Square,H
+China,Guangzhou,Line 8,Pazhou,B
+China,Guangzhou,Line 8,Pazhou,C
+China,Guangzhou,Line 8,Pazhou,D
+China,Guangzhou,Line 8,Pazhou,E
+China,Guangzhou,Line 8,Pazhou,F
+China,Guangzhou,Line 11,Pazhou,B
+China,Guangzhou,Line 11,Pazhou,C
+China,Guangzhou,Line 11,Pazhou,D
+China,Guangzhou,Line 11,Pazhou,E
+China,Guangzhou,Line 11,Pazhou,F
+China,Guangzhou,Line 1,Peasant Movement Institute,C
+China,Guangzhou,Line 1,Peasant Movement Institute,D
+China,Guangzhou,Line 14,Pengbian,C1
+China,Guangzhou,Line 14,Pengbian,C2
+China,Guangzhou,Line 14,Pengbian,D
+China,Guangzhou,Line 14 Express,Pengbian,C1
+China,Guangzhou,Line 14 Express,Pengbian,C2
+China,Guangzhou,Line 14 Express,Pengbian,D
+China,Guangzhou,Line 9,Qingbu,A
+China,Guangzhou,Line 9,Qingbu,C
+China,Guangzhou,Line 9,Qingbu,D
+China,Guangzhou,Line 4,Qingsheng,B
+China,Guangzhou,Line 4,Qingsheng,C
+China,Guangzhou,Line 4,Qingsheng,D
+China,Guangzhou,Line 9,Qingtang,B
+China,Guangzhou,Line 9,Qingtang,C
+China,Guangzhou,Line 9,Qingtang,D
+China,Guangzhou,Line 3,Renhe,B
+China,Guangzhou,Line 3,Renhe,C1
+China,Guangzhou,Line 3,Renhe,C2
+China,Guangzhou,Line 6,Ruyifang,B
+China,Guangzhou,Line 6,Ruyifang,D1
+China,Guangzhou,Line 6,Ruyifang,D2
+China,Guangzhou,Line 6,Ruyifang,E
+China,Guangzhou,Line 11,Ruyifang,B
+China,Guangzhou,Line 11,Ruyifang,D1
+China,Guangzhou,Line 11,Ruyifang,D2
+China,Guangzhou,Line 11,Ruyifang,E
+China,Guangzhou,Line 5,Sanxi,B
+China,Guangzhou,Line 5,Sanxi,C
+China,Guangzhou,Line 2,Sanyuanli,A1
+China,Guangzhou,Line 2,Sanyuanli,A2
+China,Guangzhou,Line 2,Sanyuanli,B
+China,Guangzhou,Line 2,Sanyuanli,C1
+China,Guangzhou,Line 2,Sanyuanli,C2
+China,Guangzhou,Line 2,Sanyuanli,D
+China,Guangzhou,Line 21,Science City,A1
+China,Guangzhou,Line 21,Science City,B1
+China,Guangzhou,Line 21,Science City,C1
+China,Guangzhou,Line 6,Shabei,A1
+China,Guangzhou,Line 6,Shabei,A2
+China,Guangzhou,Guangfo Line,Shachong,B
+China,Guangzhou,Guangfo Line,Shachong,D
+China,Guangzhou,Guangfo Line,Shachong,E
+China,Guangzhou,Line 11,Shachong,B
+China,Guangzhou,Line 11,Shachong,D
+China,Guangzhou,Line 11,Shachong,E
+China,Guangzhou,Line 13,Shacun,C1
+China,Guangzhou,Line 13,Shacun,C2
+China,Guangzhou,Line 13,Shacun,D
+China,Guangzhou,Line 13,Shacun,E
+China,Guangzhou,Line 6,Shahe,B
+China,Guangzhou,Line 6,Shahe,C
+China,Guangzhou,Line 6,Shahe,D1
+China,Guangzhou,Line 6,Shahe,D2
+China,Guangzhou,Line 11,Shahe,B
+China,Guangzhou,Line 11,Shahe,C
+China,Guangzhou,Line 11,Shahe,D1
+China,Guangzhou,Line 11,Shahe,D2
+China,Guangzhou,Line 6,Shaheding,B
+China,Guangzhou,Line 8,Shangbu,C
+China,Guangzhou,Line 8,Shangbu,D
+China,Guangzhou,Line 11,Shangchong,B
+China,Guangzhou,Line 11,Shangchong,D
+China,Guangzhou,Line 21,Shantian,B
+China,Guangzhou,Line 21,Shantian,C
+China,Guangzhou,Line 21,Shantian,D
+China,Guangzhou,Line 18,Shaxi,A1
+China,Guangzhou,Line 18,Shaxi,B
+China,Guangzhou,Line 18,Shaxi,C
+China,Guangzhou,Line 18,Shaxi,D
+China,Guangzhou,Line 18,Shaxi,E1
+China,Guangzhou,Guangfo Line,Shayuan,B
+China,Guangzhou,Guangfo Line,Shayuan,C
+China,Guangzhou,Guangfo Line,Shayuan,D
+China,Guangzhou,Line 8,Shayuan,B
+China,Guangzhou,Line 8,Shayuan,C
+China,Guangzhou,Line 8,Shayuan,D
+China,Guangzhou,Line 14,Shengang,B
+China,Guangzhou,Line 7,Shenjing,A
+China,Guangzhou,Line 7,Shenjing,C
+China,Guangzhou,Line 7,Shenjing,D
+China,Guangzhou,Line 2,Shibi,
+China,Guangzhou,Line 7,Shibi,
+China,Guangzhou,Line 22,Shiguanglu,B
+China,Guangzhou,Line 22,Shiguanglu,C
+China,Guangzhou,Line 8,Shijing,A
+China,Guangzhou,Line 8,Shijing,B
+China,Guangzhou,Line 8,Shijing,C
+China,Guangzhou,Line 8,Shijing,D
+China,Guangzhou,Line 3,Shipaiqiao,B
+China,Guangzhou,Line 3,Shipaiqiao,D
+China,Guangzhou,Line 4,Shiqi,A
+China,Guangzhou,Line 4,Shiqi,B
+China,Guangzhou,Line 3,Shiqiao,B
+China,Guangzhou,Line 3,Shiqiao,C
+China,Guangzhou,Line 3,Shiqiao,D
+China,Guangzhou,Line 3,Shiqinan,B
+China,Guangzhou,Line 3,Shiqinan,C
+China,Guangzhou,Line 3,Shiqinan,D
+China,Guangzhou,Line 8,Shitan,B
+China,Guangzhou,Line 8,Shitan,C
+China,Guangzhou,Line 8,Shitan,D
+China,Guangzhou,Line 11,Shiweitang,C
+China,Guangzhou,Line 11,Shiweitang,D
+China,Guangzhou,Guangfo Line,Shixi,A
+China,Guangzhou,Guangfo Line,Shixi,B
+China,Guangzhou,Guangfo Line,Shixi,D
+China,Guangzhou,Line 13,Shuanggang,
+China,Guangzhou,Line 5,Shuangsha,B
+China,Guangzhou,Line 5,Shuangsha,D
+China,Guangzhou,Line 7,Shuixi,A
+China,Guangzhou,Line 7,Shuixi,B
+China,Guangzhou,Line 7,Shuixi,C
+China,Guangzhou,Line 7,Shuixi,D
+China,Guangzhou,Line 7,Shuixi,E
+China,Guangzhou,Line 7,Shuixi,F
+China,Guangzhou,Line 21,Shuixi,A
+China,Guangzhou,Line 21,Shuixi,B
+China,Guangzhou,Line 21,Shuixi,C
+China,Guangzhou,Line 21,Shuixi,D
+China,Guangzhou,Line 21,Shuixi,E
+China,Guangzhou,Line 21,Shuixi,F
+China,Guangzhou,Line 21 Express,Shuixi,A
+China,Guangzhou,Line 21 Express,Shuixi,B
+China,Guangzhou,Line 21 Express,Shuixi,C
+China,Guangzhou,Line 21 Express,Shuixi,D
+China,Guangzhou,Line 21 Express,Shuixi,E
+China,Guangzhou,Line 21 Express,Shuixi,F
+China,Guangzhou,Line 14,Sino-Singapore Guangzhou Knowledge City,B
+China,Guangzhou,Line 3,South China Normal University,B
+China,Guangzhou,Line 3,South China Normal University,D
+China,Guangzhou,Line 3,South China Normal University,F
+China,Guangzhou,Line 11,South China Normal University,B
+China,Guangzhou,Line 11,South China Normal University,D
+China,Guangzhou,Line 11,South China Normal University,F
+China,Guangzhou,Line 2,Sun Yat-Sen Memorial Hall,C
+China,Guangzhou,Line 2,Sun Yat-Sen Memorial Hall,D1
+China,Guangzhou,Line 2,Sun Yat-Sen Memorial Hall,D2
+China,Guangzhou,Line 8,Sun Yat-sen University,B
+China,Guangzhou,Line 8,Sun Yat-sen University,C1
+China,Guangzhou,Line 8,Sun Yat-sen University,C2
+China,Guangzhou,Line 8,Sun Yat-sen University,D
+China,Guangzhou,Line 10,Sun Yat-sen University South Entrance,B
+China,Guangzhou,Line 6,Suyuan,B
+China,Guangzhou,Line 6,Suyuan,C
+China,Guangzhou,Line 6,Suyuan,D
+China,Guangzhou,Line 21,Suyuan,B
+China,Guangzhou,Line 21,Suyuan,C
+China,Guangzhou,Line 21,Suyuan,D
+China,Guangzhou,Line 21 Express,Suyuan,B
+China,Guangzhou,Line 21 Express,Suyuan,C
+China,Guangzhou,Line 21 Express,Suyuan,D
+China,Guangzhou,Line 14,Taihe,C
+China,Guangzhou,Line 14,Taihe,D
+China,Guangzhou,Line 14,Taiping,B
+China,Guangzhou,Line 5,Tancun,
+China,Guangzhou,Line 12,Tangchong,B
+China,Guangzhou,Line 12,Tangchong,D
+China,Guangzhou,Line 14,Tangcun,B
+China,Guangzhou,Line 14,Tangcun,C1
+China,Guangzhou,Line 21,Tangdong,
+China,Guangzhou,Line 21 Express,Tangdong,
+China,Guangzhou,Line 4,Tangkeng,C
+China,Guangzhou,Line 4,Tangkeng,D
+China,Guangzhou,Line 13,Tangxia,D1
+China,Guangzhou,Line 13,Tangxia,D2
+China,Guangzhou,Line 5,Tanwei,B
+China,Guangzhou,Line 5,Tanwei,C
+China,Guangzhou,Line 5,Tanwei,D
+China,Guangzhou,Line 5,Tanwei,F
+China,Guangzhou,Line 5,Tanwei,G
+China,Guangzhou,Line 5,Tanwei,J
+China,Guangzhou,Line 6,Tanwei,B
+China,Guangzhou,Line 6,Tanwei,C
+China,Guangzhou,Line 6,Tanwei,D
+China,Guangzhou,Line 6,Tanwei,F
+China,Guangzhou,Line 6,Tanwei,G
+China,Guangzhou,Line 6,Tanwei,J
+China,Guangzhou,Line 5,Taojin,B
+China,Guangzhou,Line 5,Taojin,L
+China,Guangzhou,Line 5,Taojin,M
+China,Guangzhou,Line 2,The 2nd Workers' Cultural Palace,
+China,Guangzhou,Line 3,Tianhe Coach Terminal,B
+China,Guangzhou,Line 3,Tianhe Coach Terminal,D
+China,Guangzhou,Line 6,Tianhe Coach Terminal,B
+China,Guangzhou,Line 6,Tianhe Coach Terminal,D
+China,Guangzhou,Line 11,Tianhe Park,B
+China,Guangzhou,Line 11,Tianhe Park,C
+China,Guangzhou,Line 11,Tianhe Park,D
+China,Guangzhou,Line 11,Tianhe Park,E1
+China,Guangzhou,Line 11,Tianhe Park,F
+China,Guangzhou,Line 13,Tianhe Park,B
+China,Guangzhou,Line 13,Tianhe Park,C
+China,Guangzhou,Line 13,Tianhe Park,D
+China,Guangzhou,Line 13,Tianhe Park,E1
+China,Guangzhou,Line 13,Tianhe Park,F
+China,Guangzhou,Line 21,Tianhe Park,B
+China,Guangzhou,Line 21,Tianhe Park,C
+China,Guangzhou,Line 21,Tianhe Park,D
+China,Guangzhou,Line 21,Tianhe Park,E1
+China,Guangzhou,Line 21,Tianhe Park,F
+China,Guangzhou,Line 21 Express,Tianhe Park,B
+China,Guangzhou,Line 21 Express,Tianhe Park,C
+China,Guangzhou,Line 21 Express,Tianhe Park,D
+China,Guangzhou,Line 21 Express,Tianhe Park,E1
+China,Guangzhou,Line 21 Express,Tianhe Park,F
+China,Guangzhou,Line 21,Tianhe Smart City,B
+China,Guangzhou,Line 21,Tianhe Smart City,D
+China,Guangzhou,Line 21 Express,Tianhe Smart City,B
+China,Guangzhou,Line 21 Express,Tianhe Smart City,D
+China,Guangzhou,Line 1,Tianhe Sports Center,B
+China,Guangzhou,Line 1,Tianhe Sports Center,D1
+China,Guangzhou,Line 1,Tianhe Sports Center,D2
+China,Guangzhou,Line 13,Tianhe Zhucun,B
+China,Guangzhou,Line 6,Tianpingjia,B
+China,Guangzhou,Line 8,Tinggang,B
+China,Guangzhou,Line 8,Tinggang,C
+China,Guangzhou,Line 8,Tinggang,D
+China,Guangzhou,Line 1,Tiyu Xilu,A
+China,Guangzhou,Line 1,Tiyu Xilu,B
+China,Guangzhou,Line 1,Tiyu Xilu,C
+China,Guangzhou,Line 1,Tiyu Xilu,D
+China,Guangzhou,Line 1,Tiyu Xilu,E
+China,Guangzhou,Line 1,Tiyu Xilu,G
+China,Guangzhou,Line 1,Tiyu Xilu,H
+China,Guangzhou,Line 3,Tiyu Xilu,A
+China,Guangzhou,Line 3,Tiyu Xilu,B
+China,Guangzhou,Line 3,Tiyu Xilu,C
+China,Guangzhou,Line 3,Tiyu Xilu,D
+China,Guangzhou,Line 3,Tiyu Xilu,E
+China,Guangzhou,Line 3,Tiyu Xilu,G
+China,Guangzhou,Line 3,Tiyu Xilu,H
+China,Guangzhou,Line 8,Tongde,A
+China,Guangzhou,Line 8,Tongde,B
+China,Guangzhou,Line 8,Tongde,C
+China,Guangzhou,Line 8,Tongfuxi,A
+China,Guangzhou,Line 8,Tongfuxi,B
+China,Guangzhou,Line 8,Tongfuxi,C
+China,Guangzhou,Line 8,Tongfuxi,D
+China,Guangzhou,Line 3,Tonghe,A
+China,Guangzhou,Line 3,Tonghe,C
+China,Guangzhou,Line 3,Tonghe,D
+China,Guangzhou,Line 6,Tuanyida Square,B
+China,Guangzhou,Line 14,Wangcun,B
+China,Guangzhou,Line 18,Wanqingsha,B
+China,Guangzhou,Line 18,Wanqingsha,C
+China,Guangzhou,Line 18,Wanqingsha,D
+China,Guangzhou,Line 18 Express,Wanqingsha,B
+China,Guangzhou,Line 18 Express,Wanqingsha,C
+China,Guangzhou,Line 18 Express,Wanqingsha,D
+China,Guangzhou,Line 4,Wanshengwei,B
+China,Guangzhou,Line 4,Wanshengwei,C
+China,Guangzhou,Line 4,Wanshengwei,D
+China,Guangzhou,Line 8,Wanshengwei,B
+China,Guangzhou,Line 8,Wanshengwei,C
+China,Guangzhou,Line 8,Wanshengwei,D
+China,Guangzhou,Line 5,Wenchong,A
+China,Guangzhou,Line 5,Wenchong,B
+China,Guangzhou,Line 5,Wenchong,D
+China,Guangzhou,Line 10,Wufeng,A
+China,Guangzhou,Line 10,Wufeng,B
+China,Guangzhou,Line 10,Wufeng,D
+China,Guangzhou,Line 11,Wufeng,A
+China,Guangzhou,Line 11,Wufeng,B
+China,Guangzhou,Line 11,Wufeng,D
+China,Guangzhou,Line 3,Wushan,B1
+China,Guangzhou,Line 3,Wushan,C
+China,Guangzhou,Line 5,Wuyangcun,B
+China,Guangzhou,Line 5,Wuyangcun,D
+China,Guangzhou,Line 10,Wuyangcun,B
+China,Guangzhou,Line 10,Wuyangcun,D
+China,Guangzhou,Line 5,Xiagang,B1
+China,Guangzhou,Line 5,Xiagang,B2
+China,Guangzhou,Line 5,Xiagang,C
+China,Guangzhou,Line 3,Xiajiao,B
+China,Guangzhou,Line 14,Xialiang,B
+China,Guangzhou,Line 14,Xialiang,C
+China,Guangzhou,Line 14,Xialiang,D
+China,Guangzhou,Line 18,Xiancun,B
+China,Guangzhou,Line 18,Xiancun,G
+China,Guangzhou,Line 18 Express,Xiancun,B
+China,Guangzhou,Line 18 Express,Xiancun,G
+China,Guangzhou,Line 6,Xiangang,B
+China,Guangzhou,Line 6,Xiangang,C
+China,Guangzhou,Line 6,Xiangang,D
+China,Guangzhou,Line 6,Xiangxue,B1
+China,Guangzhou,Line 6,Xiangxue,F
+China,Guangzhou,Line 2,Xiao-gang,B
+China,Guangzhou,Line 5,Xiaobei,C
+China,Guangzhou,Line 5,Xiaobei,D
+China,Guangzhou,Line 8,Xiaogang,C
+China,Guangzhou,Line 8,Xiaogang,D
+China,Guangzhou,Line 8,Xiaoping,B
+China,Guangzhou,Line 8,Xiaoping,C
+China,Guangzhou,Line 5,Xiayuan,B
+China,Guangzhou,Line 5,Xiayuan,C
+China,Guangzhou,Line 5,Xiayuan,D
+China,Guangzhou,Line 13,Xiayuan,B
+China,Guangzhou,Line 13,Xiayuan,C
+China,Guangzhou,Line 13,Xiayuan,D
+China,Guangzhou,Line 5,Xichang,E
+China,Guangzhou,Line 5,Xichang,F
+China,Guangzhou,Line 5,Xicun,A
+China,Guangzhou,Line 5,Xicun,B
+China,Guangzhou,Line 5,Xicun,D
+China,Guangzhou,Line 8,Xicun,A
+China,Guangzhou,Line 8,Xicun,B
+China,Guangzhou,Line 8,Xicun,D
+China,Guangzhou,Line 7,Xiecun,
+China,Guangzhou,Guangfo Line,Xilang,B
+China,Guangzhou,Guangfo Line,Xilang,C
+China,Guangzhou,Guangfo Line,Xilang,D
+China,Guangzhou,Guangfo Line,Xilang,E
+China,Guangzhou,Guangfo Line,Xilang,J
+China,Guangzhou,Guangfo Line,Xilang,K
+China,Guangzhou,Line 1,Xilang,B
+China,Guangzhou,Line 1,Xilang,C
+China,Guangzhou,Line 1,Xilang,D
+China,Guangzhou,Line 1,Xilang,E
+China,Guangzhou,Line 1,Xilang,J
+China,Guangzhou,Line 1,Xilang,K
+China,Guangzhou,Line 10,Xilang,B
+China,Guangzhou,Line 10,Xilang,C
+China,Guangzhou,Line 10,Xilang,D
+China,Guangzhou,Line 10,Xilang,E
+China,Guangzhou,Line 10,Xilang,J
+China,Guangzhou,Line 10,Xilang,K
+China,Guangzhou,Line 22,Xilang,B
+China,Guangzhou,Line 22,Xilang,C
+China,Guangzhou,Line 22,Xilang,D
+China,Guangzhou,Line 22,Xilang,E
+China,Guangzhou,Line 22,Xilang,J
+China,Guangzhou,Line 22,Xilang,K
+China,Guangzhou,Line 1,Ximenkou,A
+China,Guangzhou,Line 1,Ximenkou,B
+China,Guangzhou,Line 1,Ximenkou,C
+China,Guangzhou,Line 1,Ximenkou,D
+China,Guangzhou,Line 8,Xingangdong,F
+China,Guangzhou,Line 14,Xinhe,A
+China,Guangzhou,Line 14,Xinhe,B
+China,Guangzhou,Line 14,Xinhe,C
+China,Guangzhou,Line 14 Express,Xinhe,A
+China,Guangzhou,Line 14 Express,Xinhe,B
+China,Guangzhou,Line 14 Express,Xinhe,C
+China,Guangzhou,Line 14,Xinnan,A1
+China,Guangzhou,Line 14,Xinnan,A2
+China,Guangzhou,Line 14,Xinnan,B
+China,Guangzhou,Line 14,Xinnan,C
+China,Guangzhou,Line 13,Xinsha,C
+China,Guangzhou,Line 13,Xinsha,D
+China,Guangzhou,Line 12,Xinshixu,A
+China,Guangzhou,Line 12,Xinshixu,B
+China,Guangzhou,Line 14,Xinshixu,A
+China,Guangzhou,Line 14,Xinshixu,B
+China,Guangzhou,Line 14 Express,Xinshixu,A
+China,Guangzhou,Line 14 Express,Xinshixu,B
+China,Guangzhou,Line 13,Xintang,C
+China,Guangzhou,Line 13,Xintang,D2
+China,Guangzhou,Line 13,Xintang,E
+China,Guangzhou,Line 4,Xinzao,A1
+China,Guangzhou,Line 4,Xinzao,A2
+China,Guangzhou,Line 4,Xinzao,B2
+China,Guangzhou,Line 12,Xizhou,A1
+China,Guangzhou,Line 12,Xizhou,A2
+China,Guangzhou,Line 12,Xizhou,B
+China,Guangzhou,Line 12,Xizhou,D
+China,Guangzhou,Line 12,Xizhou,E
+China,Guangzhou,Line 6,Xunfenggang,B
+China,Guangzhou,Line 6,Xunfenggang,C
+China,Guangzhou,Line 6,Xunfenggang,D1
+China,Guangzhou,Line 6,Xunfenggang,D2
+China,Guangzhou,Line 6,Xunfenggang,H
+China,Guangzhou,Line 12,Xunfenggang,B
+China,Guangzhou,Line 12,Xunfenggang,C
+China,Guangzhou,Line 12,Xunfenggang,D1
+China,Guangzhou,Line 12,Xunfenggang,D2
+China,Guangzhou,Line 12,Xunfenggang,H
+China,Guangzhou,Line 12,Xunfenggang North,B2
+China,Guangzhou,Line 12,Xunfenggang North,C
+China,Guangzhou,Guangfo Line,Yangang,B
+China,Guangzhou,Guangfo Line,Yangang,D
+China,Guangzhou,Guangfo Line,Yangang,F
+China,Guangzhou,Guangfo Line,Yangang,H
+China,Guangzhou,Line 11,Yangang,B
+China,Guangzhou,Line 11,Yangang,D
+China,Guangzhou,Line 11,Yangang,F
+China,Guangzhou,Line 11,Yangang,H
+China,Guangzhou,Line 1,Yangji,B
+China,Guangzhou,Line 1,Yangji,C
+China,Guangzhou,Line 1,Yangji,D
+China,Guangzhou,Line 1,Yangji,E1
+China,Guangzhou,Line 1,Yangji,E2
+China,Guangzhou,Line 1,Yangji,F
+China,Guangzhou,Line 5,Yangji,B
+China,Guangzhou,Line 5,Yangji,C
+China,Guangzhou,Line 5,Yangji,D
+China,Guangzhou,Line 5,Yangji,E1
+China,Guangzhou,Line 5,Yangji,E2
+China,Guangzhou,Line 5,Yangji,F
+China,Guangzhou,Line 10,Yangji East,B
+China,Guangzhou,Line 10,Yangji East,C1
+China,Guangzhou,Line 10,Yangji East,C2
+China,Guangzhou,Line 7,Yanshan,B
+China,Guangzhou,Line 7,Yanshan,C
+China,Guangzhou,Line 7,Yanshan,D
+China,Guangzhou,Line 3,Yantang,B
+China,Guangzhou,Line 3,Yantang,C
+China,Guangzhou,Line 6,Yantang,B
+China,Guangzhou,Line 6,Yantang,C
+China,Guangzhou,Line 6,Yide Lu,A
+China,Guangzhou,Line 6,Yide Lu,B
+China,Guangzhou,Line 11,Yijing Road,C
+China,Guangzhou,Line 3,Yongtai,B1
+China,Guangzhou,Line 3,Yongtai,B2
+China,Guangzhou,Line 5,Yuancun,B
+China,Guangzhou,Line 5,Yuancun,F
+China,Guangzhou,Line 11,Yuancun,B
+China,Guangzhou,Line 11,Yuancun,F
+China,Guangzhou,Line 7,Yuangang,B
+China,Guangzhou,Line 7,Yuangang,C
+China,Guangzhou,Line 2,Yuexiu Park,B1
+China,Guangzhou,Line 2,Yuexiu Park,B2
+China,Guangzhou,Line 2,Yuexiu Park,C
+China,Guangzhou,Line 2,Yuexiu Park,D2
+China,Guangzhou,Line 7,Yufengwei,A
+China,Guangzhou,Line 7,Yufengwei,B
+China,Guangzhou,Line 7,Yufengwei,C
+China,Guangzhou,Line 7,Yufengwei,D
+China,Guangzhou,Line 13,Yufengwei,A
+China,Guangzhou,Line 13,Yufengwei,B
+China,Guangzhou,Line 13,Yufengwei,C
+China,Guangzhou,Line 13,Yufengwei,D
+China,Guangzhou,Line 11,Yuntai Garden,C1
+China,Guangzhou,Line 11,Yuntai Garden,C2
+China,Guangzhou,Line 14,Yunxiao Road,B
+China,Guangzhou,Line 14 Express,Yunxiao Road,B
+China,Guangzhou,Line 5,Yuzhu,A
+China,Guangzhou,Line 5,Yuzhu,B
+China,Guangzhou,Line 5,Yuzhu,C
+China,Guangzhou,Line 5,Yuzhu,D
+China,Guangzhou,Line 13,Yuzhu,A
+China,Guangzhou,Line 13,Yuzhu,B
+China,Guangzhou,Line 13,Yuzhu,C
+China,Guangzhou,Line 13,Yuzhu,D
+China,Guangzhou,Line 21,Zengcheng Square,B
+China,Guangzhou,Line 21,Zengcheng Square,F
+China,Guangzhou,Line 21 Express,Zengcheng Square,B
+China,Guangzhou,Line 21 Express,Zengcheng Square,F
+China,Guangzhou,Line 14,Zhenlong,J
+China,Guangzhou,Line 21,Zhenlong,J
+China,Guangzhou,Line 21 Express,Zhenlong,J
+China,Guangzhou,Line 14,Zhenlongbei,A
+China,Guangzhou,Line 14,Zhenlongbei,C
+China,Guangzhou,Line 14,Zhenlongbei,D
+China,Guangzhou,Line 21,Zhenlongxi,A
+China,Guangzhou,Line 21,Zhenlongxi,B
+China,Guangzhou,Line 21,Zhenlongxi,D
+China,Guangzhou,Line 7,Zhongcun,A1
+China,Guangzhou,Line 7,Zhongcun,A2
+China,Guangzhou,Line 7,Zhongcun,C1
+China,Guangzhou,Line 7,Zhongcun,C2
+China,Guangzhou,Line 21,Zhonggang,B
+China,Guangzhou,Line 21,Zhonggang,C
+China,Guangzhou,Line 21,Zhonggang,D
+China,Guangzhou,Line 14,Zhongluotan,B1
+China,Guangzhou,Line 14,Zhongluotan,B2
+China,Guangzhou,Line 5,Zhongshanba,D
+China,Guangzhou,Line 5,Zhongshanba,E
+China,Guangzhou,Line 5,Zhongshanba,F
+China,Guangzhou,Line 11,Zhongshanba,D
+China,Guangzhou,Line 11,Zhongshanba,E
+China,Guangzhou,Line 11,Zhongshanba,F
+China,Guangzhou,Line 21,Zhongxin,A
+China,Guangzhou,Line 21,Zhongxin,C
+China,Guangzhou,Line 21,Zhongxin,D
+China,Guangzhou,Line 21,Zhucun,A
+China,Guangzhou,Line 21,Zhucun,B
+China,Guangzhou,Line 21,Zhucun,D
+China,Guangzhou,Line 3,Zhujiang New Town,A1
+China,Guangzhou,Line 3,Zhujiang New Town,A2
+China,Guangzhou,Line 3,Zhujiang New Town,B1
+China,Guangzhou,Line 3,Zhujiang New Town,B2
+China,Guangzhou,Line 3,Zhujiang New Town,C
+China,Guangzhou,Line 3,Zhujiang New Town,D
+China,Guangzhou,Line 5,Zhujiang New Town,A1
+China,Guangzhou,Line 5,Zhujiang New Town,A2
+China,Guangzhou,Line 5,Zhujiang New Town,B1
+China,Guangzhou,Line 5,Zhujiang New Town,B2
+China,Guangzhou,Line 5,Zhujiang New Town,C
+China,Guangzhou,Line 5,Zhujiang New Town,D
+China,Guangzhou,Line 14,Zhuliao,B
+China,Guangzhou,Line 14,Zhuliao,C
+China,Guangzhou,Line 14 Express,Zhuliao,B
+China,Guangzhou,Line 14 Express,Zhuliao,C
+China,Guangzhou,Line 11,Ziyuangang,B
+China,Guangzhou,Line 11,Ziyuangang,C
+China,Guangzhou,Line 5,Zoo,B
+China,Guangzhou,Line 5,Zoo,C
+China,Guangzhou,Line 21,神舟路,A
+China,Guangzhou,Line 21,神舟路,B
+China,Guangzhou,Line 21 Express,神舟路,A
+China,Guangzhou,Line 21 Express,神舟路,B
+China,Guangzhou,Line 21,金坑,A
+China,Guangzhou,Line 21,金坑,B

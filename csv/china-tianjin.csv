@@ -1,0 +1,539 @@
+Country,City,Line,Station,Exit
+China,Tianjin,Line 1,Anshandao,
+China,Tianjin,Line 6,Anshanxidao,B
+China,Tianjin,Line 6,Anshanxidao,C
+China,Tianjin,Line 6,Anshanxidao,F
+China,Tianjin,Line 8,Anshanxidao,B
+China,Tianjin,Line 8,Anshanxidao,C
+China,Tianjin,Line 8,Anshanxidao,F
+China,Tianjin,Line 4,Baimiao,
+China,Tianjin,Line 4,Beicang,
+China,Tianjin,Line 5,Beichendao,
+China,Tianjin,Line 5,Beichenkejiyuanbei,
+China,Tianjin,Z4,Beitang,C
+China,Tianjin,Z4,Beitang,D
+China,Tianjin,Line 4,Beiyangqiao,C
+China,Tianjin,Line 6,Beiyunhe,B2
+China,Tianjin,Line 6,Beiyunhe,D3
+China,Tianjin,Line 3,Beizhan,
+China,Tianjin,Line 6,Beizhan,
+China,Tianjin,Line 6,Beizhulin,A
+China,Tianjin,Line 6,Beizhulin,C
+China,Tianjin,Line 1,Benxilu,
+China,Tianjin,Line 2,Bianxing,
+China,Tianjin,Line 2,Binhai International Airport,
+China,Tianjin,Line 1,Caijingdaxue,B
+China,Tianjin,Line 10,Caijingdaxue,B
+China,Tianjin,Line 2,Caozhuang,
+China,Tianjin,Line 4,Chailou,
+China,Tianjin,Line 2,Changhong­gongyuan,
+China,Tianjin,Line 6,Changhong­gongyuan,
+China,Tianjin,Line 5,Changlinglu,A1
+China,Tianjin,Line 5,Changlinglu,A2
+China,Tianjin,Line 5,Changlinglu,B
+China,Tianjin,Line 5,Changlinglu,F
+China,Tianjin,Line 10,Changlinglu,A1
+China,Tianjin,Line 10,Changlinglu,A2
+China,Tianjin,Line 10,Changlinglu,B
+China,Tianjin,Line 10,Changlinglu,F
+China,Tianjin,Line 8,Changtaihedong,B
+China,Tianjin,Line 8,Chengdudao,B
+China,Tianjin,Line 4,Chenglindao,B
+China,Tianjin,Line 5,Chenglindao,B
+China,Tianjin,Line 11,Chentang,
+China,Tianjin,Line 1,Chentangzhuang,B
+China,Tianjin,Line 10,Chunhailu,D
+China,Tianjin,Line 9,Convention and Exhibition Center,
+China,Tianjin,Line 2,Cuifuxincun,
+China,Tianjin,Line 6,Dabizhuang,
+China,Tianjin,Line 5,Danhebeidao,
+China,Tianjin,Line 9,Dawangzhuang,B
+China,Tianjin,Line 3,Daxuecheng,
+China,Tianjin,Line 2,Dengzhoulu,
+China,Tianjin,Line 4,Dengzhounanlu,A2
+China,Tianjin,Line 4,Dengzhounanlu,C1
+China,Tianjin,Line 1,Donggulu,A
+China,Tianjin,Line 1,Donggulu,C
+China,Tianjin,Line 9,Donghailu,
+China,Tianjin,Line 11,Dongjiangdao,
+China,Tianjin,Line 11,Dongliliujinglu,
+China,Tianjin,Line 11,Donglisanjinglu,
+China,Tianjin,Line 11,Dongliwentizhongxin,
+China,Tianjin,Line 11,Dongliyijinglu,A
+China,Tianjin,Line 11,Dongliyijinglu,B
+China,Tianjin,Line 11,Dongliyijinglu,C
+China,Tianjin,Line 2,Dongnanjiao,
+China,Tianjin,Line 4,Dongnanjiao,
+China,Tianjin,Line 6,Dongtinglu,A
+China,Tianjin,Line 6,Dongtinglu,C
+China,Tianjin,Line 9,Dongxinglu,
+China,Tianjin,Line 9,Erhaoqiao,
+China,Tianjin,Line 1,Erweilu,
+China,Tianjin,Line 10,Fangshandao,
+China,Tianjin,Line 3,Fengchanhe,
+China,Tianjin,Line 7,Fu'an Street,
+China,Tianjin,Line 8,Fujianglu,C
+China,Tianjin,Line 6,Fuxinglu,
+China,Tianjin,Line 1,Fuxingmen,
+China,Tianjin,Line 9,Gangguangongsi,B
+China,Tianjin,Line 9,Gangguangongsi,C
+China,Tianjin,Line 9,Gangguangongsi,D
+China,Tianjin,Line 3,Gaoxinqu,
+China,Tianjin,Line 1,Gaozhuangzi,
+China,Tianjin,Line 2,Guangkai­simalu,
+China,Tianjin,Line 2,Gulou,B
+China,Tianjin,Line 7,Gulou,B
+China,Tianjin,Line 1,Guojiahuizhanzhongxin,B
+China,Tianjin,Line 1,Guojiahuizhanzhongxin,C
+China,Tianjin,Line 1,Guojiahuizhanzhongxin,D
+China,Tianjin,Line 1,Guojiahuizhanzhongxin,E
+China,Tianjin,Line 1,Guoruilu,A
+China,Tianjin,Line 1,Guoruilu,C
+China,Tianjin,Line 2,Guoshanlu,
+China,Tianjin,Line 4,Guoyuannandao,
+China,Tianjin,Line 1,Haiguangsi,B
+China,Tianjin,Line 1,Haiguangsi,C
+China,Tianjin,Line 7,Haiguangsi,B
+China,Tianjin,Line 7,Haiguangsi,C
+China,Tianjin,Line 11,Haihedonglu,
+China,Tianjin,Line 8,Haihejiaoyuyuanqu,C1
+China,Tianjin,Line 8,Haihejiaoyuyuanqu,C2
+China,Tianjin,Line 8,Haihejiaoyuyuanqu,D
+China,Tianjin,Line 4,Hangshuanglu,
+China,Tianjin,Line 8,Heihuinanlu,B1
+China,Tianjin,Line 8,Heihuinanlu,B2
+China,Tianjin,Line 8,Heihuinanlu,D
+China,Tianjin,Line 3,Hepinglu,
+China,Tianjin,Line 4,Hepinglu,
+China,Tianjin,Line 1,Honghuli,A
+China,Tianjin,Line 1,Honghuli,B
+China,Tianjin,Line 1,Honghuli,C
+China,Tianjin,Line 1,Honghuli,D
+China,Tianjin,Line 1,Hongnihedong,
+China,Tianjin,Line 3,Hongqinanlu,
+China,Tianjin,Line 6,Hongqinanlu,
+China,Tianjin,Line 3,Huabeijituan,
+China,Tianjin,Line 5,Huaihedao,B
+China,Tianjin,Line 5,Huaihedao,C
+China,Tianjin,Line 10,Huanyudao,
+China,Tianjin,Line 11,Huanyudao,
+China,Tianjin,Line 1,Huashanli,B
+China,Tianjin,Line 1,Huashanli,C
+China,Tianjin,Line 1,Huashanli,D
+China,Tianjin,Line 3,Huayuan,
+China,Tianjin,Line 9,Hujiayuan,
+China,Tianjin,Line 5,Jianchangdao,
+China,Tianjin,Line 2,Jianguodaoyifengqu,B
+China,Tianjin,Line 10,Jiangwanerzhilu,A1
+China,Tianjin,Line 10,Jiangwanerzhilu,A2
+China,Tianjin,Line 10,Jiangwanerzhilu,C1
+China,Tianjin,Line 10,Jiangwanerzhilu,C2
+China,Tianjin,Line 10,Jiangwanerzhilu,D1
+China,Tianjin,Line 10,Jiangwanerzhilu,D2
+China,Tianjin,Line 6,Jianshanlu,
+China,Tianjin,Line 1,Jiayuanli,
+China,Tianjin,Line 6,Jiefangnanlu,
+China,Tianjin,Line 2,Jieyuanxidao,
+China,Tianjin,Line 8,Jinghedao,A1
+China,Tianjin,Line 8,Jinghedao,A2
+China,Tianjin,Line 8,Jinghedao,B
+China,Tianjin,Line 8,Jinghedao,C
+China,Tianjin,Jinjing line,Jinghuadongdao,
+China,Tianjin,Line 5,Jinghuadongdao,
+China,Tianjin,Line 2,Jingjianglu,C
+China,Tianjin,Line 2,Jingjianglu,D
+China,Tianjin,Line 5,Jingjianglu,C
+China,Tianjin,Line 5,Jingjianglu,D
+China,Tianjin,Line 8,Jinglidao Station,B
+China,Tianjin,Line 8,Jinglidao Station,C
+China,Tianjin,Jinjing line,Jingwu,
+China,Tianjin,Line 4,Jinjie,
+China,Tianjin,Line 10,Jinmaochanyeyuan,
+China,Tianjin,Line 3,Jinshiqiao,
+China,Tianjin,Line 5,Jintanglu,
+China,Tianjin,Line 3,Jinwan­'guangchang,
+China,Tianjin,Line 5,Jinzhonghedajie,B
+China,Tianjin,Line 6,Jinzhonghedajie,B
+China,Tianjin,Line 6,Jinzhongjie,A
+China,Tianjin,Line 6,Jinzhongjie,B
+China,Tianjin,Line 6,Jinzhongjie,C
+China,Tianjin,Line 6,Jinzhongjie,D
+China,Tianjin,Line 9,Junliangcheng,
+China,Tianjin,Line 2,Konggangjingjiqu,B
+China,Tianjin,Line 4,Langyuan,B
+China,Tianjin,Line 4,Langyuan,C
+China,Tianjin,Line 8,Lanpinglu,B
+China,Tianjin,Line 8,Lanpinglu,C
+China,Tianjin,Line 10,Laoshandao,
+China,Tianjin,Line 8,Leshandao,
+China,Tianjin,Line 6,Leyuandao,
+China,Tianjin,Line 5,Liaohebeidao,
+China,Tianjin,Line 7,Lijiangdao,B
+China,Tianjin,Line 7,Lijiangdao,C
+China,Tianjin,Line 7,Lijiangdao,E
+China,Tianjin,Line 10,Lijiangdao,B
+China,Tianjin,Line 10,Lijiangdao,C
+China,Tianjin,Line 10,Lijiangdao,E
+China,Tianjin,Line 1,Lilou,
+China,Tianjin,Line 5,Lingbinlu,
+China,Tianjin,Line 5,Liqizhuangnan,
+China,Tianjin,Line 8,Lishuidao,E
+China,Tianjin,Line 8,Lishuidao,G
+China,Tianjin,Line 11,Lishuidao,E
+China,Tianjin,Line 11,Lishuidao,G
+China,Tianjin,Line 10,Liulinlu,
+China,Tianjin,Line 4,Liutan,
+China,Tianjin,Line 4,Liuweilu,A
+China,Tianjin,Line 4,Liuweilu,B
+China,Tianjin,Line 4,Liuweilu,C
+China,Tianjin,Line 4,Liuweilu,D
+China,Tianjin,Line 1,Liuyuan,
+China,Tianjin,Line 10,Longhandao,
+China,Tianjin,Line 6,Lushui Avenue,B
+China,Tianjin,Line 6,Lushui Avenue,C
+China,Tianjin,Line 6,Lushui Avenue,D
+China,Tianjin,Line 6,Lushui Avenue,F
+China,Tianjin,Line 8,Lushui Avenue,B
+China,Tianjin,Line 8,Lushui Avenue,C
+China,Tianjin,Line 8,Lushui Avenue,D
+China,Tianjin,Line 8,Lushui Avenue,F
+China,Tianjin,Line 8,Lüshuigongyuan,D
+China,Tianjin,Line 8,Machangdao,B
+China,Tianjin,Line 10,Magangchang,
+China,Tianjin,Line 6,Meijiangdao,C
+China,Tianjin,Line 8,Meijiangdaodong,C
+China,Tianjin,Line 6,Meijianggongyuan,C
+China,Tianjin,Line 6,Meijianggongyuan,D
+China,Tianjin,Line 6,Meijianghuizhanzhongxin,B
+China,Tianjin,Line 6,Meijianghuizhanzhongxin,C
+China,Tianjin,Line 6,Meijianghuizhanzhongxin,D
+China,Tianjin,Line 6,Meilin Road,B
+China,Tianjin,Line 6,Meilin Road,C
+China,Tianjin,Line 4,Minhangdaxue,
+China,Tianjin,Line 6,Minquanmen,
+China,Tianjin,Line 4,Nancang,
+China,Tianjin,Line 6,Nancuiping,B
+China,Tianjin,Line 6,Nancuiping,D
+China,Tianjin,Line 8,Nanfenglu,D
+China,Tianjin,Line 6,Nanhezhuang,
+China,Tianjin,Line 7,Nankaidaxuebalitai,C1
+China,Tianjin,Line 7,Nankaidaxuebalitai,C2
+China,Tianjin,Line 11,Nankaidaxuebalitai,C1
+China,Tianjin,Line 11,Nankaidaxuebalitai,C2
+China,Tianjin,Line 8,Nankaidaxuejinnanxiaoqu,C
+China,Tianjin,Line 1,Nanlou,B
+China,Tianjin,Line 1,Nanlou,C（未开放）
+China,Tianjin,Line 1,Nanlou,D
+China,Tianjin,Line 8,Nanniwanlu,C
+China,Tianjin,Line 8,Nanniwanlu,D
+China,Tianjin,Line 6,Nansunzhuang,
+China,Tianjin,Line 3,Nanzhan,
+China,Tianjin,Line 8,Nanzhuqiao,B
+China,Tianjin,Line 8,Nanzhuqiao,C
+China,Tianjin,Line 8,Nanzhuqiao,D
+China,Tianjin,Line 8,Nanzhuqiao,E
+China,Tianjin,Line 10,Nanzhuqiao,B
+China,Tianjin,Line 10,Nanzhuqiao,C
+China,Tianjin,Line 10,Nanzhuqiao,D
+China,Tianjin,Line 10,Nanzhuqiao,E
+China,Tianjin,Line 11,Neijianglu,
+China,Tianjin,Line 1,Qinjiandao,
+China,Tianjin,Line 8,Renmingongyuan,B
+China,Tianjin,Line 8,Renmingongyuan,C
+China,Tianjin,Line 8,Renmingongyuan,D
+China,Tianjin,Line 6,Renminyiyuan,
+China,Tianjin,Line 1,Ruijingxinyuan,B
+China,Tianjin,Line 7,Saidalu,
+China,Tianjin,Line 4,Shaliunanlu,
+China,Tianjin,Line 10,Shaliunanlu,
+China,Tianjin,Line 9,Shiminguangchang,A1
+China,Tianjin,Line 9,Shiminguangchang,A2
+China,Tianjin,Line 9,Shiminguangchang,A3
+China,Tianjin,Line 9,Shiminguangchang,A4
+China,Tianjin,Line 9,Shiminguangchang,A5
+China,Tianjin,Line 9,Shiminguangchang,B1
+China,Tianjin,Line 9,Shiminguangchang,B2
+China,Tianjin,Line 9,Shiminguangchang,B3
+China,Tianjin,Line 9,Shiminguangchang,B4
+China,Tianjin,Line 9,Shiyijinglu,
+China,Tianjin,Line 8,Shuangjiang,C
+China,Tianjin,Line 8,Shuangjiang,D
+China,Tianjin,Line 4,Shuangjie,
+China,Tianjin,Line 1,Shuanglin,
+China,Tianjin,Line 1,Shuangqiaohe,C
+China,Tianjin,Line 1,Shuangqiaohe,D
+China,Tianjin,Line 6,Shuishanggongyuandonglu,
+China,Tianjin,Line 11,Shuishanggongyuanxilu,B
+China,Tianjin,Line 11,Shuishanggongyuanxilu,D
+China,Tianjin,Line 2,Shunchiqiao,B1
+China,Tianjin,Line 2,Shunchiqiao,B2
+China,Tianjin,Line 5,Siyuanlu,
+China,Tianjin,Line 4,Taichanglu,
+China,Tianjin,Line 9,Taida,
+China,Tianjin,Line 9,Taihulu,
+China,Tianjin,Line 9,Tanggu,
+China,Tianjin,Line 2,Tianjin Station,2
+China,Tianjin,Line 2,Tianjin Station,4
+China,Tianjin,Line 2,Tianjin Station,5
+China,Tianjin,Line 2,Tianjin Station,6
+China,Tianjin,Line 2,Tianjin Station,7
+China,Tianjin,Line 2,Tianjin Station,8
+China,Tianjin,Line 2,Tianjin Station,9
+China,Tianjin,Line 2,Tianjin Station,10
+China,Tianjin,Line 3,Tianjin Station,2
+China,Tianjin,Line 3,Tianjin Station,4
+China,Tianjin,Line 3,Tianjin Station,5
+China,Tianjin,Line 3,Tianjin Station,6
+China,Tianjin,Line 3,Tianjin Station,7
+China,Tianjin,Line 3,Tianjin Station,8
+China,Tianjin,Line 3,Tianjin Station,9
+China,Tianjin,Line 3,Tianjin Station,10
+China,Tianjin,Line 9,Tianjin Station,2
+China,Tianjin,Line 9,Tianjin Station,4
+China,Tianjin,Line 9,Tianjin Station,5
+China,Tianjin,Line 9,Tianjin Station,6
+China,Tianjin,Line 9,Tianjin Station,7
+China,Tianjin,Line 9,Tianjin Station,8
+China,Tianjin,Line 9,Tianjin Station,9
+China,Tianjin,Line 9,Tianjin Station,10
+China,Tianjin,Line 5,Tianjinbinguan,C
+China,Tianjin,Line 6,Tianjinbinguan,C
+China,Tianjin,Line 8,Tianjindaxuebeiyangyuanxiaoqu,C
+China,Tianjin,Line 8,Tianjindaxueliulitai,F
+China,Tianjin,Line 8,Tianjindaxueliulitai,G
+China,Tianjin,Line 4,Tianmu,
+China,Tianjin,Line 3,Tianshili,
+China,Tianjin,Line 3,Tianta,
+China,Tianjin,Line 7,Tianta,
+China,Tianjin,Line 6,Tiantailu,
+China,Tianjin,Line 6,Tiantuo,
+China,Tianjin,Line 3,Tiedonglu,
+China,Tianjin,Line 5,Tiyuzhongxin,
+China,Tianjin,Line 4,Tongchengshangwuquxiyuzhuang,
+China,Tianjin,Line 11,Tonglou,A1
+China,Tianjin,Line 11,Tonglou,A2
+China,Tianjin,Line 11,Tonglou,C
+China,Tianjin,Line 11,Tonglou,D
+China,Tianjin,Jinjing line,Tuanbojiankangcheng,
+China,Tianjin,Jinjing line,Tuanboyixueyuan,
+China,Tianjin,Line 1,Tucheng,A
+China,Tianjin,Line 1,Tucheng,B
+China,Tianjin,Line 1,Tucheng,D
+China,Tianjin,Line 1,Tucheng,F
+China,Tianjin,Line 8,Tucheng,A
+China,Tianjin,Line 8,Tucheng,B
+China,Tianjin,Line 8,Tucheng,D
+China,Tianjin,Line 8,Tucheng,F
+China,Tianjin,Line 6,Waiyuanfuzhong,
+China,Tianjin,Line 4,Wandonglu,
+China,Tianjin,Line 3,Wangdingdi,
+China,Tianjin,Line 10,Wanshandao,
+China,Tianjin,Line 10,Weishanlu,
+China,Tianjin,Line 5,Wenhuazhongxin,B
+China,Tianjin,Line 5,Wenhuazhongxin,C
+China,Tianjin,Line 5,Wenhuazhongxin,D
+China,Tianjin,Line 5,Wenhuazhongxin,F
+China,Tianjin,Line 5,Wenhuazhongxin,J
+China,Tianjin,Line 5,Wenhuazhongxin,K
+China,Tianjin,Line 5,Wenhuazhongxin,L1
+China,Tianjin,Line 5,Wenhuazhongxin,L2
+China,Tianjin,Line 5,Wenhuazhongxin,M
+China,Tianjin,Line 6,Wenhuazhongxin,B
+China,Tianjin,Line 6,Wenhuazhongxin,C
+China,Tianjin,Line 6,Wenhuazhongxin,D
+China,Tianjin,Line 6,Wenhuazhongxin,F
+China,Tianjin,Line 6,Wenhuazhongxin,J
+China,Tianjin,Line 6,Wenhuazhongxin,K
+China,Tianjin,Line 6,Wenhuazhongxin,L1
+China,Tianjin,Line 6,Wenhuazhongxin,L2
+China,Tianjin,Line 6,Wenhuazhongxin,M
+China,Tianjin,Line 11,Wenhuazhongxin,B
+China,Tianjin,Line 11,Wenhuazhongxin,C
+China,Tianjin,Line 11,Wenhuazhongxin,D
+China,Tianjin,Line 11,Wenhuazhongxin,F
+China,Tianjin,Line 11,Wenhuazhongxin,J
+China,Tianjin,Line 11,Wenhuazhongxin,K
+China,Tianjin,Line 11,Wenhuazhongxin,L1
+China,Tianjin,Line 11,Wenhuazhongxin,L2
+China,Tianjin,Line 11,Wenhuazhongxin,M
+China,Tianjin,Line 3,Wujiayao,B
+China,Tianjin,Line 3,Wujiayao,D
+China,Tianjin,Line 3,Wujiayao,F
+China,Tianjin,Line 3,Wujiayao,G
+China,Tianjin,Line 11,Wujiayao,B
+China,Tianjin,Line 11,Wujiayao,D
+China,Tianjin,Line 11,Wujiayao,F
+China,Tianjin,Line 11,Wujiayao,G
+China,Tianjin,Line 1,Xi'nanjiao,B
+China,Tianjin,Line 1,Xi'nanjiao,C
+China,Tianjin,Line 2,Xi'nanjiao,B
+China,Tianjin,Line 2,Xi'nanjiao,C
+China,Tianjin,Line 10,Xiangshandao,
+China,Tianjin,Line 8,Xianshuiguxi,B
+China,Tianjin,Line 8,Xianshuiguxi,C
+China,Tianjin,Line 8,Xianshuiguxi,D
+China,Tianjin,Line 2,Xianyanglu,
+China,Tianjin,Line 1,Xiaobailou,
+China,Tianjin,Line 3,Xiaodian,
+China,Tianjin,Line 9,Xiaodongzhuang,
+China,Tianjin,Line 4,Xiaojie,B
+China,Tianjin,Line 4,Xiaojie,C
+China,Tianjin,Line 4,Xiaojie,D
+China,Tianjin,Line 1,Xiawafang,B
+China,Tianjin,Line 1,Xiawafang,C
+China,Tianjin,Line 1,Xiawafang,D
+China,Tianjin,Line 1,Xiawafang,E
+China,Tianjin,Line 5,Xiawafang,B
+China,Tianjin,Line 5,Xiawafang,C
+China,Tianjin,Line 5,Xiawafang,D
+China,Tianjin,Line 5,Xiawafang,E
+China,Tianjin,Line 8,Xiawafang,B
+China,Tianjin,Line 8,Xiawafang,C
+China,Tianjin,Line 8,Xiawafang,D
+China,Tianjin,Line 8,Xiawafang,E
+China,Tianjin,Line 1,Xibeijiao,
+China,Tianjin,Line 4,Xigugongyuan,
+China,Tianjin,Line 3,Xikanglu,B
+China,Tianjin,Line 3,Xikanglu,C
+China,Tianjin,Line 3,Xikanglu,D
+China,Tianjin,Line 3,Xikanglu,E
+China,Tianjin,Line 3,Xikanglu,F
+China,Tianjin,Line 8,Xikanglu,B
+China,Tianjin,Line 8,Xikanglu,C
+China,Tianjin,Line 8,Xikanglu,D
+China,Tianjin,Line 8,Xikanglu,E
+China,Tianjin,Line 8,Xikanglu,F
+China,Tianjin,Line 5,Xinanlou,B
+China,Tianjin,Line 5,Xinanlou,C
+China,Tianjin,Line 5,Xinfugongyuan,B
+China,Tianjin,Line 5,Xinfugongyuan,C
+China,Tianjin,Line 5,Xinfugongyuan,D
+China,Tianjin,Line 6,Xinkaihe,
+China,Tianjin,Line 9,Xinli,
+China,Tianjin,Line 4,Xinxingcun,
+China,Tianjin,Line 1,Xizhan,
+China,Tianjin,Line 4,Xizhan,
+China,Tianjin,Line 6,Xizhan,
+China,Tianjin,Line 4,Xizhaozhuang,
+China,Tianjin,Line 3,Xuefugongyequ,
+China,Tianjin,Line 11,Xueliannanlu,B
+China,Tianjin,Line 11,Xueliannanlu,C
+China,Tianjin,Line 11,Xueliannanlu,D
+China,Tianjin,Line 11,Xueyuanbeilu,
+China,Tianjin,Line 11,Xunhailu,
+China,Tianjin,Line 4,Xuzhoudao,
+China,Tianjin,Line 6,Xuzhuangzi,
+China,Tianjin,Line 3,Yangwuzhuang,
+China,Tianjin,Line 4,Yanjidao,
+China,Tianjin,Line 10,Yaohuanlu,
+China,Tianjin,Line 6,Yibindao,C1
+China,Tianjin,Line 6,Yibindao,C2
+China,Tianjin,Line 6,Yidaeryuan,
+China,Tianjin,Line 11,Yidaeryuan,
+China,Tianjin,Line 9,Yihaoqiao,
+China,Tianjin,Line 11,Yingbinguan,
+China,Tianjin,Line 6,Yingfengdao,
+China,Tianjin,Line 1,Yingkoudao,B1
+China,Tianjin,Line 1,Yingkoudao,B3
+China,Tianjin,Line 1,Yingkoudao,C1
+China,Tianjin,Line 1,Yingkoudao,C2
+China,Tianjin,Line 1,Yingkoudao,C3
+China,Tianjin,Line 3,Yingkoudao,B1
+China,Tianjin,Line 3,Yingkoudao,B3
+China,Tianjin,Line 3,Yingkoudao,C1
+China,Tianjin,Line 3,Yingkoudao,C2
+China,Tianjin,Line 3,Yingkoudao,C3
+China,Tianjin,Line 8,Yishanlu,B
+China,Tianjin,Line 8,Yishanlu,C
+China,Tianjin,Line 8,Yishanlu,D
+China,Tianjin,Line 5,Yixingbubei,
+China,Tianjin,Line 3,Yixingfu,
+China,Tianjin,Line 6,Yizhongxinyiyuan,
+China,Tianjin,Line 10,Youyinanlu,B
+China,Tianjin,Line 10,Youyinanlu,C
+China,Tianjin,Line 2,Yuanyang­guoji­zhongxin,B
+China,Tianjin,Line 2,Yuanyang­guoji­zhongxin,D
+China,Tianjin,Line 2,Yudongcheng,
+China,Tianjin,Line 10,Yudongcheng,
+China,Tianjin,Line 4,Yuejinbeilu,
+China,Tianjin,Line 5,Yueyahe,
+China,Tianjin,Line 10,Yutai,
+China,Tianjin,Line 9,Zhangguizhuang,
+China,Tianjin,Z4,Zhangshang,B
+China,Tianjin,Line 3,Zhangxingzhuang,B
+China,Tianjin,Line 3,Zhangxingzhuang,C
+China,Tianjin,Line 3,Zhangxingzhuang,D
+China,Tianjin,Line 3,Zhangxingzhuang,E
+China,Tianjin,Line 5,Zhangxingzhuang,B
+China,Tianjin,Line 5,Zhangxingzhuang,C
+China,Tianjin,Line 5,Zhangxingzhuang,D
+China,Tianjin,Line 5,Zhangxingzhuang,E
+China,Tianjin,Line 11,Zhaoyuanlu,
+China,Tianjin,Line 5,Zhichenglu,
+China,Tianjin,Line 5,Zhigu,
+China,Tianjin,Line 9,Zhigu,
+China,Tianjin,Line 5,Zhiyedaxue,
+China,Tianjin,Line 8,Zhongbei,A
+China,Tianjin,Line 8,Zhongbei,C
+China,Tianjin,Line 6,Zhongliuiyuan,B1
+China,Tianjin,Line 6,Zhongliuiyuan,B2
+China,Tianjin,Line 6,Zhongliuiyuan,D
+China,Tianjin,Line 6,Zhongliuiyuan,E
+China,Tianjin,Line 7,Zhongliuiyuan,B1
+China,Tianjin,Line 7,Zhongliuiyuan,B2
+China,Tianjin,Line 7,Zhongliuiyuan,D
+China,Tianjin,Line 7,Zhongliuiyuan,E
+China,Tianjin,Line 5,Zhongliuyiyuan,B1
+China,Tianjin,Line 5,Zhongliuyiyuan,B2
+China,Tianjin,Line 5,Zhongliuyiyuan,D
+China,Tianjin,Line 3,Zhongshanlu,
+China,Tianjin,Line 9,Zhongshanmen,B
+China,Tianjin,Line 9,Zhongshanmen,C
+China,Tianjin,Line 9,Zhongshanmen,D
+China,Tianjin,Line 5,Zhongyiyifuyuan,
+China,Tianjin,Line 3,Zhoudengji'nianguan,
+China,Tianjin,Line 6,Zuojiangdao,B
+China,Tianjin,Line 6,Zuojiangdao,C
+China,Tianjin,Line 9,东丽开发区,A
+China,Tianjin,Line 9,东丽开发区,B
+China,Tianjin,Z4,中心渔港,A1
+China,Tianjin,Z4,中心渔港,A2
+China,Tianjin,Z4,中心渔港,B1
+China,Tianjin,Z4,中心渔港,B2
+China,Tianjin,Z4,中新生态城,A
+China,Tianjin,Z4,中新生态城,B
+China,Tianjin,Z4,中新生态城,C
+China,Tianjin,Line 7,兴华道,A
+China,Tianjin,Line 7,兴华道,C
+China,Tianjin,Line 7,兴华道,D
+China,Tianjin,Line 6,北宁公园,A
+China,Tianjin,Line 6,北宁公园,B
+China,Tianjin,Line 6,北宁公园,C
+China,Tianjin,Z4,和顺路,A
+China,Tianjin,Z4,和顺路,B
+China,Tianjin,Z4,和顺路,C
+China,Tianjin,Line 7,天津大学六里台,B
+China,Tianjin,Line 7,天津大学六里台,D
+China,Tianjin,Line 7,宏源道,
+China,Tianjin,Line 7,张道口,A1
+China,Tianjin,Line 7,张道口,A2
+China,Tianjin,Line 7,张道口,B
+China,Tianjin,Line 7,张道口,C
+China,Tianjin,Line 7,张道口,D
+China,Tianjin,Line 7,梅江会展中心南,B
+China,Tianjin,Line 7,梅江会展中心南,C
+China,Tianjin,Z4,汉沽医院,A
+China,Tianjin,Z4,汉沽医院,B
+China,Tianjin,Line 8,湘江道,A
+China,Tianjin,Line 8,湘江道,B2
+China,Tianjin,Line 8,湘江道,C
+China,Tianjin,Z4,玉砂道,
+China,Tianjin,Line 7,王兰庄,
+China,Tianjin,Z4,绿创园,A
+China,Tianjin,Z4,绿创园,B
+China,Tianjin,Z4,绿创园,C
+China,Tianjin,Z4,航母公园,A
+China,Tianjin,Z4,航母公园,B
+China,Tianjin,Line 7,芦北路,
+China,Tianjin,Z4,软件园,A
+China,Tianjin,Z4,软件园,B

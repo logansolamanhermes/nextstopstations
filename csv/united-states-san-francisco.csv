@@ -1,0 +1,300 @@
+Country,City,Line,Station,Exit
+United States,San Francisco,Orange,12th Street / Oakland City Center,A1
+United States,San Francisco,Orange,12th Street / Oakland City Center,A2
+United States,San Francisco,Orange,12th Street / Oakland City Center,A3
+United States,San Francisco,Orange,12th Street / Oakland City Center,A4
+United States,San Francisco,Orange,12th Street / Oakland City Center,B1
+United States,San Francisco,Orange,12th Street / Oakland City Center,B2
+United States,San Francisco,Orange,12th Street / Oakland City Center,B3
+United States,San Francisco,Orange,12th Street / Oakland City Center,B4
+United States,San Francisco,Red,12th Street / Oakland City Center,A1
+United States,San Francisco,Red,12th Street / Oakland City Center,A2
+United States,San Francisco,Red,12th Street / Oakland City Center,A3
+United States,San Francisco,Red,12th Street / Oakland City Center,A4
+United States,San Francisco,Red,12th Street / Oakland City Center,B1
+United States,San Francisco,Red,12th Street / Oakland City Center,B2
+United States,San Francisco,Red,12th Street / Oakland City Center,B3
+United States,San Francisco,Red,12th Street / Oakland City Center,B4
+United States,San Francisco,Yellow,12th Street / Oakland City Center,A1
+United States,San Francisco,Yellow,12th Street / Oakland City Center,A2
+United States,San Francisco,Yellow,12th Street / Oakland City Center,A3
+United States,San Francisco,Yellow,12th Street / Oakland City Center,A4
+United States,San Francisco,Yellow,12th Street / Oakland City Center,B1
+United States,San Francisco,Yellow,12th Street / Oakland City Center,B2
+United States,San Francisco,Yellow,12th Street / Oakland City Center,B3
+United States,San Francisco,Yellow,12th Street / Oakland City Center,B4
+United States,San Francisco,Blue,16th Street / Mission,A
+United States,San Francisco,Blue,16th Street / Mission,B
+United States,San Francisco,Green,16th Street / Mission,A
+United States,San Francisco,Green,16th Street / Mission,B
+United States,San Francisco,Red,16th Street / Mission,A
+United States,San Francisco,Red,16th Street / Mission,B
+United States,San Francisco,Yellow,16th Street / Mission,A
+United States,San Francisco,Yellow,16th Street / Mission,B
+United States,San Francisco,Orange,19th Street Oakland,A1
+United States,San Francisco,Orange,19th Street Oakland,A2
+United States,San Francisco,Orange,19th Street Oakland,B1
+United States,San Francisco,Orange,19th Street Oakland,B2
+United States,San Francisco,Orange,19th Street Oakland,B3
+United States,San Francisco,Orange,19th Street Oakland,B4
+United States,San Francisco,Red,19th Street Oakland,A1
+United States,San Francisco,Red,19th Street Oakland,A2
+United States,San Francisco,Red,19th Street Oakland,B1
+United States,San Francisco,Red,19th Street Oakland,B2
+United States,San Francisco,Red,19th Street Oakland,B3
+United States,San Francisco,Red,19th Street Oakland,B4
+United States,San Francisco,Yellow,19th Street Oakland,A1
+United States,San Francisco,Yellow,19th Street Oakland,A2
+United States,San Francisco,Yellow,19th Street Oakland,B1
+United States,San Francisco,Yellow,19th Street Oakland,B2
+United States,San Francisco,Yellow,19th Street Oakland,B3
+United States,San Francisco,Yellow,19th Street Oakland,B4
+United States,San Francisco,Blue,24th Street / Mission,A
+United States,San Francisco,Blue,24th Street / Mission,B
+United States,San Francisco,Green,24th Street / Mission,A
+United States,San Francisco,Green,24th Street / Mission,B
+United States,San Francisco,Red,24th Street / Mission,A
+United States,San Francisco,Red,24th Street / Mission,B
+United States,San Francisco,Yellow,24th Street / Mission,A
+United States,San Francisco,Yellow,24th Street / Mission,B
+United States,San Francisco,Yellow,Antioch,
+United States,San Francisco,Orange,Ashby,
+United States,San Francisco,Red,Ashby,
+United States,San Francisco,Blue,Balboa Park,A1
+United States,San Francisco,Blue,Balboa Park,A2
+United States,San Francisco,Blue,Balboa Park,B1
+United States,San Francisco,Blue,Balboa Park,B2
+United States,San Francisco,Blue,Balboa Park,B3
+United States,San Francisco,Blue,Balboa Park,B4
+United States,San Francisco,Green,Balboa Park,A1
+United States,San Francisco,Green,Balboa Park,A2
+United States,San Francisco,Green,Balboa Park,B1
+United States,San Francisco,Green,Balboa Park,B2
+United States,San Francisco,Green,Balboa Park,B3
+United States,San Francisco,Green,Balboa Park,B4
+United States,San Francisco,Red,Balboa Park,A1
+United States,San Francisco,Red,Balboa Park,A2
+United States,San Francisco,Red,Balboa Park,B1
+United States,San Francisco,Red,Balboa Park,B2
+United States,San Francisco,Red,Balboa Park,B3
+United States,San Francisco,Red,Balboa Park,B4
+United States,San Francisco,Yellow,Balboa Park,A1
+United States,San Francisco,Yellow,Balboa Park,A2
+United States,San Francisco,Yellow,Balboa Park,B1
+United States,San Francisco,Yellow,Balboa Park,B2
+United States,San Francisco,Yellow,Balboa Park,B3
+United States,San Francisco,Yellow,Balboa Park,B4
+United States,San Francisco,Blue,Bay Fair,
+United States,San Francisco,Green,Bay Fair,
+United States,San Francisco,Orange,Bay Fair,
+United States,San Francisco,Green,Berryessa / North San Jose,
+United States,San Francisco,Orange,Berryessa / North San Jose,
+United States,San Francisco,Blue,Castro Valley,
+United States,San Francisco,Blue,Civic Center / UN Plaza,A2
+United States,San Francisco,Blue,Civic Center / UN Plaza,A3
+United States,San Francisco,Blue,Civic Center / UN Plaza,A4
+United States,San Francisco,Blue,Civic Center / UN Plaza,B2
+United States,San Francisco,Blue,Civic Center / UN Plaza,B3
+United States,San Francisco,Blue,Civic Center / UN Plaza,B4
+United States,San Francisco,Green,Civic Center / UN Plaza,A2
+United States,San Francisco,Green,Civic Center / UN Plaza,A3
+United States,San Francisco,Green,Civic Center / UN Plaza,A4
+United States,San Francisco,Green,Civic Center / UN Plaza,B2
+United States,San Francisco,Green,Civic Center / UN Plaza,B3
+United States,San Francisco,Green,Civic Center / UN Plaza,B4
+United States,San Francisco,Red,Civic Center / UN Plaza,A2
+United States,San Francisco,Red,Civic Center / UN Plaza,A3
+United States,San Francisco,Red,Civic Center / UN Plaza,A4
+United States,San Francisco,Red,Civic Center / UN Plaza,B2
+United States,San Francisco,Red,Civic Center / UN Plaza,B3
+United States,San Francisco,Red,Civic Center / UN Plaza,B4
+United States,San Francisco,Yellow,Civic Center / UN Plaza,A2
+United States,San Francisco,Yellow,Civic Center / UN Plaza,A3
+United States,San Francisco,Yellow,Civic Center / UN Plaza,A4
+United States,San Francisco,Yellow,Civic Center / UN Plaza,B2
+United States,San Francisco,Yellow,Civic Center / UN Plaza,B3
+United States,San Francisco,Yellow,Civic Center / UN Plaza,B4
+United States,San Francisco,Blue,Coliseum,OAK
+United States,San Francisco,Blue,Coliseum,SAN
+United States,San Francisco,Green,Coliseum,OAK
+United States,San Francisco,Green,Coliseum,SAN
+United States,San Francisco,Grey,Coliseum,OAK
+United States,San Francisco,Grey,Coliseum,SAN
+United States,San Francisco,Orange,Coliseum,OAK
+United States,San Francisco,Orange,Coliseum,SAN
+United States,San Francisco,Red,Colma,
+United States,San Francisco,Yellow,Colma,
+United States,San Francisco,Yellow,Concord,
+United States,San Francisco,Blue,Daly City,A
+United States,San Francisco,Blue,Daly City,B
+United States,San Francisco,Green,Daly City,A
+United States,San Francisco,Green,Daly City,B
+United States,San Francisco,Red,Daly City,A
+United States,San Francisco,Red,Daly City,B
+United States,San Francisco,Yellow,Daly City,A
+United States,San Francisco,Yellow,Daly City,B
+United States,San Francisco,Orange,Downtown Berkeley,A1
+United States,San Francisco,Orange,Downtown Berkeley,A2
+United States,San Francisco,Orange,Downtown Berkeley,B1
+United States,San Francisco,Orange,Downtown Berkeley,B3
+United States,San Francisco,Orange,Downtown Berkeley,B4
+United States,San Francisco,Red,Downtown Berkeley,A1
+United States,San Francisco,Red,Downtown Berkeley,A2
+United States,San Francisco,Red,Downtown Berkeley,B1
+United States,San Francisco,Red,Downtown Berkeley,B3
+United States,San Francisco,Red,Downtown Berkeley,B4
+United States,San Francisco,Blue,Dublin / Pleasanton,
+United States,San Francisco,Orange,El Cerrito Del Norte,
+United States,San Francisco,Red,El Cerrito Del Norte,
+United States,San Francisco,Orange,El Cerrito Plaza,
+United States,San Francisco,Red,El Cerrito Plaza,
+United States,San Francisco,Blue,Embarcadero,A1
+United States,San Francisco,Blue,Embarcadero,A2
+United States,San Francisco,Blue,Embarcadero,A3
+United States,San Francisco,Blue,Embarcadero,B1
+United States,San Francisco,Blue,Embarcadero,B2
+United States,San Francisco,Blue,Embarcadero,B3
+United States,San Francisco,Green,Embarcadero,A1
+United States,San Francisco,Green,Embarcadero,A2
+United States,San Francisco,Green,Embarcadero,A3
+United States,San Francisco,Green,Embarcadero,B1
+United States,San Francisco,Green,Embarcadero,B2
+United States,San Francisco,Green,Embarcadero,B3
+United States,San Francisco,Red,Embarcadero,A1
+United States,San Francisco,Red,Embarcadero,A2
+United States,San Francisco,Red,Embarcadero,A3
+United States,San Francisco,Red,Embarcadero,B1
+United States,San Francisco,Red,Embarcadero,B2
+United States,San Francisco,Red,Embarcadero,B3
+United States,San Francisco,Yellow,Embarcadero,A1
+United States,San Francisco,Yellow,Embarcadero,A2
+United States,San Francisco,Yellow,Embarcadero,A3
+United States,San Francisco,Yellow,Embarcadero,B1
+United States,San Francisco,Yellow,Embarcadero,B2
+United States,San Francisco,Yellow,Embarcadero,B3
+United States,San Francisco,Green,Fremont,
+United States,San Francisco,Orange,Fremont,
+United States,San Francisco,Blue,Fruitvale,
+United States,San Francisco,Green,Fruitvale,
+United States,San Francisco,Orange,Fruitvale,
+United States,San Francisco,Blue,Glen Park,
+United States,San Francisco,Green,Glen Park,
+United States,San Francisco,Red,Glen Park,
+United States,San Francisco,Yellow,Glen Park,
+United States,San Francisco,Green,Hayward,
+United States,San Francisco,Orange,Hayward,
+United States,San Francisco,Yellow,Lafayette,A
+United States,San Francisco,Yellow,Lafayette,B
+United States,San Francisco,Blue,Lake Merritt,A1
+United States,San Francisco,Blue,Lake Merritt,A2
+United States,San Francisco,Blue,Lake Merritt,B1
+United States,San Francisco,Blue,Lake Merritt,B2
+United States,San Francisco,Green,Lake Merritt,A1
+United States,San Francisco,Green,Lake Merritt,A2
+United States,San Francisco,Green,Lake Merritt,B1
+United States,San Francisco,Green,Lake Merritt,B2
+United States,San Francisco,Orange,Lake Merritt,A1
+United States,San Francisco,Orange,Lake Merritt,A2
+United States,San Francisco,Orange,Lake Merritt,B1
+United States,San Francisco,Orange,Lake Merritt,B2
+United States,San Francisco,Orange,MacArthur,
+United States,San Francisco,Red,MacArthur,
+United States,San Francisco,Yellow,MacArthur,
+United States,San Francisco,Red,Millbrae,
+United States,San Francisco,Yellow,Millbrae,
+United States,San Francisco,Green,Milpitas,
+United States,San Francisco,Orange,Milpitas,
+United States,San Francisco,Blue,Montgomery Street,A1
+United States,San Francisco,Blue,Montgomery Street,A2
+United States,San Francisco,Blue,Montgomery Street,A3
+United States,San Francisco,Blue,Montgomery Street,A4
+United States,San Francisco,Blue,Montgomery Street,B1
+United States,San Francisco,Blue,Montgomery Street,B2
+United States,San Francisco,Blue,Montgomery Street,B3
+United States,San Francisco,Green,Montgomery Street,A1
+United States,San Francisco,Green,Montgomery Street,A2
+United States,San Francisco,Green,Montgomery Street,A3
+United States,San Francisco,Green,Montgomery Street,A4
+United States,San Francisco,Green,Montgomery Street,B1
+United States,San Francisco,Green,Montgomery Street,B2
+United States,San Francisco,Green,Montgomery Street,B3
+United States,San Francisco,Red,Montgomery Street,A1
+United States,San Francisco,Red,Montgomery Street,A2
+United States,San Francisco,Red,Montgomery Street,A3
+United States,San Francisco,Red,Montgomery Street,A4
+United States,San Francisco,Red,Montgomery Street,B1
+United States,San Francisco,Red,Montgomery Street,B2
+United States,San Francisco,Red,Montgomery Street,B3
+United States,San Francisco,Yellow,Montgomery Street,A1
+United States,San Francisco,Yellow,Montgomery Street,A2
+United States,San Francisco,Yellow,Montgomery Street,A3
+United States,San Francisco,Yellow,Montgomery Street,A4
+United States,San Francisco,Yellow,Montgomery Street,B1
+United States,San Francisco,Yellow,Montgomery Street,B2
+United States,San Francisco,Yellow,Montgomery Street,B3
+United States,San Francisco,Orange,North Berkeley,
+United States,San Francisco,Red,North Berkeley,
+United States,San Francisco,Yellow,North Concord / Martinez,
+United States,San Francisco,Grey,Oakland International Airport,
+United States,San Francisco,Yellow,Orinda,
+United States,San Francisco,Yellow,Pittsburg / Bay Point,
+United States,San Francisco,Yellow,Pittsburg Center,
+United States,San Francisco,Yellow,Pleasant Hill / Contra Costa Centre,
+United States,San Francisco,Blue,Powell Street,A1
+United States,San Francisco,Blue,Powell Street,A2
+United States,San Francisco,Blue,Powell Street,A3
+United States,San Francisco,Blue,Powell Street,A4
+United States,San Francisco,Blue,Powell Street,B1
+United States,San Francisco,Blue,Powell Street,B2
+United States,San Francisco,Blue,Powell Street,B3
+United States,San Francisco,Blue,Powell Street,B4
+United States,San Francisco,Green,Powell Street,A1
+United States,San Francisco,Green,Powell Street,A2
+United States,San Francisco,Green,Powell Street,A3
+United States,San Francisco,Green,Powell Street,A4
+United States,San Francisco,Green,Powell Street,B1
+United States,San Francisco,Green,Powell Street,B2
+United States,San Francisco,Green,Powell Street,B3
+United States,San Francisco,Green,Powell Street,B4
+United States,San Francisco,Red,Powell Street,A1
+United States,San Francisco,Red,Powell Street,A2
+United States,San Francisco,Red,Powell Street,A3
+United States,San Francisco,Red,Powell Street,A4
+United States,San Francisco,Red,Powell Street,B1
+United States,San Francisco,Red,Powell Street,B2
+United States,San Francisco,Red,Powell Street,B3
+United States,San Francisco,Red,Powell Street,B4
+United States,San Francisco,Yellow,Powell Street,A1
+United States,San Francisco,Yellow,Powell Street,A2
+United States,San Francisco,Yellow,Powell Street,A3
+United States,San Francisco,Yellow,Powell Street,A4
+United States,San Francisco,Yellow,Powell Street,B1
+United States,San Francisco,Yellow,Powell Street,B2
+United States,San Francisco,Yellow,Powell Street,B3
+United States,San Francisco,Yellow,Powell Street,B4
+United States,San Francisco,Orange,Richmond,A
+United States,San Francisco,Orange,Richmond,B
+United States,San Francisco,Red,Richmond,A
+United States,San Francisco,Red,Richmond,B
+United States,San Francisco,Yellow,Rockridge,
+United States,San Francisco,Red,San Bruno,
+United States,San Francisco,Yellow,San Bruno,
+United States,San Francisco,Red,San Francisco International Airport,
+United States,San Francisco,Yellow,San Francisco International Airport,
+United States,San Francisco,Blue,San Leandro,
+United States,San Francisco,Green,San Leandro,
+United States,San Francisco,Orange,San Leandro,
+United States,San Francisco,Green,South Hayward,
+United States,San Francisco,Orange,South Hayward,
+United States,San Francisco,Red,South San Francisco,
+United States,San Francisco,Yellow,South San Francisco,
+United States,San Francisco,Green,Union City,
+United States,San Francisco,Orange,Union City,
+United States,San Francisco,Yellow,Walnut Creek,
+United States,San Francisco,Green,Warm Springs / South Fremont,
+United States,San Francisco,Orange,Warm Springs / South Fremont,
+United States,San Francisco,Blue,West Dublin / Pleasanton,
+United States,San Francisco,Blue,West Oakland,
+United States,San Francisco,Green,West Oakland,
+United States,San Francisco,Red,West Oakland,
+United States,San Francisco,Yellow,West Oakland,

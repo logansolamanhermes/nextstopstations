@@ -1,0 +1,121 @@
+Country,City,Line,Station,Exit
+China,Dongguan,Line 1,Batou,B2
+China,Dongguan,Line 1,Batou,C1
+China,Dongguan,Line 1,Batou,C2
+China,Dongguan,Line 1,Central Square,B
+China,Dongguan,Line 1,Central Square,C2
+China,Dongguan,Line 1,Central Square,D
+China,Dongguan,Line 1,Changping,B1
+China,Dongguan,Line 1,Changping,B2
+China,Dongguan,Line 2,Chashan,B
+China,Dongguan,Line 2,Chashan,G
+China,Dongguan,Line 2,Chenwu,A
+China,Dongguan,Line 2,Chenwu,B
+China,Dongguan,Line 2,Chenwu,J
+China,Dongguan,Line 2,Chenwu,K
+China,Dongguan,Line 1,Civic Center,A1
+China,Dongguan,Line 1,Civic Center,A2
+China,Dongguan,Line 1,Civic Center,B1
+China,Dongguan,Line 1,Civic Center,C1
+China,Dongguan,Line 1,Civic Center,C7
+China,Dongguan,Line 1,Civic Center,D1
+China,Dongguan,Line 1,Civic Center,D2
+China,Dongguan,Line 1,Civic Center,F
+China,Dongguan,Line 1,Civic Center,G1
+China,Dongguan,Line 1,Civic Center,G2
+China,Dongguan,Line 1,Civic Center,G4
+China,Dongguan,Line 1,Civic Center,G5
+China,Dongguan,Line 2,Civic Center,A1
+China,Dongguan,Line 2,Civic Center,A2
+China,Dongguan,Line 2,Civic Center,B1
+China,Dongguan,Line 2,Civic Center,C1
+China,Dongguan,Line 2,Civic Center,C7
+China,Dongguan,Line 2,Civic Center,D1
+China,Dongguan,Line 2,Civic Center,D2
+China,Dongguan,Line 2,Civic Center,F
+China,Dongguan,Line 2,Civic Center,G1
+China,Dongguan,Line 2,Civic Center,G2
+China,Dongguan,Line 2,Civic Center,G4
+China,Dongguan,Line 2,Civic Center,G5
+China,Dongguan,Line 1,Dalang,B
+China,Dongguan,Line 1,Dalang,D1
+China,Dongguan,Line 1,Dalang,D2
+China,Dongguan,Line 1,Dalingshan,B
+China,Dongguan,Line 1,Dalingshan,E
+China,Dongguan,Line 1,Dalingshan,F
+China,Dongguan,Line 2,Dongcheng,A
+China,Dongguan,Line 2,Dongcheng,B
+China,Dongguan,Line 1,Dongchengnan Railway Station,B
+China,Dongguan,Line 2,Dongguan Railway Station,B
+China,Dongguan,Line 2,Dongguan Railway Station,C
+China,Dongguan,Line 2,Dongguan Railway Station,H
+China,Dongguan,Line 1,Dongguanxi Railway Station,B1
+China,Dongguan,Line 1,Dongguanxi Railway Station,B2
+China,Dongguan,Line 2,Exhibition Center,A
+China,Dongguan,Line 2,Exhibition Center,B1
+China,Dongguan,Line 2,Exhibition Center,B2
+China,Dongguan,Line 2,Exhibition Center,D
+China,Dongguan,Line 1,Fengshan,B
+China,Dongguan,Line 1,Fengshan,C
+China,Dongguan,Line 1,Fengshan,D
+China,Dongguan,Line 2,Gedi,A1
+China,Dongguan,Line 2,Gedi,A2
+China,Dongguan,Line 2,Gedi,B
+China,Dongguan,Line 2,Gedi,C1
+China,Dongguan,Line 2,Gedi,C2
+China,Dongguan,Line 1,Guangdong Medical University,
+China,Dongguan,Line 1,Houde,A1
+China,Dongguan,Line 1,Houde,A2
+China,Dongguan,Line 1,Houde,B
+China,Dongguan,Line 1,Jinju,A
+China,Dongguan,Line 1,Jinju,B
+China,Dongguan,Line 1,Jinju,C
+China,Dongguan,Line 1,Jinju,D
+China,Dongguan,Line 1,Lianping,B
+China,Dongguan,Line 2,Liaoxia,B
+China,Dongguan,Line 2,Liaoxia,C
+China,Dongguan,Line 2,Liaoxia,D
+China,Dongguan,Line 2,Liuhua Park,B
+China,Dongguan,Line 2,Liuhua Park,D
+China,Dongguan,Line 1,Lixiang Park,B
+China,Dongguan,Line 1,Lixiang Park,C
+China,Dongguan,Line 1,Lixiang Park,D
+China,Dongguan,Line 1,Lixin,A
+China,Dongguan,Line 1,Lixin,B
+China,Dongguan,Line 1,Lixin,C1
+China,Dongguan,Line 1,Lixin,D
+China,Dongguan,Line 1,Niushan,B1
+China,Dongguan,Line 1,Niushan,B2
+China,Dongguan,Line 1,Niushan,C
+China,Dongguan,Line 1,People's Hospital,B
+China,Dongguan,Line 1,People's Hospital,C
+China,Dongguan,Line 1,People's Hospital,D
+China,Dongguan,Line 2,Qifeng Park,B
+China,Dongguan,Line 2,Qifeng Park,C
+China,Dongguan,Line 2,Qifeng Park,D
+China,Dongguan,Line 1,Quhai,B
+China,Dongguan,Line 1,Quhai,C
+China,Dongguan,Line 1,Quhai,E1
+China,Dongguan,Line 2,Shanmei,B
+China,Dongguan,Line 2,Shanmei,D1
+China,Dongguan,Line 2,Shanmei,D2
+China,Dongguan,Line 1,Songfo,A1
+China,Dongguan,Line 1,Songfo,C
+China,Dongguan,Line 1,Songfo,D
+China,Dongguan,Line 1,Songshan Lake,B
+China,Dongguan,Line 2,Tianbao,C
+China,Dongguan,Line 2,Tianbao,D
+China,Dongguan,Line 1,Tongsha Park,A2
+China,Dongguan,Line 1,Tongsha Park,A3
+China,Dongguan,Line 2,Xiaqiao,B
+China,Dongguan,Line 2,Xiaqiao,C
+China,Dongguan,Line 2,Xiaqiao,D
+China,Dongguan,Line 2,Xiping,A
+China,Dongguan,Line 2,Xiping,B
+China,Dongguan,Line 2,Xiping,C
+China,Dongguan,Line 2,Xiping,D
+China,Dongguan,Line 2,Xiping,E
+China,Dongguan,Line 2,Xiping,F
+China,Dongguan,Line 1,Yuanmei,B
+China,Dongguan,Line 1,Yuanmei,C
+China,Dongguan,Line 1,Yuanmei,D

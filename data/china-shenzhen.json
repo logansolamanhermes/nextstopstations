@@ -2604,8 +2604,6 @@
   {
    "name": "Qinghu",
    "lines": [
-    "1",
-    "2",
     "Line 4"
    ],
    "exits": [
@@ -4313,5 +4311,11 @@
   "lines": 22,
   "routes": 50,
   "stations_with_line": 380
+ },
+ "provenance": {
+  "station_source": "osm",
+  "exit_source": "osm",
+  "osm_scope": "area",
+  "official_stations": null
  }
 }

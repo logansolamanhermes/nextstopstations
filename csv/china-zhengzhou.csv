@@ -1,0 +1,558 @@
+Country,City,Line,Station,Exit
+China,Zhengzhou,Line 6,Anning Road,
+China,Zhengzhou,Zhengxu Line,Aoxiang Lu,
+China,Zhengzhou,Line 7,Baimiao,B1
+China,Zhengzhou,Line 7,Baimiao,D
+China,Zhengzhou,Line 8,Baimiao,B1
+China,Zhengzhou,Line 8,Baimiao,D
+China,Zhengzhou,Zhengxu Line,Baqian,C
+China,Zhengzhou,Zhengxu Line,Baqian,D
+China,Zhengzhou,Line 7,BEI DAXUECHENG,
+China,Zhengzhou,Line 4,Beiershilipu,
+China,Zhengzhou,Line 2,Beisanhuan,
+China,Zhengzhou,Line 3,BINHE XINCHENG,A
+China,Zhengzhou,Line 3,BINHE XINCHENG,D
+China,Zhengzhou,Line 3,Binhe Xincheng Nan,
+China,Zhengzhou,Line 1,Bishagang,C
+China,Zhengzhou,Line 1,Bishagang,D
+China,Zhengzhou,Line 3,Bolanzhongxin,
+China,Zhengzhou,Line 6,Bolanzhongxin,
+China,Zhengzhou,Line 1,Boxue Road,C
+China,Zhengzhou,Line 4,Central Business District,A1
+China,Zhengzhou,Line 4,Central Business District,A2
+China,Zhengzhou,Line 4,Central Business District,G1
+China,Zhengzhou,Line 4,Central Business District,G2
+China,Zhengzhou,Line 4,Central Business District,H
+China,Zhengzhou,Line 5 (Clockwise),Central Business District,A1
+China,Zhengzhou,Line 5 (Clockwise),Central Business District,A2
+China,Zhengzhou,Line 5 (Clockwise),Central Business District,G1
+China,Zhengzhou,Line 5 (Clockwise),Central Business District,G2
+China,Zhengzhou,Line 5 (Clockwise),Central Business District,H
+China,Zhengzhou,Line 5 (Counterclockwise),Central Business District,A1
+China,Zhengzhou,Line 5 (Counterclockwise),Central Business District,A2
+China,Zhengzhou,Line 5 (Counterclockwise),Central Business District,G1
+China,Zhengzhou,Line 5 (Counterclockwise),Central Business District,G2
+China,Zhengzhou,Line 5 (Counterclockwise),Central Business District,H
+China,Zhengzhou,Zhengxu Line,Chang'an Lu Bei,D
+China,Zhengzhou,Line 8,Changhe Jie,
+China,Zhengzhou,Line 6,Changzhuang,
+China,Zhengzhou,Line 3,Chaohe,
+China,Zhengzhou,Line 5 (Clockwise),Chengdong Nanlu,B
+China,Zhengzhou,Line 5 (Counterclockwise),Chengdong Nanlu,B
+China,Zhengzhou,Line 7,CHENZHAI,B
+China,Zhengzhou,Line 7,CHENZHAI,D
+China,Zhengzhou,Line 4,Chenzhaidong,
+China,Zhengzhou,Line 5 (Clockwise),Children's Hospital,
+China,Zhengzhou,Line 5 (Counterclockwise),Children's Hospital,
+China,Zhengzhou,Line 12,Children's Hospital,
+China,Zhengzhou,Line 1,Civic Center,
+China,Zhengzhou,Line 1,Convention and Exhibition Center,B1
+China,Zhengzhou,Line 1,Convention and Exhibition Center,C1
+China,Zhengzhou,Line 1,Convention and Exhibition Center,C2
+China,Zhengzhou,Line 1,Convention and Exhibition Center,E1
+China,Zhengzhou,Line 1,Convention and Exhibition Center,E2
+China,Zhengzhou,Line 1,Convention and Exhibition Center,E3
+China,Zhengzhou,Line 4,Convention and Exhibition Center,B1
+China,Zhengzhou,Line 4,Convention and Exhibition Center,C1
+China,Zhengzhou,Line 4,Convention and Exhibition Center,C2
+China,Zhengzhou,Line 4,Convention and Exhibition Center,E1
+China,Zhengzhou,Line 4,Convention and Exhibition Center,E2
+China,Zhengzhou,Line 4,Convention and Exhibition Center,E3
+China,Zhengzhou,Line 3,Dashiqiao,B1
+China,Zhengzhou,Line 3,Dashiqiao,B2
+China,Zhengzhou,Line 3,Dashiqiao,C
+China,Zhengzhou,Line 3,Dashiqiao,E
+China,Zhengzhou,Line 3,Dashiqiao,F1
+China,Zhengzhou,Line 3,Dashiqiao,F2
+China,Zhengzhou,Line 7,Dashiqiao,B1
+China,Zhengzhou,Line 7,Dashiqiao,B2
+China,Zhengzhou,Line 7,Dashiqiao,C
+China,Zhengzhou,Line 7,Dashiqiao,E
+China,Zhengzhou,Line 7,Dashiqiao,F1
+China,Zhengzhou,Line 7,Dashiqiao,F2
+China,Zhengzhou,Line 8,Daxue Kejiyuan,
+China,Zhengzhou,Line 6,Daxue Zhonglu,
+China,Zhengzhou,Line 7,Daxue Zhonglu,
+China,Zhengzhou,Line 2,Dong Dajie,B
+China,Zhengzhou,Line 2,Dong Dajie,C
+China,Zhengzhou,Line 2,Dong Dajie,F
+China,Zhengzhou,Line 2,Dong Dajie,G1
+China,Zhengzhou,Line 2,Dong Dajie,G2
+China,Zhengzhou,Line 2,Dong Dajie,H
+China,Zhengzhou,Line 3,Dong Dajie,B
+China,Zhengzhou,Line 3,Dong Dajie,C
+China,Zhengzhou,Line 3,Dong Dajie,F
+China,Zhengzhou,Line 3,Dong Dajie,G1
+China,Zhengzhou,Line 3,Dong Dajie,G2
+China,Zhengzhou,Line 3,Dong Dajie,H
+China,Zhengzhou,Line 2,DONGFENG LU,A
+China,Zhengzhou,Line 2,DONGFENG LU,B
+China,Zhengzhou,Line 2,DONGFENG LU,C
+China,Zhengzhou,Line 1,Dongfeng Nanlu,B
+China,Zhengzhou,Line 1,Dongfeng Nanlu,C
+China,Zhengzhou,Line 12,Dongfengdong Lu,
+China,Zhengzhou,Line 8,Dongfenglu,H
+China,Zhengzhou,Line 8,Dongfenglu,I
+China,Zhengzhou,Line 6,Donglinhu,A
+China,Zhengzhou,Line 6,Donglinhu,B
+China,Zhengzhou,Line 6,Donglinhu,C
+China,Zhengzhou,Line 6,Donglinsi,A
+China,Zhengzhou,Line 6,Donglinsi,B
+China,Zhengzhou,Line 6,Donglinsi,C
+China,Zhengzhou,Line 8,Dongqing Jie,C
+China,Zhengzhou,Line 3,Dongshilipu,
+China,Zhengzhou,Line 4,Dongshilipu,
+China,Zhengzhou,Line 7,Dongzhao,
+China,Zhengzhou,Line 3,Dongzhou,
+China,Zhengzhou,Chengjiao Line,Enpinghu,
+China,Zhengzhou,Line 2,Erligang,
+China,Zhengzhou,Line 6,Erligang,
+China,Zhengzhou,Line 6,Erligang Dong,
+China,Zhengzhou,Line 1,Erqi Square,H
+China,Zhengzhou,Line 1,Erqi Square,K
+China,Zhengzhou,Line 1,Erqi Square,L
+China,Zhengzhou,Line 3,Erqi Square,H
+China,Zhengzhou,Line 3,Erqi Square,K
+China,Zhengzhou,Line 3,Erqi Square,L
+China,Zhengzhou,Line 10,ERSHA,A3
+China,Zhengzhou,Line 10,ERSHA,B
+China,Zhengzhou,Line 10,ERSHA,C
+China,Zhengzhou,Line 10,ERSHA,D
+China,Zhengzhou,Line 3,Fenghuangtai,
+China,Zhengzhou,Line 6,Fenghuangtai Nan,
+China,Zhengzhou,Line 4,Fengqinglu,
+China,Zhengzhou,Line 6,Fengwan,
+China,Zhengzhou,Line 5 (Clockwise),Fengzhuang,C
+China,Zhengzhou,Line 5 (Clockwise),Fengzhuang,D
+China,Zhengzhou,Line 5 (Counterclockwise),Fengzhuang,C
+China,Zhengzhou,Line 5 (Counterclockwise),Fengzhuang,D
+China,Zhengzhou,Line 5 (Clockwise),Futa Dong,B
+China,Zhengzhou,Line 5 (Clockwise),Futa Dong,C
+China,Zhengzhou,Line 5 (Clockwise),Futa Dong,D11
+China,Zhengzhou,Line 5 (Counterclockwise),Futa Dong,B
+China,Zhengzhou,Line 5 (Counterclockwise),Futa Dong,C
+China,Zhengzhou,Line 5 (Counterclockwise),Futa Dong,D11
+China,Zhengzhou,Line 12,Futa Dong,B
+China,Zhengzhou,Line 12,Futa Dong,C
+China,Zhengzhou,Line 12,Futa Dong,D11
+China,Zhengzhou,Line 8,Fuze Lu,
+China,Zhengzhou,Chengjiao Line,Gangqu North,
+China,Zhengzhou,Zhengxu Line,Gangqu North,
+China,Zhengzhou,Chengjiao Line,Gangquhuizhan,
+China,Zhengzhou,Line 8,Gaotie Gongyuan,
+China,Zhengzhou,Line 12,Gaotie Gongyuan,
+China,Zhengzhou,Line 2,Guanhutun,C
+China,Zhengzhou,Line 4,Guoshusuo,
+China,Zhengzhou,Line 3,Haitansi,
+China,Zhengzhou,Line 5 (Clockwise),Haitansi,
+China,Zhengzhou,Line 5 (Counterclockwise),Haitansi,
+China,Zhengzhou,Line 5 (Clockwise),Hanghai Guangchang,B
+China,Zhengzhou,Line 5 (Clockwise),Hanghai Guangchang,D
+China,Zhengzhou,Line 5 (Counterclockwise),Hanghai Guangchang,B
+China,Zhengzhou,Line 5 (Counterclockwise),Hanghai Guangchang,D
+China,Zhengzhou,Line 6,Henan Jianyuan,
+China,Zhengzhou,Line 3,Henan Orthopaedics Hospital,
+China,Zhengzhou,Line 5 (Clockwise),Henan Orthopaedics Hospital,
+China,Zhengzhou,Line 5 (Counterclockwise),Henan Orthopaedics Hospital,
+China,Zhengzhou,Line 5 (Clockwise),Henan People's Hospital,
+China,Zhengzhou,Line 5 (Counterclockwise),Henan People's Hospital,
+China,Zhengzhou,Line 3,Henan Sports Center,B2
+China,Zhengzhou,Line 3,Henan Sports Center,D
+China,Zhengzhou,Line 4,Henan Sports Center,B2
+China,Zhengzhou,Line 4,Henan Sports Center,D
+China,Zhengzhou,Line 1,Henan University of Technology,B
+China,Zhengzhou,Line 1,Henan University of Technology,D
+China,Zhengzhou,Line 5 (Clockwise),Houhelu,
+China,Zhengzhou,Line 5 (Counterclockwise),Houhelu,
+China,Zhengzhou,Chengjiao Line,Huanancheng East,
+China,Zhengzhou,Chengjiao Line,Huanancheng West,
+China,Zhengzhou,Line 2,Huanghe Yingbinguan,
+China,Zhengzhou,Line 7,Huanghe Yingbinguan,
+China,Zhengzhou,Line 2,Huanghelu,D
+China,Zhengzhou,Line 5 (Clockwise),Huanghelu,D
+China,Zhengzhou,Line 5 (Counterclockwise),Huanghelu,D
+China,Zhengzhou,Line 2,Huazhai,
+China,Zhengzhou,Line 2,Huiji Qu Zhengfu,C
+China,Zhengzhou,Line 2,Huiji Qu Zhengfu,D
+China,Zhengzhou,Chengjiao Line,Hunancheng,
+China,Zhengzhou,Line 6,Huochetou Tiyuchang,D
+China,Zhengzhou,Line 4,Huozhanjie,
+China,Zhengzhou,Line 2,Jiahe,B
+China,Zhengzhou,Line 2,Jiahe,C
+China,Zhengzhou,Line 2,Jiahe,D
+China,Zhengzhou,Line 6,Jiayu,B
+China,Zhengzhou,Line 6,Jiayu,C
+China,Zhengzhou,Line 6,Jiayu,D
+China,Zhengzhou,Chengjiao Line,Jichangdong,
+China,Zhengzhou,Line 2,Jinda Lu,B
+China,Zhengzhou,Line 2,Jinda Lu,C
+China,Zhengzhou,Line 4,Jindai,
+China,Zhengzhou,Line 5 (Clockwise),Jingbeierlu,
+China,Zhengzhou,Line 5 (Counterclockwise),Jingbeierlu,
+China,Zhengzhou,Line 12,Jingbeiwu Lu,
+China,Zhengzhou,Line 5 (Clockwise),Jingguang Nanlu,B
+China,Zhengzhou,Line 5 (Clockwise),Jingguang Nanlu,C
+China,Zhengzhou,Line 5 (Clockwise),Jingguang Nanlu,D
+China,Zhengzhou,Line 5 (Counterclockwise),Jingguang Nanlu,B
+China,Zhengzhou,Line 5 (Counterclockwise),Jingguang Nanlu,C
+China,Zhengzhou,Line 5 (Counterclockwise),Jingguang Nanlu,D
+China,Zhengzhou,Line 7,Jinghu,
+China,Zhengzhou,Line 5 (Clockwise),Jingkai Zhongxin Guangchang,
+China,Zhengzhou,Line 5 (Counterclockwise),Jingkai Zhongxin Guangchang,
+China,Zhengzhou,Line 6,Jinhuiqiao,
+China,Zhengzhou,Line 4,Jinrongdao Nan,B
+China,Zhengzhou,Line 4,Jinrongdao Nan,C
+China,Zhengzhou,Line 6,Jinrongdao Xi,
+China,Zhengzhou,Line 5 (Clockwise),Jinshui Donglu,
+China,Zhengzhou,Line 5 (Counterclockwise),Jinshui Donglu,
+China,Zhengzhou,Line 2,Jinwa,
+China,Zhengzhou,Line 6,Jinzhen Road,
+China,Zhengzhou,Line 5 (Clockwise),Kangning Jie,
+China,Zhengzhou,Line 5 (Counterclockwise),Kangning Jie,
+China,Zhengzhou,Chengjiao Line,Kangpinghu,
+China,Zhengzhou,Line 4,Langzhuang,
+China,Zhengzhou,Chengjiao Line,Lanhegongyuan,
+China,Zhengzhou,Line 1,Lanzhai,
+China,Zhengzhou,Line 4,Laoyachen,B
+China,Zhengzhou,Line 4,Laoyachen,D
+China,Zhengzhou,Line 12,Lianghu,
+China,Zhengzhou,Line 14,Lianhu,B
+China,Zhengzhou,Line 14,Lianhu,C
+China,Zhengzhou,Line 14,Lianhu,D
+China,Zhengzhou,Line 8,Lihuqiao,
+China,Zhengzhou,Line 7,Lijiang Lu,
+China,Zhengzhou,Line 6,Lijianggou,
+China,Zhengzhou,Line 10,LISHANGYIN GONGYUAN,b
+China,Zhengzhou,Line 10,LISHANGYIN GONGYUAN,C
+China,Zhengzhou,Line 10,LISHANGYIN GONGYUAN,D
+China,Zhengzhou,Line 10,Liuhu,A
+China,Zhengzhou,Line 10,Liuhu,B
+China,Zhengzhou,Line 10,Liuhu,C
+China,Zhengzhou,Line 10,Liuhu,D
+China,Zhengzhou,Line 2,Liulin,A
+China,Zhengzhou,Line 2,Liulin,B
+China,Zhengzhou,Line 2,Liulin,C
+China,Zhengzhou,Line 2,Liulin,D
+China,Zhengzhou,Line 7,Liulisi,
+China,Zhengzhou,Line 2,Liuzhuang,
+China,Zhengzhou,Line 5 (Clockwise),Longhai Xilu,B
+China,Zhengzhou,Line 5 (Clockwise),Longhai Xilu,C
+China,Zhengzhou,Line 5 (Clockwise),Longhai Xilu,D
+China,Zhengzhou,Line 5 (Counterclockwise),Longhai Xilu,B
+China,Zhengzhou,Line 5 (Counterclockwise),Longhai Xilu,C
+China,Zhengzhou,Line 5 (Counterclockwise),Longhai Xilu,D
+China,Zhengzhou,Line 2,Longhaidonglu,
+China,Zhengzhou,Line 4,Longhubei,A
+China,Zhengzhou,Line 4,Longhubei,C
+China,Zhengzhou,Line 4,Longhubei,D
+China,Zhengzhou,Line 4,Longhunan,
+China,Zhengzhou,Line 4,Longhuzhonghuanbei,
+China,Zhengzhou,Line 4,Longhuzhonghuannan,A1
+China,Zhengzhou,Line 4,Longhuzhonghuannan,A2
+China,Zhengzhou,Line 4,Longhuzhonghuannan,A3
+China,Zhengzhou,Line 4,Longhuzhonghuannan,B
+China,Zhengzhou,Line 4,Longhuzhonghuannan,D
+China,Zhengzhou,Line 4,Longhuzhonghuannan,E
+China,Zhengzhou,Line 4,Longhuzhonghuannan,F
+China,Zhengzhou,Line 8,Longhuzhonghuannan,A1
+China,Zhengzhou,Line 8,Longhuzhonghuannan,A2
+China,Zhengzhou,Line 8,Longhuzhonghuannan,A3
+China,Zhengzhou,Line 8,Longhuzhonghuannan,B
+China,Zhengzhou,Line 8,Longhuzhonghuannan,D
+China,Zhengzhou,Line 8,Longhuzhonghuannan,E
+China,Zhengzhou,Line 8,Longhuzhonghuannan,F
+China,Zhengzhou,Zhengxu Line,Longwang,B
+China,Zhengzhou,Zhengxu Line,Longwang,C
+China,Zhengzhou,Zhengxu Line,Longwang,D
+China,Zhengzhou,Zhengxu Line,Longwang Nan,B
+China,Zhengzhou,Zhengxu Line,Longwang Nan,C
+China,Zhengzhou,Zhengxu Line,Longwang Nan,D
+China,Zhengzhou,Line 8,Longwangmiao,
+China,Zhengzhou,Line 6,Longxiu Gongyuan,
+China,Zhengzhou,Line 1,Longzihu,A
+China,Zhengzhou,Line 1,Longzihu,B
+China,Zhengzhou,Line 1,Longzihu,C
+China,Zhengzhou,Line 1,Longzihu,D
+China,Zhengzhou,Line 1,Longzihu,E
+China,Zhengzhou,Line 1,Longzihu,F
+China,Zhengzhou,Line 12,Longzihu,A
+China,Zhengzhou,Line 12,Longzihu,B
+China,Zhengzhou,Line 12,Longzihu,C
+China,Zhengzhou,Line 12,Longzihu,D
+China,Zhengzhou,Line 12,Longzihu,E
+China,Zhengzhou,Line 12,Longzihu,F
+China,Zhengzhou,Line 12,Longzihu Dong,
+China,Zhengzhou,Line 12,Longzihu Xi,
+China,Zhengzhou,Line 8,Luboyuan,
+China,Zhengzhou,Line 1,Lucheng Guangchang,B
+China,Zhengzhou,Line 1,Lucheng Guangchang,D
+China,Zhengzhou,Line 1,Lucheng Guangchang,F
+China,Zhengzhou,Line 1,Lucheng Guangchang,J
+China,Zhengzhou,Line 1,Lucheng Guangchang,K
+China,Zhengzhou,Line 10,Lucheng Guangchang,B
+China,Zhengzhou,Line 10,Lucheng Guangchang,D
+China,Zhengzhou,Line 10,Lucheng Guangchang,F
+China,Zhengzhou,Line 10,Lucheng Guangchang,J
+China,Zhengzhou,Line 10,Lucheng Guangchang,K
+China,Zhengzhou,Line 8,Lumiao,
+China,Zhengzhou,Line 2,Maozhuang,B
+China,Zhengzhou,Line 2,Maozhuang,C
+China,Zhengzhou,Line 2,Maozhuang,D
+China,Zhengzhou,Line 6,Mazhai,
+China,Zhengzhou,Chengjiao Line,Mengzhuang,
+China,Zhengzhou,Line 10,MIAOWANG,C
+China,Zhengzhou,Line 10,MIAOWANG,D
+China,Zhengzhou,Line 1,Minhang Road,
+China,Zhengzhou,Line 7,Nangangliu,B
+China,Zhengzhou,Line 7,Nangangliu,C
+China,Zhengzhou,Line 7,Nangangliu,D
+China,Zhengzhou,Line 7,Nanhuan Gongyuan,
+China,Zhengzhou,Line 8,Nanliu,
+China,Zhengzhou,Line 2,Nansanhuan,
+China,Zhengzhou,Chengjiao Line,Nansihuan,
+China,Zhengzhou,Line 2,Nansihuan,
+China,Zhengzhou,Line 2,Nanwulibao,D1
+China,Zhengzhou,Line 2,Nanwulibao,D2
+China,Zhengzhou,Line 2,Nanwulibao,E
+China,Zhengzhou,Line 2,Nanwulibao,F
+China,Zhengzhou,Line 5 (Clockwise),Nanwulibao,D1
+China,Zhengzhou,Line 5 (Clockwise),Nanwulibao,D2
+China,Zhengzhou,Line 5 (Clockwise),Nanwulibao,E
+China,Zhengzhou,Line 5 (Clockwise),Nanwulibao,F
+China,Zhengzhou,Line 5 (Counterclockwise),Nanwulibao,D1
+China,Zhengzhou,Line 5 (Counterclockwise),Nanwulibao,D2
+China,Zhengzhou,Line 5 (Counterclockwise),Nanwulibao,E
+China,Zhengzhou,Line 5 (Counterclockwise),Nanwulibao,F
+China,Zhengzhou,Line 3,Nanyangxincun,
+China,Zhengzhou,Line 1,New Campus of Henan University,B
+China,Zhengzhou,Line 1,New Campus of Henan University,D
+China,Zhengzhou,Line 7,Nongye Daxue,
+China,Zhengzhou,Line 1,Nongye Nanlu,B
+China,Zhengzhou,Line 1,Nongye Nanlu,C
+China,Zhengzhou,Line 1,Nongye Nanlu,D
+China,Zhengzhou,Line 4,Nongyedonglu,A
+China,Zhengzhou,Line 4,Nongyedonglu,C
+China,Zhengzhou,Line 6,Olympic Sports Center,B
+China,Zhengzhou,Line 6,Olympic Sports Center,D
+China,Zhengzhou,Line 6,Olympic Sports Center,F
+China,Zhengzhou,Line 14,Olympic Sports Center,B
+China,Zhengzhou,Line 14,Olympic Sports Center,D
+China,Zhengzhou,Line 14,Olympic Sports Center,F
+China,Zhengzhou,Line 6,Olympics Center West,
+China,Zhengzhou,Line 3,People's Park,
+China,Zhengzhou,Line 8,Putian,
+China,Zhengzhou,Line 3,Putianxi,
+China,Zhengzhou,Line 8,Putianxi,
+China,Zhengzhou,Line 4,Qilihe,
+China,Zhengzhou,Line 5 (Clockwise),Qilihe,
+China,Zhengzhou,Line 5 (Counterclockwise),Qilihe,
+China,Zhengzhou,Line 5 (Clockwise),Qiliyan,A1
+China,Zhengzhou,Line 5 (Clockwise),Qiliyan,C
+China,Zhengzhou,Line 5 (Clockwise),Qiliyan,D
+China,Zhengzhou,Line 5 (Counterclockwise),Qiliyan,A1
+China,Zhengzhou,Line 5 (Counterclockwise),Qiliyan,C
+China,Zhengzhou,Line 5 (Counterclockwise),Qiliyan,D
+China,Zhengzhou,Line 8,Qinggongye Daxue,
+China,Zhengzhou,Line 4,Qinghuafuzhong,
+China,Zhengzhou,Line 6,Qinghuafuzhong,
+China,Zhengzhou,Line 1,Qinling Lu,
+China,Zhengzhou,Line 1,Renmin Lu,A
+China,Zhengzhou,Line 1,Renmin Lu,B
+China,Zhengzhou,Line 1,Renmin Lu,C
+China,Zhengzhou,Line 1,Renmin Lu,D
+China,Zhengzhou,Line 4,Senlingongyuanbei,
+China,Zhengzhou,Line 5 (Clockwise),Shakoulu,B1
+China,Zhengzhou,Line 5 (Clockwise),Shakoulu,B3
+China,Zhengzhou,Line 5 (Clockwise),Shakoulu,C
+China,Zhengzhou,Line 5 (Clockwise),Shakoulu,D
+China,Zhengzhou,Line 5 (Counterclockwise),Shakoulu,B1
+China,Zhengzhou,Line 5 (Counterclockwise),Shakoulu,B3
+China,Zhengzhou,Line 5 (Counterclockwise),Shakoulu,C
+China,Zhengzhou,Line 5 (Counterclockwise),Shakoulu,D
+China,Zhengzhou,Line 2,Shamen,
+China,Zhengzhou,Line 4,Shamen,
+China,Zhengzhou,Line 4,Shangdinglu,
+China,Zhengzhou,Chengjiao Line,Shawoli,
+China,Zhengzhou,Line 8,Sheng Shekeyuan,
+China,Zhengzhou,Line 8,Sheng Zhongyiyuan,
+China,Zhengzhou,Line 7,Shi Guke Yiyuan,
+China,Zhengzhou,Chengjiao Line,Shibalihe,
+China,Zhengzhou,Line 14,Shimindadao,
+China,Zhengzhou,Line 10,Shiwei Dangxiao,C
+China,Zhengzhou,Line 10,Shiwei Dangxiao,F
+China,Zhengzhou,Line 14,Shiwei Dangxiao,C
+China,Zhengzhou,Line 14,Shiwei Dangxiao,F
+China,Zhengzhou,Zhengxu Line,Shuanghehu,B
+China,Zhengzhou,Zhengxu Line,Shuanghehu,C
+China,Zhengzhou,Zhengxu Line,Shuanghehu Bei,C
+China,Zhengzhou,Zhengxu Line,Shuanghehu Bei,D
+China,Zhengzhou,Zhengxu Line,Shuanghehu Nan,B
+China,Zhengzhou,Zhengxu Line,Shuanghehu Nan,C1
+China,Zhengzhou,Zhengxu Line,Shuanghehu Nan,C2
+China,Zhengzhou,Zhengxu Line,Shuanghehu Nan,D1
+China,Zhengzhou,Zhengxu Line,Shuanghehu Nan,D2
+China,Zhengzhou,Chengjiao Line,Shuanghudadao,
+China,Zhengzhou,Line 3,Sizhao,B
+China,Zhengzhou,Line 3,Sizhao,C
+China,Zhengzhou,Line 3,Sizhao,D
+China,Zhengzhou,Line 6,Songhuai,
+China,Zhengzhou,Line 1,South Huanghe Road,
+China,Zhengzhou,Line 12,South Huanghe Road,
+China,Zhengzhou,Line 8,Tianjianhu,B1
+China,Zhengzhou,Line 8,Tianjianhu,B2
+China,Zhengzhou,Line 8,Tianjianhu,C
+China,Zhengzhou,Line 8,Tianjianhu,D
+China,Zhengzhou,Line 1,Tielu,
+China,Zhengzhou,Line 14,Tielu,
+China,Zhengzhou,Line 5 (Clockwise),Tonghuai,B
+China,Zhengzhou,Line 5 (Clockwise),Tonghuai,C
+China,Zhengzhou,Line 5 (Clockwise),Tonghuai,D
+China,Zhengzhou,Line 5 (Clockwise),Tonghuai,F
+China,Zhengzhou,Line 5 (Counterclockwise),Tonghuai,B
+China,Zhengzhou,Line 5 (Counterclockwise),Tonghuai,C
+China,Zhengzhou,Line 5 (Counterclockwise),Tonghuai,D
+China,Zhengzhou,Line 5 (Counterclockwise),Tonghuai,F
+China,Zhengzhou,Line 6,Tonghuai,B
+China,Zhengzhou,Line 6,Tonghuai,C
+China,Zhengzhou,Line 6,Tonghuai,D
+China,Zhengzhou,Line 6,Tonghuai,F
+China,Zhengzhou,Line 3,Tongle,
+China,Zhengzhou,Line 8,Tongle,
+China,Zhengzhou,Line 3,Tongtailu,
+China,Zhengzhou,Line 7,Wanghuzhai,
+China,Zhengzhou,Line 3,Wangzhai,
+China,Zhengzhou,Line 1,Wenyuanbeilu,
+China,Zhengzhou,Line 6,Wolonggang,
+China,Zhengzhou,Line 8,Wulongkou,B1
+China,Zhengzhou,Line 8,Wulongkou,D
+China,Zhengzhou,Line 1,Wutong Jie,A
+China,Zhengzhou,Line 1,Wutong Jie,B
+China,Zhengzhou,Line 1,Wutong Jie,C
+China,Zhengzhou,Line 1,Wutong Jie,D
+China,Zhengzhou,Line 1,WUYI GONGYUAN,C
+China,Zhengzhou,Line 1,WUYI GONGYUAN,D1
+China,Zhengzhou,Line 1,WUYI GONGYUAN,D2
+China,Zhengzhou,Line 1,WUYI GONGYUAN,E
+China,Zhengzhou,Line 1,WUYI GONGYUAN,F
+China,Zhengzhou,Line 1,WUYI GONGYUAN,H
+China,Zhengzhou,Line 5 (Clockwise),WUYI GONGYUAN,C
+China,Zhengzhou,Line 5 (Clockwise),WUYI GONGYUAN,D1
+China,Zhengzhou,Line 5 (Clockwise),WUYI GONGYUAN,D2
+China,Zhengzhou,Line 5 (Clockwise),WUYI GONGYUAN,E
+China,Zhengzhou,Line 5 (Clockwise),WUYI GONGYUAN,F
+China,Zhengzhou,Line 5 (Clockwise),WUYI GONGYUAN,H
+China,Zhengzhou,Line 5 (Counterclockwise),WUYI GONGYUAN,C
+China,Zhengzhou,Line 5 (Counterclockwise),WUYI GONGYUAN,D1
+China,Zhengzhou,Line 5 (Counterclockwise),WUYI GONGYUAN,D2
+China,Zhengzhou,Line 5 (Counterclockwise),WUYI GONGYUAN,E
+China,Zhengzhou,Line 5 (Counterclockwise),WUYI GONGYUAN,F
+China,Zhengzhou,Line 5 (Counterclockwise),WUYI GONGYUAN,H
+China,Zhengzhou,Line 8,Xiangying,
+China,Zhengzhou,Chengjiao Line,Xiaoqiao,
+China,Zhengzhou,Line 6,Xiaoying,
+China,Zhengzhou,Line 8,Xiaoying,
+China,Zhengzhou,Line 3,Xidajie,B
+China,Zhengzhou,Line 1,Xiliuhu,
+China,Zhengzhou,Line 10,Xiliuhu Gongyuan Nan,A2
+China,Zhengzhou,Line 10,Xiliuhu Gongyuan Nan,B
+China,Zhengzhou,Line 10,Xiliuhu Gongyuan Nan,D1
+China,Zhengzhou,Line 3,Xinglongpu,
+China,Zhengzhou,Chengjiao Line,Xinzheng International Airport,B
+China,Zhengzhou,Zhengxu Line,Xinzheng International Airport,B
+China,Zhengzhou,Line 1,Xisanhuan,
+China,Zhengzhou,Line 3,Xizhou,
+China,Zhengzhou,Line 12,Xizhou,
+China,Zhengzhou,Zhengxu Line,Xunmei Lu,A
+China,Zhengzhou,Zhengxu Line,Xunmei Lu,B
+China,Zhengzhou,Zhengxu Line,Xunmei Lu,C
+China,Zhengzhou,Zhengxu Line,Xunmei Lu,D
+China,Zhengzhou,Line 4,Yangjunliu,
+China,Zhengzhou,Line 1,Yanzhuang,
+China,Zhengzhou,Line 6,Yanzhuang,
+China,Zhengzhou,Line 5 (Clockwise),Yaozhai,
+China,Zhengzhou,Line 5 (Counterclockwise),Yaozhai,
+China,Zhengzhou,Line 6,Yaozhai,
+China,Zhengzhou,Line 4,Yaozhuang,
+China,Zhengzhou,Line 3,Yinggang,C
+China,Zhengzhou,Line 3,Yinggang,D
+China,Zhengzhou,Line 3,Yinggang,F
+China,Zhengzhou,Line 8,Yinping Lu,D
+China,Zhengzhou,Line 1,Yixueyuan,
+China,Zhengzhou,Line 7,Yixueyuan,
+China,Zhengzhou,Line 10,Yixueyuan,
+China,Zhengzhou,Zhengxu Line,Yuanlinggucheng Xi,B
+China,Zhengzhou,Line 5 (Clockwise),Yueji Gongyuan,B
+China,Zhengzhou,Line 5 (Clockwise),Yueji Gongyuan,C
+China,Zhengzhou,Line 5 (Clockwise),Yueji Gongyuan,D
+China,Zhengzhou,Line 5 (Counterclockwise),Yueji Gongyuan,B
+China,Zhengzhou,Line 5 (Counterclockwise),Yueji Gongyuan,C
+China,Zhengzhou,Line 5 (Counterclockwise),Yueji Gongyuan,D
+China,Zhengzhou,Zhengxu Line,Zaoyuan,
+China,Zhengzhou,Line 8,Zaozhuang,A1
+China,Zhengzhou,Line 8,Zaozhuang,B
+China,Zhengzhou,Line 8,Zaozhuang,E
+China,Zhengzhou,Line 5 (Clockwise),Zhacheng,
+China,Zhengzhou,Line 5 (Counterclockwise),Zhacheng,
+China,Zhengzhou,Line 4,Zhangjiacun,
+China,Zhengzhou,Line 7,Zhangjiacun,
+China,Zhengzhou,Line 2,Zhanmatun,
+China,Zhengzhou,Line 7,Zhengda Yifuyuan,B
+China,Zhengzhou,Line 7,Zhengda Yifuyuan,C
+China,Zhengzhou,Line 8,Zhengda Yifuyuan Dongqu,
+China,Zhengzhou,Line 5 (Clockwise),Zhengzhou Central Hospital,F
+China,Zhengzhou,Line 5 (Counterclockwise),Zhengzhou Central Hospital,F
+China,Zhengzhou,Line 10,Zhengzhou Central Hospital,F
+China,Zhengzhou,Line 5 (Clockwise),Zhengzhou East Railway Station,
+China,Zhengzhou,Line 5 (Counterclockwise),Zhengzhou East Railway Station,
+China,Zhengzhou,Line 8,Zhengzhou East Railway Station,
+China,Zhengzhou,Line 5 (Clockwise),Zhengzhou No.2 People's Hospital,B
+China,Zhengzhou,Line 5 (Clockwise),Zhengzhou No.2 People's Hospital,C
+China,Zhengzhou,Line 5 (Clockwise),Zhengzhou No.2 People's Hospital,D
+China,Zhengzhou,Line 5 (Counterclockwise),Zhengzhou No.2 People's Hospital,B
+China,Zhengzhou,Line 5 (Counterclockwise),Zhengzhou No.2 People's Hospital,C
+China,Zhengzhou,Line 5 (Counterclockwise),Zhengzhou No.2 People's Hospital,D
+China,Zhengzhou,Line 7,Zhengzhou No.2 People's Hospital,B
+China,Zhengzhou,Line 7,Zhengzhou No.2 People's Hospital,C
+China,Zhengzhou,Line 7,Zhengzhou No.2 People's Hospital,D
+China,Zhengzhou,Line 5 (Clockwise),Zhengzhou People's Hospital,
+China,Zhengzhou,Line 5 (Counterclockwise),Zhengzhou People's Hospital,
+China,Zhengzhou,Line 7,Zhengzhou People's Hospital,
+China,Zhengzhou,Line 1,Zhengzhou Railway Station,
+China,Zhengzhou,Line 10,Zhengzhou Railway Station,
+China,Zhengzhou,Line 1,Zhengzhou Sports Center,A
+China,Zhengzhou,Line 1,Zhengzhou Sports Center,B
+China,Zhengzhou,Line 1,Zhengzhou Sports Center,D
+China,Zhengzhou,Line 1,Zhengzhou Sports Center,F
+China,Zhengzhou,Line 1,Zhengzhou University,
+China,Zhengzhou,Line 8,Zhengzhou University,
+China,Zhengzhou,Line 1,Zhengzhou University Sci-Tech Park,B
+China,Zhengzhou,Line 1,Zhengzhou University Sci-Tech Park,D
+China,Zhengzhou,Line 10,ZHENGZHOU YIZHONG,A
+China,Zhengzhou,Line 10,ZHENGZHOU YIZHONG,B
+China,Zhengzhou,Line 1,Zhengzhoudong Station,
+China,Zhengzhou,Line 3,Zhengzhouwenmiao,B
+China,Zhengzhou,Line 3,Zhengzhouwenmiao,C
+China,Zhengzhou,Line 3,Zhengzhouwenmiao,D
+China,Zhengzhou,Line 10,ZHENGZHOUXI RAILWAY STATION,B
+China,Zhengzhou,Line 10,ZHENGZHOUXI RAILWAY STATION,C
+China,Zhengzhou,Line 10,ZHENGZHOUXI RAILWAY STATION,D
+China,Zhengzhou,Line 5 (Clockwise),Zhongyi Xilu,
+China,Zhengzhou,Line 5 (Counterclockwise),Zhongyi Xilu,
+China,Zhengzhou,Line 5 (Clockwise),Zhongyuan Tower,B
+China,Zhengzhou,Line 5 (Clockwise),Zhongyuan Tower,D
+China,Zhengzhou,Line 5 (Counterclockwise),Zhongyuan Tower,B
+China,Zhengzhou,Line 5 (Counterclockwise),Zhongyuan Tower,D
+China,Zhengzhou,Line 1,Zijingshan,B
+China,Zhengzhou,Line 1,Zijingshan,C
+China,Zhengzhou,Line 1,Zijingshan,D
+China,Zhengzhou,Line 1,Zijingshan,E
+China,Zhengzhou,Line 1,Zijingshan,F
+China,Zhengzhou,Line 2,Zijingshan,B
+China,Zhengzhou,Line 2,Zijingshan,C
+China,Zhengzhou,Line 2,Zijingshan,D
+China,Zhengzhou,Line 2,Zijingshan,E
+China,Zhengzhou,Line 2,Zijingshan,F
+China,Zhengzhou,Chengjiao Line,ZONGHE BAOSHUIQU,
+China,Zhengzhou,Zhengxu Line,Zunda Lu,B
+China,Zhengzhou,Zhengxu Line,Zunda Lu,C
+China,Zhengzhou,Zhengxu Line,文体中心,

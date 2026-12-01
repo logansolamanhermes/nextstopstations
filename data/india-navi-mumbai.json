@@ -97,5 +97,11 @@
   "lines": 1,
   "routes": 2,
   "stations_with_line": 12
+ },
+ "provenance": {
+  "station_source": "osm",
+  "exit_source": "",
+  "osm_scope": "bbox",
+  "official_stations": null
  }
 }

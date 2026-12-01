@@ -1,32 +1,11 @@
 {
  "country": "China",
  "city": "Xuzhou",
- "scope": "area",
- "area_id": 3603218572,
+ "scope": "bbox",
+ "area_id": null,
  "stations": [
   {
    "name": "Baiyunshan",
-   "lines": [
-    "Xuzhou Metro Line 3"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Dahu",
-   "lines": [
-    "Xuzhou Metro Line 6"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Gaojiaying",
-   "lines": [
-    "Xuzhou Metro Line 6"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Gaoxinqunan",
    "lines": [
     "Xuzhou Metro Line 3"
    ],
@@ -90,13 +69,6 @@
    "exits": []
   },
   {
-   "name": "Jianceyuan",
-   "lines": [
-    "Xuzhou Metro Line 6"
-   ],
-   "exits": []
-  },
-  {
    "name": "Jiangsu Normal University Yunlong Campus",
    "lines": [
     "Xuzhou Metro Line 2"
@@ -105,13 +77,6 @@
   },
   {
    "name": "Jiangsu Xuzhou Higher Vocational School Of Economics & Trading",
-   "lines": [
-    "Xuzhou Metro Line 3"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Jiaoshan",
    "lines": [
     "Xuzhou Metro Line 3"
    ],
@@ -167,13 +132,6 @@
    "exits": []
   },
   {
-   "name": "Luwo",
-   "lines": [
-    "Xuzhou Metro Line 1"
-   ],
-   "exits": []
-  },
-  {
    "name": "Minzhubeilu",
    "lines": [
     "Xuzhou Metro Line 1"
@@ -221,20 +179,6 @@
    ]
   },
   {
-   "name": "Pujianglu",
-   "lines": [
-    "Xuzhou Metro Line 3"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Qianjianglu",
-   "lines": [
-    "Xuzhou Metro Line 3"
-   ],
-   "exits": []
-  },
-  {
    "name": "Qiaojiahu",
    "lines": [
     "Xuzhou Metro Line 1"
@@ -277,13 +221,6 @@
    "exits": []
   },
   {
-   "name": "Tangfang",
-   "lines": [
-    "Xuzhou Metro Line 6"
-   ],
-   "exits": []
-  },
-  {
    "name": "The Affiliated Hospital of Xuzhou Medical University",
    "lines": [
     "Xuzhou Metro Line 1"
@@ -312,30 +249,9 @@
    "exits": []
   },
   {
-   "name": "Xinchengqudong",
-   "lines": [
-    "Xuzhou Metro Line 2"
-   ],
-   "exits": []
-  },
-  {
    "name": "Xingshanzi",
    "lines": [
     "Xuzhou Metro Line 1"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Xuzhou City Hospital of TCM",
-   "lines": [
-    "Xuzhou Metro Line 6"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Xuzhou East Railway Station",
-   "lines": [
-    "Xuzhou Metro Line 6"
    ],
    "exits": []
   },
@@ -362,13 +278,6 @@
    "exits": []
   },
   {
-   "name": "Xuzhou Tongshan District Hospital of TCM",
-   "lines": [
-    "Xuzhou Metro Line 6"
-   ],
-   "exits": []
-  },
-  {
    "name": "Xuzhoudong Railway Station",
    "lines": [
     "Xuzhou Metro Line 1"
@@ -383,37 +292,8 @@
    "exits": []
   },
   {
-   "name": "Yicheng",
-   "lines": [
-    "Xuzhou Metro Line 6"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Yingbindadao",
-   "lines": [
-    "Xuzhou Metro Line 6"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Yinshan",
-   "lines": [
-    "Xuzhou Metro Line 3"
-   ],
-   "exits": []
-  },
-  {
    "name": "Yizhongnan",
    "lines": [
-    "Xuzhou Metro Line 6"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Yuquanhe",
-   "lines": [
-    "Xuzhou Metro Line 3",
     "Xuzhou Metro Line 6"
    ],
    "exits": []
@@ -454,13 +334,6 @@
    "exits": []
   },
   {
-   "name": "丽水路",
-   "lines": [
-    "Xuzhou Metro Line 6"
-   ],
-   "exits": []
-  },
-  {
    "name": "大龙湖",
    "lines": [
     "Xuzhou Metro Line 2"
@@ -475,13 +348,6 @@
    "exits": []
   },
   {
-   "name": "师范大学",
-   "lines": [
-    "Xuzhou Metro Line 3"
-   ],
-   "exits": []
-  },
-  {
    "name": "拖龙山",
    "lines": [
     "Xuzhou Metro Line 2"
@@ -492,13 +358,6 @@
    "name": "新元大道",
    "lines": [
     "Xuzhou Metro Line 2"
-   ],
-   "exits": []
-  },
-  {
-   "name": "无名山公园",
-   "lines": [
-    "Xuzhou Metro Line 3"
    ],
    "exits": []
   },
@@ -518,12 +377,12 @@
   }
  ],
  "stats": {
-  "stations": 71,
+  "stations": 51,
   "stations_with_exits": 1,
   "exits": 9,
   "exits_known": true,
   "lines": 4,
   "routes": 8,
-  "stations_with_line": 71
+  "stations_with_line": 51
  }
 }

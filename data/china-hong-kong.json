@@ -1956,5 +1956,11 @@
   "lines": 23,
   "routes": 85,
   "stations_with_line": 162
+ },
+ "provenance": {
+  "station_source": "osm",
+  "exit_source": "osm",
+  "osm_scope": "area",
+  "official_stations": null
  }
 }

@@ -1,0 +1,103 @@
+Country,City,Line,Station,Exit
+China,Shijiazhuang,Line 1,Baifu,C
+China,Shijiazhuang,Shijiazhuang Metro Line 3,Bailinzhuang,
+China,Shijiazhuang,Line 1,Beiguo Commercial Building,A1
+China,Shijiazhuang,Line 1,Beiguo Commercial Building,A2
+China,Shijiazhuang,Line 1,Beiguo Commercial Building,A3
+China,Shijiazhuang,Line 1,Beiguo Commercial Building,B1
+China,Shijiazhuang,Line 1,Beiguo Commercial Building,B2
+China,Shijiazhuang,Line 1,Beiguo Commercial Building,C1
+China,Shijiazhuang,Line 1,Beiguo Commercial Building,D1
+China,Shijiazhuang,Line 1,Beiguo Commercial Building,D3
+China,Shijiazhuang,Line 2,Beiguo Commercial Building,A1
+China,Shijiazhuang,Line 2,Beiguo Commercial Building,A2
+China,Shijiazhuang,Line 2,Beiguo Commercial Building,A3
+China,Shijiazhuang,Line 2,Beiguo Commercial Building,B1
+China,Shijiazhuang,Line 2,Beiguo Commercial Building,B2
+China,Shijiazhuang,Line 2,Beiguo Commercial Building,C1
+China,Shijiazhuang,Line 2,Beiguo Commercial Building,D1
+China,Shijiazhuang,Line 2,Beiguo Commercial Building,D3
+China,Shijiazhuang,Line 1,Beisong,A
+China,Shijiazhuang,Line 1,Beisong,C
+China,Shijiazhuang,Line 1,Beisong,D
+China,Shijiazhuang,Line 1,Bowuyuan,C
+China,Shijiazhuang,Line 1,Bowuyuan,D
+China,Shijiazhuang,Line 2,Cangfengluliucun,
+China,Shijiazhuang,Line 1,Changchengqiao,B
+China,Shijiazhuang,Line 1,Changchengqiao,D
+China,Shijiazhuang,Line 1,Chaohuiqiao,B
+China,Shijiazhuang,Line 1,Chaohuiqiao,D
+China,Shijiazhuang,Shijiazhuang Metro Line 3,Dong'erhuannanlu,
+China,Shijiazhuang,Shijiazhuang Metro Line 3,Dongli,B
+China,Shijiazhuang,Shijiazhuang Metro Line 3,Dongli,D1
+China,Shijiazhuang,Shijiazhuang Metro Line 3,Dongli,D2
+China,Shijiazhuang,Shijiazhuang Metro Line 3,Dongwang,
+China,Shijiazhuang,Line 1,Dongzhuang,B
+China,Shijiazhuang,Line 1,Dongzhuang,C
+China,Shijiazhuang,Line 1,Fuze,A
+China,Shijiazhuang,Line 1,Fuze,B
+China,Shijiazhuang,Line 1,Fuze,C
+China,Shijiazhuang,Shijiazhuang Metro Line 3,Gaozhu,
+China,Shijiazhuang,Line 1,Hepingyiyuan,
+China,Shijiazhuang,Shijiazhuang Metro Line 3,Huai'anqiao,
+China,Shijiazhuang,Shijiazhuang Metro Line 3,Huitonglu,A
+China,Shijiazhuang,Shijiazhuang Metro Line 3,Huitonglu,D
+China,Shijiazhuang,Line 1,Huizhanzhongxin,B
+China,Shijiazhuang,Line 1,Huizhanzhongxin,C
+China,Shijiazhuang,Line 1,Huizhanzhongxin,D
+China,Shijiazhuang,Line 1,Huojiguangchang,B
+China,Shijiazhuang,Line 1,Huojiguangchang,D
+China,Shijiazhuang,Line 2,Jiahua Road,
+China,Shijiazhuang,Line 1,Jiefangguangchang,
+China,Shijiazhuang,Shijiazhuang Metro Line 3,Lexiang,
+China,Shijiazhuang,Line 1,Lieshilingyuan,
+China,Shijiazhuang,Line 1,Liucun,A
+China,Shijiazhuang,Line 1,Liucun,B
+China,Shijiazhuang,Line 1,Liucun,D
+China,Shijiazhuang,Line 1,Nancun,B
+China,Shijiazhuang,Line 1,Nancun,D
+China,Shijiazhuang,Shijiazhuang Metro Line 3,Nandou,
+China,Shijiazhuang,Shijiazhuang Metro Line 3,Nanwang,
+China,Shijiazhuang,Line 2,Nanwei,
+China,Shijiazhuang,Line 2,Ouyungongyuan,B
+China,Shijiazhuang,Line 1,Ping'andadao,
+China,Shijiazhuang,Line 1,Shangwuzhongxin,B
+China,Shijiazhuang,Line 1,Shangwuzhongxin,D
+China,Shijiazhuang,Shijiazhuang Metro Line 3,Shi'erzhong,
+China,Shijiazhuang,Line 1,Shiguangjie,
+China,Shijiazhuang,Line 2,Shijiazhuang,
+China,Shijiazhuang,Shijiazhuang Metro Line 3,Shijiazhuang,
+China,Shijiazhuang,Line 1,Shijiazhuangdong,B
+China,Shijiazhuang,Line 1,Shijiazhuangdong,C
+China,Shijiazhuang,Shijiazhuang Metro Line 3,Shizhuang,
+China,Shijiazhuang,Shijiazhuang Metro Line 3,Suncun,
+China,Shijiazhuang,Shijiazhuang Metro Line 3,Taihangnandajie,
+China,Shijiazhuang,Line 1,Tangu,B
+China,Shijiazhuang,Line 1,Tangu,C
+China,Shijiazhuang,Line 1,Tangu,D
+China,Shijiazhuang,Line 2,Tatan,
+China,Shijiazhuang,Shijiazhuang Metro Line 3,Tazhong,
+China,Shijiazhuang,Line 1,Tiyuchang,B
+China,Shijiazhuang,Line 1,Tiyuchang,D
+China,Shijiazhuang,Shijiazhuang Metro Line 3,Weitong,
+China,Shijiazhuang,Line 1,Xiaohedadao,B
+China,Shijiazhuang,Line 1,Xiaohedadao,C
+China,Shijiazhuang,Line 1,Xinbaiguangchang,
+China,Shijiazhuang,Shijiazhuang Metro Line 3,Xinbaiguangchang,
+China,Shijiazhuang,Shijiazhuang Metro Line 3,Xisanjiao,
+China,Shijiazhuang,Shijiazhuang Metro Line 3,Xisanzhuang,
+China,Shijiazhuang,Line 1,Xiwang,
+China,Shijiazhuang,Shijiazhuang Metro Line 3,Xiyangling,
+China,Shijiazhuang,Line 1,Xizhuang,C2
+China,Shijiazhuang,Line 1,Xizhuang,D
+China,Shijiazhuang,Line 1,Yuanboyuan,C
+China,Shijiazhuang,Line 1,Yuanboyuan,D
+China,Shijiazhuang,Line 2,Yuancun,B
+China,Shijiazhuang,Shijiazhuang Metro Line 3,Zhongyangling,
+China,Shijiazhuang,Line 2,义堂,
+China,Shijiazhuang,Line 2,庄窠·铁道大学,
+China,Shijiazhuang,Line 2,建和桥,
+China,Shijiazhuang,Line 2,柳辛庄,
+China,Shijiazhuang,Line 2,槐中路,
+China,Shijiazhuang,Line 2,裕华路,
+China,Shijiazhuang,Line 2,长安公园,

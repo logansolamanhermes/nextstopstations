@@ -1,0 +1,415 @@
+Country,City,Line,Station,Exit
+China,Qingdao,Line 1,Anzi,B
+China,Qingdao,Line 1,Anzi,C
+China,Qingdao,Line 1,Anzi,D
+China,Qingdao,Line 8,Aokema Flyover,A1
+China,Qingdao,Line 8,Aokema Flyover,A2
+China,Qingdao,Line 8,Aokema Flyover,B
+China,Qingdao,Line 8,Aokema Flyover,C1
+China,Qingdao,Line 8,Aokema Flyover,C2
+China,Qingdao,Line 8 Express,Aokema Flyover,A1
+China,Qingdao,Line 8 Express,Aokema Flyover,A2
+China,Qingdao,Line 8 Express,Aokema Flyover,B
+China,Qingdao,Line 8 Express,Aokema Flyover,C1
+China,Qingdao,Line 8 Express,Aokema Flyover,C2
+China,Qingdao,Oceantec Valley Line,Aoshanwei,
+China,Qingdao,Oceantec Valley Line,Beijiushui,
+China,Qingdao,Line 6,Beimenwai,
+China,Qingdao,Oceantec Valley Line,Beizhai,B1
+China,Qingdao,Oceantec Valley Line,Beizhai,B2
+China,Qingdao,Line 4,Buxi,A
+China,Qingdao,Line 4,Buxi,C
+China,Qingdao,Line 4,Changle Road,B
+China,Qingdao,Line 3,Changsha Road,B
+China,Qingdao,West Coast Line,Chaoyangshan,
+China,Qingdao,Line 1,China University of Petroleum,B
+China,Qingdao,Line 1,China University of Petroleum,D
+China,Qingdao,Oceantec Valley Line,Convention Center,B
+China,Qingdao,Line 3,Cuobuling,A
+China,Qingdao,Line 3,Cuobuling,B1
+China,Qingdao,Line 3,Cuobuling,B2
+China,Qingdao,Line 3,Cuobuling,D
+China,Qingdao,Line 4,Cuobuling,A
+China,Qingdao,Line 4,Cuobuling,B1
+China,Qingdao,Line 4,Cuobuling,B2
+China,Qingdao,Line 4,Cuobuling,D
+China,Qingdao,Line 4,Dabudong,E
+China,Qingdao,Line 4,Dahedong,B
+China,Qingdao,Line 8,Dashan,B
+China,Qingdao,West Coast Line,Dazhu Mountain,
+China,Qingdao,Line 4,Dengying,C
+China,Qingdao,Line 3,Ditie Dasha,B
+China,Qingdao,Line 3,Ditie Dasha,C
+China,Qingdao,Line 2,Donghan,A1
+China,Qingdao,Line 2,Donghan,A2
+China,Qingdao,Line 2,Donghan,B
+China,Qingdao,West Coast Line,Dongjiakou Port,
+China,Qingdao,West Coast Line,Dongjiakou Railway Station,
+China,Qingdao,Line 4,Dongjiaxiazhuang,B
+China,Qingdao,Line 4,Dongjiaxiazhuang,C
+China,Qingdao,Line 4,Duanjiabu,
+China,Qingdao,Line 3,Dunhua Road,
+China,Qingdao,Oceantec Valley Line,Expo Center,
+China,Qingdao,Line 1,Fenghuangdao,B
+China,Qingdao,West Coast Line,Fenghuangshan Road,
+China,Qingdao,Line 4,Fuliao Flyover,B
+China,Qingdao,Line 2,Fushansuo,B
+China,Qingdao,Line 2,Fushansuo,C
+China,Qingdao,Line 2,Fushansuo,D
+China,Qingdao,Line 6,Gangtou,
+China,Qingdao,Line 2,Gaoxiong Rd,B1
+China,Qingdao,Line 2,Gaoxiong Rd,B2
+China,Qingdao,Oceantec Valley Line,Gaoyu,
+China,Qingdao,West Coast Line,Gongkou Bay,
+China,Qingdao,Line 1,Goucha,
+China,Qingdao,Line 1,Guanxiangshan,C
+China,Qingdao,Line 1,Guanxiangshan,D
+China,Qingdao,Line 1,Guanxiangshan,E
+China,Qingdao,Line 4,Guanxiangshan,C
+China,Qingdao,Line 4,Guanxiangshan,D
+China,Qingdao,Line 4,Guanxiangshan,E
+China,Qingdao,West Coast Line,Guzhenkou,
+China,Qingdao,Line 2,Hai'an Rd,C
+China,Qingdao,Line 3,Hai'er Road,C1
+China,Qingdao,Line 3,Hai'er Road,C2
+China,Qingdao,Line 2,Haichuan Rd,B
+China,Qingdao,Line 1,Haipo Bridge,C1
+China,Qingdao,Line 4,Haipo Bridge (Hiser Hospital),C1
+China,Qingdao,Line 4,Haipo Bridge (Hiser Hospital),C2
+China,Qingdao,Line 4,Haipohe Park,
+China,Qingdao,Line 2,Haixin Bridge,
+China,Qingdao,Line 2,Haiyou Road,B
+China,Qingdao,Line 3,Hall of the People,B
+China,Qingdao,Line 3,Hall of the People,C
+China,Qingdao,Line 3,Hall of the People,D
+China,Qingdao,Line 4,Hall of the People,B
+China,Qingdao,Line 4,Hall of the People,C
+China,Qingdao,Line 4,Hall of the People,D
+China,Qingdao,Line 6,Heluobu,
+China,Qingdao,Line 4,Hongshanpo (Qingdao Women and Children's Hospital),
+China,Qingdao,Line 2,Hualoushan Lu,B
+China,Qingdao,Line 6,Huashan,
+China,Qingdao,Line 3,Huiquan Square,B
+China,Qingdao,Line 3,Huiquan Square,C
+China,Qingdao,Oceantec Valley Line,International Horticultural Expo Park,
+China,Qingdao,West Coast Line,Jialingjiang West Road,B
+China,Qingdao,West Coast Line,Jialingjiang West Road,C
+China,Qingdao,Line 3,Jiangxi Road,B
+China,Qingdao,Line 3,Jiangxi Road,C
+China,Qingdao,West Coast Line,Jimiya,A2
+China,Qingdao,West Coast Line,Jimiya,B
+China,Qingdao,Line 1,Jinggangshan Road,C
+China,Qingdao,Line 1,Jinggangshan Road,E
+China,Qingdao,Line 1,Jinggangshan Road,F
+China,Qingdao,West Coast Line,Jinggangshan Road,C
+China,Qingdao,West Coast Line,Jinggangshan Road,E
+China,Qingdao,West Coast Line,Jinggangshan Road,F
+China,Qingdao,Line 4,Jingsong 3rd Road,B
+China,Qingdao,Line 4,Jingsong 3rd Road,C
+China,Qingdao,Line 6,Jiudingshan,
+China,Qingdao,Line 3,Junfeng Road,
+China,Qingdao,Oceantec Valley Line,Kutao,
+China,Qingdao,West Coast Line,Langya,
+China,Qingdao,West Coast Line,Lianghe,
+China,Qingdao,Line 2,Liaoyang East Road,B
+China,Qingdao,Line 2,Liaoyang East Road,C
+China,Qingdao,Line 4,Liaoyang East Road,B
+China,Qingdao,Line 4,Liaoyang East Road,C
+China,Qingdao,Line 2,Licun,A
+China,Qingdao,Line 2,Licun,B
+China,Qingdao,Line 2,Licun,D
+China,Qingdao,Line 2,Licun,E
+China,Qingdao,Line 3,Licun,A
+China,Qingdao,Line 3,Licun,B
+China,Qingdao,Line 3,Licun,D
+China,Qingdao,Line 3,Licun,E
+China,Qingdao,Line 2,Licun Gongyuan,B
+China,Qingdao,Line 2,Lijin Road,C
+China,Qingdao,Line 6,Lingshan Bay,
+China,Qingdao,West Coast Line,Lingshanwei,B
+China,Qingdao,West Coast Line,Longwan Bay,
+China,Qingdao,Line 2,Maidao,B
+China,Qingdao,Line 2,Maidao,E
+China,Qingdao,Line 6,Majialou,
+China,Qingdao,Line 6,Maojiashan,
+China,Qingdao,Line 3,May 4th Square,A1
+China,Qingdao,Line 3,May 4th Square,A2
+China,Qingdao,Line 3,May 4th Square,B1
+China,Qingdao,Line 3,May 4th Square,B2
+China,Qingdao,Line 3,May 4th Square,C
+China,Qingdao,Line 3,May 4th Square,D
+China,Qingdao,Line 3,May 4th Square,F
+China,Qingdao,Line 3,May 4th Square,K
+China,Qingdao,Line 8,May 4th Square,A1
+China,Qingdao,Line 8,May 4th Square,A2
+China,Qingdao,Line 8,May 4th Square,B1
+China,Qingdao,Line 8,May 4th Square,B2
+China,Qingdao,Line 8,May 4th Square,C
+China,Qingdao,Line 8,May 4th Square,D
+China,Qingdao,Line 8,May 4th Square,F
+China,Qingdao,Line 8,May 4th Square,K
+China,Qingdao,Line 8 Express,May 4th Square,A1
+China,Qingdao,Line 8 Express,May 4th Square,A2
+China,Qingdao,Line 8 Express,May 4th Square,B1
+China,Qingdao,Line 8 Express,May 4th Square,B2
+China,Qingdao,Line 8 Express,May 4th Square,C
+China,Qingdao,Line 8 Express,May 4th Square,D
+China,Qingdao,Line 8 Express,May 4th Square,F
+China,Qingdao,Line 8 Express,May 4th Square,K
+China,Qingdao,Line 2,May Fourth Square,A1
+China,Qingdao,Line 2,May Fourth Square,A2
+China,Qingdao,Line 2,May Fourth Square,B1
+China,Qingdao,Line 2,May Fourth Square,B2
+China,Qingdao,Line 2,May Fourth Square,C
+China,Qingdao,Line 2,May Fourth Square,D
+China,Qingdao,Line 3,May Fourth Square,A1
+China,Qingdao,Line 3,May Fourth Square,A2
+China,Qingdao,Line 3,May Fourth Square,B1
+China,Qingdao,Line 3,May Fourth Square,B2
+China,Qingdao,Line 3,May Fourth Square,C
+China,Qingdao,Line 3,May Fourth Square,D
+China,Qingdao,Line 2,Miaoling Road,B
+China,Qingdao,Line 2,Miaoling Road,E
+China,Qingdao,Line 2,Miaoling Road,F
+China,Qingdao,Oceantec Valley Line,Miaoling Road,B
+China,Qingdao,Oceantec Valley Line,Miaoling Road,E
+China,Qingdao,Oceantec Valley Line,Miaoling Road,F
+China,Qingdao,Oceantec Valley Line,Miaoshi,
+China,Qingdao,Line 4,Nanzhaike,A1
+China,Qingdao,Line 4,Nanzhaike,C
+China,Qingdao,Line 3,Ningxia Road,B
+China,Qingdao,Line 3,Ningxia Road,C
+China,Qingdao,Oceantec Valley Line,Ocean University of China,
+China,Qingdao,Oceantec Valley Line,Oceantec Valley,
+China,Qingdao,Line 6,Pashan,B
+China,Qingdao,Line 4,Pengjiazhuang,B
+China,Qingdao,Line 4,Pengjiazhuang,C
+China,Qingdao,Line 4,Pengjiazhuang,D
+China,Qingdao,West Coast Line,Poli,
+China,Qingdao,Oceantec Valley Line,Puli,
+China,Qingdao,Oceantec Valley Line,Qiangu Mountain,
+China,Qingdao,Line 6,Qiantangjiang,
+China,Qingdao,Line 2,Qingdao Central Legal-services District,B
+China,Qingdao,Line 2,Qingdao International Cruise Terminal,B
+China,Qingdao,Oceantec Valley Line,Qingdao No. 2 Middle School,B
+China,Qingdao,Line 6,Qingdao No. 9 High School,
+China,Qingdao,Line 1,Qingdao North Railway Station,F
+China,Qingdao,Line 3,Qingdao North Railway Station,F
+China,Qingdao,Line 8,Qingdao North Railway Station,F
+China,Qingdao,Line 8 Express,Qingdao North Railway Station,F
+China,Qingdao,Line 1,Qingdao Railway Station,B
+China,Qingdao,Line 1,Qingdao Railway Station,C
+China,Qingdao,Line 1,Qingdao Railway Station,E
+China,Qingdao,Line 1,Qingdao Railway Station,K
+China,Qingdao,Line 3,Qingdao Railway Station,B
+China,Qingdao,Line 3,Qingdao Railway Station,C
+China,Qingdao,Line 3,Qingdao Railway Station,E
+China,Qingdao,Line 3,Qingdao Railway Station,K
+China,Qingdao,Line 3,Qingjiang Road,B
+China,Qingdao,Line 1,Ruijin Rd,A1
+China,Qingdao,Line 1,Ruijin Rd,B
+China,Qingdao,Oceantec Valley Line,Shandong University,
+China,Qingdao,Line 6,Shanwanghe,
+China,Qingdao,Line 4,Shazikou,B
+China,Qingdao,Line 4,Shazikou,C
+China,Qingdao,West Coast Line,Shenghai Road,
+China,Qingdao,West Coast Line,Shiji Avenue,
+China,Qingdao,Line 2,Shilaoren Beach,A1
+China,Qingdao,Line 2,Shilaoren Beach,A2
+China,Qingdao,Line 2,Shilaoren Beach,B1
+China,Qingdao,Line 2,Shilaoren Beach,B2
+China,Qingdao,Line 3,Shuangshan,B
+China,Qingdao,Line 3,Shuangshan,D
+China,Qingdao,West Coast Line,Shuangzhu Road,B
+China,Qingdao,Oceantec Valley Line,Shuipo,
+China,Qingdao,Line 2,Sichuan Road,B
+China,Qingdao,Line 1,Taidong,C
+China,Qingdao,Line 1,Taidong,E
+China,Qingdao,Line 1,Taidong,F
+China,Qingdao,Line 2,Taidong,C
+China,Qingdao,Line 2,Taidong,E
+China,Qingdao,Line 2,Taidong,F
+China,Qingdao,Line 1,Taihangshan Rd,B
+China,Qingdao,Line 1,Taihangshan Rd,C
+China,Qingdao,Line 3,Taipingjiao Park,A1
+China,Qingdao,Line 3,Taipingjiao Park,B
+China,Qingdao,Line 3,Taipingjiao Park,C
+China,Qingdao,Line 2,Taishan Road,B
+China,Qingdao,Line 2,Taishan Road,E
+China,Qingdao,Line 2,Taishan Road,F
+China,Qingdao,Line 4,Taishan Road,B
+China,Qingdao,Line 4,Taishan Road,E
+China,Qingdao,Line 4,Taishan Road,F
+China,Qingdao,Line 2,Tong'an Lu,B
+China,Qingdao,Line 2,Tong'an Lu,C
+China,Qingdao,Line 2,Tong'an Lu,D
+China,Qingdao,Line 1,Wangjiagang,B
+China,Qingdao,Line 1,Wangjiagang,C
+China,Qingdao,Line 1,Wangjiagang,D
+China,Qingdao,Line 6,Wangjiagang,B
+China,Qingdao,Line 6,Wangjiagang,C
+China,Qingdao,Line 6,Wangjiagang,D
+China,Qingdao,Line 3,Wannianquan Road,B
+China,Qingdao,Oceantec Valley Line,Wenquan East,
+China,Qingdao,Line 6,West Coast Campus of the Affiliated Hospital of Qingdao University,A1
+China,Qingdao,Line 6,West Coast Campus of the Affiliated Hospital of Qingdao University,A2
+China,Qingdao,Line 6,West Coast Campus of the Affiliated Hospital of Qingdao University,B
+China,Qingdao,West Coast Line,Xiangjiang Road,B
+China,Qingdao,Line 2,Xiaogang,B
+China,Qingdao,Line 4,Xiaolaoshan,B
+China,Qingdao,Line 4,Xiaolaoshan,C
+China,Qingdao,Line 8,Xiaoshuiqinggou,B
+China,Qingdao,Line 8,Xiaoshuiqinggou,C
+China,Qingdao,Line 6,Ximenwai,
+China,Qingdao,Line 6,Xinghaitan Road,B
+China,Qingdao,Line 6,Xinghaitan Road,C
+China,Qingdao,Line 4,Xinhaoshan,B1
+China,Qingdao,Line 4,Xinhaoshan,B2
+China,Qingdao,Line 4,Xinhaoshan,C
+China,Qingdao,Line 6,Xintun,
+China,Qingdao,West Coast Line,Xintun,
+China,Qingdao,Line 4,Xiong'an Road,B
+China,Qingdao,Line 4,Xiong'an Road,C
+China,Qingdao,Line 4,Xiwujiacun,B1
+China,Qingdao,Line 4,Xiwujiacun,B2
+China,Qingdao,Line 4,Xiwujiacun,D
+China,Qingdao,Line 4,Xiwujiacun,E
+China,Qingdao,Line 8,Xiwujiacun,B1
+China,Qingdao,Line 8,Xiwujiacun,B2
+China,Qingdao,Line 8,Xiwujiacun,D
+China,Qingdao,Line 8,Xiwujiacun,E
+China,Qingdao,Line 8 Express,Xiwujiacun,B1
+China,Qingdao,Line 8 Express,Xiwujiacun,B2
+China,Qingdao,Line 8 Express,Xiwujiacun,D
+China,Qingdao,Line 8 Express,Xiwujiacun,E
+China,Qingdao,Line 1,Xuejiadao,C
+China,Qingdao,Line 6,Xuejiapozi,
+China,Qingdao,West Coast Line,Xueyuan Road,A1
+China,Qingdao,West Coast Line,Xueyuan Road,A2
+China,Qingdao,West Coast Line,Xueyuan Road,B
+China,Qingdao,Line 3,Yan'an 3rd Road,B
+China,Qingdao,Line 3,Yan'an 3rd Road,C
+China,Qingdao,Line 8,Yanjiashan,D
+China,Qingdao,Line 8,Yanjiashan,E
+China,Qingdao,Line 8,Yanjiashan,F
+China,Qingdao,West Coast Line,Yinzhu,
+China,Qingdao,Line 3,Yongping Road,B
+China,Qingdao,Line 3,Yongping Road,C
+China,Qingdao,Oceantec Valley Line,Zangcun,
+China,Qingdao,Line 2,Zaoshan Road,B
+China,Qingdao,Line 2,Zaoshan Road,C
+China,Qingdao,Line 4,Zhangcun,B
+China,Qingdao,Line 4,Zhangcun,D
+China,Qingdao,Line 4,Zhangcun,E
+China,Qingdao,Oceantec Valley Line,Zhangcun,B
+China,Qingdao,Oceantec Valley Line,Zhangcun,D
+China,Qingdao,Oceantec Valley Line,Zhangcun,E
+China,Qingdao,West Coast Line,Zhangjialou,
+China,Qingdao,Line 6,Zhaojiamiao,
+China,Qingdao,Line 3,Zhenhua Road,B
+China,Qingdao,Line 3,Zhenhua Road,C
+China,Qingdao,Line 2,Zhiquan Road,B
+China,Qingdao,Line 2,Zhiquan Road,C
+China,Qingdao,Line 3,Zhongshan Park,
+China,Qingdao,Line 6,Zhuamashan,
+China,Qingdao,Line 1,丁家河,A1
+China,Qingdao,Line 1,丁家河,A2
+China,Qingdao,Line 1,丁家河,C
+China,Qingdao,Line 1,丁家河,D
+China,Qingdao,Line 1,东郭庄,A
+China,Qingdao,Line 1,东郭庄,B
+China,Qingdao,Line 1,中山路,A
+China,Qingdao,Line 1,中山路,B
+China,Qingdao,Line 1,中山路,D
+China,Qingdao,Line 1,中心医院,A
+China,Qingdao,Line 1,中心医院,B1
+China,Qingdao,Line 1,中心医院,B2
+China,Qingdao,Line 1,仙家寨,A1
+China,Qingdao,Line 1,仙家寨,A2
+China,Qingdao,Line 1,仙家寨,A3
+China,Qingdao,Line 1,仙家寨,B
+China,Qingdao,Line 8,健康中心,A
+China,Qingdao,Line 8,健康中心,C
+China,Qingdao,Line 8,健康中心,D
+China,Qingdao,Line 8,健身中心,A
+China,Qingdao,Line 8,健身中心,B
+China,Qingdao,Line 8,健身中心,C
+China,Qingdao,Line 8,健身中心,D
+China,Qingdao,Line 8,健身中心,E
+China,Qingdao,Line 1,兴国路,
+China,Qingdao,Line 1,农业大学,A
+China,Qingdao,Line 1,农业大学,B
+China,Qingdao,Line 1,农业大学,C
+China,Qingdao,Line 1,农业大学,D
+China,Qingdao,Line 1,凤岗路,B
+China,Qingdao,Line 1,凤岗路,C
+China,Qingdao,Line 1,凤岗路,D
+China,Qingdao,Line 1,北岭,C
+China,Qingdao,Line 1,北岭,D
+China,Qingdao,Line 1,南北屯,A
+China,Qingdao,Line 1,南北屯,B
+China,Qingdao,Line 1,南岭,C1
+China,Qingdao,Line 1,南岭,C2
+China,Qingdao,Line 1,南岭,D
+China,Qingdao,Line 1,团岛,A
+China,Qingdao,Line 8,大洋,B
+China,Qingdao,Line 8,大涧,
+China,Qingdao,Line 1,天目山路,A
+China,Qingdao,Line 1,天目山路,C
+China,Qingdao,Line 1,天目山路,D
+China,Qingdao,Line 1,安顺路,B
+China,Qingdao,Line 1,小寨子,
+China,Qingdao,Line 1,小村庄,A
+China,Qingdao,Line 1,小村庄,C1
+China,Qingdao,Line 1,小村庄,C2
+China,Qingdao,Line 1,小村庄,D
+China,Qingdao,Line 1,山里,C
+China,Qingdao,Line 1,山里,D
+China,Qingdao,Line 1,广饶路,
+China,Qingdao,Line 1,新港山路,A
+China,Qingdao,Line 1,新港山路,B
+China,Qingdao,Line 1,新港山路,C
+China,Qingdao,Line 1,新港山路,D
+China,Qingdao,Line 6,横云山路,A
+China,Qingdao,Line 6,横云山路,B
+China,Qingdao,Line 6,横云山路,C
+China,Qingdao,Line 1,正阳中路,A
+China,Qingdao,Line 1,正阳中路,B
+China,Qingdao,Line 1,正阳中路,C
+China,Qingdao,Line 1,正阳中路,D
+China,Qingdao,Line 1,水清沟,A
+China,Qingdao,Line 1,水清沟,B
+China,Qingdao,Line 1,永年路,A
+China,Qingdao,Line 1,永年路,B
+China,Qingdao,Line 1,沧安路,A
+China,Qingdao,Line 1,沧安路,B
+China,Qingdao,Line 1,流亭,B
+China,Qingdao,Line 1,流亭,C
+China,Qingdao,Line 1,石油大学,A
+China,Qingdao,Line 1,石油大学,B
+China,Qingdao,Line 1,石油大学,C
+China,Qingdao,Line 1,石油大学,D
+China,Qingdao,Line 8,红岛火车站,A
+China,Qingdao,Line 8,红岛火车站,B
+China,Qingdao,Line 8,红岛火车站,K
+China,Qingdao,Line 8,红岛科技馆（方特）,A
+China,Qingdao,Line 8,红岛科技馆（方特）,B
+China,Qingdao,Line 8,红岛科技馆（方特）,C
+China,Qingdao,Line 8,红岛科技馆（方特）,D
+China,Qingdao,Line 1,胜利桥,A
+China,Qingdao,Line 1,胜利桥,C1
+China,Qingdao,Line 1,胜利桥,C2
+China,Qingdao,Line 8,胶东,
+China,Qingdao,Line 8,胶东机场,
+China,Qingdao,Line 8 Express,胶东机场,
+China,Qingdao,Line 8,胶州北站,
+China,Qingdao,Line 8 Express,胶州北站,
+China,Qingdao,Line 1,西镇,A
+China,Qingdao,Line 1,西镇,B
+China,Qingdao,Line 8,观涛,A
+China,Qingdao,Line 8,观涛,B
+China,Qingdao,Line 8,观涛,C
+China,Qingdao,Line 8,观涛,D
+China,Qingdao,Line 1,遵义路,
+China,Qingdao,Oceantec Valley Line,青岛科大,A
+China,Qingdao,Oceantec Valley Line,青岛科大,B

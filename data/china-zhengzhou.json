@@ -1977,5 +1977,11 @@
   "lines": 14,
   "routes": 26,
   "stations_with_line": 221
+ },
+ "provenance": {
+  "station_source": "osm",
+  "exit_source": "osm",
+  "osm_scope": "area",
+  "official_stations": null
  }
 }

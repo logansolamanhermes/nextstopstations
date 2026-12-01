@@ -79,5 +79,11 @@
   "lines": 2,
   "routes": 2,
   "stations_with_line": 8
+ },
+ "provenance": {
+  "station_source": "osm",
+  "exit_source": "osm",
+  "osm_scope": "area",
+  "official_stations": null
  }
 }

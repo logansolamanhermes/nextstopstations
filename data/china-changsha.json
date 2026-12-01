@@ -7,8 +7,7 @@
   {
    "name": "Acad. of Agri-Sciences & Agri-University",
    "lines": [
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": []
   },
@@ -22,16 +21,14 @@
   {
    "name": "Baigezui",
    "lines": [
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": []
   },
   {
    "name": "Baimaopu",
    "lines": [
-    "Line 5 (Changsha Metro) Maozhutang",
-    "Line 5 (Changsha Metro) Shuiduhe"
+    "Line 5"
    ],
    "exits": [
     "1",
@@ -42,16 +39,14 @@
   {
    "name": "Bantangchong",
    "lines": [
-    "Line 5 (Changsha Metro) Maozhutang",
-    "Line 5 (Changsha Metro) Shuiduhe"
+    "Line 5"
    ],
    "exits": []
   },
   {
    "name": "Beichen Delta",
    "lines": [
-    "Line 1 (Changsha Metro) Jinpenqiu",
-    "Line 1 (Changsha Metro) Shangshuangtang"
+    "Line 1"
    ],
    "exits": [
     "1",
@@ -63,8 +58,7 @@
   {
    "name": "Bishahu",
    "lines": [
-    "Line 4 (Changsha Metro) Dujiaping",
-    "Line 4 (Changsha Metro) Guanziling"
+    "Line 4"
    ],
    "exits": []
   },
@@ -78,8 +72,7 @@
   {
    "name": "Caojiaping",
    "lines": [
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": []
   },
@@ -96,16 +89,14 @@
   {
    "name": "Changfeng",
    "lines": [
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": []
   },
   {
    "name": "Changqing",
    "lines": [
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": []
   },
@@ -126,8 +117,7 @@
   {
    "name": "Chaoyangcun",
    "lines": [
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": [
     "1",
@@ -139,8 +129,7 @@
   {
    "name": "Chazishan",
    "lines": [
-    "Line 4 (Changsha Metro) Dujiaping",
-    "Line 4 (Changsha Metro) Guanziling"
+    "Line 4"
    ],
    "exits": [
     "3",
@@ -165,8 +154,7 @@
   {
    "name": "Chigangling",
    "lines": [
-    "Line 4 (Changsha Metro) Dujiaping",
-    "Line 4 (Changsha Metro) Guanziling"
+    "Line 4"
    ],
    "exits": []
   },
@@ -184,16 +172,14 @@
   {
    "name": "Dalucun",
    "lines": [
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": []
   },
   {
    "name": "Datang",
    "lines": [
-    "Line 5 (Changsha Metro) Maozhutang",
-    "Line 5 (Changsha Metro) Shuiduhe"
+    "Line 5"
    ],
    "exits": [
     "1",
@@ -204,8 +190,7 @@
   {
    "name": "Datuo",
    "lines": [
-    "Line 1 (Changsha Metro) Jinpenqiu",
-    "Line 1 (Changsha Metro) Shangshuangtang"
+    "Line 1"
    ],
    "exits": [
     "1",
@@ -229,8 +214,7 @@
   {
    "name": "Donghu",
    "lines": [
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": []
   },
@@ -249,8 +233,7 @@
   {
    "name": "Dujiaping",
    "lines": [
-    "Line 4 (Changsha Metro) Dujiaping",
-    "Line 4 (Changsha Metro) Guanziling"
+    "Line 4"
    ],
    "exits": []
   },
@@ -269,8 +252,7 @@
   {
    "name": "Eyangshan",
    "lines": [
-    "Line 1 (Changsha Metro) Jinpenqiu",
-    "Line 1 (Changsha Metro) Shangshuangtang"
+    "Line 1"
    ],
    "exits": [
     "1A",
@@ -284,8 +266,7 @@
    "name": "Fubuhe",
    "lines": [
     "Line 3",
-    "Line 4 (Changsha Metro) Dujiaping",
-    "Line 4 (Changsha Metro) Guanziling"
+    "Line 4"
    ],
    "exits": [
     "1",
@@ -301,10 +282,8 @@
   {
    "name": "Furong District Government",
    "lines": [
-    "Line 5 (Changsha Metro) Maozhutang",
-    "Line 5 (Changsha Metro) Shuiduhe",
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 5",
+    "Line 6"
    ],
    "exits": [
     "1",
@@ -327,8 +306,7 @@
    "name": "Guangda",
    "lines": [
     "Line 2",
-    "Line 4 (Changsha Metro) Dujiaping",
-    "Line 4 (Changsha Metro) Guanziling"
+    "Line 4"
    ],
    "exits": [
     "1",
@@ -342,8 +320,7 @@
   {
    "name": "Guanshaling",
    "lines": [
-    "Line 4 (Changsha Metro) Dujiaping",
-    "Line 4 (Changsha Metro) Guanziling"
+    "Line 4"
    ],
    "exits": [
     "2",
@@ -363,8 +340,7 @@
   {
    "name": "Guanziling",
    "lines": [
-    "Line 4 (Changsha Metro) Dujiaping",
-    "Line 4 (Changsha Metro) Guanziling"
+    "Line 4"
    ],
    "exits": [
     "2",
@@ -376,8 +352,7 @@
   {
    "name": "Guihuaping",
    "lines": [
-    "Line 1 (Changsha Metro) Jinpenqiu",
-    "Line 1 (Changsha Metro) Shangshuangtang"
+    "Line 1"
    ],
    "exits": [
     "1",
@@ -389,10 +364,8 @@
   {
    "name": "Guitang",
    "lines": [
-    "Line 4 (Changsha Metro) Dujiaping",
-    "Line 4 (Changsha Metro) Guanziling",
-    "Line 5 (Changsha Metro) Maozhutang",
-    "Line 5 (Changsha Metro) Shuiduhe"
+    "Line 4",
+    "Line 5"
    ],
    "exits": [
     "1",
@@ -405,8 +378,7 @@
   {
    "name": "Hanwangling Park",
    "lines": [
-    "Line 4 (Changsha Metro) Dujiaping",
-    "Line 4 (Changsha Metro) Guanziling"
+    "Line 4"
    ],
    "exits": [
     "1",
@@ -438,8 +410,7 @@
   {
    "name": "Hexinyuan",
    "lines": [
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": []
   },
@@ -459,8 +430,7 @@
   {
    "name": "Houjiatang",
    "lines": [
-    "Line 1 (Changsha Metro) Jinpenqiu",
-    "Line 1 (Changsha Metro) Shangshuangtang",
+    "Line 1",
     "Line 3"
    ],
    "exits": [
@@ -485,18 +455,15 @@
   {
    "name": "Huanghua Airport T1 & T2",
    "lines": [
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": []
   },
   {
    "name": "Huangtuling",
    "lines": [
-    "Line 1 (Changsha Metro) Jinpenqiu",
-    "Line 1 (Changsha Metro) Shangshuangtang",
-    "Line 4 (Changsha Metro) Dujiaping",
-    "Line 4 (Changsha Metro) Guanziling"
+    "Line 1",
+    "Line 4"
    ],
    "exits": [
     "1",
@@ -510,8 +477,7 @@
   {
    "name": "Huangxing Square",
    "lines": [
-    "Line 1 (Changsha Metro) Jinpenqiu",
-    "Line 1 (Changsha Metro) Shangshuangtang"
+    "Line 1"
    ],
    "exits": [
     "1",
@@ -521,24 +487,21 @@
   {
    "name": "Huaqiao",
    "lines": [
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": []
   },
   {
    "name": "Hunan First Normal University (West Campus)",
    "lines": [
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": []
   },
   {
    "name": "Hunan Normal University",
    "lines": [
-    "Line 4 (Changsha Metro) Dujiaping",
-    "Line 4 (Changsha Metro) Guanziling"
+    "Line 4"
    ],
    "exits": [
     "1",
@@ -549,8 +512,7 @@
   {
    "name": "Hunan University",
    "lines": [
-    "Line 4 (Changsha Metro) Dujiaping",
-    "Line 4 (Changsha Metro) Guanziling"
+    "Line 4"
    ],
    "exits": [
     "2",
@@ -561,16 +523,14 @@
   {
    "name": "Hunan University of Technology and Business",
    "lines": [
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": []
   },
   {
    "name": "Huojucun",
    "lines": [
-    "Line 5 (Changsha Metro) Maozhutang",
-    "Line 5 (Changsha Metro) Shuiduhe"
+    "Line 5"
    ],
    "exits": [
     "1",
@@ -582,16 +542,14 @@
   {
    "name": "Jiantang",
    "lines": [
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": []
   },
   {
    "name": "Jinpenqiu",
    "lines": [
-    "Line 1 (Changsha Metro) Jinpenqiu",
-    "Line 1 (Changsha Metro) Shangshuangtang"
+    "Line 1"
    ],
    "exits": [
     "1",
@@ -612,8 +570,7 @@
   {
    "name": "Jinxia",
    "lines": [
-    "Line 1 (Changsha Metro) Jinpenqiu",
-    "Line 1 (Changsha Metro) Shangshuangtang"
+    "Line 1"
    ],
    "exits": [
     "1",
@@ -645,8 +602,7 @@
   {
    "name": "Kaifu District Government",
    "lines": [
-    "Line 1 (Changsha Metro) Jinpenqiu",
-    "Line 1 (Changsha Metro) Shangshuangtang"
+    "Line 1"
    ],
    "exits": [
     "1",
@@ -657,8 +613,7 @@
   {
    "name": "Kaifu Temple",
    "lines": [
-    "Line 1 (Changsha Metro) Jinpenqiu",
-    "Line 1 (Changsha Metro) Shangshuangtang"
+    "Line 1"
    ],
    "exits": [
     "1",
@@ -680,10 +635,8 @@
   {
    "name": "Liugoulong",
    "lines": [
-    "Line 4 (Changsha Metro) Dujiaping",
-    "Line 4 (Changsha Metro) Guanziling",
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 4",
+    "Line 6"
    ],
    "exits": [
     "2",
@@ -700,16 +653,14 @@
   {
    "name": "Longfeng",
    "lines": [
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": []
   },
   {
    "name": "Longhua",
    "lines": [
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": []
   },
@@ -727,24 +678,21 @@
   {
    "name": "Longping Rice Museum",
    "lines": [
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": []
   },
   {
    "name": "Lugu Park",
    "lines": [
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": []
   },
   {
    "name": "Lugu Sports Park",
    "lines": [
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": []
   },
@@ -762,8 +710,7 @@
   {
    "name": "Machang",
    "lines": [
-    "Line 1 (Changsha Metro) Jinpenqiu",
-    "Line 1 (Changsha Metro) Shangshuangtang"
+    "Line 1"
    ],
    "exits": [
     "1",
@@ -774,8 +721,7 @@
   {
    "name": "Malanshan",
    "lines": [
-    "Line 5 (Changsha Metro) Maozhutang",
-    "Line 5 (Changsha Metro) Shuiduhe"
+    "Line 5"
    ],
    "exits": [
     "1",
@@ -785,8 +731,7 @@
   {
    "name": "Maozhutang",
    "lines": [
-    "Line 5 (Changsha Metro) Maozhutang",
-    "Line 5 (Changsha Metro) Shuiduhe"
+    "Line 5"
    ],
    "exits": [
     "1",
@@ -797,8 +742,7 @@
   {
    "name": "Mawangdui",
    "lines": [
-    "Line 5 (Changsha Metro) Maozhutang",
-    "Line 5 (Changsha Metro) Shuiduhe"
+    "Line 5"
    ],
    "exits": [
     "1",
@@ -822,16 +766,14 @@
   {
    "name": "Mumaduan",
    "lines": [
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": []
   },
   {
    "name": "Muqiao",
    "lines": [
-    "Line 5 (Changsha Metro) Maozhutang",
-    "Line 5 (Changsha Metro) Shuiduhe"
+    "Line 5"
    ],
    "exits": [
     "1",
@@ -842,8 +784,7 @@
   {
    "name": "Nanhu Road",
    "lines": [
-    "Line 1 (Changsha Metro) Jinpenqiu",
-    "Line 1 (Changsha Metro) Shangshuangtang"
+    "Line 1"
    ],
    "exits": [
     "1",
@@ -855,8 +796,7 @@
   {
    "name": "Nanmenkou",
    "lines": [
-    "Line 1 (Changsha Metro) Jinpenqiu",
-    "Line 1 (Changsha Metro) Shangshuangtang"
+    "Line 1"
    ],
    "exits": [
     "1",
@@ -866,8 +806,7 @@
   {
    "name": "North Gaoqiao",
    "lines": [
-    "Line 5 (Changsha Metro) Maozhutang",
-    "Line 5 (Changsha Metro) Shuiduhe"
+    "Line 5"
    ],
    "exits": [
     "1",
@@ -877,8 +816,7 @@
   {
    "name": "North Yuehu Park",
    "lines": [
-    "Line 5 (Changsha Metro) Maozhutang",
-    "Line 5 (Changsha Metro) Shuiduhe"
+    "Line 5"
    ],
    "exits": [
     "1",
@@ -893,8 +831,7 @@
   {
    "name": "Peiyuanqiao",
    "lines": [
-    "Line 1 (Changsha Metro) Jinpenqiu",
-    "Line 1 (Changsha Metro) Shangshuangtang"
+    "Line 1"
    ],
    "exits": [
     "2",
@@ -917,16 +854,14 @@
   {
    "name": "Pingyang",
    "lines": [
-    "Line 4 (Changsha Metro) Dujiaping",
-    "Line 4 (Changsha Metro) Guanziling"
+    "Line 4"
    ],
    "exits": []
   },
   {
    "name": "Provincial Government",
    "lines": [
-    "Line 1 (Changsha Metro) Jinpenqiu",
-    "Line 1 (Changsha Metro) Shangshuangtang"
+    "Line 1"
    ],
    "exits": [
     "1",
@@ -951,8 +886,7 @@
   {
    "name": "Railway Campus",
    "lines": [
-    "Line 1 (Changsha Metro) Jinpenqiu",
-    "Line 1 (Changsha Metro) Shangshuangtang"
+    "Line 1"
    ],
    "exits": [
     "1",
@@ -980,8 +914,7 @@
    "name": "Renmin East Road",
    "lines": [
     "Line 2",
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": [
     "1",
@@ -995,8 +928,7 @@
   {
    "name": "Shangshuangtang",
    "lines": [
-    "Line 1 (Changsha Metro) Jinpenqiu",
-    "Line 1 (Changsha Metro) Shangshuangtang"
+    "Line 1"
    ],
    "exits": [
     "1",
@@ -1022,8 +954,7 @@
   {
    "name": "Shaoguang",
    "lines": [
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": []
   },
@@ -1031,8 +962,7 @@
    "name": "Shawan Park",
    "lines": [
     "Line 2",
-    "Line 4 (Changsha Metro) Dujiaping",
-    "Line 4 (Changsha Metro) Guanziling"
+    "Line 4"
    ],
    "exits": [
     "1",
@@ -1044,8 +974,7 @@
   {
    "name": "Shazitang",
    "lines": [
-    "Line 4 (Changsha Metro) Dujiaping",
-    "Line 4 (Changsha Metro) Guanziling"
+    "Line 4"
    ],
    "exits": []
   },
@@ -1065,8 +994,7 @@
   {
    "name": "Shuiduhe",
    "lines": [
-    "Line 5 (Changsha Metro) Maozhutang",
-    "Line 5 (Changsha Metro) Shuiduhe"
+    "Line 5"
    ],
    "exits": [
     "2",
@@ -1077,8 +1005,7 @@
   {
    "name": "Shumuling",
    "lines": [
-    "Line 4 (Changsha Metro) Dujiaping",
-    "Line 4 (Changsha Metro) Guanziling"
+    "Line 4"
    ],
    "exits": []
   },
@@ -1096,8 +1023,7 @@
   {
    "name": "South Gaoqiao",
    "lines": [
-    "Line 5 (Changsha Metro) Maozhutang",
-    "Line 5 (Changsha Metro) Shuiduhe"
+    "Line 5"
    ],
    "exits": [
     "1",
@@ -1109,8 +1035,7 @@
   {
    "name": "South Martyrs Park",
    "lines": [
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": []
   },
@@ -1118,8 +1043,7 @@
    "name": "South Railway Station",
    "lines": [
     "Line 2",
-    "Line 4 (Changsha Metro) Dujiaping",
-    "Line 4 (Changsha Metro) Guanziling"
+    "Line 4"
    ],
    "exits": [
     "1",
@@ -1129,8 +1053,7 @@
   {
    "name": "Sulongqiao",
    "lines": [
-    "Line 1 (Changsha Metro) Jinpenqiu",
-    "Line 1 (Changsha Metro) Shangshuangtang"
+    "Line 1"
    ],
    "exits": [
     "1",
@@ -1142,24 +1065,21 @@
   {
    "name": "Sutang",
    "lines": [
-    "Line 4 (Changsha Metro) Dujiaping",
-    "Line 4 (Changsha Metro) Guanziling"
+    "Line 4"
    ],
    "exits": []
   },
   {
    "name": "Tanmuqiao",
    "lines": [
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": []
   },
   {
    "name": "The Third Xiangya Hospital",
    "lines": [
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": []
   },
@@ -1185,8 +1105,7 @@
   {
    "name": "Tujiachong",
    "lines": [
-    "Line 1 (Changsha Metro) Jinpenqiu",
-    "Line 1 (Changsha Metro) Shangshuangtang"
+    "Line 1"
    ],
    "exits": [
     "3",
@@ -1196,8 +1115,7 @@
   {
    "name": "Tuqiao",
    "lines": [
-    "Line 5 (Changsha Metro) Maozhutang",
-    "Line 5 (Changsha Metro) Shuiduhe"
+    "Line 5"
    ],
    "exits": [
     "1",
@@ -1222,8 +1140,7 @@
   {
    "name": "Wangyuehu",
    "lines": [
-    "Line 4 (Changsha Metro) Dujiaping",
-    "Line 4 (Changsha Metro) Guanziling"
+    "Line 4"
    ],
    "exits": [
     "1",
@@ -1234,8 +1151,7 @@
    "name": "Wanjiali Square",
    "lines": [
     "Line 2",
-    "Line 5 (Changsha Metro) Maozhutang",
-    "Line 5 (Changsha Metro) Shuiduhe"
+    "Line 5"
    ],
    "exits": [
     "1",
@@ -1249,10 +1165,8 @@
   {
    "name": "Wenchangge",
    "lines": [
-    "Line 1 (Changsha Metro) Jinpenqiu",
-    "Line 1 (Changsha Metro) Shangshuangtang",
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 1",
+    "Line 6"
    ],
    "exits": [
     "1",
@@ -1267,8 +1181,7 @@
   {
    "name": "West Fuyuan Bridge",
    "lines": [
-    "Line 4 (Changsha Metro) Dujiaping",
-    "Line 4 (Changsha Metro) Guanziling"
+    "Line 4"
    ],
    "exits": [
     "1",
@@ -1291,8 +1204,7 @@
   {
    "name": "West Yueliangdao",
    "lines": [
-    "Line 4 (Changsha Metro) Dujiaping",
-    "Line 4 (Changsha Metro) Guanziling"
+    "Line 4"
    ],
    "exits": [
     "1",
@@ -1303,8 +1215,7 @@
   {
    "name": "Wuyi Square",
    "lines": [
-    "Line 1 (Changsha Metro) Jinpenqiu",
-    "Line 1 (Changsha Metro) Shangshuangtang",
+    "Line 1",
     "Line 2"
    ],
    "exits": [
@@ -1314,8 +1225,7 @@
   {
    "name": "Xiangbiwo",
    "lines": [
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": []
   },
@@ -1331,8 +1241,7 @@
   {
    "name": "Xiangjiang New Town",
    "lines": [
-    "Line 4 (Changsha Metro) Dujiaping",
-    "Line 4 (Changsha Metro) Guanziling"
+    "Line 4"
    ],
    "exits": [
     "1",
@@ -1344,16 +1253,14 @@
   {
    "name": "Xiangya Hospital",
    "lines": [
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": []
   },
   {
    "name": "Xiejiaqiao",
    "lines": [
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": []
   },
@@ -1371,8 +1278,7 @@
   {
    "name": "Xiufengshan",
    "lines": [
-    "Line 1 (Changsha Metro) Jinpenqiu",
-    "Line 1 (Changsha Metro) Shangshuangtang"
+    "Line 1"
    ],
    "exits": [
     "1",
@@ -1384,16 +1290,14 @@
   {
    "name": "Yaoling & The Second Xiangya Hospital",
    "lines": [
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": []
   },
   {
    "name": "Yazipu",
    "lines": [
-    "Line 5 (Changsha Metro) Maozhutang",
-    "Line 5 (Changsha Metro) Shuiduhe"
+    "Line 5"
    ],
    "exits": [
     "1",
@@ -1421,8 +1325,7 @@
   {
    "name": "Yingbin Road",
    "lines": [
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": [
     "1",
@@ -1439,8 +1342,7 @@
    "name": "Yingwanzhen",
    "lines": [
     "Line 2",
-    "Line 4 (Changsha Metro) Dujiaping",
-    "Line 4 (Changsha Metro) Guanziling"
+    "Line 4"
    ],
    "exits": [
     "1",
@@ -1452,8 +1354,7 @@
   {
    "name": "Youyi Road",
    "lines": [
-    "Line 1 (Changsha Metro) Jinpenqiu",
-    "Line 1 (Changsha Metro) Shangshuangtang"
+    "Line 1"
    ],
    "exits": [
     "1",
@@ -1475,8 +1376,7 @@
   {
    "name": "Yuhua District Government",
    "lines": [
-    "Line 5 (Changsha Metro) Maozhutang",
-    "Line 5 (Changsha Metro) Shuiduhe"
+    "Line 5"
    ],
    "exits": [
     "1",
@@ -1501,8 +1401,7 @@
    "name": "Zhongtang",
    "lines": [
     "Line 2",
-    "Line 6",
-    "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
+    "Line 6"
    ],
    "exits": [
     "1",
@@ -1513,8 +1412,7 @@
   {
    "name": "Zhongxin Square",
    "lines": [
-    "Line 1 (Changsha Metro) Jinpenqiu",
-    "Line 1 (Changsha Metro) Shangshuangtang"
+    "Line 1"
    ],
    "exits": [
     "1",
@@ -1789,8 +1687,14 @@
   "stations_with_exits": 116,
   "exits": 438,
   "exits_known": true,
-  "lines": 12,
+  "lines": 8,
   "routes": 18,
   "stations_with_line": 157
+ },
+ "provenance": {
+  "station_source": "osm",
+  "exit_source": "osm",
+  "osm_scope": "area",
+  "official_stations": null
  }
 }

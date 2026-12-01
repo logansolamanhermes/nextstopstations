@@ -137,7 +137,6 @@
   {
    "name": "Baliqiao",
    "lines": [
-    "1E",
     "Line 1"
    ],
    "exits": [
@@ -368,7 +367,6 @@
   {
    "name": "Capital University of Economics & Business",
    "lines": [
-    "25N",
     "Line 10"
    ],
    "exits": [
@@ -534,7 +532,6 @@
   {
    "name": "Ciqu",
    "lines": [
-    "24;L2",
     "Line 17"
    ],
    "exits": [
@@ -565,7 +562,6 @@
   {
    "name": "Communication University of China",
    "lines": [
-    "1E",
     "Line 1"
    ],
    "exits": []
@@ -823,7 +819,6 @@
   {
    "name": "Dongguantou South",
    "lines": [
-    "25N",
     "Line 16"
    ],
    "exits": [
@@ -1095,7 +1090,6 @@
   {
    "name": "Gaobeidian",
    "lines": [
-    "1E",
     "Line 1"
    ],
    "exits": []
@@ -1166,7 +1160,6 @@
   {
    "name": "Guaanzhuang",
    "lines": [
-    "1E",
     "Line 1"
    ],
    "exits": [
@@ -1246,7 +1239,6 @@
   {
    "name": "Guogongzhuang",
    "lines": [
-    "25N",
     "Line 9"
    ],
    "exits": []
@@ -1271,7 +1263,6 @@
   {
    "name": "Guoyuan",
    "lines": [
-    "1E",
     "Line 1"
    ],
    "exits": []
@@ -1489,7 +1480,6 @@
   {
    "name": "Huazhuang",
    "lines": [
-    "1E",
     "Line 1",
     "Line 7"
    ],
@@ -1695,8 +1685,7 @@
    "name": "Jin'anqiao",
    "lines": [
     "Line 6",
-    "Line 11",
-    "S1;26"
+    "Line 11"
    ],
    "exits": [
     "C",
@@ -1795,7 +1784,6 @@
   {
    "name": "Jiukeshu",
    "lines": [
-    "1E",
     "Line 1"
    ],
    "exits": []
@@ -1947,7 +1935,6 @@
   {
    "name": "Linheli",
    "lines": [
-    "1E",
     "Line 1"
    ],
    "exits": []
@@ -2023,7 +2010,6 @@
   {
    "name": "Liyuan",
    "lines": [
-    "1E",
     "Line 1"
    ],
    "exits": []
@@ -2348,8 +2334,7 @@
    "name": "Pingguoyuan",
    "lines": [
     "Line 1",
-    "Line 6",
-    "S1;26"
+    "Line 6"
    ],
    "exits": [
     "B",
@@ -2690,7 +2675,6 @@
   {
    "name": "Shuangqiao",
    "lines": [
-    "1E",
     "Line 1"
    ],
    "exits": [
@@ -2726,7 +2710,6 @@
   {
    "name": "Sihui East",
    "lines": [
-    "1E",
     "Line 1"
    ],
    "exits": [
@@ -2743,7 +2726,6 @@
   {
    "name": "Songjiazhuang",
    "lines": [
-    "24;L2",
     "Line 5",
     "Line 10"
    ],
@@ -2932,7 +2914,6 @@
   {
    "name": "Tongzhou Beiyuan",
    "lines": [
-    "1E",
     "Line 1"
    ],
    "exits": []
@@ -2969,7 +2950,6 @@
   {
    "name": "Tuqiao",
    "lines": [
-    "1E",
     "Line 1"
    ],
    "exits": []
@@ -2977,7 +2957,6 @@
   {
    "name": "Universal Resort",
    "lines": [
-    "1E",
     "Line 1",
     "Line 7"
    ],
@@ -3797,7 +3776,6 @@
   {
    "name": "四惠",
    "lines": [
-    "1E",
     "Line 1"
    ],
    "exits": []
@@ -3946,8 +3924,14 @@
   "stations_with_exits": 225,
   "exits": 631,
   "exits_known": true,
-  "lines": 29,
+  "lines": 28,
   "routes": 63,
   "stations_with_line": 421
+ },
+ "provenance": {
+  "station_source": "osm",
+  "exit_source": "osm",
+  "osm_scope": "area",
+  "official_stations": null
  }
 }

@@ -1,0 +1,491 @@
+Country,City,Line,Station,Exit
+China,Ningbo,Line 4,Ailiu,B
+China,Ningbo,Line 4,Ailiu,C
+China,Ningbo,Line 4,Ailiu,D
+China,Ningbo,Line 5,Angmenggang,B
+China,Ningbo,Line 5,Angmenggang,C
+China,Ningbo,Line 7,Anshi Road,C
+China,Ningbo,Line 4,Baihe,C
+China,Ningbo,Line 1,Baozhuang,C
+China,Ningbo,Line 1,Baozhuang,D
+China,Ningbo,Line 7,Beimingcheng Road,B1
+China,Ningbo,Line 7,Beimingcheng Road,B2
+China,Ningbo,Line 12,Binhai Avenue,
+China,Ningbo,Line 5,Buzheng,C
+China,Ningbo,Line 5,Buzheng,D
+China,Ningbo,Line 6,Canghai North Road,B
+China,Ningbo,Line 5,Caoga,B
+China,Ningbo,Line 5,Caoga,D
+China,Ningbo,Line 1,Changjiang Road,A1
+China,Ningbo,Line 1,Changjiang Road,A2
+China,Ningbo,Line 1,Changjiang Road,B
+China,Ningbo,Line 4,Changxing Road,B
+China,Ningbo,Line 3,Chaoyang,B
+China,Ningbo,Line 2,Chenghuangmiao,D
+China,Ningbo,Line 3,Children's Park,B
+China,Ningbo,Line 3,Children's Park,F
+China,Ningbo,Line 3,Children's Park,G
+China,Ningbo,Line 4,Children's Park,B
+China,Ningbo,Line 4,Children's Park,F
+China,Ningbo,Line 4,Children's Park,G
+China,Ningbo,Line 4,Cicheng,A1
+China,Ningbo,Line 4,Cicheng,A2
+China,Ningbo,Line 4,Cicheng West,
+China,Ningbo,Line 2,Coach Terminal,B
+China,Ningbo,Line 2,Congyuan Road,
+China,Ningbo,Line 4,Cuibaili,F
+China,Ningbo,Line 4,Cuibaili,G
+China,Ningbo,Line 6,Cuibaili,F
+China,Ningbo,Line 6,Cuibaili,G
+China,Ningbo,Line 3,Dacheng East Road,B
+China,Ningbo,Line 12,Damuwan,
+China,Ningbo,Line 12,Dancheng,B1
+China,Ningbo,Line 12,Dancheng,B2
+China,Ningbo,Line 1,Daqi,B1
+China,Ningbo,Line 1,Daqing Bridge,C
+China,Ningbo,Line 4,Daqing Bridge,C
+China,Ningbo,Line 2,Datong Bridge,C
+China,Ningbo,Line 2,Datong Bridge,F
+China,Ningbo,Line 3,Datong Bridge,C
+China,Ningbo,Line 3,Datong Bridge,F
+China,Ningbo,Line 12,Daxu,
+China,Ningbo,Line 5,Dayangjiang,B
+China,Ningbo,Line 5,Dayangjiang,C
+China,Ningbo,Line 1,Donghuan South Road,B
+China,Ningbo,Line 1,Donghuan South Road,C
+China,Ningbo,Line 1,Dongmenkou (Tianyi Square),1
+China,Ningbo,Line 1,Dongmenkou (Tianyi Square),C
+China,Ningbo,Line 4,Dongqian Lake,B
+China,Ningbo,Line 4,Dongqian Lake,C
+China,Ningbo,Line 8,Duantang,B1
+China,Ningbo,Line 3,Fangqiao,B
+China,Ningbo,Line 3,Fangqiao,C
+China,Ningbo,Line 3,Fangqiao,D
+China,Ningbo,Line 2,Fengyuan,
+China,Ningbo,Line 7,Fumin Park,B
+China,Ningbo,Line 7,Fumin Park,B1
+China,Ningbo,Line 7,Fumin Park,B2
+China,Ningbo,Line 1,Fuming Road,B
+China,Ningbo,Line 1,Fuming Road,C
+China,Ningbo,Line 1,Fuqing North Road,B
+China,Ningbo,Line 1,Fuqing North Road,C
+China,Ningbo,Line 1,Gaoqiao,A1
+China,Ningbo,Line 1,Gaoqiao,A2
+China,Ningbo,Line 1,Gaoqiao,A3
+China,Ningbo,Line 1,Gaoqiao,A4
+China,Ningbo,Line 1,Gaoqiao West,B
+China,Ningbo,Line 1,Gaoqiao West,C
+China,Ningbo,Line 1,Gaoqiao West,D
+China,Ningbo,Line 3,Gaotang Bridge,C
+China,Ningbo,Line 3,Gouzhang Road,B
+China,Ningbo,Line 3,Gouzhang Road,C
+China,Ningbo,Line 4,Guanshanhe,B
+China,Ningbo,Line 7,Guisi,A
+China,Ningbo,Line 7,Guisi,B
+China,Ningbo,Line 7,Guisi,C
+China,Ningbo,Line 6,Gulin,B
+China,Ningbo,Line 6,Gulin,C
+China,Ningbo,Line 6,Gulin,D
+China,Ningbo,Line 1,Gulou,A
+China,Ningbo,Line 1,Gulou,B
+China,Ningbo,Line 1,Gulou,C
+China,Ningbo,Line 1,Gulou,D
+China,Ningbo,Line 1,Gulou,E
+China,Ningbo,Line 1,Gulou,F
+China,Ningbo,Line 1,Gulou,Gate between Gulou Station and D-G Line
+China,Ningbo,Line 1,Gulou,H
+China,Ningbo,Line 1,Gulou,J
+China,Ningbo,Line 2,Gulou,A
+China,Ningbo,Line 2,Gulou,B
+China,Ningbo,Line 2,Gulou,C
+China,Ningbo,Line 2,Gulou,D
+China,Ningbo,Line 2,Gulou,E
+China,Ningbo,Line 2,Gulou,F
+China,Ningbo,Line 2,Gulou,Gate between Gulou Station and D-G Line
+China,Ningbo,Line 2,Gulou,H
+China,Ningbo,Line 2,Gulou,J
+China,Ningbo,Line 1,Haiyan North Road,B
+China,Ningbo,Line 1,Haiyan North Road,C
+China,Ningbo,Line 1,Haiyan North Road,E
+China,Ningbo,Line 1,Haiyan North Road,F
+China,Ningbo,Line 1,Haiyan North Road,G
+China,Ningbo,Line 5,Haiyan North Road,B
+China,Ningbo,Line 5,Haiyan North Road,C
+China,Ningbo,Line 5,Haiyan North Road,E
+China,Ningbo,Line 5,Haiyan North Road,F
+China,Ningbo,Line 5,Haiyan North Road,G
+China,Ningbo,Line 8,Hansong Road,B
+China,Ningbo,Line 12,Hengxi,
+China,Ningbo,Line 4,Hongda Road,B
+China,Ningbo,Line 4,Hongda Road,C
+China,Ningbo,Line 4,Hongda Road,E
+China,Ningbo,Line 4,Hongda Road,F
+China,Ningbo,Line 8,Hongda Road,B
+China,Ningbo,Line 8,Hongda Road,C
+China,Ningbo,Line 8,Hongda Road,E
+China,Ningbo,Line 8,Hongda Road,F
+China,Ningbo,Line 2,Honglian,B
+China,Ningbo,Line 2,Honglian,C
+China,Ningbo,Line 2,Honglian,D
+China,Ningbo,Line 2,Honglian,E
+China,Ningbo,Line 6,Honglian,B
+China,Ningbo,Line 6,Honglian,C
+China,Ningbo,Line 6,Honglian,D
+China,Ningbo,Line 6,Honglian,E
+China,Ningbo,Line 8,Hongsheng Road,B
+China,Ningbo,Line 8,Hongtang,B
+China,Ningbo,Line 4,Hongtang Middle Road,B
+China,Ningbo,Line 4,Hongtang Middle Road,C
+China,Ningbo,Line 7,Huilong,A
+China,Ningbo,Line 7,Huilong,B
+China,Ningbo,Line 6,Huishi Road,B
+China,Ningbo,Line 6,Huishi Road,C
+China,Ningbo,Line 4,International Conference Center,B
+China,Ningbo,Line 5,International Convention and Exhibition Center,
+China,Ningbo,Line 3,Jiangshan,B
+China,Ningbo,Line 1,Jiangxia Bridge East,C
+China,Ningbo,Line 4,Jinda South Road,B
+China,Ningbo,Line 4,Jinda South Road,C
+China,Ningbo,Line 3,Jinhai Road,B1
+China,Ningbo,Line 3,Jinhai Road,B2
+China,Ningbo,Line 3,Jinlin,A
+China,Ningbo,Line 3,Jinlin,B
+China,Ningbo,Line 3,Jinlin,C
+China,Ningbo,Line 4,Jinshan Road,B
+China,Ningbo,Line 4,Jinshan Road,C
+China,Ningbo,Line 8,Jinshan West Road,B
+China,Ningbo,Line 3,Jinyu Road,B
+China,Ningbo,Line 6,Jishigang,B
+China,Ningbo,Line 6,Jishigang,C1
+China,Ningbo,Line 6,Jishigang,C2
+China,Ningbo,Line 6,Jishigang,D
+China,Ningbo,Line 6,Juxian Road,B
+China,Ningbo,Line 6,Juxian Road,C
+China,Ningbo,Line 8,Kaiyuan Road,B
+China,Ningbo,Line 8,Kaiyuan Road,C
+China,Ningbo,Line 2,Kongpu,B
+China,Ningbo,Line 2,Kongpu,D
+China,Ningbo,Line 8,Lianfeng,B
+China,Ningbo,Line 8,Lianfeng,C
+China,Ningbo,Line 8,Lianfeng,D
+China,Ningbo,Line 1,Liangzhu,A1
+China,Ningbo,Line 1,Liangzhu,A2
+China,Ningbo,Line 1,Liangzhu,A3
+China,Ningbo,Line 4,Lijiang Road,B
+China,Ningbo,Line 2,Lishe,A
+China,Ningbo,Line 2,Lishe,B
+China,Ningbo,Line 2,Lishe,C
+China,Ningbo,Line 2,Lishe International Airport,B
+China,Ningbo,Line 2,Lishe International Airport,C
+China,Ningbo,Line 5,Liuga,B
+China,Ningbo,Line 5,Liuga,C
+China,Ningbo,Line 4,Liuxi,A
+China,Ningbo,Line 4,Liuxi,B
+China,Ningbo,Line 4,Liuxi,C
+China,Ningbo,Line 2,Liyuan South Road,B
+China,Ningbo,Line 2,Liyuan South Road,C
+China,Ningbo,Line 8,Liyuan South Road,B
+China,Ningbo,Line 8,Liyuan South Road,C
+China,Ningbo,Line 1,Lugang,A1
+China,Ningbo,Line 1,Lugang,A2
+China,Ningbo,Line 1,Lugang,A3
+China,Ningbo,Line 1,Lugang,A4
+China,Ningbo,Line 2,Lulin,A
+China,Ningbo,Line 2,Lulin,B
+China,Ningbo,Line 5,Luotuo Bridge,
+China,Ningbo,Line 7,Luoxing,D
+China,Ningbo,Line 7,Luoxing,F
+China,Ningbo,Line 6,MaiMianqiao,B
+China,Ningbo,Line 6,MaiMianqiao,C
+China,Ningbo,Line 6,Meixu,A
+China,Ningbo,Line 6,Meixu,B
+China,Ningbo,Line 6,Meixu,C
+China,Ningbo,Line 6,Meixu,D
+China,Ningbo,Line 5,Meiyan,
+China,Ningbo,Line 5,Miaoyan,B
+China,Ningbo,Line 5,Miaoyan,C
+China,Ningbo,Line 5,Miaoyan,D
+China,Ningbo,Line 5,Miaoyan,E
+China,Ningbo,Line 5,Miaoyan,F
+China,Ningbo,Line 5,Miaoyan,G
+China,Ningbo,Line 5,Miaoyan,H
+China,Ningbo,Line 5,Miaoyan,J
+China,Ningbo,Line 5,Miaoyan,K
+China,Ningbo,Line 5,Miaoyan,L
+China,Ningbo,Line 8,Miaoyan,B
+China,Ningbo,Line 8,Miaoyan,C
+China,Ningbo,Line 8,Miaoyan,D
+China,Ningbo,Line 8,Miaoyan,E
+China,Ningbo,Line 8,Miaoyan,F
+China,Ningbo,Line 8,Miaoyan,G
+China,Ningbo,Line 8,Miaoyan,H
+China,Ningbo,Line 8,Miaoyan,J
+China,Ningbo,Line 8,Miaoyan,K
+China,Ningbo,Line 8,Miaoyan,L
+China,Ningbo,Line 5,Min'an East Road,B
+China,Ningbo,Line 5,Min'an East Road,F
+China,Ningbo,Line 7,Min'an East Road,B
+China,Ningbo,Line 7,Min'an East Road,F
+China,Ningbo,Line 7,Minghai North Road,B
+China,Ningbo,Line 7,Minghai North Road,C
+China,Ningbo,Line 3,Minghui Road,B
+China,Ningbo,Line 3,Minglou,A
+China,Ningbo,Line 3,Minglou,B
+China,Ningbo,Line 3,Minglou,C
+China,Ningbo,Line 3,Minglou,D
+China,Ningbo,Line 3,Minglou,F
+China,Ningbo,Line 6,Minglou,A
+China,Ningbo,Line 6,Minglou,B
+China,Ningbo,Line 6,Minglou,C
+China,Ningbo,Line 6,Minglou,D
+China,Ningbo,Line 6,Minglou,F
+China,Ningbo,Line 6,Mingzhu Road,B
+China,Ningbo,Line 6,Mingzhu Road,C
+China,Ningbo,Line 3,Nandu,B
+China,Ningbo,Line 8,Nanyuan,B
+China,Ningbo,Line 8,Nanyuan,C
+China,Ningbo,Line 2,Nijiayan,B
+China,Ningbo,Line 2,Nijiayan,D
+China,Ningbo,Line 6,Ningbo Grand Theater,C
+China,Ningbo,Line 7,Ningbo Grand Theater,C
+China,Ningbo,Line 2,Ningbo Railway Station,C
+China,Ningbo,Line 2,Ningbo Railway Station,D
+China,Ningbo,Line 2,Ningbo Railway Station,E
+China,Ningbo,Line 2,Ningbo Railway Station,F
+China,Ningbo,Line 4,Ningbo Railway Station,C
+China,Ningbo,Line 4,Ningbo Railway Station,D
+China,Ningbo,Line 4,Ningbo Railway Station,E
+China,Ningbo,Line 4,Ningbo Railway Station,F
+China,Ningbo,Line 6,Ningbo Traditional Chinese Medicine Hospital,
+China,Ningbo,Line 8,Ningbo Traditional Chinese Medicine Hospital,
+China,Ningbo,Line 2,Ningbo University,A
+China,Ningbo,Line 7,Ningci East Road,
+China,Ningbo,Line 4,Olympic Sports Center,
+China,Ningbo,Line 2,Ouchi,A
+China,Ningbo,Line 2,Ouchi,B
+China,Ningbo,Line 4,Panhuo Road,B
+China,Ningbo,Line 4,Panhuo Road,C
+China,Ningbo,Line 3,Qianhu North Road,C
+China,Ningbo,Line 5,Qianhu South Road,B
+China,Ningbo,Line 5,Qianhu South Road,C
+China,Ningbo,Line 2,Qingfangcheng,B
+China,Ningbo,Line 6,Qingfeng Bridge East,C
+China,Ningbo,Line 8,Qinglinwan,B1
+China,Ningbo,Line 8,Qinglinwan,B2
+China,Ningbo,Line 2,Qingshuipu,A
+China,Ningbo,Line 2,Qingshuipu,B
+China,Ningbo,Line 3,Qiubi,A
+China,Ningbo,Line 7,Qiuga,B
+China,Ningbo,Line 1,Qiuga East,C
+China,Ningbo,Line 1,Sakura Park,B
+China,Ningbo,Line 1,Sakura Park,C
+China,Ningbo,Line 1,Sakura Park,D
+China,Ningbo,Line 1,Sakura Park,E
+China,Ningbo,Line 1,Sakura Park,F
+China,Ningbo,Line 1,Sakura Park,G
+China,Ningbo,Line 3,Sakura Park,B
+China,Ningbo,Line 3,Sakura Park,C
+China,Ningbo,Line 3,Sakura Park,D
+China,Ningbo,Line 3,Sakura Park,E
+China,Ningbo,Line 3,Sakura Park,F
+China,Ningbo,Line 3,Sakura Park,G
+China,Ningbo,Line 2,Sanguantang,B
+China,Ningbo,Line 2,Sanguantang,C
+China,Ningbo,Line 2,Sanguantang,D
+China,Ningbo,Line 2,Sanguantang,E
+China,Ningbo,Line 5,Sanguantang,B
+China,Ningbo,Line 5,Sanguantang,C
+China,Ningbo,Line 5,Sanguantang,D
+China,Ningbo,Line 5,Sanguantang,E
+China,Ningbo,Line 7,Shangde Road,
+China,Ningbo,Line 1,Shengmo Road,B
+China,Ningbo,Line 1,Shengmo Road,C
+China,Ningbo,Line 1,Shengmo Road,F
+China,Ningbo,Line 7,Shengmo Road,B
+China,Ningbo,Line 7,Shengmo Road,C
+China,Ningbo,Line 7,Shengmo Road,F
+China,Ningbo,Line 1,Shiji Avenue,B
+China,Ningbo,Line 1,Shiji Avenue,C
+China,Ningbo,Line 2,Shiqi,A
+China,Ningbo,Line 2,Shiqi,C
+China,Ningbo,Line 2,Shiqi,D
+China,Ningbo,Line 2,Shiqi,E
+China,Ningbo,Line 5,Shiqi,A
+China,Ningbo,Line 5,Shiqi,C
+China,Ningbo,Line 5,Shiqi,D
+China,Ningbo,Line 5,Shiqi,E
+China,Ningbo,Line 3,Shishan,B
+China,Ningbo,Line 4,Shuangdong Road,C
+China,Ningbo,Line 7,Shuguang,B
+China,Ningbo,Line 7,Shuguang,C
+China,Ningbo,Line 5,Sigang,B
+China,Ningbo,Line 5,Sigang,C
+China,Ningbo,Line 5,Sigang,D
+China,Ningbo,Line 3,Siming Middle Road,A1
+China,Ningbo,Line 3,Siming Middle Road,A2
+China,Ningbo,Line 3,Siming Middle Road,B
+China,Ningbo,Line 3,Siming Middle Road,C
+China,Ningbo,Line 1,Songhuajiang Road,A1
+China,Ningbo,Line 1,Songhuajiang Road,A2
+China,Ningbo,Line 1,Songhuajiang Road,B
+China,Ningbo,Line 6,Songjiacao,D
+China,Ningbo,Line 6,Songjiacao,F
+China,Ningbo,Line 4,Songjiang East Road,C
+China,Ningbo,Line 4,South Higher Education Park,B
+China,Ningbo,Line 4,South Higher Education Park,F
+China,Ningbo,Line 5,South Higher Education Park,B
+China,Ningbo,Line 5,South Higher Education Park,F
+China,Ningbo,Line 3,Southern Business District,A
+China,Ningbo,Line 3,Southern Business District,F
+China,Ningbo,Line 3,Southern Business District,G
+China,Ningbo,Line 3,Southern Business District,H1
+China,Ningbo,Line 3,Southern Business District,H2
+China,Ningbo,Line 8,Southern Business District,A
+China,Ningbo,Line 8,Southern Business District,F
+China,Ningbo,Line 8,Southern Business District,G
+China,Ningbo,Line 8,Southern Business District,H1
+China,Ningbo,Line 8,Southern Business District,H2
+China,Ningbo,Line 3,Sports Center,A
+China,Ningbo,Line 3,Sports Center,B
+China,Ningbo,Line 3,Sports Center,D
+China,Ningbo,Line 3,Sports Center,F
+China,Ningbo,Line 3,Sports Center,G
+China,Ningbo,Line 7,Sports Center,A
+China,Ningbo,Line 7,Sports Center,B
+China,Ningbo,Line 7,Sports Center,D
+China,Ningbo,Line 7,Sports Center,F
+China,Ningbo,Line 7,Sports Center,G
+China,Ningbo,Line 12,Tangxi,
+China,Ningbo,Line 5,Tongde Road,B
+China,Ningbo,Line 5,Tongde Road,C
+China,Ningbo,Line 2,Waitan Bridge,C
+China,Ningbo,Line 7,Waitan Bridge,C
+China,Ningbo,Line 1,Wangchun Bridge,F
+China,Ningbo,Line 6,Wangchun Bridge,F
+China,Ningbo,Line 7,Wantou,B
+China,Ningbo,Line 7,Wantou,C
+China,Ningbo,Line 1,Wuga,B1
+China,Ningbo,Line 1,Wuga,B2
+China,Ningbo,Line 2,Wulipai,
+China,Ningbo,Line 1,Wuxiang,B
+China,Ningbo,Line 12,Xiangshan Xianxiang,
+China,Ningbo,Line 6,Xiaogang West,C
+China,Ningbo,Line 6,Xiaogang West,D
+China,Ningbo,Line 4,Xiaoyangjiang,B
+China,Ningbo,Line 4,Xiaoyangjiang,C
+China,Ningbo,Line 4,Xiaoyangjiang,D
+China,Ningbo,Line 4,Xiaoyangjiang,F
+China,Ningbo,Line 7,Xiaoyangjiang,B
+China,Ningbo,Line 7,Xiaoyangjiang,C
+China,Ningbo,Line 7,Xiaoyangjiang,D
+China,Ningbo,Line 7,Xiaoyangjiang,F
+China,Ningbo,Line 12,Xiaoyangjiang,B
+China,Ningbo,Line 12,Xiaoyangjiang,C
+China,Ningbo,Line 12,Xiaoyangjiang,D
+China,Ningbo,Line 12,Xiaoyangjiang,F
+China,Ningbo,Line 1,Xiapu,
+China,Ningbo,Line 5,Xiaying Road,B
+China,Ningbo,Line 5,Xiaying Road,C
+China,Ningbo,Line 8,Xiejia,C
+China,Ningbo,Line 8,Xiejia,D
+China,Ningbo,Line 6,Xieshu,A
+China,Ningbo,Line 6,Xieshu,B
+China,Ningbo,Line 6,Xieshu,C
+China,Ningbo,Line 1,Ximenkou,B
+China,Ningbo,Line 1,Ximenkou,D
+China,Ningbo,Line 5,Xinghai South Road,
+China,Ningbo,Line 4,Xingning Bridge East,C
+China,Ningbo,Line 4,Xingning Bridge West,A
+China,Ningbo,Line 5,Xingzhuang Road,B
+China,Ningbo,Line 5,Xingzhuang Road,C
+China,Ningbo,Line 7,Xintian Road,A1
+China,Ningbo,Line 7,Xintian Road,A2
+China,Ningbo,Line 7,Xintian Road,B
+China,Ningbo,Line 7,Xintian Road,C
+China,Ningbo,Line 6,Xinzhi Road,B
+China,Ningbo,Line 6,Xinzhi Road,C
+China,Ningbo,Line 6,Xinzhi Road,D1
+China,Ningbo,Line 8,Xuefu Road,B
+China,Ningbo,Line 8,Xuefu Road,C
+China,Ningbo,Line 1,Xujiacao Changle,B
+China,Ningbo,Line 5,Yadu,B
+China,Ningbo,Line 5,Yadu,C
+China,Ningbo,Line 6,Yaoqian,A2
+China,Ningbo,Line 6,Yaoqian,B
+China,Ningbo,Line 2,Yasaiyan,B
+China,Ningbo,Line 2,Yasaiyan,C
+China,Ningbo,Line 2,Yasaiyan,D
+China,Ningbo,Line 2,Yasaiyan,E
+China,Ningbo,Line 2,Yasaiyan,F
+China,Ningbo,Line 7,Yingjia Road,B
+China,Ningbo,Line 7,Yingjia Road,E
+China,Ningbo,Line 7,Yingjia Road,F
+China,Ningbo,Line 2,Yinzhou Avenue,B
+China,Ningbo,Line 3,Yinzhou Coach Terminal,D
+China,Ningbo,Line 3,Yinzhou Government,A
+China,Ningbo,Line 3,Yinzhou Government,B
+China,Ningbo,Line 3,Yinzhou Government,C
+China,Ningbo,Line 3,Yinzhou Government,D
+China,Ningbo,Line 3,Yinzhou Government,E1
+China,Ningbo,Line 3,Yinzhou Government,E2
+China,Ningbo,Line 5,Yinzhou Government,A
+China,Ningbo,Line 5,Yinzhou Government,B
+China,Ningbo,Line 5,Yinzhou Government,C
+China,Ningbo,Line 5,Yinzhou Government,D
+China,Ningbo,Line 5,Yinzhou Government,E1
+China,Ningbo,Line 5,Yinzhou Government,E2
+China,Ningbo,Line 8,Yinzhou Park South,C
+China,Ningbo,Line 8,Yinzhou Park South,D
+China,Ningbo,Line 12,Yinzhou Xianxiang,
+China,Ningbo,Line 5,Yongmao Road,
+China,Ningbo,Line 5,Yuanshi Road,B
+China,Ningbo,Line 5,Yuanshi Road,D3
+China,Ningbo,Line 5,Yuanshi Road,E
+China,Ningbo,Line 5,Yuanshi Road,F
+China,Ningbo,Line 5,Yuanshi Road,G
+China,Ningbo,Line 6,Yuanshi Road,B
+China,Ningbo,Line 6,Yuanshi Road,D3
+China,Ningbo,Line 6,Yuanshi Road,E
+China,Ningbo,Line 6,Yuanshi Road,F
+China,Ningbo,Line 6,Yuanshi Road,G
+China,Ningbo,Line 7,Yufan,B
+China,Ningbo,Line 7,Yufan,C
+China,Ningbo,Line 7,Yufan,D
+China,Ningbo,Line 7,Yunfei Road(Kangqiao South),C1
+China,Ningbo,Line 7,Yunfei Road(Kangqiao South),C2
+China,Ningbo,Line 6,Yunlin West Road,C2
+China,Ningbo,Line 7,Yunlong,A
+China,Ningbo,Line 7,Yunlong,C
+China,Ningbo,Line 12,Yunlong Railway Station,
+China,Ningbo,Line 2,Yunxia Road,B
+China,Ningbo,Line 2,Yunxia Road,C
+China,Ningbo,Line 1,Zemin,A
+China,Ningbo,Line 1,Zemin,B
+China,Ningbo,Line 1,Zemin,C
+China,Ningbo,Line 1,Zemin,D
+China,Ningbo,Line 8,Zemin,A
+China,Ningbo,Line 8,Zemin,B
+China,Ningbo,Line 8,Zemin,C
+China,Ningbo,Line 8,Zemin,D
+China,Ningbo,Line 5,Zhangjiatan,C
+China,Ningbo,Line 5,Zhangjiatan,D
+China,Ningbo,Line 2,Zhaobaoshan,
+China,Ningbo,Line 2,Zhengda Road,C
+China,Ningbo,Line 6,Zhengda Road,C
+China,Ningbo,Line 5,Zhenhai Avenue(Cihai),B
+China,Ningbo,Line 5,Zhenhai Avenue(Cihai),D
+China,Ningbo,Line 5,Zhenhai Avenue(Cihai),F
+China,Ningbo,Line 7,Zhenhai Avenue(Cihai),B
+China,Ningbo,Line 7,Zhenhai Avenue(Cihai),D
+China,Ningbo,Line 7,Zhenhai Avenue(Cihai),F
+China,Ningbo,Line 7,Zhenhai Citizen Square,B
+China,Ningbo,Line 5,Zhonggongmiao,B
+China,Ningbo,Line 5,Zhonggongmiao,C
+China,Ningbo,Line 5,Zhonggongmiao,D
+China,Ningbo,Line 1,Zhonghe Road,A1
+China,Ningbo,Line 1,Zhonghe Road,A2
+China,Ningbo,Line 1,Zhonghe Road,B
+China,Ningbo,Line 3,Zhongxing Bridge South,A
+China,Ningbo,Line 1,Zhoumeng North Road,B
+China,Ningbo,Line 4,Zhuangqiao Railway Station,B
+China,Ningbo,Line 4,Zhuangqiao Railway Station,C

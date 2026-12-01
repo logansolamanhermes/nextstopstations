@@ -683,5 +683,11 @@
   "lines": 5,
   "routes": 12,
   "stations_with_line": 79
+ },
+ "provenance": {
+  "station_source": "osm",
+  "exit_source": "osm",
+  "osm_scope": "bbox",
+  "official_stations": null
  }
 }

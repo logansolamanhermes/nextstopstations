@@ -1,0 +1,787 @@
+Country,City,Line,Station,Exit
+China,Chongqing,Line 18,Babin Road Wetland Park,
+China,Chongqing,Line 3,Bagongli,
+China,Chongqing,Line 2,Baijusi,
+China,Chongqing,Line 18,Baijusi,
+China,Chongqing,Line 6,Baileyuan,
+China,Chongqing,Line 5,Banshan,
+China,Chongqing,Line 9,Baoshenghu,
+China,Chongqing,Line 15,Baoshenghu,
+China,Chongqing,Line 4,Baoshuigang,2
+China,Chongqing,Line 9,Baoshuigang,2
+China,Chongqing,Line 5,Bashan,1
+China,Chongqing,Line 5,Bashan,2
+China,Chongqing,Line 5,Bashan,4
+China,Chongqing,Line 5,Bashan,5
+China,Chongqing,Line 5,Bashan,6
+China,Chongqing,Line 6,Beibei,1A
+China,Chongqing,Line 6,Beibei,1B
+China,Chongqing,Line 6,Beibei,2A
+China,Chongqing,Line 6,Beibei,4-1
+China,Chongqing,Line 6,Beibei,4-4
+China,Chongqing,Line 6,Beibei,4-5
+China,Chongqing,Line 6,Beibei,4B
+China,Chongqing,Line 6,Beibei,4C
+China,Chongqing,Bitong Line,Bicheng,
+China,Chongqing,Line 3,Bijin,
+China,Chongqing,Line 3 – Konggang branch,Bijin,
+China,Chongqing,Bitong Line,Bishan,
+China,Chongqing,Line 1,Bishan,
+China,Chongqing,Line 6,Caijia,
+China,Chongqing,Loop line: Clockwise,Caiyunhu,1
+China,Chongqing,Loop line: Clockwise,Caiyunhu,2
+China,Chongqing,Loop line: Clockwise,Caiyunhu,3
+China,Chongqing,Loop line: Clockwise,Caiyunhu,4
+China,Chongqing,Loop line: Counterclockwise,Caiyunhu,1
+China,Chongqing,Loop line: Counterclockwise,Caiyunhu,2
+China,Chongqing,Loop line: Counterclockwise,Caiyunhu,3
+China,Chongqing,Loop line: Counterclockwise,Caiyunhu,4
+China,Chongqing,Line 6,Caojiawan,1
+China,Chongqing,Line 6,Caojiawan,2
+China,Chongqing,Line 6,Caojiawan,3
+China,Chongqing,Line 10,Central Park,1A
+China,Chongqing,Line 10,Central Park,1B
+China,Chongqing,Line 10,Central Park,2A
+China,Chongqing,Line 10,Central Park,2B
+China,Chongqing,Line 9,Central Park East,1
+China,Chongqing,Line 9,Central Park East,2A
+China,Chongqing,Line 9,Central Park East,2B
+China,Chongqing,Line 9,Central Park East,4
+China,Chongqing,Line 10,Central Park East,1
+China,Chongqing,Line 10,Central Park East,2A
+China,Chongqing,Line 10,Central Park East,2B
+China,Chongqing,Line 10,Central Park East,4
+China,Chongqing,Line 5,Central Park West,1
+China,Chongqing,Line 5,Central Park West,2
+China,Chongqing,Line 5,Central Park West,3
+China,Chongqing,Line 10,Central Park West,1
+China,Chongqing,Line 10,Central Park West,2
+China,Chongqing,Line 10,Central Park West,3
+China,Chongqing,Line 10 – Rapid,Central Park West,1
+China,Chongqing,Line 10 – Rapid,Central Park West,2
+China,Chongqing,Line 10 – Rapid,Central Park West,3
+China,Chongqing,Line 3,Chalukou,
+China,Chongqing,Line 3,Changfulu,
+China,Chongqing,Line 10,Changhe,
+China,Chongqing,Line 6,Changshengqiao,1
+China,Chongqing,Line 6,Changshengqiao,2
+China,Chongqing,Line 6,Changshengqiao,3
+China,Chongqing,Line 6,Changshengqiao,4
+China,Chongqing,Line 1,Chaotianmen,1
+China,Chongqing,Line 1,Chaotianmen,2
+China,Chongqing,Line 6,Chayuan,
+China,Chongqing,"Line 1, Bishan SkyShuttle",Chengyu Railway Station,
+China,Chongqing,"Line 1, Bishan SkyShuttle (N)",Chengyu Railway Station,
+China,Chongqing,Loop line: Clockwise,Chenjiaping,
+China,Chongqing,Loop line: Counterclockwise,Chenjiaping,
+China,Chongqing,Line 1,Chenjiaqiao,
+China,Chongqing,"Line 1, Bishan SkyShuttle",Children's Park,
+China,Chongqing,"Line 1, Bishan SkyShuttle (N)",Children's Park,
+China,Chongqing,Line 5,Chongguang,3A
+China,Chongqing,Line 15,Chongguang,3A
+China,Chongqing,Line 15,Chongguanglijiao,
+China,Chongqing,Line 3,Chongqing Jiaotong University,
+China,Chongqing,4–Loop–5 Express,Chongqing Library,4B
+China,Chongqing,Loop line: Clockwise,Chongqing Library,4B
+China,Chongqing,Loop line: Counterclockwise,Chongqing Library,4B
+China,Chongqing,4–Loop–5 Express,Chongqing North Station North Square,
+China,Chongqing,Line 4,Chongqing North Station North Square,
+China,Chongqing,Line 10,Chongqing North Station North Square,
+China,Chongqing,Line 10 – Rapid,Chongqing North Station North Square,
+China,Chongqing,Line 3,Chongqing North Station South Square,
+China,Chongqing,Line 10,Chongqing North Station South Square,
+China,Chongqing,Line 10 – Rapid,Chongqing North Station South Square,
+China,Chongqing,Loop line: Clockwise,Chongqing North Station South Square,
+China,Chongqing,Loop line: Counterclockwise,Chongqing North Station South Square,
+China,Chongqing,Line 10,Chongqing People’s Auditorium,1
+China,Chongqing,Line 10,Chongqing People’s Auditorium,2
+China,Chongqing,Line 10,Chongqing People’s Auditorium,4
+China,Chongqing,Loop line: Clockwise,Chongqing University,
+China,Chongqing,Loop line: Counterclockwise,Chongqing University,
+China,Chongqing,Line 18,Chongqing University of Technology,
+China,Chongqing,Line 3,Chongqing University of Technology and Business,
+China,Chongqing,4–Loop–5 Express,Chongqing West Railway Station,1
+China,Chongqing,4–Loop–5 Express,Chongqing West Railway Station,2
+China,Chongqing,4–Loop–5 Express,Chongqing West Railway Station,3
+China,Chongqing,4–Loop–5 Express,Chongqing West Railway Station,4
+China,Chongqing,Line 5,Chongqing West Railway Station,1
+China,Chongqing,Line 5,Chongqing West Railway Station,2
+China,Chongqing,Line 5,Chongqing West Railway Station,3
+China,Chongqing,Line 5,Chongqing West Railway Station,4
+China,Chongqing,Loop line: Clockwise,Chongqing West Railway Station,1
+China,Chongqing,Loop line: Clockwise,Chongqing West Railway Station,2
+China,Chongqing,Loop line: Clockwise,Chongqing West Railway Station,3
+China,Chongqing,Loop line: Clockwise,Chongqing West Railway Station,4
+China,Chongqing,Loop line: Counterclockwise,Chongqing West Railway Station,1
+China,Chongqing,Loop line: Counterclockwise,Chongqing West Railway Station,2
+China,Chongqing,Loop line: Counterclockwise,Chongqing West Railway Station,3
+China,Chongqing,Loop line: Counterclockwise,Chongqing West Railway Station,4
+China,Chongqing,Line 6,Chongqingdong Railway Station,
+China,Chongqing,Line 9,Chongyansi,
+China,Chongqing,Line 9,Chunhua Avenue,
+China,Chongqing,Line 5,Chunxuan Avenue,
+China,Chongqing,Line 1,Ciqikou,
+China,Chongqing,Line 3,Cuiyun,
+China,Chongqing,Line 4,Cuntan,
+China,Chongqing,Line 2,Dadukou,
+China,Chongqing,Line 2,Dajiang,
+China,Chongqing,Line 5,Dalongshan,1A
+China,Chongqing,Line 5,Dalongshan,1B
+China,Chongqing,Line 5,Dalongshan,2A
+China,Chongqing,Line 5,Dalongshan,2B
+China,Chongqing,Line 5,Dalongshan,3
+China,Chongqing,Line 5,Dalongshan,4
+China,Chongqing,Line 6,Dalongshan,1A
+China,Chongqing,Line 6,Dalongshan,1B
+China,Chongqing,Line 6,Dalongshan,2A
+China,Chongqing,Line 6,Dalongshan,2B
+China,Chongqing,Line 6,Dalongshan,3
+China,Chongqing,Line 6,Dalongshan,4
+China,Chongqing,Bitong Line,Dalu,
+China,Chongqing,Line 5,Danhe,
+China,Chongqing,Loop line: Clockwise,Danzishi,3
+China,Chongqing,Loop line: Counterclockwise,Danzishi,3
+China,Chongqing,Line 1,Daping,
+China,Chongqing,Line 2,Daping,
+China,Chongqing,Line 4,Daqingcun,
+China,Chongqing,Line 3,Dashancun,
+China,Chongqing,Line 4,Dashiba,
+China,Chongqing,Line 5,Dashiba,
+China,Chongqing,Line 2,Daxigou,
+China,Chongqing,Line 1,Daxuecheng,
+China,Chongqing,Line 2,Dayancun,
+China,Chongqing,Line 6,Dazhulin,
+China,Chongqing,Line 18,Dianchang,
+China,Chongqing,Loop line: Clockwise,Dongbu Park,
+China,Chongqing,Loop line: Counterclockwise,Dongbu Park,
+China,Chongqing,"Line 1, Bishan SkyShuttle",Dongyue Park,
+China,Chongqing,"Line 1, Bishan SkyShuttle (N)",Dongyue Park,
+China,Chongqing,Line 1,Eling,1
+China,Chongqing,Loop line: Clockwise,Erlang,
+China,Chongqing,Loop line: Counterclockwise,Erlang,
+China,Chongqing,Loop line: Clockwise,Fengmingshan,
+China,Chongqing,Loop line: Counterclockwise,Fengmingshan,
+China,Chongqing,Line 5,Fengxilu,2
+China,Chongqing,Line 5,Fengxilu,3
+China,Chongqing,Line 5,Fengxilu,4
+China,Chongqing,Line 2,Fotuguan,
+China,Chongqing,Line 18,Fuhua Road,1
+China,Chongqing,Line 18,Fuhua Road,2
+China,Chongqing,Line 18,Fuhua Road,4
+China,Chongqing,Line 9,Fuhualu,1
+China,Chongqing,Line 9,Fuhualu,2
+China,Chongqing,Line 9,Fuhualu,4
+China,Chongqing,Line 15,Fuhuidadao,
+China,Chongqing,Line 18,Funiuxi,
+China,Chongqing,Line 4,Fusheng,
+China,Chongqing,Line 15,Fusheng,
+China,Chongqing,Line 6 – International Expo branch,Fuxing,
+China,Chongqing,Line 9,Gailanxi,
+China,Chongqing,Line 4,Gangcheng,
+China,Chongqing,Line 5,Ganyue Avenue,1B
+China,Chongqing,Line 5,Ganyue Avenue,2B
+China,Chongqing,Line 5,Ganyue Avenue,3A
+China,Chongqing,Line 5,Ganyue Avenue,4B
+China,Chongqing,Line 3 – Konggang branch,Gaobaohu,
+China,Chongqing,"Line 1, Bishan SkyShuttle",Gaoguanyin,
+China,Chongqing,"Line 1, Bishan SkyShuttle (N)",Gaoguanyin,
+China,Chongqing,Line 1,Gaomiaocun,1
+China,Chongqing,Line 1,Gaomiaocun,2
+China,Chongqing,Line 4,Gaoshita,
+China,Chongqing,Line 9,Gaotanyan,3A
+China,Chongqing,Line 9,Gaotanyan,4A
+China,Chongqing,Line 9,Gaotanyan,4B
+China,Chongqing,Line 6 – International Expo branch,Gaoyikou,3A
+China,Chongqing,Line 6 – International Expo branch,Gaoyikou,3B
+China,Chongqing,Line 3,Gongmao,1
+China,Chongqing,Line 3,Gongmao,2
+China,Chongqing,Line 3,Gongmao,3A
+China,Chongqing,Line 3,Gongmao,3B
+China,Chongqing,Line 3,Gongmao,4
+China,Chongqing,Line 6,Grand Theater,1
+China,Chongqing,Line 6,Grand Theater,2
+China,Chongqing,Line 6,Grand Theater,3
+China,Chongqing,Line 6,Grand Theater,3-1
+China,Chongqing,Line 6,Grand Theater,4
+China,Chongqing,Line 6,Grand Theater,5
+China,Chongqing,Line 6,Guangdianyuan,2A
+China,Chongqing,Line 6,Guangdianyuan,2B
+China,Chongqing,Line 6,Guangdianyuan,3A
+China,Chongqing,Line 6,Guangdianyuan,3B
+China,Chongqing,Line 3,Guanyinqiao,1
+China,Chongqing,Line 3,Guanyinqiao,2
+China,Chongqing,Line 3,Guanyinqiao,3
+China,Chongqing,Line 3,Guanyinqiao,4
+China,Chongqing,Line 3,Guanyinqiao,5
+China,Chongqing,Line 3,Guanyinqiao,6B
+China,Chongqing,Line 3,Guanyinqiao,7
+China,Chongqing,Line 9,Guanyinqiao,1
+China,Chongqing,Line 9,Guanyinqiao,2
+China,Chongqing,Line 9,Guanyinqiao,3
+China,Chongqing,Line 9,Guanyinqiao,4
+China,Chongqing,Line 9,Guanyinqiao,5
+China,Chongqing,Line 9,Guanyinqiao,6B
+China,Chongqing,Line 9,Guanyinqiao,7
+China,Chongqing,Line 3 – Konggang branch,Guanyuelu,
+China,Chongqing,Line 15,Guotanglu,
+China,Chongqing,Line 4,Guoyuan Logistics Hub,
+China,Chongqing,Loop line: Clockwise,Haitangxi,
+China,Chongqing,Loop line: Counterclockwise,Haitangxi,
+China,Chongqing,Loop line: Clockwise,Haixialu,
+China,Chongqing,Loop line: Counterclockwise,Haixialu,
+China,Chongqing,Line 6 – International Expo branch,Happy Valley,
+China,Chongqing,Line 15,Happy Valley,
+China,Chongqing,Bitong Line,Hebian,
+China,Chongqing,Line 4,Heishizi,
+China,Chongqing,Line 9,Hejialiang,
+China,Chongqing,Line 5,Hemulu,
+China,Chongqing,Loop line: Clockwise,Honghudonglu,
+China,Chongqing,Loop line: Counterclockwise,Honghudonglu,
+China,Chongqing,Line 3,Hongqihegou,1
+China,Chongqing,Line 3,Hongqihegou,2
+China,Chongqing,Line 3,Hongqihegou,3
+China,Chongqing,Line 3,Hongqihegou,4
+China,Chongqing,Line 6,Hongqihegou,1
+China,Chongqing,Line 6,Hongqihegou,2
+China,Chongqing,Line 6,Hongqihegou,3
+China,Chongqing,Line 6,Hongqihegou,4
+China,Chongqing,Line 6,Hongtudi,1A
+China,Chongqing,Line 6,Hongtudi,1B
+China,Chongqing,Line 6,Hongtudi,3A
+China,Chongqing,Line 6,Hongtudi,3B
+China,Chongqing,Line 10,Hongtudi,1A
+China,Chongqing,Line 10,Hongtudi,1B
+China,Chongqing,Line 10,Hongtudi,3A
+China,Chongqing,Line 10,Hongtudi,3B
+China,Chongqing,Line 10 – Rapid,Hongtudi,1A
+China,Chongqing,Line 10 – Rapid,Hongtudi,1B
+China,Chongqing,Line 10 – Rapid,Hongtudi,3A
+China,Chongqing,Line 10 – Rapid,Hongtudi,3B
+China,Chongqing,Line 5,Hongyancun,5
+China,Chongqing,Line 5,Hongyancun,6
+China,Chongqing,Line 9,Hongyancun,5
+China,Chongqing,Line 9,Hongyancun,6
+China,Chongqing,Line 6 – International Expo branch,Hongyanping,
+China,Chongqing,Line 10,Houbao,1
+China,Chongqing,Line 10,Houbao,2
+China,Chongqing,Line 10,Houbao,3
+China,Chongqing,Line 5,Huachenglu,
+China,Chongqing,Line 4,Huahuiyuan,
+China,Chongqing,Line 6,Huahuiyuan,
+China,Chongqing,Loop line: Clockwise,Hualong,2A
+China,Chongqing,Loop line: Clockwise,Hualong,2B
+China,Chongqing,Loop line: Clockwise,Hualong,2C
+China,Chongqing,Loop line: Clockwise,Hualong,3
+China,Chongqing,Loop line: Clockwise,Hualong,4
+China,Chongqing,Loop line: Counterclockwise,Hualong,2A
+China,Chongqing,Loop line: Counterclockwise,Hualong,2B
+China,Chongqing,Loop line: Counterclockwise,Hualong,2C
+China,Chongqing,Loop line: Counterclockwise,Hualong,3
+China,Chongqing,Loop line: Counterclockwise,Hualong,4
+China,Chongqing,Line 9,Hualongqiao,1
+China,Chongqing,Line 9,Hualongqiao,2
+China,Chongqing,Line 2,Huanghuayuan,
+China,Chongqing,Line 18,Huangjueping,2
+China,Chongqing,Line 4,Huangling,
+China,Chongqing,Line 6 – International Expo branch,Huangmaoping,
+China,Chongqing,Line 6,Huangnibang,
+China,Chongqing,Line 10,Huanshan Park,
+China,Chongqing,Line 9,Huashigou,
+China,Chongqing,Line 3,Huaxi,
+China,Chongqing,Line 18,Huaxi Industrial Park,
+China,Chongqing,Line 3,Huaxinjie,1
+China,Chongqing,Line 3,Huaxinjie,2
+China,Chongqing,4–Loop–5 Express,Huayan Center,
+China,Chongqing,Line 5,Huayan Center,
+China,Chongqing,Line 5,Huayan Temple,
+China,Chongqing,Line 3,Huixing,4C
+China,Chongqing,Line 5,Huxiajie,
+China,Chongqing,Line 6 – International Expo branch,International Expo Center,
+China,Chongqing,Line 1,Jiandingpo,
+China,Chongqing,Line 3,Jiangbei Airport T2,
+China,Chongqing,Line 6,Jiangbeicheng,2
+China,Chongqing,Line 6,Jiangbeicheng,3
+China,Chongqing,Line 6,Jiangbeicheng,4
+China,Chongqing,Line 9,Jiangbeicheng,2
+China,Chongqing,Line 9,Jiangbeicheng,3
+China,Chongqing,Line 9,Jiangbeicheng,4
+China,Chongqing,Line 2,Jianqiao,
+China,Chongqing,Line 1,Jiaochangkou,1
+China,Chongqing,Line 1,Jiaochangkou,2
+China,Chongqing,Line 1,Jiaochangkou,3
+China,Chongqing,Line 1,Jiaochangkou,4
+China,Chongqing,Line 1,Jiaochangkou,5
+China,Chongqing,Line 1,Jiaochangkou,6A
+China,Chongqing,Line 1,Jiaochangkou,6B
+China,Chongqing,Line 1,Jiaochangkou,7
+China,Chongqing,Line 1,Jiaochangkou,9
+China,Chongqing,Line 1,Jiaochangkou,10A
+China,Chongqing,Line 1,Jiaochangkou,10B
+China,Chongqing,Line 1,Jiaochangkou,11
+China,Chongqing,Line 2,Jiaochangkou,1
+China,Chongqing,Line 2,Jiaochangkou,2
+China,Chongqing,Line 2,Jiaochangkou,3
+China,Chongqing,Line 2,Jiaochangkou,4
+China,Chongqing,Line 2,Jiaochangkou,5
+China,Chongqing,Line 2,Jiaochangkou,6A
+China,Chongqing,Line 2,Jiaochangkou,6B
+China,Chongqing,Line 2,Jiaochangkou,7
+China,Chongqing,Line 2,Jiaochangkou,9
+China,Chongqing,Line 2,Jiaochangkou,10A
+China,Chongqing,Line 2,Jiaochangkou,10B
+China,Chongqing,Line 2,Jiaochangkou,11
+China,Chongqing,Line 3,Jiazhou Road,
+China,Chongqing,Line 4,Jiazhou Road,
+China,Chongqing,Line 18,Jin'aoshan,
+China,Chongqing,Line 15,Jinfulu,
+China,Chongqing,Line 15,Jingkou,
+China,Chongqing,"Line 1, Bishan SkyShuttle",Jingshan Road,
+China,Chongqing,"Line 1, Bishan SkyShuttle (N)",Jingshan Road,
+China,Chongqing,4–Loop–5 Express,Jinjianlu,
+China,Chongqing,Line 5,Jinjianlu,
+China,Chongqing,Line 2,Jinjiawan,
+China,Chongqing,Line 6,Jinshansi,
+China,Chongqing,Line 15,Jinshansi,
+China,Chongqing,Line 3,Jintonglu,
+China,Chongqing,Line 15,Jintonglu,
+China,Chongqing,Line 3,Jinyu,
+China,Chongqing,Line 3,Jinzhu,
+China,Chongqing,Line 3,Jiugongli,
+China,Chongqing,Line 6,Jiuquhe,
+China,Chongqing,"Line 1, Bishan SkyShuttle",Jujin Avenue,
+China,Chongqing,"Line 1, Bishan SkyShuttle (N)",Jujin Avenue,
+China,Chongqing,Line 3 – Konggang branch,Jurenba,
+China,Chongqing,Line 6,Kangzhuang,
+China,Chongqing,"Line 1, Bishan SkyShuttle",Kechuang Town,
+China,Chongqing,"Line 1, Bishan SkyShuttle (N)",Kechuang Town,
+China,Chongqing,Line 3 – Konggang branch,Konggang Square,
+China,Chongqing,Line 1,Laijiaqiao,
+China,Chongqing,Line 9,Langui Avenue,
+China,Chongqing,Line 10,Lanhua Road,
+China,Chongqing,Line 10 – Rapid,Lanhua Road,
+China,Chongqing,Line 15,Liangjiang Movie City,
+China,Chongqing,Line 1,Lianglukou,1
+China,Chongqing,Line 1,Lianglukou,2A
+China,Chongqing,Line 1,Lianglukou,2B
+China,Chongqing,Line 1,Lianglukou,3
+China,Chongqing,Line 1,Lianglukou,4
+China,Chongqing,Line 1,Lianglukou,5
+China,Chongqing,Line 3,Lianglukou,1
+China,Chongqing,Line 3,Lianglukou,2A
+China,Chongqing,Line 3,Lianglukou,2B
+China,Chongqing,Line 3,Lianglukou,3
+China,Chongqing,Line 3,Lianglukou,4
+China,Chongqing,Line 3,Lianglukou,5
+China,Chongqing,Line 3 – Konggang branch,Lianhua,
+China,Chongqing,"Line 1, Bishan SkyShuttle",Lianhuahu,
+China,Chongqing,"Line 1, Bishan SkyShuttle (N)",Lianhuahu,
+China,Chongqing,Line 1,Lieshimu,2B
+China,Chongqing,Line 6,Lijia,
+China,Chongqing,Line 6 – International Expo branch,Lijia,
+China,Chongqing,Line 9,Lijiaping,1A
+China,Chongqing,Line 9,Lijiaping,1B
+China,Chongqing,Line 9,Lijiaping,3
+China,Chongqing,Line 18,Lijiatuo Bridge,
+China,Chongqing,Line 2,Linjiangmen,1
+China,Chongqing,Line 2,Linjiangmen,2
+China,Chongqing,Line 2,Linjiangmen,3
+China,Chongqing,Line 3,Liugongli,
+China,Chongqing,Line 2,Liujiaba,
+China,Chongqing,Line 6,Liujiaping,1
+China,Chongqing,Line 6,Liujiaping,2
+China,Chongqing,Line 6,Liujiaping,3A
+China,Chongqing,Line 6,Liujiaping,3B
+China,Chongqing,Line 9,Liujiatai,1
+China,Chongqing,Line 9,Liujiatai,2
+China,Chongqing,Line 9,Liujiatai,4
+China,Chongqing,Line 6 – International Expo branch,Liujiayuanzi,
+China,Chongqing,"Line 1, Bishan SkyShuttle",Liujiazui,
+China,Chongqing,"Line 1, Bishan SkyShuttle (N)",Liujiazui,
+China,Chongqing,Line 15,Lixuelu,
+China,Chongqing,Line 9,Liyuchi,2A
+China,Chongqing,Line 9,Liyuchi,3A
+China,Chongqing,Line 9,Liyuchi,4A
+China,Chongqing,Line 9,Liyuchi,5A
+China,Chongqing,Line 10,Liyuchi,2A
+China,Chongqing,Line 10,Liyuchi,3A
+China,Chongqing,Line 10,Liyuchi,4A
+China,Chongqing,Line 10,Liyuchi,5A
+China,Chongqing,Line 10 – Rapid,Liyuchi,2A
+China,Chongqing,Line 10 – Rapid,Liyuchi,3A
+China,Chongqing,Line 10 – Rapid,Liyuchi,4A
+China,Chongqing,Line 10 – Rapid,Liyuchi,5A
+China,Chongqing,Line 2,Liziba,1
+China,Chongqing,Line 2,Liziba,2
+China,Chongqing,Line 6,Longfengxi,1
+China,Chongqing,Line 6,Longfengxi,2
+China,Chongqing,Line 15,Longgangdadao,
+China,Chongqing,Line 3,Longtousi,
+China,Chongqing,Line 10,Longtousi Park,
+China,Chongqing,Line 4,Longxi,
+China,Chongqing,Line 4,Longxing,
+China,Chongqing,Line 4,Longyi Ave.,
+China,Chongqing,Line 5,Lujiagou,1A
+China,Chongqing,Line 5,Lujiagou,1B
+China,Chongqing,Line 5,Lujiagou,2A
+China,Chongqing,Line 5,Lujiagou,2B
+China,Chongqing,Line 5,Lujiagou,4A
+China,Chongqing,Line 5,Lujiagou,4B
+China,Chongqing,Loop line: Clockwise,Luojiaba,
+China,Chongqing,Loop line: Counterclockwise,Luojiaba,
+China,Chongqing,Line 4,Luqi,
+China,Chongqing,Line 10,Lushan,
+China,Chongqing,Line 9,Mahuangliang,1A
+China,Chongqing,Line 9,Mahuangliang,1B
+China,Chongqing,Line 9,Mahuangliang,3A
+China,Chongqing,Line 1,Majiayan,2
+China,Chongqing,Line 2,Mawangchang,
+China,Chongqing,4–Loop–5 Express,Min'an Avenue,
+China,Chongqing,Line 4,Min'an Avenue,
+China,Chongqing,Loop line: Clockwise,Min'an Avenue,
+China,Chongqing,Loop line: Counterclockwise,Min'an Avenue,
+China,Chongqing,Line 10,Minxinjiayuan,
+China,Chongqing,Line 10,Nanhu,1
+China,Chongqing,Loop line: Clockwise,Nanhu,1
+China,Chongqing,Loop line: Counterclockwise,Nanhu,1
+China,Chongqing,Line 3,Nanping,
+China,Chongqing,Loop line: Clockwise,Nanqiaosi,1
+China,Chongqing,Loop line: Clockwise,Nanqiaosi,2
+China,Chongqing,Loop line: Counterclockwise,Nanqiaosi,1
+China,Chongqing,Loop line: Counterclockwise,Nanqiaosi,2
+China,Chongqing,Line 2,Niujiaotuo,1
+China,Chongqing,Line 2,Niujiaotuo,2
+China,Chongqing,Line 2,Niujiaotuo,3
+China,Chongqing,Line 2,Niujiaotuo,4
+China,Chongqing,Line 2,Niujiaotuo,A1
+China,Chongqing,Line 3,Niujiaotuo,1
+China,Chongqing,Line 3,Niujiaotuo,2
+China,Chongqing,Line 3,Niujiaotuo,3
+China,Chongqing,Line 3,Niujiaotuo,4
+China,Chongqing,Line 3,Niujiaotuo,A1
+China,Chongqing,Line 18,Olympic Sports Center,
+China,Chongqing,Loop line: Clockwise,Olympic Sports Center,
+China,Chongqing,Loop line: Counterclockwise,Olympic Sports Center,
+China,Chongqing,Line 4,Panxi,
+China,Chongqing,Line 2,Ping'an,
+China,Chongqing,Line 4,Pufu,1A
+China,Chongqing,Line 4,Pufu,1B
+China,Chongqing,Line 4,Pufu,2
+China,Chongqing,"Line 1, Bishan SkyShuttle",Qiancengyan,
+China,Chongqing,"Line 1, Bishan SkyShuttle (N)",Qiancengyan,
+China,Chongqing,Line 18,Qiezixi,
+China,Chongqing,Line 3,Qilong,
+China,Chongqing,Line 9,Qinggangping,1A
+China,Chongqing,Line 9,Qinggangping,1B
+China,Chongqing,Line 9,Qinggangping,2A
+China,Chongqing,Line 9,Qinggangping,2B
+China,Chongqing,Line 9,Qinggangping,6
+China,Chongqing,Bitong Line,Qinglong,
+China,Chongqing,Line 6 – International Expo branch,Qingxihe,
+China,Chongqing,Line 6,Qiujiawan,
+China,Chongqing,Line 1,Qixinggang,1
+China,Chongqing,Line 1,Qixinggang,2
+China,Chongqing,Line 1,Qixinggang,4C
+China,Chongqing,Line 10,Qixinggang,1
+China,Chongqing,Line 10,Qixinggang,2
+China,Chongqing,Line 10,Qixinggang,4C
+China,Chongqing,Line 10 – Rapid,Qixinggang,1
+China,Chongqing,Line 10 – Rapid,Qixinggang,2
+China,Chongqing,Line 10 – Rapid,Qixinggang,4C
+China,Chongqing,4–Loop–5 Express,Ranjiaba,
+China,Chongqing,Line 5,Ranjiaba,
+China,Chongqing,Line 6,Ranjiaba,
+China,Chongqing,Loop line: Clockwise,Ranjiaba,
+China,Chongqing,Loop line: Counterclockwise,Ranjiaba,
+China,Chongqing,Line 5,Renhe,
+China,Chongqing,Loop line: Clockwise,Renji,1
+China,Chongqing,Loop line: Clockwise,Renji,2
+China,Chongqing,Loop line: Clockwise,Renji,3
+China,Chongqing,Loop line: Counterclockwise,Renji,1
+China,Chongqing,Loop line: Counterclockwise,Renji,2
+China,Chongqing,Loop line: Counterclockwise,Renji,3
+China,Chongqing,Line 4,Sanbanxi,
+China,Chongqing,Line 10,Sanyawan,
+China,Chongqing,Bitong Line,Sci-Tech Innovation Center,
+China,Chongqing,Line 6 – International Expo branch,Shaheba,
+China,Chongqing,Loop line: Clockwise,Shanghao,
+China,Chongqing,Loop line: Counterclockwise,Shanghao,
+China,Chongqing,Line 9,Shangwanlu,
+China,Chongqing,Line 10,Shangwanlu,
+China,Chongqing,Line 10 – Rapid,Shangwanlu,
+China,Chongqing,Line 6,Shangxinjie,
+China,Chongqing,Loop line: Clockwise,Shangxinjie,
+China,Chongqing,Loop line: Counterclockwise,Shangxinjie,
+China,Chongqing,4–Loop–5 Express,Shapingba,1
+China,Chongqing,4–Loop–5 Express,Shapingba,2
+China,Chongqing,4–Loop–5 Express,Shapingba,4
+China,Chongqing,4–Loop–5 Express,Shapingba,5
+China,Chongqing,4–Loop–5 Express,Shapingba,7
+China,Chongqing,Line 1,Shapingba,1
+China,Chongqing,Line 1,Shapingba,2
+China,Chongqing,Line 1,Shapingba,4
+China,Chongqing,Line 1,Shapingba,5
+China,Chongqing,Line 1,Shapingba,7
+China,Chongqing,Line 9,Shapingba,1
+China,Chongqing,Line 9,Shapingba,2
+China,Chongqing,Line 9,Shapingba,4
+China,Chongqing,Line 9,Shapingba,5
+China,Chongqing,Line 9,Shapingba,7
+China,Chongqing,Loop line: Clockwise,Shapingba,1
+China,Chongqing,Loop line: Clockwise,Shapingba,2
+China,Chongqing,Loop line: Clockwise,Shapingba,4
+China,Chongqing,Loop line: Clockwise,Shapingba,5
+China,Chongqing,Loop line: Clockwise,Shapingba,7
+China,Chongqing,Loop line: Counterclockwise,Shapingba,1
+China,Chongqing,Loop line: Counterclockwise,Shapingba,2
+China,Chongqing,Loop line: Counterclockwise,Shapingba,4
+China,Chongqing,Loop line: Counterclockwise,Shapingba,5
+China,Chongqing,Loop line: Counterclockwise,Shapingba,7
+China,Chongqing,"Line 1, Bishan SkyShuttle",Shapo,
+China,Chongqing,"Line 1, Bishan SkyShuttle (N)",Shapo,
+China,Chongqing,Line 4,Shichuan,
+China,Chongqing,Line 4,Shiheqing,
+China,Chongqing,Line 1,Shijingpo,
+China,Chongqing,Line 4,Shimahelijiao,
+China,Chongqing,Line 9,Shipanhe,
+China,Chongqing,Line 18,Shipingqiao,
+China,Chongqing,Line 1,Shiqiaopu,1
+China,Chongqing,Line 1,Shiqiaopu,2
+China,Chongqing,Line 1,Shiqiaopu,3
+China,Chongqing,Line 1,Shiqiaopu,4A
+China,Chongqing,Line 1,Shiqiaopu,4B
+China,Chongqing,Line 1,Shiqiaopu,5
+China,Chongqing,Line 1,Shiqiaopu,6
+China,Chongqing,Line 1,Shiqiaopu,7
+China,Chongqing,Line 5,Shiqiaopu,1
+China,Chongqing,Line 5,Shiqiaopu,2
+China,Chongqing,Line 5,Shiqiaopu,3
+China,Chongqing,Line 5,Shiqiaopu,4A
+China,Chongqing,Line 5,Shiqiaopu,4B
+China,Chongqing,Line 5,Shiqiaopu,5
+China,Chongqing,Line 5,Shiqiaopu,6
+China,Chongqing,Line 5,Shiqiaopu,7
+China,Chongqing,Line 5,Shixinlu,
+China,Chongqing,Line 1,Shiyoulu,
+China,Chongqing,Line 3,Shiziping,
+China,Chongqing,Line 1,Shuangbei,
+China,Chongqing,Line 3 – Konggang branch,Shuangfengqiao,
+China,Chongqing,Line 3,Shuanglong,
+China,Chongqing,Line 15,Shuanglonghu,
+China,Chongqing,"Line 1, Bishan SkyShuttle",Shuangyu,
+China,Chongqing,"Line 1, Bishan SkyShuttle (N)",Shuangyu,
+China,Chongqing,Line 18,Sichuan Fine Arts Institue,1
+China,Chongqing,Line 18,Sichuan Fine Arts Institue,2
+China,Chongqing,Line 18,Sichuan Fine Arts Institue,4
+China,Chongqing,Line 3,Sigongli,
+China,Chongqing,Loop line: Clockwise,Sigongli,
+China,Chongqing,Loop line: Counterclockwise,Sigongli,
+China,Chongqing,Line 6 – International Expo branch,Siyuan,
+China,Chongqing,Line 6,Southwest University,1
+China,Chongqing,Line 6,Southwest University,2
+China,Chongqing,Line 6,Southwest University,3
+China,Chongqing,Line 15,Southwest University of Political Science and Law,
+China,Chongqing,Loop line: Clockwise,Sports Park,
+China,Chongqing,Loop line: Counterclockwise,Sports Park,
+China,Chongqing,"Line 1, Bishan SkyShuttle",Subway Line 1,
+China,Chongqing,"Line 1, Bishan SkyShuttle (N)",Subway Line 1,
+China,Chongqing,Line 4,Taipingchong,
+China,Chongqing,4–Loop–5 Express,Tangjiatuo,
+China,Chongqing,Line 4,Tangjiatuo,
+China,Chongqing,Line 3,Tangjiayuanzi,
+China,Chongqing,Line 18,Tanzikou,
+China,Chongqing,Line 6,Taohua Bridge,
+China,Chongqing,Line 10,Terminal 3 of Jiangbei Airport,
+China,Chongqing,Line 10 – Rapid,Terminal 3 of Jiangbei Airport,
+China,Chongqing,Line 15,Terminal 3 of Jiangbei Airport,
+China,Chongqing,Line 3,The EXPO Garden,
+China,Chongqing,Line 5,The EXPO Garden Center,
+China,Chongqing,Line 15,Tianbao,
+China,Chongqing,Line 9,Tianlilu,1
+China,Chongqing,Line 9,Tianlilu,2A
+China,Chongqing,Line 9,Tianlilu,2B
+China,Chongqing,Line 9,Tianlilu,3
+China,Chongqing,Line 9,Tianlilu,4
+China,Chongqing,Line 2,Tiantangbao,
+China,Chongqing,Loop line: Clockwise,Tianxingqiao,
+China,Chongqing,Loop line: Counterclockwise,Tianxingqiao,
+China,Chongqing,4–Loop–5 Express,Tiaodeng,
+China,Chongqing,JT,Tiaodeng,
+China,Chongqing,Line 5,Tiaodeng,
+China,Chongqing,Line 18,Tiaodeng,
+China,Chongqing,Line 18,Tiaodeng South,
+China,Chongqing,Line 4,Tieshanping,
+China,Chongqing,Line 3,Tongjiayuanzi,4
+China,Chongqing,Bitong Line,Tongliang Longcheng Paradise Walk,
+China,Chongqing,Bitong Line,Tongliang Longcheng Pedestrain,
+China,Chongqing,Bitong Line,Tongliangxi,
+China,Chongqing,Line 3,Tongyuanju,
+China,Chongqing,Line 4,Tongzilin,
+China,Chongqing,4–Loop–5 Express,Toutang,1
+China,Chongqing,4–Loop–5 Express,Toutang,2
+China,Chongqing,4–Loop–5 Express,Toutang,3A
+China,Chongqing,4–Loop–5 Express,Toutang,3B
+China,Chongqing,4–Loop–5 Express,Toutang,4A
+China,Chongqing,4–Loop–5 Express,Toutang,4B
+China,Chongqing,4–Loop–5 Express,Toutang,4C
+China,Chongqing,Line 4,Toutang,1
+China,Chongqing,Line 4,Toutang,2
+China,Chongqing,Line 4,Toutang,3A
+China,Chongqing,Line 4,Toutang,3B
+China,Chongqing,Line 4,Toutang,4A
+China,Chongqing,Line 4,Toutang,4B
+China,Chongqing,Line 4,Toutang,4C
+China,Chongqing,Line 9,Toutang,1
+China,Chongqing,Line 9,Toutang,2
+China,Chongqing,Line 9,Toutang,3A
+China,Chongqing,Line 9,Toutang,3B
+China,Chongqing,Line 9,Toutang,4A
+China,Chongqing,Line 9,Toutang,4B
+China,Chongqing,Line 9,Toutang,4C
+China,Chongqing,Loop line: Clockwise,Tushan,1
+China,Chongqing,Loop line: Clockwise,Tushan,3
+China,Chongqing,Loop line: Clockwise,Tushan,4
+China,Chongqing,Loop line: Counterclockwise,Tushan,1
+China,Chongqing,Loop line: Counterclockwise,Tushan,3
+China,Chongqing,Loop line: Counterclockwise,Tushan,4
+China,Chongqing,Line 9,Tuwan,
+China,Chongqing,Line 6 – International Expo branch,Wangjiazhuang,2
+China,Chongqing,Line 6 – International Expo branch,Wangjiazhuang,3
+China,Chongqing,Line 6 – International Expo branch,Wangjiazhuang,5
+China,Chongqing,Line 6 – International Expo branch,Wangjiazhuang,6
+China,Chongqing,Line 10,Wangjiazhuang,2
+China,Chongqing,Line 10,Wangjiazhuang,3
+China,Chongqing,Line 10,Wangjiazhuang,5
+China,Chongqing,Line 10,Wangjiazhuang,6
+China,Chongqing,Line 10 – Rapid,Wangjiazhuang,2
+China,Chongqing,Line 10 – Rapid,Wangjiazhuang,3
+China,Chongqing,Line 10 – Rapid,Wangjiazhuang,5
+China,Chongqing,Line 10 – Rapid,Wangjiazhuang,6
+China,Chongqing,Line 10,Wanshou Road,
+China,Chongqing,Line 10 – Rapid,Wanshou Road,
+China,Chongqing,Line 1,Weidianyuan,
+China,Chongqing,Line 6,Wulidian,3
+China,Chongqing,Line 6,Wulidian,4
+China,Chongqing,Line 6,Wulidian,6
+China,Chongqing,Line 6,Wulidian,8A
+China,Chongqing,Line 9,Wulidian,3
+China,Chongqing,Line 9,Wulidian,4
+China,Chongqing,Line 9,Wulidian,6
+China,Chongqing,Line 9,Wulidian,8A
+China,Chongqing,Loop line: Clockwise,Wulidian,3
+China,Chongqing,Loop line: Clockwise,Wulidian,4
+China,Chongqing,Loop line: Clockwise,Wulidian,6
+China,Chongqing,Loop line: Clockwise,Wulidian,8A
+China,Chongqing,Loop line: Counterclockwise,Wulidian,3
+China,Chongqing,Loop line: Counterclockwise,Wulidian,4
+China,Chongqing,Loop line: Counterclockwise,Wulidian,6
+China,Chongqing,Loop line: Counterclockwise,Wulidian,8A
+China,Chongqing,Line 1,Xialongkan,4A
+China,Chongqing,Line 1,Xialongkan,6
+China,Chongqing,Line 6,Xiangjiagang,
+China,Chongqing,Line 1,Xiaoshizi,1
+China,Chongqing,Line 1,Xiaoshizi,2
+China,Chongqing,Line 1,Xiaoshizi,3
+China,Chongqing,Line 1,Xiaoshizi,4A
+China,Chongqing,Line 1,Xiaoshizi,4B
+China,Chongqing,Line 1,Xiaoshizi,5A
+China,Chongqing,Line 1,Xiaoshizi,5B
+China,Chongqing,Line 1,Xiaoshizi,6
+China,Chongqing,Line 1,Xiaoshizi,7
+China,Chongqing,Line 1,Xiaoshizi,8
+China,Chongqing,Line 1,Xiaoshizi,9
+China,Chongqing,Line 6,Xiaoshizi,1
+China,Chongqing,Line 6,Xiaoshizi,2
+China,Chongqing,Line 6,Xiaoshizi,3
+China,Chongqing,Line 6,Xiaoshizi,4A
+China,Chongqing,Line 6,Xiaoshizi,4B
+China,Chongqing,Line 6,Xiaoshizi,5A
+China,Chongqing,Line 6,Xiaoshizi,5B
+China,Chongqing,Line 6,Xiaoshizi,6
+China,Chongqing,Line 6,Xiaoshizi,7
+China,Chongqing,Line 6,Xiaoshizi,8
+China,Chongqing,Line 6,Xiaoshizi,9
+China,Chongqing,Line 2,Xiejiawan,
+China,Chongqing,Loop line: Clockwise,Xiejiawan,
+China,Chongqing,Loop line: Counterclockwise,Xiejiawan,
+China,Chongqing,Line 1,Xietaizi,
+China,Chongqing,Line 5,Xietaizi,
+China,Chongqing,Line 18,Xietaizi,
+China,Chongqing,Line 5,Xingfu Square,2
+China,Chongqing,Line 9,Xingke Avenue,
+China,Chongqing,Line 2,Xinshancun,
+China,Chongqing,"Line 1, Bishan SkyShuttle",Xiuhu Park,
+China,Chongqing,"Line 1, Bishan SkyShuttle (N)",Xiuhu Park,
+China,Chongqing,"Line 1, Bishan SkyShuttle",Xiushuiwan,
+China,Chongqing,"Line 1, Bishan SkyShuttle (N)",Xiushuiwan,
+China,Chongqing,Line 3,Xuetangwan,
+China,Chongqing,Line 1,Yanggongqiao,
+China,Chongqing,Line 2,Yangjiaping,1
+China,Chongqing,Line 2,Yangjiaping,2
+China,Chongqing,Line 2,Yangjiaping,4
+China,Chongqing,Line 2,Yangjiaping,5
+China,Chongqing,Line 2,Yangjiaping,7
+China,Chongqing,Line 18,Yangjiaping,1
+China,Chongqing,Line 18,Yangjiaping,2
+China,Chongqing,Line 18,Yangjiaping,4
+China,Chongqing,Line 18,Yangjiaping,5
+China,Chongqing,Line 18,Yangjiaping,7
+China,Chongqing,Line 4,Yanping,
+China,Chongqing,Line 2,Yuanjiagang,
+China,Chongqing,Line 3,Yuanyang,
+China,Chongqing,Line 10,Yubei Square,
+China,Chongqing,Line 4,Yudaishan,
+China,Chongqing,Loop line: Clockwise,Yudaishan,
+China,Chongqing,Loop line: Counterclockwise,Yudaishan,
+China,Chongqing,Line 2,Yudong,
+China,Chongqing,Line 3,Yudong,
+China,Chongqing,Line 5,Yuegang Avenue,1
+China,Chongqing,Line 5,Yuegang Avenue,2A
+China,Chongqing,Line 5,Yuegang Avenue,2B
+China,Chongqing,Line 5,Yuegang Avenue,4
+China,Chongqing,Line 5,Yuegangbeilu,1A
+China,Chongqing,Line 5,Yuegangbeilu,1B
+China,Chongqing,Line 5,Yuegangbeilu,2
+China,Chongqing,Line 5,Yuegangbeilu,3
+China,Chongqing,Line 6 – International Expo branch,Yuelai,2
+China,Chongqing,Line 6 – International Expo branch,Yuelai,3
+China,Chongqing,Line 6 – International Expo branch,Yuelai,4A
+China,Chongqing,Line 6 – International Expo branch,Yuelai,4B
+China,Chongqing,Line 10,Yuelai,2
+China,Chongqing,Line 10,Yuelai,3
+China,Chongqing,Line 10,Yuelai,4A
+China,Chongqing,Line 10,Yuelai,4B
+China,Chongqing,Line 5,Yuhegou,
+China,Chongqing,Line 3,Yuhulu,
+China,Chongqing,Loop line: Clockwise,Yulu,
+China,Chongqing,Loop line: Counterclockwise,Yulu,
+China,Chongqing,Line 4,Yuzui,1A
+China,Chongqing,Line 4,Yuzui,4A
+China,Chongqing,Line 4,Yuzui,4B
+China,Chongqing,Line 2,Zengjiayan,2
+China,Chongqing,Line 10,Zengjiayan,2
+China,Chongqing,Line 10 – Rapid,Zengjiayan,2
+China,Chongqing,Line 3,Zhengjiayuanzi,
+China,Chongqing,Line 5,Zhongliangshan,
+China,Chongqing,Line 5,Zhongshutuo,
+China,Chongqing,Line 6,Zhuangyuanbei,1A
+China,Chongqing,Line 6,Zhuangyuanbei,1B
+China,Chongqing,Line 6,Zhuangyuanbei,1C
+China,Chongqing,Line 6,Zhuangyuanbei,2A
+China,Chongqing,Line 6,Zhuangyuanbei,2B
+China,Chongqing,Line 6,Zhuangyuanbei,2C
+China,Chongqing,Line 2,Zoo,
+China,Chongqing,4–Loop–5 Express,上桥,
+China,Chongqing,Loop line: Clockwise,上桥,
+China,Chongqing,Loop line: Counterclockwise,上桥,
+China,Chongqing,JT,九龙园,
+China,Chongqing,JT,享堂,
+China,Chongqing,JT,双福,
+China,Chongqing,JT,圣泉寺,
+China,Chongqing,Line 9,小龙坎,5A
+China,Chongqing,Line 9,小龙坎,6
+China,Chongqing,Line 9,小龙坎,7B
+China,Chongqing,Line 10,江北机场T2航站楼,
+China,Chongqing,Line 10 – Rapid,江北机场T2航站楼,
+China,Chongqing,JT,江津高铁,
+China,Chongqing,Line 15,现代大道,
+China,Chongqing,JT,石林寺,

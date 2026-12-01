@@ -1,0 +1,151 @@
+Country,City,Line,Station,Exit
+China,Changzhou,Line 1,Beijiao High School,1
+China,Changzhou,Line 1,Beijiao High School,2
+China,Changzhou,Line 1,Beijiao High School,3
+China,Changzhou,Line 1,Beijiao High School,4
+China,Changzhou,Line 1,Boai Road,1
+China,Changzhou,Line 1,Boai Road,2
+China,Changzhou,Line 1,Boai Road,3
+China,Changzhou,Line 1,Cha Shan,
+China,Changzhou,Line 1,Changhong Road,
+China,Changzhou,Line 1,Changzhou North Railway Station,1
+China,Changzhou,Line 1,Changzhou North Railway Station,2
+China,Changzhou,Line 1,Changzhou North Railway Station,3
+China,Changzhou,Line 1,Changzhou North Railway Station,4
+China,Changzhou,Line 1,Civic Center,1
+China,Changzhou,Line 1,Civic Center,2
+China,Changzhou,Line 1,Civic Center,3
+China,Changzhou,Line 1,Civic Center,4
+China,Changzhou,Line 1,CTITC,1
+China,Changzhou,Line 1,CTITC,2
+China,Changzhou,Line 1,CTITC,3
+China,Changzhou,Line 1,CTITC,4
+China,Changzhou,Line 1,CTITC,5
+China,Changzhou,Line 1,Cuizhu,2
+China,Changzhou,Line 1,Cuizhu,3
+China,Changzhou,Line 2,Dingyan,
+China,Changzhou,Line 1,Foreign Language School,1
+China,Changzhou,Line 1,Foreign Language School,2
+China,Changzhou,Line 1,Foreign Language School,3
+China,Changzhou,Line 1,Foreign Language School,4
+China,Changzhou,Line 1,Forest Park,1
+China,Changzhou,Line 1,Forest Park,2
+China,Changzhou,Line 1,Forest Park,3
+China,Changzhou,Line 1,Forest Park,4
+China,Changzhou,Line 1,Global Harbor,1
+China,Changzhou,Line 1,Global Harbor,3
+China,Changzhou,Line 2,Haitang Road,1
+China,Changzhou,Line 2,Haitang Road,2
+China,Changzhou,Line 2,Haitang Road,3
+China,Changzhou,Line 2,Haitang Road,4
+China,Changzhou,Line 1,Hehai,1
+China,Changzhou,Line 1,Hehai,2
+China,Changzhou,Line 1,Hehai,3
+China,Changzhou,Line 1,Hehai,4
+China,Changzhou,Line 2,Hongmei Park,1
+China,Changzhou,Line 2,Hongmei Park,2
+China,Changzhou,Line 2,Hongmei Park,3A
+China,Changzhou,Line 2,Hongmei Park,3B
+China,Changzhou,Line 2,Huaide,1
+China,Changzhou,Line 2,Huaide,2
+China,Changzhou,Line 2,Huaide,4
+China,Changzhou,Line 1,Hutang,1
+China,Changzhou,Line 1,Hutang,2
+China,Changzhou,Line 1,Hutang,4
+China,Changzhou,Line 1,Juhu Road,
+China,Changzhou,Line 2,Lucheng,
+China,Changzhou,Line 1,Nan Xia Shu,1A
+China,Changzhou,Line 1,Nan Xia Shu,1B
+China,Changzhou,Line 1,Nan Xia Shu,2A
+China,Changzhou,Line 1,Nan Xia Shu,2B
+China,Changzhou,Line 2,Nandajie,1
+China,Changzhou,Line 2,Nandajie,2
+China,Changzhou,Line 2,Nandajie,3
+China,Changzhou,Line 2,Nandajie,4
+China,Changzhou,Line 2,Nandajie,6
+China,Changzhou,Line 1,North SEC,
+China,Changzhou,Line 1,Olympic Sports Center,1
+China,Changzhou,Line 1,Olympic Sports Center,2
+China,Changzhou,Line 1,Olympic Sports Center,3
+China,Changzhou,Line 1,Olympic Sports Center,4
+China,Changzhou,Line 1,Palace of Culture,1
+China,Changzhou,Line 1,Palace of Culture,2A
+China,Changzhou,Line 1,Palace of Culture,2B
+China,Changzhou,Line 1,Palace of Culture,3
+China,Changzhou,Line 1,Palace of Culture,4
+China,Changzhou,Line 1,Palace of Culture,5A
+China,Changzhou,Line 1,Palace of Culture,5B
+China,Changzhou,Line 1,Palace of Culture,6
+China,Changzhou,Line 1,Palace of Culture,7
+China,Changzhou,Line 1,Palace of Culture,8
+China,Changzhou,Line 1,Palace of Culture,9
+China,Changzhou,Line 1,Palace of Culture,10
+China,Changzhou,Line 1,Palace of Culture,11
+China,Changzhou,Line 1,Palace of Culture,12
+China,Changzhou,Line 1,Palace of Culture,13
+China,Changzhou,Line 1,Palace of Culture,14A
+China,Changzhou,Line 1,Palace of Culture,20
+China,Changzhou,Line 2,Palace of Culture,1
+China,Changzhou,Line 2,Palace of Culture,2A
+China,Changzhou,Line 2,Palace of Culture,2B
+China,Changzhou,Line 2,Palace of Culture,3
+China,Changzhou,Line 2,Palace of Culture,4
+China,Changzhou,Line 2,Palace of Culture,5A
+China,Changzhou,Line 2,Palace of Culture,5B
+China,Changzhou,Line 2,Palace of Culture,6
+China,Changzhou,Line 2,Palace of Culture,7
+China,Changzhou,Line 2,Palace of Culture,8
+China,Changzhou,Line 2,Palace of Culture,9
+China,Changzhou,Line 2,Palace of Culture,10
+China,Changzhou,Line 2,Palace of Culture,11
+China,Changzhou,Line 2,Palace of Culture,12
+China,Changzhou,Line 2,Palace of Culture,13
+China,Changzhou,Line 2,Palace of Culture,14A
+China,Changzhou,Line 2,Palace of Culture,20
+China,Changzhou,Line 2,Qinfeng Park,1
+China,Changzhou,Line 2,Qinfeng Park,2
+China,Changzhou,Line 2,Qinfeng Park,3
+China,Changzhou,Line 2,Qinfeng Park,4
+China,Changzhou,Line 2,Qinfeng Park,5A
+China,Changzhou,Line 2,Qinfeng Park,5B
+China,Changzhou,Line 2,Qinfeng Park,6
+China,Changzhou,Line 1,Qingliang Temple,
+China,Changzhou,Line 2,Qingyang Road,
+China,Changzhou,Line 2,Qinye,
+China,Changzhou,Line 2,Sanjiaochang,
+China,Changzhou,Line 1,South SEC,
+China,Changzhou,Line 1,Tongji Bridge,1A
+China,Changzhou,Line 1,Tongji Bridge,1B
+China,Changzhou,Line 1,Tongji Bridge,2
+China,Changzhou,Line 1,Tongji Bridge,3
+China,Changzhou,Line 1,Tongji Bridge,4
+China,Changzhou,Line 2,Wujiaochang,
+China,Changzhou,Line 1,Wujin Yanjiang Intercity Station,4
+China,Changzhou,Line 2,Wuxing,
+China,Changzhou,Line 2,Wuyi Road,1
+China,Changzhou,Line 2,Wuyi Road,2
+China,Changzhou,Line 1,Xinlong,1
+China,Changzhou,Line 1,Xinlong,2
+China,Changzhou,Line 1,Xinlong,3A
+China,Changzhou,Line 1,Xinlong,3B
+China,Changzhou,Line 1,Xinqiao,1
+China,Changzhou,Line 1,Xinqiao,2
+China,Changzhou,Line 1,Xinqiao,3
+China,Changzhou,Line 1,Xinqiao,4
+China,Changzhou,Line 1,Xinqu Park,1
+China,Changzhou,Line 1,Xinqu Park,2
+China,Changzhou,Line 1,Xinqu Park,3
+China,Changzhou,Line 1,Xinqu Park,4
+China,Changzhou,Line 1,Xintiandi Park,
+China,Changzhou,Line 1,Yanghu Road,
+China,Changzhou,Line 1,Yanzheng Avenue,1
+China,Changzhou,Line 1,Yanzheng Avenue,2
+China,Changzhou,Line 1,Yanzheng Avenue,4
+China,Changzhou,Line 1,Yanzheng Avenue,5
+China,Changzhou,Line 1,Yanzheng Avenue,6
+China,Changzhou,Line 1,Yanzheng Avenue,7
+China,Changzhou,Line 2,Ziyun,1A
+China,Changzhou,Line 2,Ziyun,1B
+China,Changzhou,Line 2,Ziyun,2
+China,Changzhou,Line 2,Ziyun,3
+China,Changzhou,Line 1,常州火车站,

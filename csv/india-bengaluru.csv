@@ -1,0 +1,258 @@
+Country,City,Line,Station,Exit
+India,Bengaluru,Purple Line,Attiguppe,B
+India,Bengaluru,Purple Line,Attiguppe,C
+India,Bengaluru,Purple Line (Challaghatta,Attiguppe,B
+India,Bengaluru,Purple Line (Challaghatta,Attiguppe,C
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Attiguppe,B
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Attiguppe,C
+India,Bengaluru,Purple Line,Baiyappanahalli,
+India,Bengaluru,Purple Line (Challaghatta,Baiyappanahalli,
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Baiyappanahalli,
+India,Bengaluru,Green Line,Banashankari,D
+India,Bengaluru,Purple Line,Benniganahalli,
+India,Bengaluru,Purple Line (Challaghatta,Benniganahalli,
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Benniganahalli,
+India,Bengaluru,Yellow Line,Beratena Agrahara,
+India,Bengaluru,Pink Line,Bilekahalli IIM-B,
+India,Bengaluru,Yellow Line,Biocon Hebbagodi,
+India,Bengaluru,Yellow Line,Bommanahalli,
+India,Bengaluru,Yellow Line,BTM Layout,
+India,Bengaluru,Yellow Line,Central Silk Board,
+India,Bengaluru,Purple Line (Challaghatta,Challaghatta,
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Challaghatta,
+India,Bengaluru,Green Line,Chickpete,A
+India,Bengaluru,Green Line,Chickpete,B
+India,Bengaluru,Green Line,Chickpete,D
+India,Bengaluru,Green Line,Chikkabidarakallu,
+India,Bengaluru,Purple Line,Cubbon Park,D
+India,Bengaluru,Purple Line,Cubbon Park,E
+India,Bengaluru,Purple Line,Cubbon Park,F
+India,Bengaluru,Purple Line,Cubbon Park,G
+India,Bengaluru,Purple Line (Challaghatta,Cubbon Park,D
+India,Bengaluru,Purple Line (Challaghatta,Cubbon Park,E
+India,Bengaluru,Purple Line (Challaghatta,Cubbon Park,F
+India,Bengaluru,Purple Line (Challaghatta,Cubbon Park,G
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Cubbon Park,D
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Cubbon Park,E
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Cubbon Park,F
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Cubbon Park,G
+India,Bengaluru,Green Line,Dasarahalli,B
+India,Bengaluru,Purple Line,Deepanjali Nagar,B
+India,Bengaluru,Purple Line (Challaghatta,Deepanjali Nagar,B
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Deepanjali Nagar,B
+India,Bengaluru,Yellow Line,Delta Electronics Bommasandra,
+India,Bengaluru,Green Line,Doddakallasandra,B
+India,Bengaluru,Purple Line,"Dr. B. R. Ambedkar Station, Vidhana Soudha",C
+India,Bengaluru,Purple Line (Challaghatta,"Dr. B. R. Ambedkar Station, Vidhana Soudha",C
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),"Dr. B. R. Ambedkar Station, Vidhana Soudha",C
+India,Bengaluru,Yellow Line,Electronic City,
+India,Bengaluru,Purple Line,Garudacharpalya,B
+India,Bengaluru,Purple Line (Challaghatta,Garudacharpalya,B
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Garudacharpalya,B
+India,Bengaluru,Green Line,Goraguntepalya,B
+India,Bengaluru,Green Line,Goraguntepalya,C
+India,Bengaluru,Purple Line,Halasuru,
+India,Bengaluru,Purple Line (Challaghatta,Halasuru,
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Halasuru,
+India,Bengaluru,Yellow Line,Hongasandra,
+India,Bengaluru,Purple Line,Hoodi,A
+India,Bengaluru,Purple Line,Hoodi,B
+India,Bengaluru,Purple Line (Challaghatta,Hoodi,A
+India,Bengaluru,Purple Line (Challaghatta,Hoodi,B
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Hoodi,A
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Hoodi,B
+India,Bengaluru,Purple Line (Challaghatta,Hopefarm Channasandra,B
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Hopefarm Channasandra,B
+India,Bengaluru,Yellow Line,Hosa Road,
+India,Bengaluru,Pink Line,Hulimavu,
+India,Bengaluru,Yellow Line,Huskur Road,
+India,Bengaluru,Purple Line,Indiranagar,B
+India,Bengaluru,Purple Line,Indiranagar,C
+India,Bengaluru,Purple Line (Challaghatta,Indiranagar,B
+India,Bengaluru,Purple Line (Challaghatta,Indiranagar,C
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Indiranagar,B
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Indiranagar,C
+India,Bengaluru,Yellow Line,Infosys Foundation Konappana Agrahara,
+India,Bengaluru,Green Line,Jalahalli,B
+India,Bengaluru,Green Line,Jaya Prakash Nagar,B
+India,Bengaluru,Green Line,Jaya Prakash Nagar,C
+India,Bengaluru,Green Line,Jaya Prakash Nagar,D
+India,Bengaluru,Pink Line,Jayadeva Hospital,A: Jayadeva Hospital
+India,Bengaluru,Pink Line,Jayadeva Hospital,B: Jayadeva Hospital
+India,Bengaluru,Pink Line,Jayadeva Hospital,C: Jayadeva Hospital
+India,Bengaluru,Pink Line,Jayadeva Hospital,D: BTM Layout 1st stage
+India,Bengaluru,Pink Line,Jayadeva Hospital,E: BTM Layout 1st stage
+India,Bengaluru,Pink Line,Jayadeva Hospital,F: BTM Layout 1st stage
+India,Bengaluru,Pink Line,Jayadeva Hospital,G: BTM Layout 2nd stage
+India,Bengaluru,Pink Line,Jayadeva Hospital,H: BTM Layout 2nd stage
+India,Bengaluru,Pink Line,Jayadeva Hospital,I: BTM Layout 2nd stage
+India,Bengaluru,Pink Line,Jayadeva Hospital,J: JP Nagar 3rd Phase
+India,Bengaluru,Pink Line,Jayadeva Hospital,K: JP Nagar 3rd Phase
+India,Bengaluru,Pink Line,Jayadeva Hospital,L: JP Nagar 3rd Phase
+India,Bengaluru,Yellow Line,Jayadeva Hospital,A: Jayadeva Hospital
+India,Bengaluru,Yellow Line,Jayadeva Hospital,B: Jayadeva Hospital
+India,Bengaluru,Yellow Line,Jayadeva Hospital,C: Jayadeva Hospital
+India,Bengaluru,Yellow Line,Jayadeva Hospital,D: BTM Layout 1st stage
+India,Bengaluru,Yellow Line,Jayadeva Hospital,E: BTM Layout 1st stage
+India,Bengaluru,Yellow Line,Jayadeva Hospital,F: BTM Layout 1st stage
+India,Bengaluru,Yellow Line,Jayadeva Hospital,G: BTM Layout 2nd stage
+India,Bengaluru,Yellow Line,Jayadeva Hospital,H: BTM Layout 2nd stage
+India,Bengaluru,Yellow Line,Jayadeva Hospital,I: BTM Layout 2nd stage
+India,Bengaluru,Yellow Line,Jayadeva Hospital,J: JP Nagar 3rd Phase
+India,Bengaluru,Yellow Line,Jayadeva Hospital,K: JP Nagar 3rd Phase
+India,Bengaluru,Yellow Line,Jayadeva Hospital,L: JP Nagar 3rd Phase
+India,Bengaluru,Green Line,Jayanagar,B
+India,Bengaluru,Green Line,Jayanagar,C
+India,Bengaluru,Purple Line (Challaghatta,Jnanabharathi,C
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Jnanabharathi,C
+India,Bengaluru,Purple Line (Challaghatta,Kadugodi Tree Park,B
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Kadugodi Tree Park,B
+India,Bengaluru,Pink Line,Kalena Agrahara,
+India,Bengaluru,Purple Line (Challaghatta,Kengeri,A
+India,Bengaluru,Purple Line (Challaghatta,Kengeri,B
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Kengeri,A
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Kengeri,B
+India,Bengaluru,Purple Line (Challaghatta,Kengeri Bus Terminal,
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Kengeri Bus Terminal,
+India,Bengaluru,Green Line,Konanakunte Cross,B
+India,Bengaluru,Purple Line,Krantivira Sangolli Rayanna Railway Station,C
+India,Bengaluru,Purple Line,Krantivira Sangolli Rayanna Railway Station,D
+India,Bengaluru,Purple Line,Krantivira Sangolli Rayanna Railway Station,E
+India,Bengaluru,Purple Line (Challaghatta,Krantivira Sangolli Rayanna Railway Station,C
+India,Bengaluru,Purple Line (Challaghatta,Krantivira Sangolli Rayanna Railway Station,D
+India,Bengaluru,Purple Line (Challaghatta,Krantivira Sangolli Rayanna Railway Station,E
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Krantivira Sangolli Rayanna Railway Station,C
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Krantivira Sangolli Rayanna Railway Station,D
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Krantivira Sangolli Rayanna Railway Station,E
+India,Bengaluru,Green Line,Krishna Rajendra Market,B
+India,Bengaluru,Green Line,Krishna Rajendra Market,C
+India,Bengaluru,Purple Line,Krishnarajapura,Blue
+India,Bengaluru,Purple Line (Challaghatta,Krishnarajapura,Blue
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Krishnarajapura,Blue
+India,Bengaluru,Yellow Line,Kudlu Gate,
+India,Bengaluru,Purple Line,Kundalahalli,B
+India,Bengaluru,Purple Line (Challaghatta,Kundalahalli,B
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Kundalahalli,B
+India,Bengaluru,Green Line,Lalbagh,C
+India,Bengaluru,Green Line,Madavara,
+India,Bengaluru,Purple Line,Magadi Road,B
+India,Bengaluru,Purple Line,Magadi Road,C
+India,Bengaluru,Purple Line (Challaghatta,Magadi Road,B
+India,Bengaluru,Purple Line (Challaghatta,Magadi Road,C
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Magadi Road,B
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Magadi Road,C
+India,Bengaluru,Green Line,Mahakavi Kuvempu Road,B
+India,Bengaluru,Green Line,Mahakavi Kuvempu Road,C
+India,Bengaluru,Green Line,Mahalakshmi,B
+India,Bengaluru,Green Line,Mahalakshmi,C
+India,Bengaluru,Purple Line,Mahatma Gandhi Road Metro,B
+India,Bengaluru,Purple Line,Mahatma Gandhi Road Metro,C
+India,Bengaluru,Purple Line (Challaghatta,Mahatma Gandhi Road Metro,B
+India,Bengaluru,Purple Line (Challaghatta,Mahatma Gandhi Road Metro,C
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Mahatma Gandhi Road Metro,B
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Mahatma Gandhi Road Metro,C
+India,Bengaluru,Green Line,Manjunathanagara,
+India,Bengaluru,Green Line,Mantri Square Sampige Road,B
+India,Bengaluru,Green Line,Mantri Square Sampige Road,C
+India,Bengaluru,Purple Line,Mysore Road,B
+India,Bengaluru,Purple Line,Mysore Road,C
+India,Bengaluru,Purple Line (Challaghatta,Mysore Road,B
+India,Bengaluru,Purple Line (Challaghatta,Mysore Road,C
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Mysore Road,B
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Mysore Road,C
+India,Bengaluru,Pink Line,N S Palya,
+India,Bengaluru,Green Line,"Nadaprabhu Kempegowda Station, Majestic (Green Line)",A1: KSR Railway Station
+India,Bengaluru,Purple Line,"Nadaprabhu Kempegowda Station, Majestic (Purple Line)",A1: KSR Railway Station
+India,Bengaluru,Purple Line (Challaghatta,"Nadaprabhu Kempegowda Station, Majestic (Purple Line)",A1: KSR Railway Station
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),"Nadaprabhu Kempegowda Station, Majestic (Purple Line)",A1: KSR Railway Station
+India,Bengaluru,Green Line,Nagasandra,A: Manjunath Nagar Side
+India,Bengaluru,Green Line,Nagasandra,B: MS Ramaiah Enclave Side
+India,Bengaluru,Green Line,Nagasandra,IKEA Side
+India,Bengaluru,Purple Line,Nallurahalli,B
+India,Bengaluru,Purple Line,Nallurahalli,C
+India,Bengaluru,Purple Line,Nallurahalli,D
+India,Bengaluru,Purple Line (Challaghatta,Nallurahalli,B
+India,Bengaluru,Purple Line (Challaghatta,Nallurahalli,C
+India,Bengaluru,Purple Line (Challaghatta,Nallurahalli,D
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Nallurahalli,B
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Nallurahalli,C
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Nallurahalli,D
+India,Bengaluru,Green Line,National College,B
+India,Bengaluru,Purple Line (Challaghatta,Pantharapalya - Nayandahalli,B
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Pantharapalya - Nayandahalli,B
+India,Bengaluru,Purple Line (Challaghatta,Pattanagere,B
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Pattanagere,B
+India,Bengaluru,Purple Line,Pattandur Agrahara,B
+India,Bengaluru,Purple Line (Challaghatta,Pattandur Agrahara,B
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Pattandur Agrahara,B
+India,Bengaluru,Green Line,Peenya,B
+India,Bengaluru,Green Line,Peenya Industry,B
+India,Bengaluru,Yellow Line,Ragigudda,B
+India,Bengaluru,Green Line,Rajajinagar,B
+India,Bengaluru,Purple Line (Challaghatta,Rajarajeshwari Nagar,B
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Rajarajeshwari Nagar,B
+India,Bengaluru,Green Line,Rashtreeya Vidyalaya Road,B
+India,Bengaluru,Green Line,Rashtreeya Vidyalaya Road,C
+India,Bengaluru,Yellow Line,Rashtreeya Vidyalaya Road,B
+India,Bengaluru,Yellow Line,Rashtreeya Vidyalaya Road,C
+India,Bengaluru,Green Line,Sandal Soap Factory,B
+India,Bengaluru,Purple Line,Seetharampalya,B
+India,Bengaluru,Purple Line (Challaghatta,Seetharampalya,B
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Seetharampalya,B
+India,Bengaluru,Green Line,Silk Institute,A
+India,Bengaluru,Green Line,Silk Institute,B
+India,Bengaluru,Yellow Line,Singasandra,
+India,Bengaluru,Purple Line,Singayyanapalya,
+India,Bengaluru,Purple Line (Challaghatta,Singayyanapalya,
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Singayyanapalya,
+India,Bengaluru,Purple Line,"Sir M. Visvesvaraya Stn., Central College",B
+India,Bengaluru,Purple Line,"Sir M. Visvesvaraya Stn., Central College",D
+India,Bengaluru,Purple Line,"Sir M. Visvesvaraya Stn., Central College",Emergency Exit
+India,Bengaluru,Purple Line (Challaghatta,"Sir M. Visvesvaraya Stn., Central College",B
+India,Bengaluru,Purple Line (Challaghatta,"Sir M. Visvesvaraya Stn., Central College",D
+India,Bengaluru,Purple Line (Challaghatta,"Sir M. Visvesvaraya Stn., Central College",Emergency Exit
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),"Sir M. Visvesvaraya Stn., Central College",B
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),"Sir M. Visvesvaraya Stn., Central College",D
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),"Sir M. Visvesvaraya Stn., Central College",Emergency Exit
+India,Bengaluru,Green Line,South End Circle,A
+India,Bengaluru,Green Line,South End Circle,B
+India,Bengaluru,Purple Line,"Sri Balagangadharanatha Swamiji Stn., Hosahalli",C
+India,Bengaluru,Purple Line (Challaghatta,"Sri Balagangadharanatha Swamiji Stn., Hosahalli",C
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),"Sri Balagangadharanatha Swamiji Stn., Hosahalli",C
+India,Bengaluru,Purple Line,Sri Sathya Sai Hospital,A: KIADB Industrial Area Side
+India,Bengaluru,Purple Line,Sri Sathya Sai Hospital,B: Sri Sathya Sai Hospital Side
+India,Bengaluru,Purple Line (Challaghatta,Sri Sathya Sai Hospital,A: KIADB Industrial Area Side
+India,Bengaluru,Purple Line (Challaghatta,Sri Sathya Sai Hospital,B: Sri Sathya Sai Hospital Side
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Sri Sathya Sai Hospital,A: KIADB Industrial Area Side
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Sri Sathya Sai Hospital,B: Sri Sathya Sai Hospital Side
+India,Bengaluru,Green Line,Srirampura,B
+India,Bengaluru,Green Line,Srirampura,C
+India,Bengaluru,Pink Line,Suddaguntepalya,
+India,Bengaluru,Purple Line,Swami Vivekananda Road,B
+India,Bengaluru,Purple Line,Swami Vivekananda Road,C
+India,Bengaluru,Purple Line (Challaghatta,Swami Vivekananda Road,B
+India,Bengaluru,Purple Line (Challaghatta,Swami Vivekananda Road,C
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Swami Vivekananda Road,B
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Swami Vivekananda Road,C
+India,Bengaluru,Green Line,Thalaghattapura,B
+India,Bengaluru,Purple Line,Trinity,A
+India,Bengaluru,Purple Line,Trinity,B
+India,Bengaluru,Purple Line,Trinity,C
+India,Bengaluru,Purple Line (Challaghatta,Trinity,A
+India,Bengaluru,Purple Line (Challaghatta,Trinity,B
+India,Bengaluru,Purple Line (Challaghatta,Trinity,C
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Trinity,A
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Trinity,B
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Trinity,C
+India,Bengaluru,Green Line,Vajarahalli,B
+India,Bengaluru,Purple Line,Vijayanagara,B
+India,Bengaluru,Purple Line (Challaghatta,Vijayanagara,B
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Vijayanagara,B
+India,Bengaluru,Purple Line (Challaghatta,Whitefield (Kadugodi),B
+India,Bengaluru,Purple Line (Whitefield (Kadugodi),Whitefield (Kadugodi),B
+India,Bengaluru,Green Line,Yelachenahalli,B
+India,Bengaluru,Green Line,Yelachenahalli,D
+India,Bengaluru,Green Line,Yeshwantpur,B
+India,Bengaluru,Green Line,Yeshwantpur,C
+India,Bengaluru,Green Line,Yeshwantpur,D
+India,Bengaluru,Green Line,Yeshwantpur,G

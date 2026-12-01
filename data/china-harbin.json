@@ -707,5 +707,11 @@
   "lines": 4,
   "routes": 6,
   "stations_with_line": 73
+ },
+ "provenance": {
+  "station_source": "osm",
+  "exit_source": "osm",
+  "osm_scope": "bbox",
+  "official_stations": null
  }
 }

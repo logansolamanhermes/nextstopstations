@@ -4,3 +4,7 @@ queue: 177 cities
 queue: 177 cities
 
 ===== pass 1: 177 cities
+Urumqi             --  ['area: 32st/2ln 32 stations vs official 21 (52% over — foreign route members?)', 'bbox: 28st/2ln 28 stations vs official 21 (33% over — foreign route members?)'] (624s)
+Foshan             --  ['area: 70st/4ln 70 stations vs official 120 (42% short)', 'bbox: 164st/14ln 164 stations vs official 120 (37% over — foreign route members?)'] (233s)
+another runner is already working this queue (pid 2717629); not starting a second writer
+Xuzhou             OK    51st   4ln     9ex [bbox] 590s
