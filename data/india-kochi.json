@@ -5,13 +5,6 @@
  "area_id": null,
  "stations": [
   {
-   "name": "Aluva",
-   "lines": [
-    "Kochi Metro Phase I"
-   ],
-   "exits": []
-  },
-  {
    "name": "Ambattukavu",
    "lines": [
     "Kochi Metro Phase I"
@@ -191,18 +184,12 @@
   }
  ],
  "stats": {
-  "stations": 25,
+  "stations": 24,
   "stations_with_exits": 5,
   "exits": 5,
   "exits_known": true,
   "lines": 1,
   "routes": 2,
-  "stations_with_line": 25
- },
- "provenance": {
-  "station_source": "osm",
-  "exit_source": "osm",
-  "osm_scope": "bbox",
-  "official_stations": null
+  "stations_with_line": 24
  }
 }

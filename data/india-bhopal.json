@@ -1,8 +1,8 @@
 {
  "country": "India",
  "city": "Bhopal",
- "scope": "area",
- "area_id": 3601976080,
+ "scope": "bbox",
+ "area_id": null,
  "stations": [
   {
    "name": "AIIMS",
@@ -79,11 +79,5 @@
   "lines": 2,
   "routes": 2,
   "stations_with_line": 8
- },
- "provenance": {
-  "station_source": "osm",
-  "exit_source": "osm",
-  "osm_scope": "area",
-  "official_stations": null
  }
 }

@@ -1,0 +1,275 @@
+{
+ "country": "India",
+ "city": "Ahmedabad",
+ "scope": "bbox",
+ "area_id": null,
+ "stations": [
+  {
+   "name": "AEC",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Amraiwadi",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "APMC",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Apparel Park",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Commerce Six Roads",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Doordarshan Kendra",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gandhigram",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gheekanta",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "Gujarat University Station",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gurukul Road",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jivraj Park",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Juna Koba",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kalupur Railway Station",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kankaria East",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Koba Circle",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Koba Gam",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Koteshwar Road",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Motera Stadium",
+   "lines": [
+    "Red Line",
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Narmada Canal",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Old High Court",
+   "lines": [
+    "Blue Line",
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Paldi",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "Rabari Colony",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rajiv Nagar",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ranip",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sabarmati",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shahpur Station",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shreyas",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Stadium",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tapovan Circle",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Thaltej",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Thaltej Gam",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Usmanpura",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Vadaj",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Vastral",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Vijay Nagar",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Vishwakarma College",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 36,
+  "stations_with_exits": 2,
+  "exits": 2,
+  "exits_known": true,
+  "lines": 3,
+  "routes": 6,
+  "stations_with_line": 36
+ }
+}

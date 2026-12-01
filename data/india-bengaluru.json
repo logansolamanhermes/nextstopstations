@@ -58,13 +58,6 @@
    "exits": []
   },
   {
-   "name": "Biocon Hebbagodi",
-   "lines": [
-    "Yellow Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "Bommanahalli",
    "lines": [
     "Yellow Line"
@@ -86,14 +79,6 @@
    "exits": []
   },
   {
-   "name": "Challaghatta",
-   "lines": [
-    "Purple Line (Challaghatta",
-    "Purple Line (Whitefield (Kadugodi)"
-   ],
-   "exits": []
-  },
-  {
    "name": "Chickpete",
    "lines": [
     "Green Line"
@@ -103,13 +88,6 @@
     "B",
     "D"
    ]
-  },
-  {
-   "name": "Chikkabidarakallu",
-   "lines": [
-    "Green Line"
-   ],
-   "exits": []
   },
   {
    "name": "Cubbon Park",
@@ -146,13 +124,6 @@
    ]
   },
   {
-   "name": "Delta Electronics Bommasandra",
-   "lines": [
-    "Yellow Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "Doddakallasandra",
    "lines": [
     "Green Line"
@@ -171,13 +142,6 @@
    "exits": [
     "C"
    ]
-  },
-  {
-   "name": "Electronic City",
-   "lines": [
-    "Yellow Line"
-   ],
-   "exits": []
   },
   {
    "name": "Garudacharpalya",
@@ -253,13 +217,6 @@
    "exits": []
   },
   {
-   "name": "Huskur Road",
-   "lines": [
-    "Yellow Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "Indiranagar",
    "lines": [
     "Purple Line",
@@ -270,13 +227,6 @@
     "B",
     "C"
    ]
-  },
-  {
-   "name": "Infosys Foundation Konappana Agrahara",
-   "lines": [
-    "Yellow Line"
-   ],
-   "exits": []
   },
   {
    "name": "Jalahalli",
@@ -444,13 +394,6 @@
    "exits": [
     "C"
    ]
-  },
-  {
-   "name": "Madavara",
-   "lines": [
-    "Green Line"
-   ],
-   "exits": []
   },
   {
    "name": "Magadi Road",
@@ -870,18 +813,12 @@
   }
  ],
  "stats": {
-  "stations": 89,
+  "stations": 81,
   "stations_with_exits": 62,
   "exits": 113,
   "exits_known": true,
   "lines": 6,
   "routes": 12,
-  "stations_with_line": 89
- },
- "provenance": {
-  "station_source": "osm",
-  "exit_source": "osm",
-  "osm_scope": "area",
-  "official_stations": null
+  "stations_with_line": 81
  }
 }

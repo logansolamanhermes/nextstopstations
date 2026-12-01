@@ -680,11 +680,12 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Jinhua": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
-   "area: 27st/2ln ok"
+   "area failed: RuntimeError",
+   "bbox: 5st/1ln 5 stations vs official 32 (84% short)"
   ],
-  "seconds": 191,
+  "seconds": 1161,
   "status": "failed",
   "stats": {
    "stations": 27,
@@ -696,20 +697,21 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Nantong": {
-  "attempts": 1,
+  "attempts": 2,
   "last_notes": [
-   "area: 45st/2ln 45 stations vs official 28 (61% off)",
-   "bbox: 45st/2ln 45 stations vs official 28 (61% off)"
+   "area: 45st/2ln 45 stations vs official 28 (61% over — foreign route members?)",
+   "bbox: 39st/2ln 39 stations vs official 28 (39% over — foreign route members?)"
   ],
-  "seconds": 780,
+  "seconds": 937,
   "status": "failed"
  },
  "China|Shaoxing": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
-   "area: 41st/3ln ok"
+   "area failed: RuntimeError",
+   "bbox: 24st/3ln 24 stations vs official 40 (40% short)"
   ],
-  "seconds": 966,
+  "seconds": 900,
   "status": "failed",
   "stats": {
    "stations": 41,
@@ -721,12 +723,12 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Taizhou": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
    "area: 15st/1ln ok"
   ],
-  "seconds": 179,
-  "status": "failed",
+  "seconds": 378,
+  "status": "ok",
   "stats": {
    "stations": 15,
    "stations_with_line": 15,
@@ -737,12 +739,12 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Wenzhou": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
    "area: 37st/2ln ok"
   ],
-  "seconds": 600,
-  "status": "failed",
+  "seconds": 450,
+  "status": "ok",
   "stats": {
    "stations": 37,
    "stations_with_line": 37,
@@ -753,12 +755,12 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Wuhu": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
    "area: 35st/2ln ok"
   ],
-  "seconds": 519,
-  "status": "failed",
+  "seconds": 360,
+  "status": "ok",
   "stats": {
    "stations": 35,
    "stations_with_line": 35,
@@ -769,12 +771,12 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "India|Agra": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
    "area: 6st/1ln ok"
   ],
-  "seconds": 185,
-  "status": "failed",
+  "seconds": 380,
+  "status": "ok",
   "stats": {
    "stations": 6,
    "stations_with_line": 6,
@@ -785,24 +787,31 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "India|Ahmedabad": {
-  "attempts": 1,
+  "attempts": 2,
   "last_notes": [
-   "area: 51st/3ln 51 stations vs official 32 (59% off)",
-   "bbox: 51st/3ln 51 stations vs official 32 (59% off)"
+   "area failed: RuntimeError",
+   "bbox: 36st/3ln ok"
   ],
-  "seconds": 648,
-  "status": "failed"
+  "seconds": 884,
+  "status": "ok",
+  "stats": {
+   "stations": 36,
+   "stations_with_line": 36,
+   "exits": 2,
+   "lines": 3
+  },
+  "scope": "bbox"
  },
  "India|Bengaluru": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
-   "area: 89st/6ln ok"
+   "area: 81st/6ln ok"
   ],
-  "seconds": 369,
-  "status": "failed",
+  "seconds": 172,
+  "status": "ok",
   "stats": {
-   "stations": 89,
-   "stations_with_line": 89,
+   "stations": 81,
+   "stations_with_line": 81,
    "exits": 113,
    "lines": 6
   },
@@ -810,40 +819,41 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "India|Bhopal": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
-   "area: 8st/2ln ok"
+   "area failed: RuntimeError",
+   "bbox: 8st/2ln ok"
   ],
-  "seconds": 457,
-  "status": "failed",
+  "seconds": 597,
+  "status": "ok",
   "stats": {
    "stations": 8,
    "stations_with_line": 8,
    "exits": 1,
    "lines": 2
   },
-  "scope": "area",
+  "scope": "bbox",
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "India|Chennai": {
-  "attempts": 1,
+  "attempts": 2,
   "last_notes": [
-   "area: 78st/5ln 78 stations vs official 43 (81% off)",
-   "bbox: 78st/5ln 78 stations vs official 43 (81% off)"
+   "area: 66st/5ln 66 stations vs official 43 (53% over — foreign route members?)",
+   "bbox: 72st/5ln 72 stations vs official 43 (67% over — foreign route members?)"
   ],
-  "seconds": 1060,
+  "seconds": 413,
   "status": "failed"
  },
  "India|Delhi": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
-   "area: 265st/10ln ok"
+   "area: 210st/10ln ok"
   ],
-  "seconds": 727,
-  "status": "failed",
+  "seconds": 1072,
+  "status": "ok",
   "stats": {
-   "stations": 265,
-   "stations_with_line": 265,
+   "stations": 210,
+   "stations_with_line": 210,
    "exits": 385,
    "lines": 10
   },
@@ -851,15 +861,15 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "India|Gurugram": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
-   "area: 47st/2ln ok"
+   "area: 14st/2ln ok"
   ],
-  "seconds": 196,
-  "status": "failed",
+  "seconds": 407,
+  "status": "ok",
   "stats": {
-   "stations": 47,
-   "stations_with_line": 47,
+   "stations": 14,
+   "stations_with_line": 14,
    "exits": 23,
    "lines": 2
   },
@@ -867,11 +877,12 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "India|Hyderabad": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
-   "area: 59st/3ln ok"
+   "area: 54st/3ln 54 stations but 0 exits (entrance query failed)",
+   "bbox failed: RuntimeError"
   ],
-  "seconds": 366,
+  "seconds": 1162,
   "status": "failed",
   "stats": {
    "stations": 59,
@@ -883,22 +894,22 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "India|Indore": {
-  "attempts": 1,
+  "attempts": 2,
   "last_notes": [
-   "area: 17st/1ln 17 stations vs official 11 (55% off)",
-   "bbox: 17st/1ln 17 stations vs official 11 (55% off)"
+   "area: 17st/1ln 17 stations vs official 11 (55% over — foreign route members?)",
+   "bbox: 5st/1ln 5 stations vs official 11 (55% short)"
   ],
-  "seconds": 862,
+  "seconds": 356,
   "status": "failed"
  },
  "India|Jaipur": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
    "area failed: RuntimeError",
    "bbox: 11st/1ln ok"
   ],
-  "seconds": 869,
-  "status": "failed",
+  "seconds": 472,
+  "status": "ok",
   "stats": {
    "stations": 11,
    "stations_with_line": 11,
@@ -909,25 +920,25 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "India|Kanpur": {
-  "attempts": 1,
+  "attempts": 2,
   "last_notes": [
-   "area: 14st/1ln 14 stations vs official 9 (56% off)",
-   "bbox: 14st/1ln 14 stations vs official 9 (56% off)"
+   "area: 14st/1ln 14 stations vs official 9 (56% over — foreign route members?)",
+   "bbox: 14st/1ln 14 stations vs official 9 (56% over — foreign route members?)"
   ],
-  "seconds": 290,
+  "seconds": 816,
   "status": "failed"
  },
  "India|Kochi": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
    "area failed: RuntimeError",
-   "bbox: 25st/1ln ok"
+   "bbox: 24st/1ln ok"
   ],
-  "seconds": 940,
-  "status": "failed",
+  "seconds": 990,
+  "status": "ok",
   "stats": {
-   "stations": 25,
-   "stations_with_line": 25,
+   "stations": 24,
+   "stations_with_line": 24,
    "exits": 5,
    "lines": 1
   },
@@ -935,28 +946,28 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "India|Kolkata": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
-   "area: 54st/4ln ok"
+   "area: 41st/4ln ok"
   ],
-  "seconds": 272,
-  "status": "failed",
+  "seconds": 76,
+  "status": "ok",
   "stats": {
-   "stations": 54,
-   "stations_with_line": 54,
-   "exits": 160,
+   "stations": 41,
+   "stations_with_line": 41,
+   "exits": 159,
    "lines": 4
   },
   "scope": "area",
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "India|Lucknow": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
    "area: 21st/1ln ok"
   ],
-  "seconds": 410,
-  "status": "failed",
+  "seconds": 205,
+  "status": "ok",
   "stats": {
    "stations": 21,
    "stations_with_line": 21,

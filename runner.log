@@ -8,3 +8,24 @@ Urumqi             --  ['area: 32st/2ln 32 stations vs official 21 (52% over —
 Foshan             --  ['area: 70st/4ln 70 stations vs official 120 (42% short)', 'bbox: 164st/14ln 164 stations vs official 120 (37% over — foreign route members?)'] (233s)
 another runner is already working this queue (pid 2717629); not starting a second writer
 Xuzhou             OK    51st   4ln     9ex [bbox] 590s
+Jinhua             --  ['area failed: RuntimeError', 'bbox: 5st/1ln 5 stations vs official 32 (84% short)'] (1161s)
+Nantong            --  ['area: 45st/2ln 45 stations vs official 28 (61% over — foreign route members?)', 'bbox: 39st/2ln 39 stations vs official 28 (39% over — foreign route members?)'] (937s)
+Shaoxing           --  ['area failed: RuntimeError', 'bbox: 24st/3ln 24 stations vs official 40 (40% short)'] (900s)
+Taizhou            OK    15st   1ln     6ex [area] 378s
+Wenzhou            OK    37st   2ln    48ex [area] 450s
+Wuhu               OK    35st   2ln     3ex [area] 360s
+Agra               OK     6st   1ln     3ex [area] 380s
+Ahmedabad          OK    36st   3ln     2ex [bbox] 884s
+Bengaluru          OK    81st   6ln   113ex [area] 172s
+Bhopal             OK     8st   2ln     1ex [bbox] 597s
+Chennai            --  ['area: 66st/5ln 66 stations vs official 43 (53% over — foreign route members?)', 'bbox: 72st/5ln 72 stations vs official 43 (67% over — foreign route members?)'] (413s)
+Delhi              OK   210st  10ln   385ex [area] 1072s
+Gurugram           OK    14st   2ln    23ex [area] 407s
+Hyderabad          --  ['area: 54st/3ln 54 stations but 0 exits (entrance query failed)', 'bbox failed: RuntimeError'] (1162s)
+Indore             --  ['area: 17st/1ln 17 stations vs official 11 (55% over — foreign route members?)', 'bbox: 5st/1ln 5 stations vs official 11 (55% short)'] (356s)
+Jaipur             OK    11st   1ln     6ex [bbox] 472s
+Kanpur             --  ['area: 14st/1ln 14 stations vs official 9 (56% over — foreign route members?)', 'bbox: 14st/1ln 14 stations vs official 9 (56% over — foreign route members?)'] (816s)
+another runner is already working this queue (pid 2717629); not starting a second writer
+Kochi              OK    24st   1ln     5ex [bbox] 990s
+Kolkata            OK    41st   4ln   159ex [area] 76s
+Lucknow            OK    21st   1ln     5ex [area] 205s

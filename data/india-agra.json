@@ -5,23 +5,16 @@
  "area_id": 3610001144,
  "stations": [
   {
-   "name": "Agra Fort",
+   "name": "Dr. Ambedkar Chowk Station",
    "lines": [
-    "Yellow Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Basai",
-   "lines": [
-    "Yellow Line"
+    "Line 1"
    ],
    "exits": []
   },
   {
    "name": "Fatehabad Road",
    "lines": [
-    "Yellow Line"
+    "Line 1"
    ],
    "exits": [
     "1",
@@ -29,16 +22,23 @@
    ]
   },
   {
-   "name": "Mankameshwar",
+   "name": "Mankameshwar Mandir",
    "lines": [
-    "Yellow Line"
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shaheed Captain Shubham Gupta",
+   "lines": [
+    "Line 1"
    ],
    "exits": []
   },
   {
    "name": "Taj East Gate",
    "lines": [
-    "Yellow Line"
+    "Line 1"
    ],
    "exits": [
     "1"
@@ -47,7 +47,7 @@
   {
    "name": "Taj Mahal",
    "lines": [
-    "Yellow Line"
+    "Line 1"
    ],
    "exits": []
   }
@@ -60,11 +60,5 @@
   "lines": 1,
   "routes": 2,
   "stations_with_line": 6
- },
- "provenance": {
-  "station_source": "osm",
-  "exit_source": "osm",
-  "osm_scope": "area",
-  "official_stations": null
  }
 }

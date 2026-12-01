@@ -5,13 +5,6 @@
  "area_id": 3609381363,
  "stations": [
   {
-   "name": "Baranagar",
-   "lines": [
-    "Blue Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "Barun Sengupta",
    "lines": [
     "Orange Line"
@@ -102,13 +95,6 @@
    ]
   },
   {
-   "name": "Central Park",
-   "lines": [
-    "Green Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "Chandni Chowk",
    "lines": [
     "Blue Line"
@@ -118,20 +104,6 @@
     "2",
     "3"
    ]
-  },
-  {
-   "name": "City Centre",
-   "lines": [
-    "Green Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Dakshineshwar",
-   "lines": [
-    "Blue Line"
-   ],
-   "exits": []
   },
   {
    "name": "Dum Dum",
@@ -164,8 +136,7 @@
     "Green Line"
    ],
    "exits": [
-    "1",
-    "7"
+    "1"
    ]
   },
   {
@@ -200,20 +171,6 @@
     "Hemanta Mukhopadhyay Gate 3",
     "Hemanta Mukhopadhyay Gate 4"
    ]
-  },
-  {
-   "name": "Howrah",
-   "lines": [
-    "Green Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Howrah Maidan",
-   "lines": [
-    "Green Line"
-   ],
-   "exits": []
   },
   {
    "name": "Jatin Das Park",
@@ -270,34 +227,6 @@
     "Kalighat Gate 9",
     "Kalighat Gate 10"
    ]
-  },
-  {
-   "name": "Karunamoyee",
-   "lines": [
-    "Green Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Kavi Nazrul",
-   "lines": [
-    "Blue Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Kavi Subhash (Blue Line)",
-   "lines": [
-    "Blue Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Kavi Subhash (Orange Line)",
-   "lines": [
-    "Orange Line"
-   ],
-   "exits": []
   },
   {
    "name": "Kavi Sukanta",
@@ -398,13 +327,6 @@
    ]
   },
   {
-   "name": "Noapara (Blue Line)",
-   "lines": [
-    "Blue Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "Park Street",
    "lines": [
     "Blue Line"
@@ -478,13 +400,6 @@
    ]
   },
   {
-   "name": "Salt Lake Sector V",
-   "lines": [
-    "Green Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "Salt Lake Stadium",
    "lines": [
     "Green Line"
@@ -513,13 +428,6 @@
    "exits": [
     "C"
    ]
-  },
-  {
-   "name": "Shahid Khudiram",
-   "lines": [
-    "Blue Line"
-   ],
-   "exits": []
   },
   {
    "name": "Shobhabazar Sutanuti",
@@ -585,18 +493,12 @@
   }
  ],
  "stats": {
-  "stations": 54,
+  "stations": 41,
   "stations_with_exits": 41,
-  "exits": 160,
+  "exits": 159,
   "exits_known": true,
   "lines": 4,
   "routes": 8,
-  "stations_with_line": 54
- },
- "provenance": {
-  "station_source": "osm",
-  "exit_source": "osm",
-  "osm_scope": "area",
-  "official_stations": null
+  "stations_with_line": 41
  }
 }

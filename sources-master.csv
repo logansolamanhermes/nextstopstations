@@ -1,0 +1,217 @@
+country,city,operator,source_url,gtfs_url,notes,status,http,checked
+Bangladesh,Dhaka,Dhaka Mass Transit Company Ltd (DMTCL),https://www.dmtcl.gov.bd/,,,ok,200,2026-12-01
+China,Beijing,Beijing Subway / Beijing Metro,https://www.bjsubway.com/,,geo-blocked from this host; site verified via search index,unreachable-from-host,,2026-12-01
+China,Shanghai,Shanghai Metro,https://service.shmetro.com/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+China,Guangzhou,Guangzhou Metro,https://www.gzmtr.com/,,geo-blocked from this host,unreachable-from-host,,2026-12-01
+China,Shenzhen,Shenzhen Metro,https://www.szmc.net/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+China,Hong Kong,MTR Corporation,https://www.mtr.com.hk/en/customer/services/system_map.html,,,ok,200,2026-12-01
+Macau,Macau,Macau Light Rapid Transit (MTR Operações),https://www.mtr.com.mo/,,,http-530,530,2026-12-01
+China,Tianjin,Tianjin Metro,https://www.tjdt.cn/,,,ok,200,2026-12-01
+China,Chongqing,Chongqing Rail Transit,https://www.cqmetro.cn/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+China,Chengdu,Chengdu Metro,https://www.chengdurail.com/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+China,Wuhan,Wuhan Metro,,,operator site not resolvable from here; needs manual check,,,2026-12-01
+China,Nanjing,Nanjing Metro,https://www.njmetro.com.cn/,,geo-blocked from this host,unreachable-from-host,,2026-12-01
+China,Hangzhou,Hangzhou Metro,https://www.hzmetro.com/,,,ok,200,2026-12-01
+China,Suzhou,Suzhou Metro,https://www.sz-mtr.com/,,,exists,403,2026-12-01
+China,Xi'an,Xi'an Metro,https://www.xianrail.com/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+China,Zhengzhou,Zhengzhou Metro,https://www.zzmetro.cn/,,,ok,200,2026-12-01
+China,Changsha,Changsha Metro,https://www.hncsmtr.com/,,,exists,403,2026-12-01
+China,Shenyang,Shenyang Metro,https://www.symtc.com/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+China,Harbin,Harbin Metro,https://www.harbin-metro.com/,,,ok,200,2026-12-01
+China,Dalian,Dalian Metro,https://www.dltransgrp.com/,,Dalian Transport Group; confirmed via search,ok,200,2026-12-01
+China,Qingdao,Qingdao Metro,https://www.qd-metro.com/,,geo-blocked from this host,unreachable-from-host,,2026-12-01
+China,Jinan,Jinan Rail Transit,https://www.jngdjt.cn/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+China,Fuzhou,Fuzhou Metro,,,operator site not resolvable from here; needs manual check,,,2026-12-01
+China,Xiamen,Xiamen Metro,https://www.xmgdjt.com.cn/,,geo-blocked from this host,unreachable-from-host,,2026-12-01
+China,Kunming,Kunming Metro,https://www.kmgdgs.com/,,,http-503,503,2026-12-01
+China,Nanning,Nanning Metro,https://www.nngdjt.com/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+China,Guiyang,Guiyang Metro,https://www.gyurt.com/dtcx.html,,deep link; root domain has no A record for this host,,,2026-12-01
+China,Lanzhou,Lanzhou Metro,https://www.lzgdjt.com/,,,ok,200,2026-12-01
+China,Urumqi,Urumqi Metro,https://www.wlmqdt.com/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+China,Hefei,Hefei Metro,https://www.hfgdjt.com/,,,ok,200,2026-12-01
+China,Changchun,Changchun Metro,,,operator site not resolvable from here; needs manual check,,,2026-12-01
+China,Changzhou,Changzhou Metro,https://www.czmetro.net.cn/,,confirmed via search (czmetro.net.cn),exists,403,2026-12-01
+China,Dongguan,Dongguan Rail Transit,https://www.dggdjt.com/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+China,Foshan,Foshan Metro / GFO,https://www.fmetro.net/,,,ok,200,2026-12-01
+China,Ningbo,Ningbo Rail Transit,http://www.nbmetro.com/,,http only; geo-blocked,ok,200,2026-12-01
+China,Wuxi,Wuxi Metro,https://www.wxmetro.net/,,confirmed via search,ok,200,2026-12-01
+China,Nanchang,Nanchang Metro,https://www.ncmtr.com/,,,http-430,430,2026-12-01
+China,Shijiazhuang,Shijiazhuang Metro,https://www.sjzmetro.com/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+China,Hohhot,Hohhot Metro,https://www.hhhtdt.com/,,,error,,2026-12-01
+China,Taiyuan,Taiyuan Metro,https://www.tydt.net/,,,ok,200,2026-12-01
+China,Luoyang,Luoyang Metro,https://www.lysubway.com/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+China,Xuzhou,Xuzhou Metro,https://www.xzdtjt.com/,,confirmed via search,ok,200,2026-12-01
+China,Jinhua,Jinhua Rail Transit,https://www.jhrt.cn/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+China,Nantong,Nantong Metro,https://www.ntmtr.com/,,,ok,200,2026-12-01
+China,Shaoxing,Shaoxing Metro,https://www.sxmetro.com/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+China,Taizhou,Taizhou Rail Transit,https://www.tz-mtr.com/,,,ok,200,2026-12-01
+China,Wenzhou,Wenzhou Rail Transit,https://www.wzrt.com/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+China,Wuhu,Wuhu Rail Transit,https://www.wuhurailtransit.com/,,confirmed via search,ok,200,2026-12-01
+India,Agra,UPMRC Agra,https://www.upmetrorail.com/,,,ok,200,2026-12-01
+India,Ahmedabad,Gujarat Metro Rail (MEGA),https://www.gujaratmetrorail.com/,,,ok,200,2026-12-01
+India,Bengaluru,Bangalore Metro (BMRCL),https://english.bmrc.co.in/,,,ok,200,2026-12-01
+India,Bhopal,MP Metro Rail (Bhopal),https://www.mpmetrorail.com/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+India,Chennai,Chennai Metro Rail,https://chennaimetrorail.org/,,,ok,200,2026-12-01
+India,Delhi,Delhi Metro Rail Corporation,https://www.delhimetrorail.com/,,,ok,200,2026-12-01
+India,Gurugram,Rapid Metro Gurgaon / HMRTC,https://www.rapidmetrogurgaon.com/,,,ok,200,2026-12-01
+India,Hyderabad,Hyderabad Metro Rail,https://www.ltmetro.com/,,,ok,200,2026-12-01
+India,Indore,MP Metro Rail (Indore),https://www.mpmetrorail.com/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+India,Jaipur,Jaipur Metro,https://transport.rajasthan.gov.in/jmrc/,,Rajasthan Transport Dept official; host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+India,Kanpur,UPMRC Kanpur,https://www.upmetrorail.com/,,,ok,200,2026-12-01
+India,Kochi,Kochi Metro Rail Ltd,https://kochimetro.org/,,,ok,200,2026-12-01
+India,Kolkata,Kolkata Metro Railway,https://mtp.indianrailways.gov.in/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+India,Lucknow,Uttar Pradesh Metro (UPMRC),https://www.upmetrorail.com/,,,ok,200,2026-12-01
+India,Mumbai,Mumbai Metro / MMRDA,https://mmmocl.co.in/,,MMMOCL official; host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+India,Meerut,NCRTC Namo Bharat,https://ncrtc.in/,,,http-502,502,2026-12-01
+India,Nagpur,Nagpur Metro (Maha Metro),https://www.mahametro.org/,,,ok,200,2026-12-01
+India,Navi Mumbai,CIDCO / Navi Mumbai Metro,https://www.cidco.maharashtra.gov.in/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+India,Noida,Noida Metro Rail Corporation,https://www.nmrcnoida.com/,,,ok,200,2026-12-01
+India,Patna,Patna Metro,https://www.patnametro.in/,,,ok,200,2026-12-01
+India,Pune,Pune Metro (Maha Metro),https://www.punemetrorail.org/,,,ok,200,2026-12-01
+Indonesia,Jakarta,MRT Jakarta,https://www.jakartamrt.co.id/,,,ok,200,2026-12-01
+Indonesia,Palembang,LRT Sumsel,https://lrt-sumsel.id/,,official LRT Sumsel,no-dns,,2026-12-01
+Iran,Tehran,Tehran Metro,https://metro.tehran.ir/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+Iran,Mashhad,Mashhad Metro,https://metro.mashhad.ir/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+Iran,Isfahan,Isfahan Metro,https://isfahan.ir/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+Iran,Shiraz,Shiraz Metro,https://shirazmetro.ir/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+Iran,Karaj,Karaj Metro,https://metro.karaj.ir/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+Iran,Tabriz,Tabriz Metro,https://tabrizmetro.ir/,,,http-404,404,2026-12-01
+Japan,Tokyo,Tokyo Metro,https://www.tokyometro.jp/lang_en/index.html,,,exists,403,2026-12-01
+Japan,Osaka,Osaka Metro,https://subway.osakametro.co.jp/en/,,,ok,200,2026-12-01
+Japan,Kyoto,Kyoto Municipal Subway,https://www.city.kyoto.lg.jp/kotsu/,,,ok,200,2026-12-01
+Japan,Kobe,Kobe City Transportation Bureau,https://kotsu.city.kobe.lg.jp/subway/,,official city transport bureau,ok,200,2026-12-01
+Japan,Nagoya,Nagoya City Transportation Bureau,https://www.kotsu.city.nagoya.jp/,,,ok,200,2026-12-01
+Japan,Fukuoka,Fukuoka City Subway,https://subway.city.fukuoka.lg.jp/,,,ok,200,2026-12-01
+Japan,Sapporo,Sapporo City Transportation Bureau,https://www.city.sapporo.jp/st/,,,ok,200,2026-12-01
+Japan,Sendai,Sendai City Transportation Bureau,https://www.kotsu.city.sendai.jp/,,,ok,200,2026-12-01
+Japan,Yokohama,Yokohama City Transportation Bureau,https://www.city.yokohama.lg.jp/kotsu/,,,ok,200,2026-12-01
+Japan,Hiroshima,Hiroshima Electric Railway,https://www.hiroden.co.jp/,,,ok,200,2026-12-01
+Kazakhstan,Almaty,Almaty Metro,https://metroalmaty.kz/,,,ok,200,2026-12-01
+Kazakhstan,Astana,Astana LRT,,,Astana LRT not in passenger service; no official URL — needs manual research,,,2026-12-01
+Malaysia,Kuala Lumpur,Prasarana / Rapid KL,https://www.myrapid.com.my/,,,ok,200,2026-12-01
+North Korea,Pyongyang,Pyongyang Metro,,,,,,2026-12-01
+Pakistan,Lahore,Lahore Rapid Mass Transit,https://transport.punjab.gov.pk/orange-line-metro-train,,Punjab Transport Dept official,ok,200,2026-12-01
+Philippines,Manila,LRTA / MRT-3,https://lrta.gov.ph/,,,ok,200,2026-12-01
+Singapore,Singapore,SMRT / LTA,https://www.lta.gov.sg/content/ltagov/en/map.html,,,ok,200,2026-12-01
+South Korea,Seoul,Seoul Metro,https://www.seoulmetro.co.kr/en/,,,ok,200,2026-12-01
+South Korea,Busan,Busan Transportation Corporation,https://www2.humetro.busan.kr/,,,ok,200,2026-12-01
+South Korea,Daegu,Daegu Metropolitan Transit,https://www.dtro.or.kr/,,,ok,200,2026-12-01
+South Korea,Daejeon,Daejeon Metropolitan Express Transit,https://www.djet.co.kr/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+South Korea,Gwangju,Gwangju Metropolitan Rapid Transit,https://www.grtc.co.kr/,,,ok,200,2026-12-01
+South Korea,Incheon,Incheon Transit Corporation,https://www.ictr.or.kr/,,,ok,200,2026-12-01
+South Korea,Gimpo,Gimpo Goldline,https://www.gimpo.go.kr/,,,ok,200,2026-12-01
+Taiwan,Taipei,Taipei Rapid Transit Corporation,https://www.metro.taipei/,,,ok,200,2026-12-01
+Taiwan,New Taipei,New Taipei Metro / TRTC,https://www.ntmetro.com.tw/,,,ok,200,2026-12-01
+Taiwan,Taoyuan,Taoyuan Metro,https://www.tymetro.com.tw/,,,ok,200,2026-12-01
+Taiwan,Taichung,Taichung Metro,https://www.tmrt.com.tw/,,,ok,200,2026-12-01
+Taiwan,Kaohsiung,Kaohsiung Rapid Transit,https://www.krtc.com.tw/,,,ok,200,2026-12-01
+Thailand,Bangkok,MRT / BEM,https://www.bemplc.co.th/,,,ok,200,2026-12-01
+Turkey,Istanbul,Istanbul Metro / Metro Istanbul,https://www.metro.istanbul/en,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+Turkey,Ankara,Ankara Metro (EGO),https://www.ego.gov.tr/,,,ok,200,2026-12-01
+Turkey,Izmir,Izmir Metro,https://www.izmirmetro.com.tr/,,,ok,200,2026-12-01
+Turkey,Bursa,BursaRay,https://www.bursaray.com.tr/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+Turkey,Adana,Adana Metro,https://www.adana.bel.tr/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+United Arab Emirates,Dubai,RTA Dubai Metro,https://www.rta.ae/,,,ok,200,2026-12-01
+Uzbekistan,Tashkent,Tashkent Metro,https://uzmetro.uz/en,,official site confirmed,ok,200,2026-12-01
+Vietnam,Hanoi,Hanoi Metro,https://hanoimetro.net/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+Vietnam,Ho Chi Minh City,HCMC Metro,,,operator site unconfirmed; needs manual research,,,2026-12-01
+Armenia,Yerevan,Yerevan Metro,https://www.yerevan.am/,,,ok,200,2026-12-01
+Austria,Vienna,Wiener Linien,https://www.wienerlinien.at/,https://www.wienerlinien.at/ogd_realtime/doku/ogd/gtfs/gtfs.zip,,ok,200,2026-12-01
+Azerbaijan,Baku,Baku Metro,https://metro.gov.az/,,,ok,200,2026-12-01
+Belarus,Minsk,Minsk Metro,https://metropoliten.by/,,,ok,200,2026-12-01
+Belgium,Brussels,STIB/MIVB,https://www.stib-mivb.be/,https://opendata.stib-mivb.be/odt/download/gtfs,,ok,200,2026-12-01
+Bulgaria,Sofia,Sofia Metro (Metropolitan),https://www.metropolitan.bg/,,,ok,200,2026-12-01
+Czech Republic,Prague,DPP / PID,https://www.dpp.cz/en,https://data.pid.cz/PID_GTFS.zip,,ok,200,2026-12-01
+Denmark,Copenhagen,Metroselskabet,https://www.m.dk/,,,ok,200,2026-12-01
+Finland,Helsinki,HSL,https://www.hsl.fi/en,,,exists,403,2026-12-01
+France,Paris,RATP / Île-de-France Mobilités,https://www.ratp.fr/,https://eu.ftp.opendatasoft.com/stif/gtfs/IDFM-gtfs.zip,,exists,403,2026-12-01
+France,Lyon,TCL / SYTRAL,https://www.tcl.fr/,,,exists,403,2026-12-01
+France,Marseille,RTM,https://www.rtm.fr/,,,ok,200,2026-12-01
+France,Lille,Ilévia,https://www.ilevia.fr/,,,ok,200,2026-12-01
+France,Rennes,STAR / Keolis Rennes,https://www.star.fr/,,,exists,403,2026-12-01
+France,Toulouse,Tisséo,https://www.tisseo.fr/,,,exists,403,2026-12-01
+Georgia,Tbilisi,Tbilisi Metro,https://ttc.com.ge/,,,ok,200,2026-12-01
+Germany,Berlin,BVG / VBB,https://www.bvg.de/en,,,ok,200,2026-12-01
+Germany,Hamburg,Hochbahn / HVV,https://www.hochbahn.de/,,,ok,200,2026-12-01
+Germany,Munich,MVG / MVV,https://www.mvg.de/,,,ok,200,2026-12-01
+Germany,Nuremberg,VAG Nürnberg,https://www.vag.de/,,,ok,200,2026-12-01
+Greece,Athens,STASY / OASA,https://www.stasy.gr/,,,exists,403,2026-12-01
+Greece,Thessaloniki,Thessaloniki Metro,https://www.thessmetro.gr/,,,exists,403,2026-12-01
+Hungary,Budapest,BKK / BKV,https://bkk.hu/en/,,,ok,200,2026-12-01
+Italy,Rome,ATAC,https://www.atac.roma.it/,,,ok,200,2026-12-01
+Italy,Milan,ATM Milano,https://www.atm.it/,,,ok,200,2026-12-01
+Italy,Naples,ANM,https://www.anm.it/,,,ok,200,2026-12-01
+Italy,Turin,GTT,https://www.gtt.to.it/,,,ok,200,2026-12-01
+Italy,Genoa,AMT Genova,https://www.amt.genova.it/,,,ok,200,2026-12-01
+Italy,Brescia,Brescia Mobilità,https://www.bresciamobilita.it/,,,exists,403,2026-12-01
+Italy,Catania,FCE / Catania Metro,https://www.circumetnea.it/,,,ok,200,2026-12-01
+Netherlands,Amsterdam,GVB,https://www.gvb.nl/,https://gtfs.ovapi.nl/gvb/gvb.gtfs.zip,,ok,200,2026-12-01
+Netherlands,Rotterdam,RET,https://www.ret.nl/,https://gtfs.ovapi.nl/ret/ret.gtfs.zip,,ok,200,2026-12-01
+Norway,Oslo,Ruter,https://ruter.no/en/,,,ok,200,2026-12-01
+Poland,Warsaw,ZTM Warszawa,https://www.ztm.waw.pl/,,,ok,202,2026-12-01
+Portugal,Lisbon,Metropolitano de Lisboa,https://www.metrolisboa.pt/,,,ok,200,2026-12-01
+Romania,Bucharest,Metrorex,https://www.metrorex.ro/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+Russia,Moscow,Moscow Metro,https://mosmetro.ru/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+Russia,Saint Petersburg,Saint Petersburg Metro,https://www.metro.spb.ru/,,,ok,200,2026-12-01
+Russia,Nizhny Novgorod,Nizhny Novgorod Metro,https://www.metronn.ru/,,,ok,200,2026-12-01
+Russia,Novosibirsk,Novosibirsk Metro,https://www.nsk-metro.ru/,,,ok,200,2026-12-01
+Russia,Kazan,Kazan Metro,https://kazanmetro.ru/,,,ok,200,2026-12-01
+Russia,Samara,Samara Metro,https://www.samarametro.ru/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+Russia,Yekaterinburg,Yekaterinburg Metro,https://www.ekbm.ru/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+Spain,Madrid,Metro de Madrid,https://www.metromadrid.es/,,,ok,200,2026-12-01
+Spain,Barcelona,TMB,https://www.tmb.cat/en/,,,ok,200,2026-12-01
+Spain,Valencia,FGV / Metrovalencia,https://www.metrovalencia.es/en/,,,ok,200,2026-12-01
+Spain,Bilbao,Metro Bilbao,https://www.metrobilbao.eus/,,,ok,200,2026-12-01
+Sweden,Stockholm,SL,https://sl.se/,,,ok,200,2026-12-01
+Switzerland,Lausanne,TL / M2,https://www.t-l.ch/,,,ok,200,2026-12-01
+Ukraine,Kyiv,Kyiv Metro,https://www.metro.kyiv.ua/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+Ukraine,Kharkiv,Kharkiv Metro,https://www.metro.kharkiv.ua/,,,ok,200,2026-12-01
+Ukraine,Dnipro,Dnipro Metro,https://www.metro.dp.ua/,,,ok,200,2026-12-01
+United Kingdom,London,Transport for London,https://tfl.gov.uk/maps/track/tube,https://tfl.gov.uk/tfl/syndication/feeds/gtfs.zip,,exists,403,2026-12-01
+United Kingdom,Glasgow,SPT Subway,https://www.spt.co.uk/,,,ok,200,2026-12-01
+United Kingdom,Newcastle,Tyne and Wear Metro (Nexus),https://www.nexus.org.uk/metro,,,ok,200,2026-12-01
+Egypt,Cairo,Cairo Metro (NAT),https://www.cairometro.gov.eg/,,,ok,200,2026-12-01
+Qatar,Doha,Doha Metro / Qatar Rail,https://www.qr.com.qa/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+Saudi Arabia,Riyadh,Riyadh Metro (RCRC),https://rmp.alriyadh.gov.sa/en/projects/metro-alriyadh,,Riyadh Municipality official page,ok,200,2026-12-01
+Saudi Arabia,Mecca,Makkah Metro,,,no confirmed operator site; Makkah Metro is pilgrim-only — needs manual research,,,2026-12-01
+Algeria,Algiers,Algiers Metro (EMA),https://www.metroalger-dz.com/,,Entreprise Métro d'Alger official,exists,403,2026-12-01
+Nigeria,Lagos,Lagos Rail Mass Transit (LAMATA),https://lamata.lagosstate.gov.ng/,,,http-522,522,2026-12-01
+Canada,Toronto,TTC,https://www.ttc.ca/,,,ok,200,2026-12-01
+Canada,Montreal,STM,https://www.stm.info/en,,,ok,200,2026-12-01
+Canada,Vancouver,TransLink,https://www.translink.ca/,,,ok,200,2026-12-01
+Mexico,Mexico City,Sistema de Transporte Colectivo Metro,https://www.metro.cdmx.gob.mx/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+Mexico,Guadalajara,SITEUR,https://siteur.gob.mx/,,,ok,200,2026-12-01
+Mexico,Monterrey,Metrorrey,https://www.nl.gob.mx/metrorrey,,,ok,200,2026-12-01
+United States,New York,MTA New York City Transit,https://www.mta.info/maps,https://web.mta.info/developers/data/nyct/subway/google_transit.zip,,exists,403,2026-12-01
+United States,Washington DC,WMATA,https://www.wmata.com/,https://github.com/wmata/developer-portal/raw/main/gtfs/rail.zip,,ok,200,2026-12-01
+United States,Chicago,Chicago Transit Authority,https://www.transitchicago.com/,https://www.transitchicago.com/downloads/sch_data/google_transit.zip,,ok,200,2026-12-01
+United States,Boston,MBTA,https://www.mbta.com/,https://cdn.mbta.com/MBTA_GTFS.zip,,ok,200,2026-12-01
+United States,Philadelphia,SEPTA,https://www.septa.org/,https://github.com/septadev/GTFS/releases/latest/download/gtfs_public.zip,,ok,200,2026-12-01
+United States,San Francisco,BART,https://www.bart.gov/,https://www.bart.gov/dev/schedules/google_transit.zip,,ok,200,2026-12-01
+United States,Los Angeles,LA Metro,https://www.metro.net/,https://gitlab.com/LACMTA/gtfs_bus/raw/master/gtfs_bus.zip,,ok,200,2026-12-01
+United States,Atlanta,MARTA,https://www.itsmarta.com/,https://itsmarta.com/google_transit_feed/google_transit.zip,,ok,200,2026-12-01
+United States,Baltimore,MDOT MTA,https://www.mta.maryland.gov/,https://feeds.mta.maryland.gov/gtfs/metro,,ok,200,2026-12-01
+United States,Miami,Miami-Dade Transit,https://www.miamidade.gov/transit/,https://www.miamidade.gov/transit/googletransit/current/google_transit.zip,,exists,403,2026-12-01
+United States,Cleveland,Greater Cleveland RTA,https://www.riderta.com/,https://www.riderta.com/sites/default/files/gtfs/latest/google_transit.zip,,ok,200,2026-12-01
+United States,Pittsburgh,Pittsburgh Regional Transit,https://www.rideprt.org/,,,ok,200,2026-12-01
+United States,Buffalo,NFTA Metro,https://www.nfta.com/,,,ok,200,2026-12-01
+United States,Honolulu,Skyline / HART,https://www.honolulutransit.org/,,,ok,200,2026-12-01
+Argentina,Buenos Aires,Metrovías / SBASE,https://www.buenosaires.gob.ar/subte,,,ok,200,2026-12-01
+Brazil,São Paulo,Metrô São Paulo,https://www.metro.sp.gov.br/,https://www.metro.sp.gov.br/metro/arquivos/GTFS-V4/metro-gtfs-v4.zip,,ok,200,2026-12-01
+Brazil,Rio de Janeiro,MetrôRio,https://www.metrorio.com.br/,,,ok,200,2026-12-01
+Brazil,Brasília,Metrô-DF,https://www.metro.df.gov.br/,,,ok,200,2026-12-01
+Brazil,Recife,Metrorec / CBTU,https://www.cbtu.gov.br/,,,ok,200,2026-12-01
+Brazil,Porto Alegre,Trensurb,https://www.trensurb.gov.br/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+Brazil,Belo Horizonte,Metrô BH / CBTU,https://www.cbtu.gov.br/,,,ok,200,2026-12-01
+Brazil,Salvador,Metrô Bahia / CCR,https://trilhos.motiva.com.br/metrobahia/,,CCR Metrô Bahia official,ok,200,2026-12-01
+Brazil,Fortaleza,Metrofor,https://www.metrofor.ce.gov.br/,,,exists,403,2026-12-01
+Chile,Santiago,Metro de Santiago,https://www.metro.cl/,https://www.dtpm.cl/descargas/gtfs/GTFS.zip,,ok,200,2026-12-01
+Colombia,Medellín,Metro de Medellín,https://www.metrodemedellin.gov.co/,,,ok,200,2026-12-01
+Dominican Republic,Santo Domingo,OPRET,https://www.opret.gob.do/,,,ok,200,2026-12-01
+Ecuador,Quito,Metro de Quito,https://metrodequito.gob.ec/,,official,ok,200,2026-12-01
+Panama,Panama City,Metro de Panamá,https://www.elmetrodepanama.com/,,,ok,200,2026-12-01
+Peru,Lima,Metro de Lima / ATU,https://www.atu.gob.pe/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+Venezuela,Caracas,Metro de Caracas,https://www.metrodecaracas.com.ve/,,host resolves but refuses this IP,unreachable-from-host,,2026-12-01
+Venezuela,Maracaibo,Metro de Maracaibo,http://www.metrodemaracaibo.gob.ve/,,official; confirmed via search,ok,200,2026-12-01
+Venezuela,Valencia,Metro de Valencia (C.A.),https://www.metrovalencia.gob.ve/,,official; confirmed via search,ok,200,2026-12-01
+Australia,Sydney,Sydney Metro / TfNSW,https://www.sydneymetro.info/,,,ok,200,2026-12-01

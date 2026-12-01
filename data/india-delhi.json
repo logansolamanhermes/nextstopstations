@@ -70,13 +70,6 @@
    ]
   },
   {
-   "name": "Arthala",
-   "lines": [
-    "Red Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "Ashok Park Main",
    "lines": [
     "Green Line"
@@ -122,20 +115,6 @@
    "exits": []
   },
   {
-   "name": "Badhkal Mor",
-   "lines": [
-    "Violet Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Bahadurgarh City",
-   "lines": [
-    "Green Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "Barakhambha Road",
    "lines": [
     "Blue Line"
@@ -148,20 +127,6 @@
     "5",
     "6"
    ]
-  },
-  {
-   "name": "Bata Chowk",
-   "lines": [
-    "Violet Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Begumpul",
-   "lines": [
-    "Delhi–Meerut RRTS"
-   ],
-   "exits": []
   },
   {
    "name": "Bhajanpura",
@@ -187,21 +152,6 @@
     "2",
     "3"
    ]
-  },
-  {
-   "name": "Botanical Garden",
-   "lines": [
-    "Blue Line",
-    "Magenta Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Brigadier Hoshiyar Singh",
-   "lines": [
-    "Green Line"
-   ],
-   "exits": []
   },
   {
    "name": "Burari",
@@ -388,20 +338,6 @@
    "exits": []
   },
   {
-   "name": "Duhai",
-   "lines": [
-    "Delhi–Meerut RRTS"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Duhai Depot Station",
-   "lines": [
-    "Delhi–Meerut RRTS"
-   ],
-   "exits": []
-  },
-  {
    "name": "Durgabai Deshmukh South Campus",
    "lines": [
     "Pink Line"
@@ -529,13 +465,6 @@
    ]
   },
   {
-   "name": "Escorts Mujesar",
-   "lines": [
-    "Violet Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "ESI - Basaidarapur",
    "lines": [
     "Pink Line"
@@ -544,13 +473,6 @@
     "1",
     "2"
    ]
-  },
-  {
-   "name": "Ghaziabad",
-   "lines": [
-    "Delhi–Meerut RRTS"
-   ],
-   "exits": []
   },
   {
    "name": "Ghevra",
@@ -622,20 +544,6 @@
    ]
   },
   {
-   "name": "Guldhar",
-   "lines": [
-    "Delhi–Meerut RRTS"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Guru Dronacharya",
-   "lines": [
-    "Yellow Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "Haiderpur Badli Mor",
    "lines": [
     "Magenta Line",
@@ -686,20 +594,6 @@
     "2",
     "3"
    ]
-  },
-  {
-   "name": "Hindon River",
-   "lines": [
-    "Red Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "IFFCO Chowk",
-   "lines": [
-    "Yellow Line"
-   ],
-   "exits": []
   },
   {
    "name": "IGI Airport",
@@ -903,13 +797,6 @@
    ]
   },
   {
-   "name": "Johri Enclave",
-   "lines": [
-    "Pink Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "Jor Bagh",
    "lines": [
     "Yellow Line"
@@ -1010,13 +897,6 @@
     "7",
     "8"
    ]
-  },
-  {
-   "name": "Kaushambi",
-   "lines": [
-    "Blue Line"
-   ],
-   "exits": []
   },
   {
    "name": "Keshav Puram",
@@ -1133,13 +1013,6 @@
     "1",
     "2"
    ]
-  },
-  {
-   "name": "M G Road",
-   "lines": [
-    "Yellow Line"
-   ],
-   "exits": []
   },
   {
    "name": "Madhuban Chowk",
@@ -1264,27 +1137,6 @@
    "exits": []
   },
   {
-   "name": "Meerut South",
-   "lines": [
-    "Delhi–Meerut RRTS"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Mewala Maharajpur",
-   "lines": [
-    "Violet Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Millennium City Centre Gurugram",
-   "lines": [
-    "Yellow Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "Model Town",
    "lines": [
     "Yellow Line"
@@ -1297,37 +1149,9 @@
    ]
   },
   {
-   "name": "Modinagar North",
-   "lines": [
-    "Delhi–Meerut RRTS"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Modinagar South",
-   "lines": [
-    "Delhi–Meerut RRTS"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Modipuram",
-   "lines": [
-    "Delhi–Meerut RRTS"
-   ],
-   "exits": []
-  },
-  {
    "name": "Mohan Estate",
    "lines": [
     "Violet Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Mohan Nagar",
-   "lines": [
-    "Red Line"
    ],
    "exits": []
   },
@@ -1369,20 +1193,6 @@
     "2",
     "3"
    ]
-  },
-  {
-   "name": "Murad Nagar",
-   "lines": [
-    "Delhi–Meerut RRTS"
-   ],
-   "exits": []
-  },
-  {
-   "name": "N.H.P.C. Chowk",
-   "lines": [
-    "Violet Line"
-   ],
-   "exits": []
   },
   {
    "name": "Najafgarh",
@@ -1437,13 +1247,6 @@
    "name": "Nawada",
    "lines": [
     "Blue Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Neelam Chowk Ajronda",
-   "lines": [
-    "Violet Line"
    ],
    "exits": []
   },
@@ -1526,91 +1329,7 @@
    ]
   },
   {
-   "name": "Noida City Centre",
-   "lines": [
-    "Blue Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Noida Electronic City",
-   "lines": [
-    "Blue Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Noida Golf Course",
-   "lines": [
-    "Blue Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Noida Sector 15",
-   "lines": [
-    "Blue Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Noida Sector 16",
-   "lines": [
-    "Blue Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Noida Sector 18",
-   "lines": [
-    "Blue Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Noida Sector 34",
-   "lines": [
-    "Blue Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Noida Sector 52",
-   "lines": [
-    "Blue Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Noida Sector 59",
-   "lines": [
-    "Blue Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Noida Sector 61",
-   "lines": [
-    "Blue Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Noida Sector 62",
-   "lines": [
-    "Blue Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "North Pitampura - Prashant Vihar",
-   "lines": [
-    "Magenta Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Okhla Bird Sanctuary",
    "lines": [
     "Magenta Line"
    ],
@@ -1629,13 +1348,6 @@
    "name": "Okhla Vihar",
    "lines": [
     "Magenta Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Old Faridabad",
-   "lines": [
-    "Violet Line"
    ],
    "exits": []
   },
@@ -1660,13 +1372,6 @@
     "2",
     "3"
    ]
-  },
-  {
-   "name": "Pandit Shree Ram Sharma",
-   "lines": [
-    "Green Line"
-   ],
-   "exits": []
   },
   {
    "name": "Paschim Vihar East",
@@ -1771,30 +1476,9 @@
    ]
   },
   {
-   "name": "Raj Bagh",
-   "lines": [
-    "Red Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Raja Nahar Singh",
-   "lines": [
-    "Violet Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "Rajdhani Park",
    "lines": [
     "Green Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Rajendra Nagar",
-   "lines": [
-    "Red Line"
    ],
    "exits": []
   },
@@ -1913,13 +1597,6 @@
    ]
   },
   {
-   "name": "Sahibabad",
-   "lines": [
-    "Delhi–Meerut RRTS"
-   ],
-   "exits": []
-  },
-  {
    "name": "Saket",
    "lines": [
     "Yellow Line"
@@ -1938,20 +1615,6 @@
    "exits": [
     "1"
    ]
-  },
-  {
-   "name": "Sant Surdas (Sihi)",
-   "lines": [
-    "Violet Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Sarai",
-   "lines": [
-    "Violet Line"
-   ],
-   "exits": []
   },
   {
    "name": "Sarai Kale Khan - Nizamuddin",
@@ -1990,13 +1653,6 @@
    "exits": []
   },
   {
-   "name": "Sector 28",
-   "lines": [
-    "Violet Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "Seelampur",
    "lines": [
     "Red Line"
@@ -2029,20 +1685,6 @@
   },
   {
    "name": "Shahdara",
-   "lines": [
-    "Red Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Shaheed Nagar",
-   "lines": [
-    "Red Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Shaheed Sthal",
    "lines": [
     "Red Line"
    ],
@@ -2093,13 +1735,6 @@
    "exits": []
   },
   {
-   "name": "Shatabdi Nagar",
-   "lines": [
-    "Delhi–Meerut RRTS"
-   ],
-   "exits": []
-  },
-  {
    "name": "Shiv Vihar",
    "lines": [
     "Pink Line"
@@ -2129,20 +1764,6 @@
     "1",
     "2"
    ]
-  },
-  {
-   "name": "Shyam Park",
-   "lines": [
-    "Red Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Sikanderpur",
-   "lines": [
-    "Yellow Line"
-   ],
-   "exits": []
   },
   {
    "name": "Sir M. Vishweshwaraiah Moti Bagh",
@@ -2310,13 +1931,6 @@
    "exits": []
   },
   {
-   "name": "Vaishali",
-   "lines": [
-    "Blue Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "Vasant Vihar",
    "lines": [
     "Magenta Line"
@@ -2392,18 +2006,12 @@
   }
  ],
  "stats": {
-  "stations": 265,
+  "stations": 210,
   "stations_with_exits": 125,
   "exits": 385,
   "exits_known": true,
   "lines": 10,
   "routes": 28,
-  "stations_with_line": 265
- },
- "provenance": {
-  "station_source": "osm",
-  "exit_source": "osm",
-  "osm_scope": "area",
-  "official_stations": null
+  "stations_with_line": 210
  }
 }
