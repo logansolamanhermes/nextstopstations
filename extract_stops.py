@@ -117,7 +117,7 @@ def q_routes(area_id=None, bbox=None):
   relation["route"="monorail"]{clip};
 )->.r;
 .r out body;
-node(r.r);
+node(r.r){clip};
 out body qt;
 """
 

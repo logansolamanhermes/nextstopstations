@@ -1,0 +1,345 @@
+{
+ "country": "China",
+ "city": "Wenzhou",
+ "scope": "area",
+ "area_id": 3603289341,
+ "stations": [
+  {
+   "name": "Airport",
+   "lines": [
+    "S1",
+    "S2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Baotian",
+   "lines": [
+    "S2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dadianxia",
+   "lines": [
+    "S2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dezheng",
+   "lines": [
+    "S1"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Dongshan",
+   "lines": [
+    "S2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Haicheng",
+   "lines": [
+    "S2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Huimin Road",
+   "lines": [
+    "S1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Kejicheng",
+   "lines": [
+    "S1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Lingkun",
+   "lines": [
+    "S1",
+    "S2"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Liushi East",
+   "lines": [
+    "S2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Longteng Road",
+   "lines": [
+    "S1"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Longxia Road",
+   "lines": [
+    "S1"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Olympic Center",
+   "lines": [
+    "S1"
+   ],
+   "exits": [
+    "1",
+    "3"
+   ]
+  },
+  {
+   "name": "Ouhua",
+   "lines": [
+    "S1"
+   ],
+   "exits": [
+    "1",
+    "2A",
+    "2B"
+   ]
+  },
+  {
+   "name": "Oujiang Islet",
+   "lines": [
+    "S1"
+   ],
+   "exits": [
+    "1A",
+    "1B",
+    "2"
+   ]
+  },
+  {
+   "name": "Panqiao",
+   "lines": [
+    "S1"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Qingdong Road",
+   "lines": [
+    "S2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sanyang Wetland",
+   "lines": [
+    "S1"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Shacheng",
+   "lines": [
+    "S2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shangdong Road",
+   "lines": [
+    "S2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shangwang",
+   "lines": [
+    "S2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shuang'ou Avenue",
+   "lines": [
+    "S1"
+   ],
+   "exits": [
+    "1A",
+    "1B"
+   ]
+  },
+  {
+   "name": "South Railway Station",
+   "lines": [
+    "S1"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Tianhe",
+   "lines": [
+    "S2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tingtian",
+   "lines": [
+    "S2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tongling",
+   "lines": [
+    "S1"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Wan'ao",
+   "lines": [
+    "S2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wengyang",
+   "lines": [
+    "S2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xincheng",
+   "lines": [
+    "S2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xinqiao",
+   "lines": [
+    "S1"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Xinwang",
+   "lines": [
+    "S2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xuyang Road",
+   "lines": [
+    "S2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yanpen",
+   "lines": [
+    "S2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yaoxi",
+   "lines": [
+    "S1"
+   ],
+   "exits": [
+    "1A",
+    "1B",
+    "2"
+   ]
+  },
+  {
+   "name": "Yongxing",
+   "lines": [
+    "S2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yongzhong",
+   "lines": [
+    "S1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "动车南站",
+   "lines": [
+    "S1"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 37,
+  "stations_with_exits": 19,
+  "exits": 48,
+  "exits_known": true,
+  "lines": 2,
+  "routes": 6,
+  "stations_with_line": 37
+ }
+}

@@ -146,6 +146,7 @@
   "stations": 15,
   "stations_with_exits": 13,
   "exits": 17,
+  "exits_known": true,
   "lines": 3,
   "routes": 6,
   "stations_with_line": 15

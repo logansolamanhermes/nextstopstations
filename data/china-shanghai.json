@@ -1003,13 +1003,6 @@
    ]
   },
   {
-   "name": "Guangming Road",
-   "lines": [
-    "Line 11"
-   ],
-   "exits": []
-  },
-  {
    "name": "Gucun Park",
    "lines": [
     "Line 7",
@@ -1414,13 +1407,6 @@
     "3",
     "4"
    ]
-  },
-  {
-   "name": "Huaqiao",
-   "lines": [
-    "Line 11"
-   ],
-   "exits": []
   },
   {
    "name": "Huijin Road",
@@ -4544,13 +4530,6 @@
    ]
   },
   {
-   "name": "Zhaofeng Road",
-   "lines": [
-    "Line 11"
-   ],
-   "exits": []
-  },
-  {
    "name": "Zhaojiabang Road",
    "lines": [
     "Line 7",
@@ -4823,11 +4802,12 @@
   }
  ],
  "stats": {
-  "stations": 419,
+  "stations": 416,
   "stations_with_exits": 367,
   "exits": 1408,
+  "exits_known": true,
   "lines": 21,
   "routes": 56,
-  "stations_with_line": 419
+  "stations_with_line": 416
  }
 }

@@ -1,0 +1,390 @@
+{
+ "country": "China",
+ "city": "Shaoxing",
+ "scope": "area",
+ "area_id": 3603316522,
+ "stations": [
+  {
+   "name": "Chengnan Avenue",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "D"
+   ]
+  },
+  {
+   "name": "China Textile City",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "A1",
+    "B1"
+   ]
+  },
+  {
+   "name": "City Square",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "F",
+    "G"
+   ]
+  },
+  {
+   "name": "Convention & Exhibition Center",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Daqingsi",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Datan",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Doujian",
+   "lines": [
+    "Line 2",
+    "Shaoxing Rail Transit Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fangquan",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fenghuangshan",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Fenglin",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Guazhuhu",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Guniangqiao",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Houshu Road",
+   "lines": [
+    "Line 2",
+    "Shaoxing Rail Transit Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Huangjiu Town",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Huxi",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "name": "Jianshui Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Jingshui Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Laojiafeng",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Linhang Avenue",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Luxun Native Place",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "B"
+   ]
+  },
+  {
+   "name": "Meishan Square",
+   "lines": [
+    "Line 1",
+    "Line 2",
+    "Shaoxing Rail Transit Line 2"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Mingzhu Square",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Nanchi",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Olympic Sports Center",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Paogu",
+   "lines": [
+    "Line 2",
+    "Shaoxing Rail Transit Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Paozhong Road",
+   "lines": [
+    "Line 2",
+    "Shaoxing Rail Transit Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "People's Hospital",
+   "lines": [
+    "Line 2",
+    "Shaoxing Rail Transit Line 2"
+   ],
+   "exits": [
+    "A1"
+   ]
+  },
+  {
+   "name": "Qianmei",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Qianqing",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Qihu",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "A",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Railway Station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shaoxing No.1 High School",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Shaoxing North Railway Station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tandu",
+   "lines": [
+    "Line 2",
+    "Shaoxing Rail Transit Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xisha Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Xunnan",
+   "lines": [
+    "Line 2",
+    "Shaoxing Rail Transit Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yangjinghu",
+   "lines": [
+    "Line 2",
+    "Shaoxing Rail Transit Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yangxunqiao",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "C"
+   ]
+  },
+  {
+   "name": "Yaqian",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yuezhou Avenue",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B1",
+    "B2",
+    "C"
+   ]
+  },
+  {
+   "name": "Zhangshu",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 41,
+  "stations_with_exits": 26,
+  "exits": 50,
+  "exits_known": true,
+  "lines": 3,
+  "routes": 6,
+  "stations_with_line": 41
+ }
+}

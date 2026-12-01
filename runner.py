@@ -135,9 +135,14 @@ def validate(stats, city):
             return True, f'ok ({stats["stations"]} in {low}-{high})'
         return False, f'{stats["stations"]} stations outside official range {low}-{high}'
     if ref > 5:
-        diff = abs(stats["stations"] - ref) / ref
-        if diff > TOLERANCE:
-            return False, f'{stats["stations"]} stations vs official {ref} ({diff:.0%} off)'
+        diff = (stats["stations"] - ref) / ref
+        # Over-counting is a structural bug (whole foreign route pulled in via an
+        # unclipped relation member fetch), so it fails earlier than a short count,
+        # which is usually just an unreferenced extension or a boundary mismatch.
+        if diff > 0.25:
+            return False, f'{stats["stations"]} stations vs official {ref} ({diff:.0%} over — foreign route members?)'
+        if diff < -TOLERANCE:
+            return False, f'{stats["stations"]} stations vs official {ref} ({-diff:.0%} short)'
     return True, "ok"
 
 

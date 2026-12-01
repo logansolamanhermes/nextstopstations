@@ -123,6 +123,7 @@
   "stations": 16,
   "stations_with_exits": 1,
   "exits": 1,
+  "exits_known": true,
   "lines": 1,
   "routes": 3,
   "stations_with_line": 16

@@ -1,0 +1,130 @@
+{
+ "country": "China",
+ "city": "Taizhou",
+ "scope": "area",
+ "area_id": 3603477550,
+ "stations": [
+  {
+   "name": "Chengnan",
+   "lines": [
+    "Taizhou Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Enze Hospital",
+   "lines": [
+    "Taizhou Rail Transit Line 1"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Huichuanwang",
+   "lines": [
+    "Taizhou Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Huifeng Lu",
+   "lines": [
+    "Taizhou Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "International Expo Center",
+   "lines": [
+    "Taizhou Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jintai",
+   "lines": [
+    "Taizhou Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jiulong Avenue",
+   "lines": [
+    "Taizhou Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nanping",
+   "lines": [
+    "Taizhou Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Taizhou Railway Station",
+   "lines": [
+    "Taizhou Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Taizhou South Bus Station",
+   "lines": [
+    "Taizhou Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "The First People's Hospital of Wenling",
+   "lines": [
+    "Taizhou Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wanchang Road",
+   "lines": [
+    "Taizhou Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wenling Railway Station",
+   "lines": [
+    "Taizhou Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xueyuan Lu",
+   "lines": [
+    "Taizhou Rail Transit Line 1"
+   ],
+   "exits": [
+    "B",
+    "C2",
+    "D"
+   ]
+  },
+  {
+   "name": "Zeguo",
+   "lines": [
+    "Taizhou Rail Transit Line 1"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 15,
+  "stations_with_exits": 2,
+  "exits": 6,
+  "exits_known": true,
+  "lines": 1,
+  "routes": 2,
+  "stations_with_line": 15
+ }
+}

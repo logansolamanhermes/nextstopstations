@@ -104,13 +104,6 @@
    ]
   },
   {
-   "name": "Beijiao Park",
-   "lines": [
-    "Line 7"
-   ],
-   "exits": []
-  },
-  {
    "name": "Beijing Lu",
    "lines": [
     "Line 6"
@@ -221,13 +214,6 @@
    ]
   },
   {
-   "name": "Chao'an",
-   "lines": [
-    "Guangfo Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "Chebei",
    "lines": [
     "Line 4",
@@ -259,20 +245,6 @@
    ]
   },
   {
-   "name": "Chencun",
-   "lines": [
-    "Line 7"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Chencunbei",
-   "lines": [
-    "Line 7"
-   ],
-   "exits": []
-  },
-  {
    "name": "Chentougang",
    "lines": [
     "Line 22"
@@ -296,7 +268,8 @@
   {
    "name": "Chigang",
    "lines": [
-    "Line 8"
+    "Line 8",
+    "Line 12"
    ],
    "exits": [
     "C1",
@@ -457,13 +430,6 @@
    ]
   },
   {
-   "name": "Dengzhou",
-   "lines": [
-    "Line 2"
-   ],
-   "exits": []
-  },
-  {
    "name": "Dichong",
    "lines": [
     "Line 4"
@@ -517,13 +483,6 @@
     "B3",
     "C"
    ]
-  },
-  {
-   "name": "Dongping",
-   "lines": [
-    "Guangfo Line"
-   ],
-   "exits": []
   },
   {
    "name": "Dongpu",
@@ -659,27 +618,13 @@
   {
    "name": "Fengxia",
    "lines": [
-    "Line 14 Knowledge City Line"
+    "Line 14"
    ],
    "exits": [
     "B",
     "C1",
     "C2"
    ]
-  },
-  {
-   "name": "Financial Hi-Tech Zone",
-   "lines": [
-    "Guangfo Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Flower World",
-   "lines": [
-    "Line 2"
-   ],
-   "exits": []
   },
   {
    "name": "Gangding",
@@ -803,13 +748,13 @@
    "name": "Guangzhou Railway Station",
    "lines": [
     "Line 2",
-    "Line 5",
-    "Line 11"
+    "Line 5"
    ],
    "exits": [
     "B",
     "C",
     "D1",
+    "D2",
     "D3",
     "D4"
    ]
@@ -865,13 +810,6 @@
     "B",
     "D"
    ]
-  },
-  {
-   "name": "Guicheng",
-   "lines": [
-    "Guangfo Line"
-   ],
-   "exits": []
   },
   {
    "name": "Haibang",
@@ -993,7 +931,7 @@
   {
    "name": "Hetangxia",
    "lines": [
-    "Line 14 Knowledge City Line"
+    "Line 14"
    ],
    "exits": [
     "B",
@@ -1027,7 +965,7 @@
   {
    "name": "Hongwei",
    "lines": [
-    "Line 14 Knowledge City Line"
+    "Line 14"
    ],
    "exits": [
     "A",
@@ -1199,13 +1137,6 @@
    ]
   },
   {
-   "name": "Huchong",
-   "lines": [
-    "Line 2"
-   ],
-   "exits": []
-  },
-  {
    "name": "Huijiang",
    "lines": [
     "Line 2"
@@ -1309,13 +1240,6 @@
    ]
   },
   {
-   "name": "Jihua Park",
-   "lines": [
-    "Guangfo Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "Jinfeng",
    "lines": [
     "Line 6"
@@ -1336,13 +1260,6 @@
     "C",
     "D"
    ]
-  },
-  {
-   "name": "Jinlong",
-   "lines": [
-    "Line 7"
-   ],
-   "exits": []
   },
   {
    "name": "Jinzhou",
@@ -1403,13 +1320,12 @@
    ]
   },
   {
-   "name": "Kefenglu",
+   "name": "Kefeng Road",
    "lines": [
     "Line 7"
    ],
    "exits": [
-    "C",
-    "D"
+    "C"
    ]
   },
   {
@@ -1450,28 +1366,6 @@
     "B",
     "C"
    ]
-  },
-  {
-   "name": "Kuiqi Lu",
-   "lines": [
-    "Guangfo Line",
-    "Line 2"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Lanshi",
-   "lines": [
-    "Guangfo Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Leigang",
-   "lines": [
-    "Guangfo Line"
-   ],
-   "exits": []
   },
   {
    "name": "Lejia Road",
@@ -1530,20 +1424,6 @@
     "C",
     "D"
    ]
-  },
-  {
-   "name": "Linyue Dong",
-   "lines": [
-    "Line 2"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Linyue Xi",
-   "lines": [
-    "Line 2"
-   ],
-   "exits": []
   },
   {
    "name": "Liuhua",
@@ -1645,13 +1525,6 @@
    ]
   },
   {
-   "name": "Lvdao Lake",
-   "lines": [
-    "Line 2"
-   ],
-   "exits": []
-  },
-  {
    "name": "Ma'anshan Park",
    "lines": [
     "Line 9"
@@ -1697,13 +1570,6 @@
    ]
   },
   {
-   "name": "Meidi Dadao",
-   "lines": [
-    "Line 7"
-   ],
-   "exits": []
-  },
-  {
    "name": "Meihuayuan",
    "lines": [
     "Line 3"
@@ -1725,13 +1591,6 @@
    ]
   },
   {
-   "name": "Midea",
-   "lines": [
-    "Line 7"
-   ],
-   "exits": []
-  },
-  {
    "name": "Modiesha",
    "lines": [
     "Line 8",
@@ -1746,13 +1605,6 @@
     "J1",
     "J2"
    ]
-  },
-  {
-   "name": "Nanchong",
-   "lines": [
-    "Line 7"
-   ],
-   "exits": []
   },
   {
    "name": "Nancun Wanbo",
@@ -1779,13 +1631,6 @@
     "D",
     "E"
    ]
-  },
-  {
-   "name": "Nangui Road",
-   "lines": [
-    "Guangfo Line"
-   ],
-   "exits": []
   },
   {
    "name": "Nanhai God Temple",
@@ -1864,13 +1709,6 @@
    ]
   },
   {
-   "name": "Nanzhuang",
-   "lines": [
-    "Line 2"
-   ],
-   "exits": []
-  },
-  {
    "name": "Ouzhuang",
    "lines": [
     "Line 5",
@@ -1935,20 +1773,6 @@
     "C2",
     "D"
    ]
-  },
-  {
-   "name": "Pujun Beilu",
-   "lines": [
-    "Guangfo Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Qiandeng Lake",
-   "lines": [
-    "Guangfo Line"
-   ],
-   "exits": []
   },
   {
    "name": "Qingbu",
@@ -2077,13 +1901,6 @@
    ]
   },
   {
-   "name": "Shagang",
-   "lines": [
-    "Line 2"
-   ],
-   "exits": []
-  },
-  {
    "name": "Shahe",
    "lines": [
     "Line 6",
@@ -2200,13 +2017,6 @@
    ]
   },
   {
-   "name": "Shijilian",
-   "lines": [
-    "Guangfo Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "Shijing",
    "lines": [
     "Line 8"
@@ -2217,13 +2027,6 @@
     "C",
     "D"
    ]
-  },
-  {
-   "name": "Shiliang",
-   "lines": [
-    "Line 2"
-   ],
-   "exits": []
   },
   {
    "name": "Shipaiqiao",
@@ -2279,13 +2082,6 @@
    ]
   },
   {
-   "name": "Shiwan",
-   "lines": [
-    "Line 2"
-   ],
-   "exits": []
-  },
-  {
    "name": "Shiweitang",
    "lines": [
     "Line 11"
@@ -2305,13 +2101,6 @@
     "B",
     "D"
    ]
-  },
-  {
-   "name": "Shizhou",
-   "lines": [
-    "Line 2"
-   ],
-   "exits": []
   },
   {
    "name": "Shuanggang",
@@ -2349,7 +2138,7 @@
   {
    "name": "Sino-Singapore Guangzhou Knowledge City",
    "lines": [
-    "Line 14 Knowledge City Line"
+    "Line 14"
    ],
    "exits": [
     "B"
@@ -2451,7 +2240,7 @@
   {
    "name": "Tangcun",
    "lines": [
-    "Line 14 Knowledge City Line"
+    "Line 14"
    ],
    "exits": [
     "B",
@@ -2648,13 +2437,6 @@
    ]
   },
   {
-   "name": "Tongji Lu",
-   "lines": [
-    "Guangfo Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "Tuanyida Square",
    "lines": [
     "Line 6"
@@ -2666,18 +2448,11 @@
   {
    "name": "Wangcun",
    "lines": [
-    "Line 14 Knowledge City Line"
+    "Line 14"
    ],
    "exits": [
     "B"
    ]
-  },
-  {
-   "name": "Wanhua",
-   "lines": [
-    "Line 2"
-   ],
-   "exits": []
   },
   {
    "name": "Wanqingsha",
@@ -2777,13 +2552,6 @@
     "C",
     "D"
    ]
-  },
-  {
-   "name": "Xianchong",
-   "lines": [
-    "Line 2"
-   ],
-   "exits": []
   },
   {
    "name": "Xiancun",
@@ -2927,13 +2695,6 @@
    ]
   },
   {
-   "name": "Xincheng Dong",
-   "lines": [
-    "Guangfo Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "Xingangdong",
    "lines": [
     "Line 8"
@@ -2946,8 +2707,7 @@
    "name": "Xinhe",
    "lines": [
     "Line 14",
-    "Line 14 Express",
-    "Line 14 Knowledge City Line"
+    "Line 14 Express"
    ],
    "exits": [
     "A",
@@ -2958,7 +2718,7 @@
   {
    "name": "Xinnan",
    "lines": [
-    "Line 14 Knowledge City Line"
+    "Line 14"
    ],
    "exits": [
     "A1",
@@ -3229,16 +2989,9 @@
    ]
   },
   {
-   "name": "Zhangcha",
-   "lines": [
-    "Line 2"
-   ],
-   "exits": []
-  },
-  {
    "name": "Zhenlong",
    "lines": [
-    "Line 14 Knowledge City Line",
+    "Line 14",
     "Line 21",
     "Line 21 Express"
    ],
@@ -3249,7 +3002,7 @@
   {
    "name": "Zhenlongbei",
    "lines": [
-    "Line 14 Knowledge City Line"
+    "Line 14"
    ],
    "exits": [
     "A",
@@ -3267,13 +3020,6 @@
     "B",
     "D"
    ]
-  },
-  {
-   "name": "Zhihui Xincheng",
-   "lines": [
-    "Line 2"
-   ],
-   "exits": []
   },
   {
    "name": "Zhongcun",
@@ -3389,13 +3135,6 @@
    ]
   },
   {
-   "name": "Zumiao",
-   "lines": [
-    "Guangfo Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "神舟路",
    "lines": [
     "Line 21",
@@ -3418,11 +3157,12 @@
   }
  ],
  "stats": {
-  "stations": 325,
+  "stations": 288,
   "stations_with_exits": 273,
   "exits": 754,
-  "lines": 22,
-  "routes": 60,
-  "stations_with_line": 325
+  "exits_known": true,
+  "lines": 21,
+  "routes": 85,
+  "stations_with_line": 288
  }
 }

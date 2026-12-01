@@ -1,0 +1,529 @@
+{
+ "country": "China",
+ "city": "Xuzhou",
+ "scope": "area",
+ "area_id": 3603218572,
+ "stations": [
+  {
+   "name": "Baiyunshan",
+   "lines": [
+    "Xuzhou Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dahu",
+   "lines": [
+    "Xuzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gaojiaying",
+   "lines": [
+    "Xuzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gaoxinqunan",
+   "lines": [
+    "Xuzhou Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gongnonglu",
+   "lines": [
+    "Xuzhou Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hanshan",
+   "lines": [
+    "Xuzhou Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hanyuandadao",
+   "lines": [
+    "Xuzhou Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hepingdaqiao",
+   "lines": [
+    "Xuzhou Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Huaihai International Expo Center",
+   "lines": [
+    "Xuzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Huaita",
+   "lines": [
+    "Xuzhou Metro Line 2",
+    "Xuzhou Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Huangshanlong",
+   "lines": [
+    "Xuzhou Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hubushan",
+   "lines": [
+    "Xuzhou Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jianceyuan",
+   "lines": [
+    "Xuzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jiangsu Normal University Yunlong Campus",
+   "lines": [
+    "Xuzhou Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jiangsu Xuzhou Higher Vocational School Of Economics & Trading",
+   "lines": [
+    "Xuzhou Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jiaoshan",
+   "lines": [
+    "Xuzhou Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jinlonghu",
+   "lines": [
+    "Xuzhou Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jinshanqiao",
+   "lines": [
+    "Xuzhou Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jiulishan",
+   "lines": [
+    "Xuzhou Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jiulonghu",
+   "lines": [
+    "Xuzhou Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kejicheng",
+   "lines": [
+    "Xuzhou Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Keyunbei",
+   "lines": [
+    "Xuzhou Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Liwo",
+   "lines": [
+    "Xuzhou Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Luwo",
+   "lines": [
+    "Xuzhou Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Minzhubeilu",
+   "lines": [
+    "Xuzhou Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Municipal Administrative Center",
+   "lines": [
+    "Xuzhou Metro Line 2",
+    "Xuzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nansanhuanlu",
+   "lines": [
+    "Xuzhou Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pantao",
+   "lines": [
+    "Xuzhou Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pengchengguangchang",
+   "lines": [
+    "Xuzhou Metro Line 1",
+    "Xuzhou Metro Line 2"
+   ],
+   "exits": [
+    "2",
+    "5",
+    "6",
+    "7",
+    "9",
+    "12",
+    "13",
+    "18",
+    "19"
+   ]
+  },
+  {
+   "name": "Pujianglu",
+   "lines": [
+    "Xuzhou Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Qianjianglu",
+   "lines": [
+    "Xuzhou Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Qiaojiahu",
+   "lines": [
+    "Xuzhou Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Qiligou",
+   "lines": [
+    "Xuzhou Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Qingfenglu",
+   "lines": [
+    "Xuzhou Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Qingyunqiao",
+   "lines": [
+    "Xuzhou Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Renminguangchang",
+   "lines": [
+    "Xuzhou Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sudilu",
+   "lines": [
+    "Xuzhou Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tangfang",
+   "lines": [
+    "Xuzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "The Affiliated Hospital of Xuzhou Medical University",
+   "lines": [
+    "Xuzhou Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tianqiao",
+   "lines": [
+    "Xuzhou Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tongshanlu",
+   "lines": [
+    "Xuzhou Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xiadian",
+   "lines": [
+    "Xuzhou Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xinchengqudong",
+   "lines": [
+    "Xuzhou Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xingshanzi",
+   "lines": [
+    "Xuzhou Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xuzhou City Hospital of TCM",
+   "lines": [
+    "Xuzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xuzhou East Railway Station",
+   "lines": [
+    "Xuzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xuzhou Medical University",
+   "lines": [
+    "Xuzhou Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xuzhou Olympic Sports Center",
+   "lines": [
+    "Xuzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xuzhou Railway Station",
+   "lines": [
+    "Xuzhou Metro Line 1",
+    "Xuzhou Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xuzhou Tongshan District Hospital of TCM",
+   "lines": [
+    "Xuzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xuzhoudong Railway Station",
+   "lines": [
+    "Xuzhou Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yangzhuang",
+   "lines": [
+    "Xuzhou Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yicheng",
+   "lines": [
+    "Xuzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yingbindadao",
+   "lines": [
+    "Xuzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yinshan",
+   "lines": [
+    "Xuzhou Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yizhongnan",
+   "lines": [
+    "Xuzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yuquanhe",
+   "lines": [
+    "Xuzhou Metro Line 3",
+    "Xuzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhaishan",
+   "lines": [
+    "Xuzhou Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhaowu",
+   "lines": [
+    "Xuzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhenxingdadao",
+   "lines": [
+    "Xuzhou Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zifangshan",
+   "lines": [
+    "Xuzhou Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "中心医院",
+   "lines": [
+    "Xuzhou Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "丽水路",
+   "lines": [
+    "Xuzhou Metro Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "大龙湖",
+   "lines": [
+    "Xuzhou Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "奔腾大道",
+   "lines": [
+    "Xuzhou Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "师范大学",
+   "lines": [
+    "Xuzhou Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "拖龙山",
+   "lines": [
+    "Xuzhou Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "新元大道",
+   "lines": [
+    "Xuzhou Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "无名山公园",
+   "lines": [
+    "Xuzhou Metro Line 3"
+   ],
+   "exits": []
+  },
+  {
+   "name": "百果园",
+   "lines": [
+    "Xuzhou Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "矿大文昌校区",
+   "lines": [
+    "Xuzhou Metro Line 3"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 71,
+  "stations_with_exits": 1,
+  "exits": 9,
+  "exits_known": true,
+  "lines": 4,
+  "routes": 8,
+  "stations_with_line": 71
+ }
+}

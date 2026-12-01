@@ -1,0 +1,433 @@
+{
+ "country": "India",
+ "city": "Hyderabad",
+ "scope": "area",
+ "area_id": 3607868535,
+ "stations": [
+  {
+   "name": "Ameerpet",
+   "lines": [
+    "Blue Line",
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Assembly",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Balanagar",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Begumpet",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bharat Nagar",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Chaitanyapuri",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Chikkadpally",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dilsukh Nagar",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Durgam Cheruvu",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Erragadda",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "ESI Hospital",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gandhi Bhavan",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gandhi Hospital",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Habsiguda",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "HITEC City",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Irrum Manzil",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "JBS",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "JNTU College",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jubilee Hills Checkpost",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Khairatabad",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "KPHB Colony",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kukatpally",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "L. B. Nagar",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Lakdi-ka-pul",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Madhapur",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Madhura Nagar",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mahatma Gandhi Bus Station (Green Line)",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mahatma Gandhi Bus Station (Red Line)",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Malakpet",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mettuguda",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Miyapur",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Moosapet",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Musarambagh",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Musheerabad",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nagole",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nampally",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Narayanaguda",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "New Market",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "NGRI",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Osmania Medical College",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Panjagutta",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Parade Grounds (Blue Line)",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Parade Grounds (Green Line)",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Paradise",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "Paradise Metro Entry/Exit"
+   ]
+  },
+  {
+   "name": "Peddamma Gudi",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Prakash Nagar",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Raidurg",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rasoolpura",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Road No 5 Jubilee Hills",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "RTC Cross Roads",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "S. R. Nagar",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Secunderabad East",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Secunderabad West",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Stadium",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sultan Bazar",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tarnaka",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Uppal",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Victoria Memorial",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yusufguda",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 59,
+  "stations_with_exits": 1,
+  "exits": 1,
+  "exits_known": true,
+  "lines": 3,
+  "routes": 6,
+  "stations_with_line": 59
+ }
+}

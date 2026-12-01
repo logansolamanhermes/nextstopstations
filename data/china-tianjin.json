@@ -1359,7 +1359,8 @@
     "Line 8"
    ],
    "exits": [
-    "F"
+    "F",
+    "G"
    ]
   },
   {
@@ -1603,7 +1604,8 @@
    "exits": [
     "B",
     "C",
-    "D"
+    "D",
+    "E"
    ]
   },
   {
@@ -2210,7 +2212,8 @@
  "stats": {
   "stations": 255,
   "stations_with_exits": 105,
-  "exits": 271,
+  "exits": 273,
+  "exits_known": true,
   "lines": 13,
   "routes": 28,
   "stations_with_line": 255

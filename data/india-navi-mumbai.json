@@ -1,0 +1,101 @@
+{
+ "country": "India",
+ "city": "Navi Mumbai",
+ "scope": "bbox",
+ "area_id": null,
+ "stations": [
+  {
+   "name": "Belpada",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "CBD Belapur",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Central Park",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kendriya Vihar",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Khargar Village",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kharghar Village",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Panchanand",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pendhar",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pethpada",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "RBI Colony",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sector 34",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Utsav Chowk",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 12,
+  "stations_with_exits": 0,
+  "exits": 0,
+  "exits_known": true,
+  "lines": 1,
+  "routes": 2,
+  "stations_with_line": 12
+ }
+}

@@ -1,0 +1,332 @@
+{
+ "country": "China",
+ "city": "Hohhot",
+ "scope": "area",
+ "area_id": 3602752851,
+ "stations": [
+  {
+   "name": "A'ershanlu",
+   "lines": [
+    "Hohhot Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Affiliated Hospital",
+   "lines": [
+    "Hohhot Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Arts College",
+   "lines": [
+    "Hohhot Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Baihelu",
+   "lines": [
+    "Hohhot Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Baita",
+   "lines": [
+    "Hohhot Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Baita West",
+   "lines": [
+    "Hohhot Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Beishan Park",
+   "lines": [
+    "Hohhot Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "City Government",
+   "lines": [
+    "Hohhot Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dongyinglu",
+   "lines": [
+    "Hohhot Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Genghis Khan",
+   "lines": [
+    "Hohhot Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Genghis Khan Square",
+   "lines": [
+    "Hohhot Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Haoqinying",
+   "lines": [
+    "Hohhot Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hohhot East Railway Station",
+   "lines": [
+    "Hohhot Metro Line 1"
+   ],
+   "exits": [
+    "B",
+    "F",
+    "G"
+   ]
+  },
+  {
+   "name": "Houbutaqi",
+   "lines": [
+    "Hohhot Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hugangnanlu",
+   "lines": [
+    "Hohhot Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Inner Mongolia Exhibition Hall",
+   "lines": [
+    "Hohhot Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Inner Mongolia Grand Theatre",
+   "lines": [
+    "Hohhot Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Inner Mongolia Gymnasium",
+   "lines": [
+    "Hohhot Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jiangjunyashu",
+   "lines": [
+    "Hohhot Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kongjiaying",
+   "lines": [
+    "Hohhot Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "People's Hall",
+   "lines": [
+    "Hohhot Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shilandai",
+   "lines": [
+    "Hohhot Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shuishang Park",
+   "lines": [
+    "Hohhot Metro Line 2"
+   ],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Sichouzhiludadao",
+   "lines": [
+    "Hohhot Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Talidonglu",
+   "lines": [
+    "Hohhot Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wulanfu Memorial Hall",
+   "lines": [
+    "Hohhot Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xi'erhuanlu",
+   "lines": [
+    "Hohhot Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xilongwangmiao",
+   "lines": [
+    "Hohhot Metro Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xindian",
+   "lines": [
+    "Hohhot Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xinhua Square",
+   "lines": [
+    "Hohhot Metro Line 1",
+    "Hohhot Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yijiacun",
+   "lines": [
+    "Hohhot Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yili Health Valley",
+   "lines": [
+    "Hohhot Metro Line 1"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "中山路",
+   "lines": [
+    "Hohhot Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "五里营",
+   "lines": [
+    "Hohhot Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "公主府",
+   "lines": [
+    "Hohhot Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "内大南校区",
+   "lines": [
+    "Hohhot Metro Line 2"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "呼和浩特体育场",
+   "lines": [
+    "Hohhot Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "呼和浩特站",
+   "lines": [
+    "Hohhot Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "喇嘛营",
+   "lines": [
+    "Hohhot Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "大学西街",
+   "lines": [
+    "Hohhot Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "帅家营",
+   "lines": [
+    "Hohhot Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "诺和木勒",
+   "lines": [
+    "Hohhot Metro Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "锡林公园",
+   "lines": [
+    "Hohhot Metro Line 2"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 43,
+  "stations_with_exits": 4,
+  "exits": 9,
+  "exits_known": true,
+  "lines": 2,
+  "routes": 4,
+  "stations_with_line": 43
+ }
+}

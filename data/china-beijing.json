@@ -46,7 +46,7 @@
    "exits": [
     "B",
     "C",
-    "D2",
+    "D",
     "E"
    ]
   },
@@ -704,13 +704,6 @@
    "exits": [
     "B"
    ]
-  },
-  {
-   "name": "Daxing Airport",
-   "lines": [
-    "Daxing Airport Express"
-   ],
-   "exits": []
   },
   {
    "name": "Daxing Xincheng",
@@ -1741,7 +1734,10 @@
    "lines": [
     "Line 10"
    ],
-   "exits": []
+   "exits": [
+    "C: South-East",
+    "D"
+   ]
   },
   {
    "name": "Jintailu",
@@ -1851,7 +1847,9 @@
    "lines": [
     "Line 7"
    ],
-   "exits": []
+   "exits": [
+    "Lanxinzhuang D"
+   ]
   },
   {
    "name": "Liangmaqiao",
@@ -1931,7 +1929,6 @@
    ],
    "exits": [
     "C1",
-    "C2",
     "D"
    ]
   },
@@ -2279,7 +2276,6 @@
    "exits": [
     "D",
     "F",
-    "F (Closed)",
     "G"
    ]
   },
@@ -2310,6 +2306,7 @@
     "Line 10"
    ],
    "exits": [
+    "A, Panjiayuan",
     "B",
     "C1"
    ]
@@ -2410,7 +2407,9 @@
     "C",
     "D",
     "E1",
-    "E3"
+    "E2",
+    "E3",
+    "G"
    ]
   },
   {
@@ -2425,7 +2424,9 @@
    "lines": [
     "Line 7"
    ],
-   "exits": []
+   "exits": [
+    "C"
+   ]
   },
   {
    "name": "Qilizhuang",
@@ -3251,7 +3252,12 @@
    ],
    "exits": [
     "B",
-    "C"
+    "C",
+    "F1",
+    "F2",
+    "H",
+    "J1",
+    "J2"
    ]
   },
   {
@@ -3821,7 +3827,7 @@
     "A",
     "B",
     "C",
-    "D2",
+    "D",
     "E"
    ]
   },
@@ -3924,34 +3930,6 @@
    ]
   },
   {
-   "name": "金融岛",
-   "lines": [
-    "Beijing Xiongan R1 Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "雄安",
-   "lines": [
-    "Beijing Xiongan R1 Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "雄安航站楼",
-   "lines": [
-    "Beijing Xiongan R1 Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "雄州站",
-   "lines": [
-    "Beijing Xiongan R1 Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "马甸桥",
    "lines": [
     "Line 12"
@@ -3964,11 +3942,12 @@
   }
  ],
  "stats": {
-  "stations": 426,
-  "stations_with_exits": 222,
-  "exits": 621,
-  "lines": 30,
+  "stations": 421,
+  "stations_with_exits": 225,
+  "exits": 631,
+  "exits_known": true,
+  "lines": 29,
   "routes": 63,
-  "stations_with_line": 426
+  "stations_with_line": 421
  }
 }

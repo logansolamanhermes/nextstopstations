@@ -314,9 +314,7 @@
     "Loop line: Clockwise",
     "Loop line: Counterclockwise"
    ],
-   "exits": [
-    "1"
-   ]
+   "exits": []
   },
   {
    "name": "Chongqing People’s Auditorium",
@@ -564,11 +562,7 @@
     "Loop line: Clockwise",
     "Loop line: Counterclockwise"
    ],
-   "exits": [
-    "2",
-    "3",
-    "4"
-   ]
+   "exits": []
   },
   {
    "name": "Fengmingshan",
@@ -1474,9 +1468,7 @@
    "lines": [
     "Line 10"
    ],
-   "exits": [
-    "5"
-   ]
+   "exits": []
   },
   {
    "name": "Longxi",
@@ -1552,7 +1544,6 @@
     "Line 1"
    ],
    "exits": [
-    "1B",
     "2"
    ]
   },
@@ -2478,9 +2469,7 @@
     "Loop line: Clockwise",
     "Loop line: Counterclockwise"
    ],
-   "exits": [
-    "2"
-   ]
+   "exits": []
   },
   {
    "name": "Yuzui",
@@ -2626,8 +2615,9 @@
  ],
  "stats": {
   "stations": 302,
-  "stations_with_exits": 83,
-  "exits": 290,
+  "stations_with_exits": 79,
+  "exits": 283,
+  "exits_known": true,
   "lines": 20,
   "routes": 40,
   "stations_with_line": 302
