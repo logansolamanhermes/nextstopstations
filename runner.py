@@ -236,6 +236,28 @@ def main():
             st["seconds"] = round(time.time() - t0)
             if d:
                 path = os.path.join(DATA, slug(f"{country}-{city}") + ".json")
+                # Never clobber an official GTFS result with an OSM one. GTFS is the
+                # higher-trust source; OSM only fills cities GTFS did not accept.
+                prior = {}
+                if os.path.exists(path):
+                    try:
+                        prior = json.load(open(path, encoding="utf-8"))
+                    except Exception:  # noqa: BLE001
+                        prior = {}
+                if prior.get("scope") == "gtfs":
+                    st["status"] = "ok"
+                    st["stats"] = {
+                        "stations": prior["stats"]["stations"],
+                        "stations_with_line": prior["stats"]["stations"],
+                        "exits": prior["stats"]["exits"],
+                        "lines": prior["stats"]["lines"],
+                    }
+                    st["scope"] = "gtfs"
+                    st["kept"] = "gtfs result retained; OSM not written"
+                    state[key] = st
+                    save(STATE, state)
+                    print(f'{city:16} KEPT gtfs result (OSM discarded)', flush=True)
+                    continue
                 save(path, d)
                 st["status"] = "ok"
                 st["stats"] = {k: d["stats"][k] for k in

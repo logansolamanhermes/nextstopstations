@@ -647,12 +647,12 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Luoyang": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
    "area: 33st/2ln ok"
   ],
-  "seconds": 182,
-  "status": "failed",
+  "seconds": 478,
+  "status": "ok",
   "stats": {
    "stations": 33,
    "stations_with_line": 33,
