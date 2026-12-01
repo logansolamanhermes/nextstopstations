@@ -75,13 +75,6 @@
    "exits": []
   },
   {
-   "name": "Chuangxingu",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
-  },
-  {
    "name": "Chuanliu",
    "lines": [
     "Line 3"
@@ -95,13 +88,6 @@
    "name": "Chunfeng Yuedong Gongyuan",
    "lines": [
     "Line 4"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Daxuecheng",
-   "lines": [
-    "Line 1"
    ],
    "exits": []
   },
@@ -169,13 +155,6 @@
    "exits": []
   },
   {
-   "name": "Gongyanyuan",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
-  },
-  {
    "name": "Hanyu Jingu",
    "lines": [
     "Line 4"
@@ -207,13 +186,6 @@
    "name": "Jiangshuiquanlu",
    "lines": [
     "Line 4"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Jichangnan",
-   "lines": [
-    "Line 3"
    ],
    "exits": []
   },
@@ -320,30 +292,9 @@
    "exits": []
   },
   {
-   "name": "Licheng No.2 High School Tangye Campus",
-   "lines": [
-    "Line 4"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Lingangbeilu",
-   "lines": [
-    "Line 3"
-   ],
-   "exits": []
-  },
-  {
    "name": "Linjiazhuang",
    "lines": [
     "Line 4"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Linkong",
-   "lines": [
-    "Line 3"
    ],
    "exits": []
   },
@@ -420,14 +371,6 @@
     "B",
     "C"
    ]
-  },
-  {
-   "name": "Pengjiazhuang",
-   "lines": [
-    "Line 2",
-    "Line 4"
-   ],
-   "exits": []
   },
   {
    "name": "Qianfo Mountain",
@@ -542,20 +485,6 @@
    "exits": []
   },
   {
-   "name": "Tangye",
-   "lines": [
-    "Line 4"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Tangye Gongyuan",
-   "lines": [
-    "Line 4"
-   ],
-   "exits": []
-  },
-  {
    "name": "Tantou",
    "lines": [
     "Line 3"
@@ -625,13 +554,6 @@
    "exits": []
   },
   {
-   "name": "Xingcun Lijiaoqiao East",
-   "lines": [
-    "Line 4"
-   ],
-   "exits": []
-  },
-  {
    "name": "Xingcun Lijiaoqiao West",
    "lines": [
     "Line 4"
@@ -669,13 +591,6 @@
    "exits": []
   },
   {
-   "name": "Yuanboyuan",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
-  },
-  {
    "name": "Yufuhe",
    "lines": [
     "Line 1"
@@ -706,7 +621,7 @@
    "exits": []
   },
   {
-   "name": "Zhuanshan Xilu (MixC)",
+   "name": "Zhuanshan Xilu",
    "lines": [
     "Line 4"
    ],
@@ -761,11 +676,12 @@
   }
  ],
  "stats": {
-  "stations": 91,
+  "stations": 79,
   "stations_with_exits": 31,
   "exits": 80,
+  "exits_known": true,
   "lines": 5,
-  "routes": 13,
-  "stations_with_line": 91
+  "routes": 12,
+  "stations_with_line": 79
  }
 }

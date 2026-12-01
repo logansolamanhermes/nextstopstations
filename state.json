@@ -224,12 +224,12 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Shenyang": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
    "area: 145st/6ln ok"
   ],
-  "seconds": 205,
-  "status": "failed",
+  "seconds": 750,
+  "status": "ok",
   "stats": {
    "stations": 145,
    "stations_with_line": 145,
@@ -240,28 +240,29 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Harbin": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
-   "area: 73st/4ln ok"
+   "area failed: TypeError",
+   "bbox: 73st/4ln ok"
   ],
-  "seconds": 259,
-  "status": "failed",
+  "seconds": 900,
+  "status": "ok",
   "stats": {
    "stations": 73,
    "stations_with_line": 73,
    "exits": 110,
    "lines": 4
   },
-  "scope": "area",
+  "scope": "bbox",
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Dalian": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
    "area: 112st/7ln ok"
   ],
-  "seconds": 198,
-  "status": "failed",
+  "seconds": 172,
+  "status": "ok",
   "stats": {
    "stations": 112,
    "stations_with_line": 112,
@@ -272,12 +273,12 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Qingdao": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
    "area: 179st/9ln ok"
   ],
-  "seconds": 255,
-  "status": "failed",
+  "seconds": 595,
+  "status": "ok",
   "stats": {
    "stations": 179,
    "stations_with_line": 179,
@@ -288,16 +289,16 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Jinan": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
-   "area: 131st/8ln 131 stations vs official 76 (72% off)",
-   "bbox: 91st/5ln ok"
+   "area: 131st/8ln 131 stations vs official 76 (72% over — foreign route members?)",
+   "bbox: 79st/5ln ok"
   ],
-  "seconds": 954,
-  "status": "failed",
+  "seconds": 1668,
+  "status": "ok",
   "stats": {
-   "stations": 91,
-   "stations_with_line": 91,
+   "stations": 79,
+   "stations_with_line": 79,
    "exits": 80,
    "lines": 5
   },
@@ -305,15 +306,15 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Fuzhou": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
-   "area: 106st/8ln ok"
+   "area: 105st/8ln ok"
   ],
-  "seconds": 168,
-  "status": "failed",
+  "seconds": 169,
+  "status": "ok",
   "stats": {
-   "stations": 106,
-   "stations_with_line": 106,
+   "stations": 105,
+   "stations_with_line": 105,
    "exits": 96,
    "lines": 8
   },
@@ -321,29 +322,28 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Xiamen": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
-   "area failed: TypeError",
-   "bbox: 92st/5ln ok"
+   "area: 87st/5ln ok"
   ],
-  "seconds": 741,
-  "status": "failed",
+  "seconds": 443,
+  "status": "ok",
   "stats": {
-   "stations": 92,
-   "stations_with_line": 92,
+   "stations": 87,
+   "stations_with_line": 87,
    "exits": 13,
    "lines": 5
   },
-  "scope": "bbox",
+  "scope": "area",
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Kunming": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
    "area: 104st/6ln ok"
   ],
-  "seconds": 587,
-  "status": "failed",
+  "seconds": 193,
+  "status": "ok",
   "stats": {
    "stations": 104,
    "stations_with_line": 104,
@@ -354,28 +354,29 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Nanning": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
-   "area: 95st/5ln ok"
+   "area failed: RuntimeError",
+   "bbox: 93st/5ln ok"
   ],
-  "seconds": 217,
-  "status": "failed",
+  "seconds": 588,
+  "status": "ok",
   "stats": {
-   "stations": 95,
-   "stations_with_line": 95,
-   "exits": 97,
+   "stations": 93,
+   "stations_with_line": 93,
+   "exits": 90,
    "lines": 5
   },
-  "scope": "area",
+  "scope": "bbox",
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Guiyang": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
    "area: 93st/4ln ok"
   ],
-  "seconds": 183,
-  "status": "failed",
+  "seconds": 481,
+  "status": "ok",
   "stats": {
    "stations": 93,
    "stations_with_line": 93,
@@ -386,12 +387,12 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Lanzhou": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
    "area: 26st/2ln ok"
   ],
-  "seconds": 254,
-  "status": "failed",
+  "seconds": 334,
+  "status": "ok",
   "stats": {
    "stations": 26,
    "stations_with_line": 26,
@@ -450,12 +451,12 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Urumqi": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
-   "area: 32st/2ln 32 stations vs official 21 (52% off)",
-   "bbox: 23st/1ln ok"
+   "area: 32st/2ln 32 stations vs official 21 (52% over — foreign route members?)",
+   "bbox: 28st/2ln 28 stations vs official 21 (33% over — foreign route members?)"
   ],
-  "seconds": 571,
+  "seconds": 839,
   "status": "failed",
   "stats": {
    "stations": 23,
@@ -467,12 +468,12 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Hefei": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
    "area: 209st/9ln ok"
   ],
-  "seconds": 499,
-  "status": "failed",
+  "seconds": 455,
+  "status": "ok",
   "stats": {
    "stations": 209,
    "stations_with_line": 209,
@@ -483,28 +484,29 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Changchun": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
-   "area: 151st/8ln ok"
+   "area failed: RuntimeError",
+   "bbox: 145st/8ln ok"
   ],
-  "seconds": 456,
-  "status": "failed",
+  "seconds": 885,
+  "status": "ok",
   "stats": {
-   "stations": 151,
-   "stations_with_line": 151,
+   "stations": 145,
+   "stations_with_line": 145,
    "exits": 43,
    "lines": 8
   },
-  "scope": "area",
+  "scope": "bbox",
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Changzhou": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
    "area: 43st/2ln ok"
   ],
-  "seconds": 202,
-  "status": "failed",
+  "seconds": 282,
+  "status": "ok",
   "stats": {
    "stations": 43,
    "stations_with_line": 43,
@@ -515,16 +517,16 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Dongguan": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
-   "area: 54st/3ln 54 stations vs official 35 (54% off)",
-   "bbox: 39st/2ln ok"
+   "area: 54st/3ln 54 stations vs official 35 (54% over — foreign route members?)",
+   "bbox: 35st/2ln ok"
   ],
-  "seconds": 1983,
-  "status": "failed",
+  "seconds": 495,
+  "status": "ok",
   "stats": {
-   "stations": 39,
-   "stations_with_line": 39,
+   "stations": 35,
+   "stations_with_line": 35,
    "exits": 107,
    "lines": 2
   },
@@ -532,11 +534,12 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Foshan": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
-   "area: 109st/5ln ok"
+   "area failed: RuntimeError",
+   "bbox: 164st/14ln 164 stations vs official 120 (37% over — foreign route members?)"
   ],
-  "seconds": 692,
+  "seconds": 589,
   "status": "failed",
   "stats": {
    "stations": 109,
@@ -548,12 +551,12 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Ningbo": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
    "area: 179st/9ln ok"
   ],
-  "seconds": 279,
-  "status": "failed",
+  "seconds": 848,
+  "status": "ok",
   "stats": {
    "stations": 179,
    "stations_with_line": 179,
@@ -564,12 +567,12 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Wuxi": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
    "area: 89st/4ln ok"
   ],
-  "seconds": 192,
-  "status": "failed",
+  "seconds": 460,
+  "status": "ok",
   "stats": {
    "stations": 89,
    "stations_with_line": 89,
@@ -580,12 +583,12 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Nanchang": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
    "area: 104st/4ln ok"
   ],
-  "seconds": 214,
-  "status": "failed",
+  "seconds": 756,
+  "status": "ok",
   "stats": {
    "stations": 104,
    "stations_with_line": 104,
@@ -596,12 +599,12 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Shijiazhuang": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
    "area: 60st/3ln ok"
   ],
-  "seconds": 545,
-  "status": "failed",
+  "seconds": 296,
+  "status": "ok",
   "stats": {
    "stations": 60,
    "stations_with_line": 60,
@@ -612,17 +615,17 @@
   "note": "requeued: route members were unclipped (foreign stations possible)"
  },
  "China|Hohhot": {
-  "attempts": 0,
+  "attempts": 1,
   "last_notes": [
-   "area: 43st/2ln ok"
+   "area: 43st/3ln ok"
   ],
-  "seconds": 158,
-  "status": "failed",
+  "seconds": 20,
+  "status": "ok",
   "stats": {
    "stations": 43,
    "stations_with_line": 43,
    "exits": 9,
-   "lines": 2
+   "lines": 3
   },
   "scope": "area",
   "note": "requeued: route members were unclipped (foreign stations possible)"

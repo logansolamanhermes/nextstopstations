@@ -1,0 +1,4829 @@
+{
+ "country": "United States",
+ "city": "New York",
+ "scope": "gtfs",
+ "feed": {
+  "type": "gtfs",
+  "url": "https://web.mta.info/developers/data/nyct/subway/google_transit.zip",
+  "retrieved": "2026-12-01"
+ },
+ "gate_note": "gtfs ok, 475 vs 472",
+ "official_stations": 472,
+ "stations": [
+  {
+   "name": "1 Av",
+   "lines": [
+    "L"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "103 St",
+   "lines": [
+    "1"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "103 St",
+   "lines": [
+    "4",
+    "6",
+    "6X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "103 St",
+   "lines": [
+    "A",
+    "B",
+    "C"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "103 St-Corona Plaza",
+   "lines": [
+    "7"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "104 St",
+   "lines": [
+    "A"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "104 St",
+   "lines": [
+    "J",
+    "Z"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "110 St",
+   "lines": [
+    "4",
+    "6",
+    "6X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "110 St-Malcolm X Plaza",
+   "lines": [
+    "2",
+    "3"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "111 St",
+   "lines": [
+    "7"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "111 St",
+   "lines": [
+    "A"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "111 St",
+   "lines": [
+    "J"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "116 St",
+   "lines": [
+    "2",
+    "3"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "116 St",
+   "lines": [
+    "4",
+    "6",
+    "6X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "116 St",
+   "lines": [
+    "A",
+    "B",
+    "C"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "116 St-Columbia University",
+   "lines": [
+    "1"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "121 St",
+   "lines": [
+    "J",
+    "Z"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "125 St",
+   "lines": [
+    "1"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "125 St",
+   "lines": [
+    "2",
+    "3"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "125 St",
+   "lines": [
+    "4",
+    "5",
+    "6",
+    "6X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "125 St",
+   "lines": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "135 St",
+   "lines": [
+    "2",
+    "3"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "135 St",
+   "lines": [
+    "A",
+    "B",
+    "C"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "137 St-City College",
+   "lines": [
+    "1"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "138 St-Grand Concourse",
+   "lines": [
+    "4",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "14 St",
+   "lines": [
+    "1",
+    "2",
+    "3"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "14 St",
+   "lines": [
+    "A",
+    "C",
+    "E"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "14 St",
+   "lines": [
+    "F",
+    "FX",
+    "M"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "14 St-Union Sq",
+   "lines": [
+    "4",
+    "5",
+    "6",
+    "6X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "14 St-Union Sq",
+   "lines": [
+    "L"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "14 St-Union Sq",
+   "lines": [
+    "N",
+    "Q",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "145 St",
+   "lines": [
+    "1"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "145 St",
+   "lines": [
+    "3"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "145 St",
+   "lines": [
+    "A",
+    "C"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "145 St",
+   "lines": [
+    "B",
+    "D"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "149 St-Hostos",
+   "lines": [
+    "2",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "149 St-Hostos",
+   "lines": [
+    "4"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "15 St-Prospect Park",
+   "lines": [
+    "F",
+    "G"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "155 St",
+   "lines": [
+    "A",
+    "C"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "155 St",
+   "lines": [
+    "B",
+    "D"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "157 St",
+   "lines": [
+    "1"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "161 St-Yankee Stadium",
+   "lines": [
+    "4"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "161 St-Yankee Stadium",
+   "lines": [
+    "B",
+    "D"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "163 St-Amsterdam Av",
+   "lines": [
+    "A",
+    "C"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "167 St",
+   "lines": [
+    "4"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "167 St",
+   "lines": [
+    "B",
+    "D"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "168 St",
+   "lines": [
+    "A",
+    "C"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "168 St-Washington Hts",
+   "lines": [
+    "1"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "169 St",
+   "lines": [
+    "E",
+    "F",
+    "FX"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "170 St",
+   "lines": [
+    "4"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "170 St",
+   "lines": [
+    "B",
+    "D"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "174 St",
+   "lines": [
+    "2",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "174-175 Sts",
+   "lines": [
+    "B",
+    "D"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "175 St",
+   "lines": [
+    "A"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "176 St",
+   "lines": [
+    "4"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "18 Av",
+   "lines": [
+    "D"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "18 Av",
+   "lines": [
+    "F",
+    "FX"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "18 Av",
+   "lines": [
+    "N",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "18 St",
+   "lines": [
+    "1",
+    "2"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "181 St",
+   "lines": [
+    "1"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "181 St",
+   "lines": [
+    "A"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "182-183 Sts",
+   "lines": [
+    "B",
+    "D"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "183 St",
+   "lines": [
+    "4"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "190 St",
+   "lines": [
+    "A"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "191 St",
+   "lines": [
+    "1"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "2 Av",
+   "lines": [
+    "F",
+    "FX"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "20 Av",
+   "lines": [
+    "D"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "20 Av",
+   "lines": [
+    "N",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "207 St",
+   "lines": [
+    "1"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "21 St",
+   "lines": [
+    "G"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "21 St-Queensbridge",
+   "lines": [
+    "F",
+    "M"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "215 St",
+   "lines": [
+    "1"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "219 St",
+   "lines": [
+    "2",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "225 St",
+   "lines": [
+    "2",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "23 St",
+   "lines": [
+    "1",
+    "2"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "23 St",
+   "lines": [
+    "A",
+    "C",
+    "E"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "23 St",
+   "lines": [
+    "F",
+    "FX",
+    "M"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "23 St",
+   "lines": [
+    "N",
+    "Q",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "23 St-Baruch College",
+   "lines": [
+    "4",
+    "6",
+    "6X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "231 St",
+   "lines": [
+    "1"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "233 St",
+   "lines": [
+    "2",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "238 St",
+   "lines": [
+    "1"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "25 Av",
+   "lines": [
+    "D"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "25 St",
+   "lines": [
+    "D",
+    "N",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "28 St",
+   "lines": [
+    "1",
+    "2"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "28 St",
+   "lines": [
+    "4",
+    "6",
+    "6X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "28 St",
+   "lines": [
+    "N",
+    "Q",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "3 Av",
+   "lines": [
+    "L"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "3 Av-138 St",
+   "lines": [
+    "6",
+    "6X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "3 Av-149 St",
+   "lines": [
+    "2",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "30 Av",
+   "lines": [
+    "N",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "33 St",
+   "lines": [
+    "4",
+    "6",
+    "6X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "33 St-Rawson St",
+   "lines": [
+    "7",
+    "7X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "34 St-Herald Sq",
+   "lines": [
+    "B",
+    "D",
+    "F",
+    "FX",
+    "M"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "34 St-Herald Sq",
+   "lines": [
+    "N",
+    "Q",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "34 St-Hudson Yards",
+   "lines": [
+    "7",
+    "7X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "34 St-Penn",
+   "lines": [
+    "1",
+    "2",
+    "3"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "34 St-Penn",
+   "lines": [
+    "A",
+    "C",
+    "E"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "36 Av",
+   "lines": [
+    "N",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "36 St",
+   "lines": [
+    "E",
+    "F",
+    "M",
+    "R"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "36 St",
+   "lines": [
+    "D",
+    "N",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "39 Av-Dutch Kills",
+   "lines": [
+    "N",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "4 Av-9 St",
+   "lines": [
+    "F",
+    "G"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "4 Av-9 St",
+   "lines": [
+    "D",
+    "N",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "40 St-Lowery St",
+   "lines": [
+    "7",
+    "7X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "42 St-Bryant Pk",
+   "lines": [
+    "B",
+    "D",
+    "F",
+    "FX",
+    "M"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "42 St-Port Authority Bus Terminal",
+   "lines": [
+    "A",
+    "C",
+    "E"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "45 St",
+   "lines": [
+    "N",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "46 St",
+   "lines": [
+    "E",
+    "F",
+    "M",
+    "R"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "46 St-Bliss St",
+   "lines": [
+    "7",
+    "7X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "47-50 Sts-Rockefeller Ctr",
+   "lines": [
+    "B",
+    "D",
+    "F",
+    "FX",
+    "M"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "49 St",
+   "lines": [
+    "N",
+    "Q",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "5 Av",
+   "lines": [
+    "7",
+    "7X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "5 Av/53 St",
+   "lines": [
+    "E",
+    "F",
+    "FX"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "5 Av/59 St",
+   "lines": [
+    "N",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "50 St",
+   "lines": [
+    "1",
+    "2"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "50 St",
+   "lines": [
+    "A",
+    "C",
+    "E"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "50 St",
+   "lines": [
+    "D"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "51 St",
+   "lines": [
+    "4",
+    "6",
+    "6X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "52 St",
+   "lines": [
+    "7",
+    "7X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "53 St",
+   "lines": [
+    "N",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "55 St",
+   "lines": [
+    "D"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "57 St",
+   "lines": [
+    "F",
+    "M"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "57 St-7 Av",
+   "lines": [
+    "N",
+    "Q",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "59 St",
+   "lines": [
+    "4",
+    "5",
+    "6",
+    "6X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "59 St",
+   "lines": [
+    "N",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "59 St-Columbus Circle",
+   "lines": [
+    "1",
+    "2"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "59 St-Columbus Circle",
+   "lines": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "6 Av",
+   "lines": [
+    "L"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "61 St-Woodside",
+   "lines": [
+    "7",
+    "7X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "62 St",
+   "lines": [
+    "D",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "63 Dr-Rego Park",
+   "lines": [
+    "E",
+    "F",
+    "M",
+    "R"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "65 St",
+   "lines": [
+    "E",
+    "F",
+    "M",
+    "R"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "66 St-Lincoln Center",
+   "lines": [
+    "1",
+    "2"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "67 Av",
+   "lines": [
+    "E",
+    "F",
+    "M",
+    "R"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "68 St-Hunter College",
+   "lines": [
+    "4",
+    "6",
+    "6X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "69 St",
+   "lines": [
+    "7",
+    "7X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "7 Av",
+   "lines": [
+    "B",
+    "D",
+    "E"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "7 Av",
+   "lines": [
+    "B",
+    "Q"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "7 Av",
+   "lines": [
+    "F",
+    "FX",
+    "G"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "71 St",
+   "lines": [
+    "D"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "72 St",
+   "lines": [
+    "1",
+    "2",
+    "3"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "72 St",
+   "lines": [
+    "A",
+    "B",
+    "C"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "72 St",
+   "lines": [
+    "N",
+    "Q",
+    "R"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "74 St-Broadway",
+   "lines": [
+    "7",
+    "7X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "75 Av",
+   "lines": [
+    "E",
+    "F",
+    "FX"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "75 St-Elderts Ln",
+   "lines": [
+    "J",
+    "Z"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "77 St",
+   "lines": [
+    "4",
+    "6",
+    "6X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "77 St",
+   "lines": [
+    "R"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "79 St",
+   "lines": [
+    "1",
+    "2"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "79 St",
+   "lines": [
+    "D"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "8 Av",
+   "lines": [
+    "L"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "8 Av",
+   "lines": [
+    "N",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "8 St-NYU",
+   "lines": [
+    "N",
+    "Q",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "80 St",
+   "lines": [
+    "A"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "81 St-Museum of Natural History",
+   "lines": [
+    "A",
+    "B",
+    "C"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "82 St-Jackson Hts",
+   "lines": [
+    "7"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "85 St-Forest Pkwy",
+   "lines": [
+    "J"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "86 St",
+   "lines": [
+    "1",
+    "2"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "86 St",
+   "lines": [
+    "4",
+    "5",
+    "6",
+    "6X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "86 St",
+   "lines": [
+    "A",
+    "B",
+    "C"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "86 St",
+   "lines": [
+    "N",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "86 St",
+   "lines": [
+    "N",
+    "Q",
+    "R"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "86 St",
+   "lines": [
+    "R"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "88 St",
+   "lines": [
+    "A"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "9 Av",
+   "lines": [
+    "D",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "90 St-Elmhurst Av",
+   "lines": [
+    "7"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "96 St",
+   "lines": [
+    "1",
+    "2",
+    "3"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "96 St",
+   "lines": [
+    "4",
+    "6",
+    "6X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "96 St",
+   "lines": [
+    "A",
+    "B",
+    "C"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "96 St",
+   "lines": [
+    "N",
+    "Q",
+    "R"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Alabama Av",
+   "lines": [
+    "J",
+    "Z"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Allerton Av",
+   "lines": [
+    "2",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Aqueduct Racetrack",
+   "lines": [
+    "A"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Aqueduct-N Conduit Av",
+   "lines": [
+    "A"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Astor Pl",
+   "lines": [
+    "4",
+    "6",
+    "6X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Astoria Blvd",
+   "lines": [
+    "N",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Astoria-Ditmars Blvd",
+   "lines": [
+    "N",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Atlantic Av",
+   "lines": [
+    "L"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Atlantic Av-Barclays Ctr",
+   "lines": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Atlantic Av-Barclays Ctr",
+   "lines": [
+    "B",
+    "Q"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Atlantic Av-Barclays Ctr",
+   "lines": [
+    "D",
+    "N",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Avenue H",
+   "lines": [
+    "Q"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Avenue I",
+   "lines": [
+    "F",
+    "FX"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Avenue J",
+   "lines": [
+    "Q"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Avenue M",
+   "lines": [
+    "Q"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Avenue N",
+   "lines": [
+    "F",
+    "FX"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Avenue P",
+   "lines": [
+    "F",
+    "FX"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Avenue U",
+   "lines": [
+    "Q"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Avenue U",
+   "lines": [
+    "F",
+    "FX"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Avenue U",
+   "lines": [
+    "N",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Avenue X",
+   "lines": [
+    "F",
+    "FX"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Bay 50 St",
+   "lines": [
+    "D"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Bay Pkwy",
+   "lines": [
+    "D",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Bay Pkwy",
+   "lines": [
+    "F",
+    "FX"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Bay Pkwy",
+   "lines": [
+    "N",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Bay Ridge Av",
+   "lines": [
+    "R"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Bay Ridge-95 St",
+   "lines": [
+    "R"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Baychester Av",
+   "lines": [
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Beach 105 St",
+   "lines": [
+    "A",
+    "Rockaway Park Shuttle"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Beach 25 St",
+   "lines": [
+    "A"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Beach 36 St",
+   "lines": [
+    "A"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Beach 44 St",
+   "lines": [
+    "A"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Beach 60 St",
+   "lines": [
+    "A"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Beach 67 St",
+   "lines": [
+    "A"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Beach 90 St",
+   "lines": [
+    "A",
+    "Rockaway Park Shuttle"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Beach 98 St",
+   "lines": [
+    "A",
+    "Rockaway Park Shuttle"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Bedford Av",
+   "lines": [
+    "L"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Bedford Park Blvd",
+   "lines": [
+    "B",
+    "D"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Bedford Park Blvd-Lehman College",
+   "lines": [
+    "4"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Bedford-Nostrand Avs",
+   "lines": [
+    "G"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Bergen St",
+   "lines": [
+    "2",
+    "3",
+    "4"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Bergen St",
+   "lines": [
+    "F",
+    "G"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Beverley Rd",
+   "lines": [
+    "Q"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Beverly Rd",
+   "lines": [
+    "2",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Bleecker St",
+   "lines": [
+    "4",
+    "6",
+    "6X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Borough Hall",
+   "lines": [
+    "2",
+    "3"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Borough Hall",
+   "lines": [
+    "4",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Botanic Garden",
+   "lines": [
+    "Franklin Avenue Shuttle"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Bowery",
+   "lines": [
+    "J",
+    "Z"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Bowling Green",
+   "lines": [
+    "4",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Briarwood",
+   "lines": [
+    "E",
+    "F",
+    "FX"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Brighton Beach",
+   "lines": [
+    "B",
+    "Q"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Broad Channel",
+   "lines": [
+    "A",
+    "Rockaway Park Shuttle"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Broad St",
+   "lines": [
+    "J",
+    "Z"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Broadway",
+   "lines": [
+    "G"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Broadway",
+   "lines": [
+    "N",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Broadway Junction",
+   "lines": [
+    "A",
+    "C"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Broadway Junction",
+   "lines": [
+    "J",
+    "Z"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Broadway Junction",
+   "lines": [
+    "L"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Broadway-Lafayette St",
+   "lines": [
+    "B",
+    "D",
+    "F",
+    "FX",
+    "M"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Bronx Park East",
+   "lines": [
+    "2",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Brook Av",
+   "lines": [
+    "6"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Brooklyn Bridge-City Hall",
+   "lines": [
+    "4",
+    "5",
+    "6",
+    "6X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Buhre Av",
+   "lines": [
+    "6",
+    "6X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Burke Av",
+   "lines": [
+    "2",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Burnside Av",
+   "lines": [
+    "4"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Bushwick Av-Aberdeen St",
+   "lines": [
+    "L"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Canal St",
+   "lines": [
+    "1",
+    "2"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Canal St",
+   "lines": [
+    "4",
+    "6",
+    "6X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Canal St",
+   "lines": [
+    "A",
+    "C",
+    "E"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Canal St",
+   "lines": [
+    "J",
+    "Z"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Canal St",
+   "lines": [
+    "N",
+    "Q"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Canal St",
+   "lines": [
+    "N",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Canarsie-Rockaway Pkwy",
+   "lines": [
+    "L"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Carroll St",
+   "lines": [
+    "F",
+    "G"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Castle Hill Av",
+   "lines": [
+    "6",
+    "6X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Cathedral Pkwy (110 St)",
+   "lines": [
+    "1"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Cathedral Pkwy (110 St)",
+   "lines": [
+    "A",
+    "B",
+    "C"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Central Av",
+   "lines": [
+    "M"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Chambers St",
+   "lines": [
+    "1",
+    "2",
+    "3"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Chambers St",
+   "lines": [
+    "A",
+    "C"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Chambers St",
+   "lines": [
+    "J",
+    "Z"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Chauncey St",
+   "lines": [
+    "J",
+    "Z"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Christopher St-Stonewall",
+   "lines": [
+    "1",
+    "2"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Church Av",
+   "lines": [
+    "2",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Church Av",
+   "lines": [
+    "B",
+    "Q"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Church Av",
+   "lines": [
+    "F",
+    "FX",
+    "G"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "City Hall",
+   "lines": [
+    "N",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Clark St",
+   "lines": [
+    "2",
+    "3"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Classon Av",
+   "lines": [
+    "G"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Cleveland St",
+   "lines": [
+    "J"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Clinton-Washington Avs",
+   "lines": [
+    "A",
+    "C"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Clinton-Washington Avs",
+   "lines": [
+    "G"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Coney Island-Stillwell Av",
+   "lines": [
+    "D",
+    "F",
+    "FX",
+    "N",
+    "Q"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Cortelyou Rd",
+   "lines": [
+    "Q"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Cortlandt St",
+   "lines": [
+    "N",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Court Sq",
+   "lines": [
+    "7",
+    "7X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Court Sq",
+   "lines": [
+    "G"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Court Sq-23 St",
+   "lines": [
+    "E",
+    "F",
+    "FX"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Court St",
+   "lines": [
+    "N",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Crescent St",
+   "lines": [
+    "J",
+    "Z"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Crown Hts-Utica Av",
+   "lines": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Cypress Av",
+   "lines": [
+    "6"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Cypress Hills",
+   "lines": [
+    "J"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "DeKalb Av",
+   "lines": [
+    "L"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "DeKalb Av",
+   "lines": [
+    "B",
+    "D",
+    "N",
+    "Q",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Delancey St-Essex St",
+   "lines": [
+    "F",
+    "FX"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Delancey St-Essex St",
+   "lines": [
+    "J",
+    "M",
+    "Z"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Ditmas Av",
+   "lines": [
+    "F",
+    "FX"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Dyckman St",
+   "lines": [
+    "1"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Dyckman St",
+   "lines": [
+    "A"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "E 143 St-St Mary's St",
+   "lines": [
+    "6"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "E 149 St",
+   "lines": [
+    "6"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "E 180 St",
+   "lines": [
+    "2",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "East 105 St",
+   "lines": [
+    "L"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "East Broadway",
+   "lines": [
+    "F",
+    "FX"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Eastchester-Dyre Av",
+   "lines": [
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Eastern Pkwy-Brooklyn Museum",
+   "lines": [
+    "2",
+    "3",
+    "4"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Elder Av",
+   "lines": [
+    "6"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Elmhurst Av",
+   "lines": [
+    "E",
+    "F",
+    "M",
+    "R"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Euclid Av",
+   "lines": [
+    "A",
+    "C"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Far Rockaway-Mott Av",
+   "lines": [
+    "A"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Flatbush Av-Brooklyn College",
+   "lines": [
+    "2",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Flushing Av",
+   "lines": [
+    "G"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Flushing Av",
+   "lines": [
+    "J",
+    "M"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Flushing-Main St",
+   "lines": [
+    "7",
+    "7X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Fordham Rd",
+   "lines": [
+    "4"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Fordham Rd",
+   "lines": [
+    "B",
+    "D"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Forest Av",
+   "lines": [
+    "M"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Forest Hills-71 Av",
+   "lines": [
+    "E",
+    "F",
+    "FX",
+    "M",
+    "R"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Fort Hamilton Pkwy",
+   "lines": [
+    "D"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Fort Hamilton Pkwy",
+   "lines": [
+    "F",
+    "G"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Fort Hamilton Pkwy",
+   "lines": [
+    "N",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Franklin Av",
+   "lines": [
+    "A",
+    "C"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Franklin Av",
+   "lines": [
+    "Franklin Avenue Shuttle"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Franklin Av-Medgar Evers College",
+   "lines": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Franklin St",
+   "lines": [
+    "1",
+    "2"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Freeman St",
+   "lines": [
+    "2",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Fresh Pond Rd",
+   "lines": [
+    "M"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Fulton St",
+   "lines": [
+    "2",
+    "3"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Fulton St",
+   "lines": [
+    "4",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Fulton St",
+   "lines": [
+    "A",
+    "C"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Fulton St",
+   "lines": [
+    "G"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Fulton St",
+   "lines": [
+    "J",
+    "Z"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Gates Av",
+   "lines": [
+    "J",
+    "Z"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Graham Av",
+   "lines": [
+    "L"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Grand Army Plaza",
+   "lines": [
+    "2",
+    "3",
+    "4"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Grand Av-Newtown",
+   "lines": [
+    "E",
+    "F",
+    "M",
+    "R"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Grand Central-42 St",
+   "lines": [
+    "4",
+    "5",
+    "6",
+    "6X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Grand Central-42 St",
+   "lines": [
+    "7",
+    "7X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Grand Central-42 St",
+   "lines": [
+    "42 St Shuttle"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Grand St",
+   "lines": [
+    "B",
+    "D"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Grand St",
+   "lines": [
+    "L"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Grant Av",
+   "lines": [
+    "A"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Greenpoint Av",
+   "lines": [
+    "G"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Gun Hill Rd",
+   "lines": [
+    "2",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Gun Hill Rd",
+   "lines": [
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Halsey St",
+   "lines": [
+    "J"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Halsey St",
+   "lines": [
+    "L"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Harlem-148 St",
+   "lines": [
+    "3"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Hewes St",
+   "lines": [
+    "J",
+    "M"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "High St",
+   "lines": [
+    "A",
+    "C"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Houston St",
+   "lines": [
+    "1",
+    "2"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Howard Beach-JFK Airport",
+   "lines": [
+    "A"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Hoyt St",
+   "lines": [
+    "2",
+    "3"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Hoyt-Schermerhorn Sts",
+   "lines": [
+    "A",
+    "C",
+    "G"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Hunters Point Av",
+   "lines": [
+    "7",
+    "7X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Hunts Point Av",
+   "lines": [
+    "6",
+    "6X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Intervale Av",
+   "lines": [
+    "2",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Inwood-207 St",
+   "lines": [
+    "A"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Jackson Av",
+   "lines": [
+    "2",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Jackson Hts-Roosevelt Av",
+   "lines": [
+    "E",
+    "F",
+    "FX",
+    "M",
+    "R"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Jamaica Center-York College",
+   "lines": [
+    "E",
+    "J",
+    "Z"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Jamaica-179 St",
+   "lines": [
+    "E",
+    "F",
+    "FX"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Jamaica-Van Wyck",
+   "lines": [
+    "E"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Jay St-MetroTech",
+   "lines": [
+    "A",
+    "C",
+    "F",
+    "FX"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Jay St-MetroTech",
+   "lines": [
+    "N",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Jefferson St",
+   "lines": [
+    "L"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Junction Blvd",
+   "lines": [
+    "7",
+    "7X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Junius St",
+   "lines": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Kew Gardens-Union Tpke",
+   "lines": [
+    "E",
+    "F",
+    "FX"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Kings Hwy",
+   "lines": [
+    "B",
+    "Q"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Kings Hwy",
+   "lines": [
+    "F",
+    "FX"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Kings Hwy",
+   "lines": [
+    "N",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Kingsbridge Rd",
+   "lines": [
+    "4"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Kingsbridge Rd",
+   "lines": [
+    "B",
+    "D"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Kingston Av",
+   "lines": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Kingston-Throop Avs",
+   "lines": [
+    "A",
+    "C"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Knickerbocker Av",
+   "lines": [
+    "M"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Kosciuszko St",
+   "lines": [
+    "J"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Lafayette Av",
+   "lines": [
+    "A",
+    "C"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Lexington Av/53 St",
+   "lines": [
+    "E",
+    "F",
+    "FX"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Lexington Av/59 St",
+   "lines": [
+    "N",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Lexington Av/63 St",
+   "lines": [
+    "F",
+    "M",
+    "N",
+    "Q",
+    "R"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Liberty Av",
+   "lines": [
+    "A",
+    "C"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Livonia Av",
+   "lines": [
+    "L"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Longwood Av",
+   "lines": [
+    "6"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Lorimer St",
+   "lines": [
+    "L"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Lorimer St",
+   "lines": [
+    "J",
+    "M"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Marble Hill-225 St",
+   "lines": [
+    "1"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Marcy Av",
+   "lines": [
+    "J",
+    "M",
+    "Z"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Metropolitan Av",
+   "lines": [
+    "G"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Mets-Willets Point",
+   "lines": [
+    "7",
+    "7X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Middle Village-Metropolitan Av",
+   "lines": [
+    "M"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Middletown Rd",
+   "lines": [
+    "6",
+    "6X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Montrose Av",
+   "lines": [
+    "L"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Morgan Av",
+   "lines": [
+    "L"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Morris Park",
+   "lines": [
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Morrison Av-Soundview",
+   "lines": [
+    "6"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Mosholu Pkwy",
+   "lines": [
+    "4"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Mt Eden Av",
+   "lines": [
+    "4"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Myrtle Av",
+   "lines": [
+    "J",
+    "M",
+    "Z"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Myrtle-Willoughby Avs",
+   "lines": [
+    "G"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Myrtle-Wyckoff Avs",
+   "lines": [
+    "L"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Myrtle-Wyckoff Avs",
+   "lines": [
+    "M"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Nassau Av",
+   "lines": [
+    "G"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Neck Rd",
+   "lines": [
+    "Q"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Neptune Av",
+   "lines": [
+    "F",
+    "FX"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Nereid Av",
+   "lines": [
+    "2",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Nevins St",
+   "lines": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "New Lots Av",
+   "lines": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "New Lots Av",
+   "lines": [
+    "L"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "New Utrecht Av",
+   "lines": [
+    "N",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Newkirk Av-Little Haiti",
+   "lines": [
+    "2",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Newkirk Plaza",
+   "lines": [
+    "B",
+    "Q"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Northern Blvd",
+   "lines": [
+    "E",
+    "F",
+    "M",
+    "R"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Norwood Av",
+   "lines": [
+    "J",
+    "Z"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Norwood-205 St",
+   "lines": [
+    "D"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Nostrand Av",
+   "lines": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Nostrand Av",
+   "lines": [
+    "A",
+    "C"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Ocean Pkwy",
+   "lines": [
+    "Q"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Ozone Park-Lefferts Blvd",
+   "lines": [
+    "A"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Park Pl",
+   "lines": [
+    "Franklin Avenue Shuttle"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Park Place",
+   "lines": [
+    "2",
+    "3"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Parkchester",
+   "lines": [
+    "6",
+    "6X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Parkside Av",
+   "lines": [
+    "Q"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Parsons Blvd",
+   "lines": [
+    "E",
+    "F",
+    "FX"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Pelham Bay Park",
+   "lines": [
+    "6",
+    "6X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Pelham Pkwy",
+   "lines": [
+    "2",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Pelham Pkwy",
+   "lines": [
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Pennsylvania Av",
+   "lines": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "President St-Medgar Evers College",
+   "lines": [
+    "2",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Prince St",
+   "lines": [
+    "N",
+    "Q",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Prospect Av",
+   "lines": [
+    "2",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Prospect Av",
+   "lines": [
+    "D",
+    "N",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Prospect Park",
+   "lines": [
+    "B",
+    "Franklin Avenue Shuttle",
+    "Q"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Queens Plaza",
+   "lines": [
+    "E",
+    "F",
+    "FX",
+    "R"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Queensboro Plaza",
+   "lines": [
+    "7",
+    "7X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Queensboro Plaza",
+   "lines": [
+    "N",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Ralph Av",
+   "lines": [
+    "A",
+    "C"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Rector St",
+   "lines": [
+    "1"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Rector St",
+   "lines": [
+    "N",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Rockaway Av",
+   "lines": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Rockaway Av",
+   "lines": [
+    "A",
+    "C"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Rockaway Blvd",
+   "lines": [
+    "A"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Rockaway Park-Beach 116 St",
+   "lines": [
+    "A",
+    "Rockaway Park Shuttle"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Roosevelt Island",
+   "lines": [
+    "F",
+    "M"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Saratoga Av",
+   "lines": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Seneca Av",
+   "lines": [
+    "M"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Sheepshead Bay",
+   "lines": [
+    "B",
+    "Q"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Shepherd Av",
+   "lines": [
+    "A",
+    "C"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Simpson St",
+   "lines": [
+    "2",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Smith-9 Sts",
+   "lines": [
+    "F",
+    "G"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "South Ferry",
+   "lines": [
+    "1"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Spring St",
+   "lines": [
+    "4",
+    "6",
+    "6X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Spring St",
+   "lines": [
+    "A",
+    "C",
+    "E"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "St Lawrence Av",
+   "lines": [
+    "6"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Steinway St",
+   "lines": [
+    "E",
+    "F",
+    "M",
+    "R"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Sterling St",
+   "lines": [
+    "2",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Sutphin Blvd",
+   "lines": [
+    "E",
+    "F",
+    "FX"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Sutphin Blvd-Archer Av-JFK Airport",
+   "lines": [
+    "E",
+    "J",
+    "Z"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Sutter Av",
+   "lines": [
+    "L"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Sutter Av-Rutland Rd",
+   "lines": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Times Sq-42 St",
+   "lines": [
+    "1",
+    "2",
+    "3"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Times Sq-42 St",
+   "lines": [
+    "7",
+    "7X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Times Sq-42 St",
+   "lines": [
+    "42 St Shuttle"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Times Sq-42 St",
+   "lines": [
+    "N",
+    "Q",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Tremont Av",
+   "lines": [
+    "B",
+    "D"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Union St",
+   "lines": [
+    "D",
+    "N",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Utica Av",
+   "lines": [
+    "A",
+    "C"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Van Cortlandt Park-242 St",
+   "lines": [
+    "1"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Van Siclen Av",
+   "lines": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Van Siclen Av",
+   "lines": [
+    "A",
+    "C"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Van Siclen Av",
+   "lines": [
+    "J",
+    "Z"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Vernon Blvd-Jackson Av",
+   "lines": [
+    "7",
+    "7X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "W 4 St-Wash Sq",
+   "lines": [
+    "A",
+    "C",
+    "E"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "W 4 St-Wash Sq",
+   "lines": [
+    "B",
+    "D",
+    "F",
+    "FX",
+    "M"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "W 8 St-NY Aquarium",
+   "lines": [
+    "F",
+    "FX",
+    "Q"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Wakefield-241 St",
+   "lines": [
+    "2"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Wall St",
+   "lines": [
+    "2",
+    "3"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Wall St",
+   "lines": [
+    "4",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "West Farms Sq-E Tremont Av",
+   "lines": [
+    "2",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Westchester Sq-E Tremont Av",
+   "lines": [
+    "6",
+    "6X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Whitehall St-South Ferry",
+   "lines": [
+    "N",
+    "R",
+    "W"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Whitlock Av",
+   "lines": [
+    "6"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Wilson Av",
+   "lines": [
+    "L"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Winthrop St",
+   "lines": [
+    "2",
+    "5"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Woodhaven Blvd",
+   "lines": [
+    "E",
+    "F",
+    "M",
+    "R"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Woodhaven Blvd",
+   "lines": [
+    "J",
+    "Z"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Woodlawn",
+   "lines": [
+    "4"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "World Trade Center",
+   "lines": [
+    "E"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "WTC Cortlandt",
+   "lines": [
+    "1"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "York St",
+   "lines": [
+    "F",
+    "FX"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  },
+  {
+   "name": "Zerega Av",
+   "lines": [
+    "6",
+    "6X"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mta",
+   "exit_source": ""
+  }
+ ],
+ "stats": {
+  "stations": 475,
+  "stations_with_exits": 0,
+  "exits": 0,
+  "lines": 28
+ },
+ "provenance": {
+  "station_source": "gtfs:mta",
+  "exit_source": "",
+  "osm_exits_matched": 0,
+  "official_stations": 472
+ }
+}

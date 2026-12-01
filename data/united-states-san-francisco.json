@@ -1,0 +1,624 @@
+{
+ "country": "United States",
+ "city": "San Francisco",
+ "scope": "gtfs",
+ "feed": {
+  "type": "gtfs",
+  "url": "https://www.bart.gov/dev/schedules/google_transit.zip",
+  "retrieved": "2026-12-01"
+ },
+ "gate_note": "gtfs ok, 50 vs 50",
+ "official_stations": 50,
+ "stations": [
+  {
+   "name": "12th Street / Oakland City Center",
+   "lines": [
+    "Orange",
+    "Red",
+    "Yellow"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "B1",
+    "B2",
+    "B3",
+    "B4"
+   ],
+   "station_source": "gtfs:bart",
+   "exit_source": "gtfs:bart"
+  },
+  {
+   "name": "16th Street / Mission",
+   "lines": [
+    "Blue",
+    "Green",
+    "Red",
+    "Yellow"
+   ],
+   "exits": [
+    "A",
+    "B"
+   ],
+   "station_source": "gtfs:bart",
+   "exit_source": "gtfs:bart"
+  },
+  {
+   "name": "19th Street Oakland",
+   "lines": [
+    "Orange",
+    "Red",
+    "Yellow"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "B3",
+    "B4"
+   ],
+   "station_source": "gtfs:bart",
+   "exit_source": "gtfs:bart"
+  },
+  {
+   "name": "24th Street / Mission",
+   "lines": [
+    "Blue",
+    "Green",
+    "Red",
+    "Yellow"
+   ],
+   "exits": [
+    "A",
+    "B"
+   ],
+   "station_source": "gtfs:bart",
+   "exit_source": "gtfs:bart"
+  },
+  {
+   "name": "Antioch",
+   "lines": [
+    "Yellow"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "Ashby",
+   "lines": [
+    "Orange",
+    "Red"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "Balboa Park",
+   "lines": [
+    "Blue",
+    "Green",
+    "Red",
+    "Yellow"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "B3",
+    "B4"
+   ],
+   "station_source": "gtfs:bart",
+   "exit_source": "gtfs:bart"
+  },
+  {
+   "name": "Bay Fair",
+   "lines": [
+    "Blue",
+    "Green",
+    "Orange"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "Berryessa / North San Jose",
+   "lines": [
+    "Green",
+    "Orange"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "Castro Valley",
+   "lines": [
+    "Blue"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "Civic Center / UN Plaza",
+   "lines": [
+    "Blue",
+    "Green",
+    "Red",
+    "Yellow"
+   ],
+   "exits": [
+    "A2",
+    "A3",
+    "A4",
+    "B2",
+    "B3",
+    "B4"
+   ],
+   "station_source": "gtfs:bart",
+   "exit_source": "gtfs:bart"
+  },
+  {
+   "name": "Coliseum",
+   "lines": [
+    "Blue",
+    "Green",
+    "Grey",
+    "Orange"
+   ],
+   "exits": [
+    "OAK",
+    "SAN"
+   ],
+   "station_source": "gtfs:bart",
+   "exit_source": "gtfs:bart"
+  },
+  {
+   "name": "Colma",
+   "lines": [
+    "Red",
+    "Yellow"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "Concord",
+   "lines": [
+    "Yellow"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "Daly City",
+   "lines": [
+    "Blue",
+    "Green",
+    "Red",
+    "Yellow"
+   ],
+   "exits": [
+    "A",
+    "B"
+   ],
+   "station_source": "gtfs:bart",
+   "exit_source": "gtfs:bart"
+  },
+  {
+   "name": "Downtown Berkeley",
+   "lines": [
+    "Orange",
+    "Red"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "B1",
+    "B3",
+    "B4"
+   ],
+   "station_source": "gtfs:bart",
+   "exit_source": "gtfs:bart"
+  },
+  {
+   "name": "Dublin / Pleasanton",
+   "lines": [
+    "Blue"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "El Cerrito Del Norte",
+   "lines": [
+    "Orange",
+    "Red"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "El Cerrito Plaza",
+   "lines": [
+    "Orange",
+    "Red"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "Embarcadero",
+   "lines": [
+    "Blue",
+    "Green",
+    "Red",
+    "Yellow"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "A3",
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "station_source": "gtfs:bart",
+   "exit_source": "gtfs:bart"
+  },
+  {
+   "name": "Fremont",
+   "lines": [
+    "Green",
+    "Orange"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "Fruitvale",
+   "lines": [
+    "Blue",
+    "Green",
+    "Orange"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "Glen Park",
+   "lines": [
+    "Blue",
+    "Green",
+    "Red",
+    "Yellow"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "Hayward",
+   "lines": [
+    "Green",
+    "Orange"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "Lafayette",
+   "lines": [
+    "Yellow"
+   ],
+   "exits": [
+    "A",
+    "B"
+   ],
+   "station_source": "gtfs:bart",
+   "exit_source": "gtfs:bart"
+  },
+  {
+   "name": "Lake Merritt",
+   "lines": [
+    "Blue",
+    "Green",
+    "Orange"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "B1",
+    "B2"
+   ],
+   "station_source": "gtfs:bart",
+   "exit_source": "gtfs:bart"
+  },
+  {
+   "name": "MacArthur",
+   "lines": [
+    "Orange",
+    "Red",
+    "Yellow"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "Millbrae",
+   "lines": [
+    "Red",
+    "Yellow"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "Milpitas",
+   "lines": [
+    "Green",
+    "Orange"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "Montgomery Street",
+   "lines": [
+    "Blue",
+    "Green",
+    "Red",
+    "Yellow"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "station_source": "gtfs:bart",
+   "exit_source": "gtfs:bart"
+  },
+  {
+   "name": "North Berkeley",
+   "lines": [
+    "Orange",
+    "Red"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "North Concord / Martinez",
+   "lines": [
+    "Yellow"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "Oakland International Airport",
+   "lines": [
+    "Grey"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "Orinda",
+   "lines": [
+    "Yellow"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "Pittsburg / Bay Point",
+   "lines": [
+    "Yellow"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "Pittsburg Center",
+   "lines": [
+    "Yellow"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "Pleasant Hill / Contra Costa Centre",
+   "lines": [
+    "Yellow"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "Powell Street",
+   "lines": [
+    "Blue",
+    "Green",
+    "Red",
+    "Yellow"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "B1",
+    "B2",
+    "B3",
+    "B4"
+   ],
+   "station_source": "gtfs:bart",
+   "exit_source": "gtfs:bart"
+  },
+  {
+   "name": "Richmond",
+   "lines": [
+    "Orange",
+    "Red"
+   ],
+   "exits": [
+    "A",
+    "B"
+   ],
+   "station_source": "gtfs:bart",
+   "exit_source": "gtfs:bart"
+  },
+  {
+   "name": "Rockridge",
+   "lines": [
+    "Yellow"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "San Bruno",
+   "lines": [
+    "Red",
+    "Yellow"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "San Francisco International Airport",
+   "lines": [
+    "Red",
+    "Yellow"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "San Leandro",
+   "lines": [
+    "Blue",
+    "Green",
+    "Orange"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "South Hayward",
+   "lines": [
+    "Green",
+    "Orange"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "South San Francisco",
+   "lines": [
+    "Red",
+    "Yellow"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "Union City",
+   "lines": [
+    "Green",
+    "Orange"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "Walnut Creek",
+   "lines": [
+    "Yellow"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "Warm Springs / South Fremont",
+   "lines": [
+    "Green",
+    "Orange"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "West Dublin / Pleasanton",
+   "lines": [
+    "Blue"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  },
+  {
+   "name": "West Oakland",
+   "lines": [
+    "Blue",
+    "Green",
+    "Red",
+    "Yellow"
+   ],
+   "exits": [],
+   "station_source": "gtfs:bart",
+   "exit_source": ""
+  }
+ ],
+ "stats": {
+  "stations": 50,
+  "stations_with_exits": 15,
+  "exits": 68,
+  "lines": 6
+ },
+ "provenance": {
+  "station_source": "gtfs:bart",
+  "exit_source": "gtfs:bart",
+  "osm_exits_matched": 0,
+  "official_stations": 50
+ }
+}

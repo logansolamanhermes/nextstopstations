@@ -23,9 +23,7 @@
    "lines": [
     "Line 1"
    ],
-   "exits": [
-    "2"
-   ]
+   "exits": []
   },
   {
    "name": "Civic Center",
@@ -208,6 +206,7 @@
     "Line 1"
    ],
    "exits": [
+    "2",
     "3"
    ]
   },
@@ -760,7 +759,7 @@
  ],
  "stats": {
   "stations": 89,
-  "stations_with_exits": 35,
+  "stations_with_exits": 34,
   "exits": 88,
   "exits_known": true,
   "lines": 4,

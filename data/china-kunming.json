@@ -881,6 +881,7 @@
   "stations": 104,
   "stations_with_exits": 50,
   "exits": 83,
+  "exits_known": true,
   "lines": 6,
   "routes": 14,
   "stations_with_line": 104

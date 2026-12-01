@@ -1,0 +1,154 @@
+{
+ "country": "United States",
+ "city": "Baltimore",
+ "scope": "gtfs",
+ "feed": {
+  "type": "gtfs",
+  "url": "https://feeds.mta.maryland.gov/gtfs/metro",
+  "retrieved": "2026-12-01"
+ },
+ "gate_note": "gtfs ok, 14 vs 14",
+ "official_stations": 14,
+ "stations": [
+  {
+   "name": "CHARLES CENTER METRO",
+   "lines": [
+    "METRO SUBWAYLINK"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mdot",
+   "exit_source": ""
+  },
+  {
+   "name": "JOHNS HOPKINS METRO",
+   "lines": [
+    "METRO SUBWAYLINK"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mdot",
+   "exit_source": ""
+  },
+  {
+   "name": "LEXINGTON MARKET METRO",
+   "lines": [
+    "METRO SUBWAYLINK"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mdot",
+   "exit_source": ""
+  },
+  {
+   "name": "MILFORD MILL METRO",
+   "lines": [
+    "METRO SUBWAYLINK"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mdot",
+   "exit_source": ""
+  },
+  {
+   "name": "MONDAWMIN METRO",
+   "lines": [
+    "METRO SUBWAYLINK"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mdot",
+   "exit_source": ""
+  },
+  {
+   "name": "OLD COURT METRO",
+   "lines": [
+    "METRO SUBWAYLINK"
+   ],
+   "exits": [
+    "OLD"
+   ],
+   "station_source": "gtfs:mdot",
+   "exit_source": "gtfs:mdot"
+  },
+  {
+   "name": "OWINGS MILLS METRO",
+   "lines": [
+    "METRO SUBWAYLINK"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mdot",
+   "exit_source": ""
+  },
+  {
+   "name": "PENN NORTH METRO",
+   "lines": [
+    "METRO SUBWAYLINK"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mdot",
+   "exit_source": ""
+  },
+  {
+   "name": "REISTERSTOWN PLAZA METRO",
+   "lines": [
+    "METRO SUBWAYLINK"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mdot",
+   "exit_source": ""
+  },
+  {
+   "name": "ROGERS AVE METRO",
+   "lines": [
+    "METRO SUBWAYLINK"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mdot",
+   "exit_source": ""
+  },
+  {
+   "name": "SHOT TOWER METRO",
+   "lines": [
+    "METRO SUBWAYLINK"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mdot",
+   "exit_source": ""
+  },
+  {
+   "name": "STATE CENTER METRO",
+   "lines": [
+    "METRO SUBWAYLINK"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mdot",
+   "exit_source": ""
+  },
+  {
+   "name": "UPTON METRO",
+   "lines": [
+    "METRO SUBWAYLINK"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mdot",
+   "exit_source": ""
+  },
+  {
+   "name": "WEST COLD SPRING METRO",
+   "lines": [
+    "METRO SUBWAYLINK"
+   ],
+   "exits": [],
+   "station_source": "gtfs:mdot",
+   "exit_source": ""
+  }
+ ],
+ "stats": {
+  "stations": 14,
+  "stations_with_exits": 1,
+  "exits": 1,
+  "lines": 1
+ },
+ "provenance": {
+  "station_source": "gtfs:mdot",
+  "exit_source": "gtfs:mdot",
+  "osm_exits_matched": 0,
+  "official_stations": 14
+ }
+}

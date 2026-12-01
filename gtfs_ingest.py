@@ -252,10 +252,12 @@ def parse_feed(zip_path, city, country, feed_url):
     }
 
 
-def ingest(city, country, url, name=None):
+def ingest(city, country, url, name=None, operator=None):
     name = name or re.sub(r"[^a-z0-9]+", "-", city.lower())
     path = fetch(url, name)
-    return parse_feed(path, city, country, url)
+    rec = parse_feed(path, city, country, url)
+    rec["operator"] = operator or (name or "")
+    return rec
 
 
 if __name__ == "__main__":

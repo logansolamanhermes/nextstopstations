@@ -1,0 +1,391 @@
+{
+ "country": "United States",
+ "city": "Atlanta",
+ "scope": "gtfs",
+ "feed": {
+  "type": "gtfs",
+  "url": "https://itsmarta.com/google_transit_feed/google_transit.zip",
+  "retrieved": "2026-12-01"
+ },
+ "gate_note": "gtfs ok, 38 vs 38",
+ "official_stations": 38,
+ "stations": [
+  {
+   "name": "AIRPORT",
+   "lines": [
+    "GOLD",
+    "RED"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "ARTS CENTER",
+   "lines": [
+    "GOLD",
+    "RED"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "ASHBY",
+   "lines": [
+    "BLUE",
+    "GREEN"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "AVONDALE",
+   "lines": [
+    "BLUE"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "BANKHEAD",
+   "lines": [
+    "GREEN"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "BROOKHAVEN-OGLETHORPE",
+   "lines": [
+    "GOLD"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "BUCKHEAD",
+   "lines": [
+    "RED"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "CHAMBLEE",
+   "lines": [
+    "GOLD"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "CIVIC CENTER",
+   "lines": [
+    "GOLD",
+    "RED"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "COLLEGE PARK",
+   "lines": [
+    "GOLD",
+    "RED"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "DECATUR",
+   "lines": [
+    "BLUE"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "DORAVILLE",
+   "lines": [
+    "GOLD"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "DUNWOODY",
+   "lines": [
+    "RED"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "EAST LAKE",
+   "lines": [
+    "BLUE"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "EAST POINT",
+   "lines": [
+    "GOLD",
+    "RED"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "EDGEWOOD-CANDLER PARK",
+   "lines": [
+    "BLUE",
+    "GREEN"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "FIVE POINTS",
+   "lines": [
+    "BLUE",
+    "GOLD",
+    "GREEN",
+    "RED"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "GARNETT",
+   "lines": [
+    "GOLD",
+    "RED"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "GEORGIA STATE",
+   "lines": [
+    "BLUE",
+    "GREEN"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "HAMILTON E HOLMES",
+   "lines": [
+    "BLUE"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "INDIAN CREEK",
+   "lines": [
+    "BLUE"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "INMAN PARK-REYNOLDSTOWN",
+   "lines": [
+    "BLUE",
+    "GREEN"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "KENSINGTON",
+   "lines": [
+    "BLUE"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "KING MEMORIAL",
+   "lines": [
+    "BLUE",
+    "GREEN"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "LAKEWOOD-FT MCPHERSON",
+   "lines": [
+    "GOLD",
+    "RED"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "LENOX",
+   "lines": [
+    "GOLD"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "LINDBERGH CENTER",
+   "lines": [
+    "GOLD",
+    "RED"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "MEDICAL CENTER",
+   "lines": [
+    "RED"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "MIDTOWN",
+   "lines": [
+    "GOLD",
+    "RED"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "NORTH AVE",
+   "lines": [
+    "GOLD",
+    "RED"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "NORTH SPRINGS",
+   "lines": [
+    "RED"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "OAKLAND CITY",
+   "lines": [
+    "GOLD",
+    "RED"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "PEACHTREE CENTER",
+   "lines": [
+    "GOLD",
+    "RED"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "SANDY SPRINGS",
+   "lines": [
+    "RED"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "SEC DISTRICT",
+   "lines": [
+    "BLUE",
+    "GREEN"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "VINE CITY",
+   "lines": [
+    "BLUE",
+    "GREEN"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "WEST END",
+   "lines": [
+    "GOLD",
+    "RED"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  },
+  {
+   "name": "WEST LAKE",
+   "lines": [
+    "BLUE"
+   ],
+   "exits": [],
+   "station_source": "gtfs:marta",
+   "exit_source": ""
+  }
+ ],
+ "stats": {
+  "stations": 38,
+  "stations_with_exits": 0,
+  "exits": 0,
+  "lines": 4
+ },
+ "provenance": {
+  "station_source": "gtfs:marta",
+  "exit_source": "",
+  "osm_exits_matched": 0,
+  "official_stations": 38
+ }
+}

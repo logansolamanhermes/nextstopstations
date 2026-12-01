@@ -1,8 +1,0 @@
-named route-stop nodes: 240
-  Central: True
-  Admiralty: True
-  Mong Kok: True
-  Causeway Bay: True
-  Tsuen Wan: True
-  Chegongmiao: False
-sample: ['Admiralty', 'Airport', 'AsiaWorld-Expo', 'Austin', 'Causeway Bay', 'Central', 'Chai Wan', 'Che Kung Temple', 'Cheung Sha Wan', 'Choi Hung', 'City One', 'Diamond Hill', 'Disneyland Resort', 'East Tsim Sha Tsui', 'Exhibition Centre', 'Fanling', 'Fo Tan', 'Fortress Hill', 'HKU', 'Hang Hau']

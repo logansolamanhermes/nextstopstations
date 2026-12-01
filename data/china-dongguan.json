@@ -196,27 +196,6 @@
    ]
   },
   {
-   "name": "Huangjiang",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Huangniupu",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Humen Railway Station",
-   "lines": [
-    "Line 2"
-   ],
-   "exits": []
-  },
-  {
    "name": "Jinju",
    "lines": [
     "Line 1"
@@ -280,13 +259,6 @@
     "C1",
     "D"
    ]
-  },
-  {
-   "name": "Meitang",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
   },
   {
    "name": "Niushan",
@@ -421,12 +393,12 @@
   }
  ],
  "stats": {
-  "stations": 39,
+  "stations": 35,
   "stations_with_exits": 34,
   "exits": 107,
   "exits_known": true,
   "lines": 2,
   "routes": 4,
-  "stations_with_line": 39
+  "stations_with_line": 35
  }
 }

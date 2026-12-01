@@ -1,8 +1,8 @@
 {
  "country": "China",
  "city": "Xiamen",
- "scope": "bbox",
- "area_id": null,
+ "scope": "area",
+ "area_id": 3603242930,
  "stations": [
   {
    "name": "Andou",
@@ -319,34 +319,6 @@
    "exits": []
   },
   {
-   "name": "Jiaojiang Road",
-   "lines": [
-    "Line 6"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Jiaomei Center",
-   "lines": [
-    "Line 6"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Jiaomei East",
-   "lines": [
-    "Line 6"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Jiaomei West",
-   "lines": [
-    "Line 6"
-   ],
-   "exits": []
-  },
-  {
    "name": "Jimei Boulevard",
    "lines": [
     "Line 1"
@@ -508,13 +480,6 @@
    "name": "Wengjiao Road",
    "lines": [
     "Line 2"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Wenpu Road",
-   "lines": [
-    "Line 6"
    ],
    "exits": []
   },
@@ -681,11 +646,12 @@
   }
  ],
  "stats": {
-  "stations": 92,
+  "stations": 87,
   "stations_with_exits": 8,
   "exits": 13,
+  "exits_known": true,
   "lines": 5,
   "routes": 11,
-  "stations_with_line": 92
+  "stations_with_line": 87
  }
 }

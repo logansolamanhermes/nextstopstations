@@ -67,7 +67,8 @@
   {
    "name": "Binhai CBD",
    "lines": [
-    "Intercity Binhai Express (Local Train)"
+    "Intercity Binhai Express (Local Train)",
+    "Line 6"
    ],
    "exits": []
   },
@@ -889,21 +890,15 @@
     "C",
     "D1"
    ]
-  },
-  {
-   "name": "滨海中央商务区",
-   "lines": [
-    "Line 6"
-   ],
-   "exits": []
   }
  ],
  "stats": {
-  "stations": 106,
+  "stations": 105,
   "stations_with_exits": 31,
   "exits": 96,
+  "exits_known": true,
   "lines": 8,
   "routes": 18,
-  "stations_with_line": 106
+  "stations_with_line": 105
  }
 }

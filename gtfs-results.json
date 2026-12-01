@@ -1,0 +1,540 @@
+{
+ "San Francisco": {
+  "city": "San Francisco",
+  "operator": "bart",
+  "url": "https://www.bart.gov/dev/schedules/google_transit.zip",
+  "at": "2026-12-01T14:29:19Z",
+  "status": "accepted",
+  "gate": {
+   "stops": 291,
+   "routes": 14,
+   "metro_routes": 12,
+   "location_types": {
+    "0": 109,
+    "1": 50,
+    "2": 132
+   },
+   "route_types": {
+    "1": 12,
+    "3": 2
+   },
+   "stations": 50,
+   "entrances": 132,
+   "entrances_resolved": 132,
+   "exits_usable": true
+  },
+  "extracted": 50,
+  "official": 50,
+  "stats": {
+   "stations": 50,
+   "stations_with_exits": 15,
+   "exits": 68,
+   "lines": 6
+  },
+  "provenance": {
+   "station_source": "gtfs:bart",
+   "exit_source": "gtfs:bart",
+   "osm_exits_matched": 0,
+   "official_stations": 50
+  },
+  "seconds": 0
+ },
+ "New York": {
+  "city": "New York",
+  "operator": "mta",
+  "url": "https://web.mta.info/developers/data/nyct/subway/google_transit.zip",
+  "at": "2026-12-01T14:29:20Z",
+  "status": "accepted",
+  "gate": {
+   "stops": 1488,
+   "routes": 29,
+   "metro_routes": 28,
+   "location_types": {
+    "0": 992,
+    "1": 496
+   },
+   "route_types": {
+    "1": 28,
+    "2": 1
+   },
+   "stations": 496,
+   "entrances": 0,
+   "entrances_resolved": 0,
+   "exits_usable": false
+  },
+  "extracted": 475,
+  "official": 472,
+  "stats": {
+   "stations": 475,
+   "stations_with_exits": 0,
+   "exits": 0,
+   "lines": 28
+  },
+  "provenance": {
+   "station_source": "gtfs:mta",
+   "exit_source": "",
+   "osm_exits_matched": 0,
+   "official_stations": 472
+  },
+  "seconds": 3
+ },
+ "Chicago": {
+  "city": "Chicago",
+  "operator": "cta",
+  "url": "https://www.transitchicago.com/downloads/sch_data/google_transit.zip",
+  "at": "2026-12-01T14:29:22Z",
+  "status": "accepted",
+  "gate": {
+   "stops": 11107,
+   "routes": 132,
+   "metro_routes": 8,
+   "location_types": {
+    "0": 10937,
+    "1": 143,
+    "2": 27
+   },
+   "route_types": {
+    "1": 8,
+    "3": 124
+   },
+   "stations": 143,
+   "entrances": 27,
+   "entrances_resolved": 27,
+   "exits_usable": true
+  },
+  "extracted": 143,
+  "official": 146,
+  "stats": {
+   "stations": 143,
+   "stations_with_exits": 1,
+   "exits": 1,
+   "lines": 8
+  },
+  "provenance": {
+   "station_source": "gtfs:cta",
+   "exit_source": "gtfs:cta",
+   "osm_exits_matched": 0,
+   "official_stations": 146
+  },
+  "seconds": 18
+ },
+ "Boston": {
+  "city": "Boston",
+  "operator": "mbta",
+  "url": "https://cdn.mbta.com/MBTA_GTFS.zip",
+  "at": "2026-12-01T14:29:40Z",
+  "status": "rejected",
+  "gate": {
+   "stops": 10332,
+   "routes": 402,
+   "metro_routes": 3,
+   "location_types": {
+    "0": 7756,
+    "1": 275,
+    "2": 344,
+    "3": 1957
+   },
+   "route_types": {
+    "0": 5,
+    "1": 3,
+    "2": 14,
+    "3": 371,
+    "4": 9
+   },
+   "stations": 275,
+   "entrances": 344,
+   "entrances_resolved": 344,
+   "exits_usable": true
+  },
+  "reason": "G5 124 stations vs official 153 (allowed 145-161)",
+  "extracted": 124,
+  "official": 153
+ },
+ "Philadelphia": {
+  "city": "Philadelphia",
+  "operator": "septa",
+  "url": "https://github.com/septadev/GTFS/releases/latest/download/gtfs_public.zip",
+  "at": "2026-12-01T14:29:54Z",
+  "status": "rejected",
+  "reason": "G1 missing stops.txt"
+ },
+ "Washington DC": {
+  "city": "Washington DC",
+  "operator": "wmata",
+  "url": "https://github.com/wmata/developer-portal/raw/main/gtfs/rail.zip",
+  "at": "2026-12-01T14:29:54Z",
+  "status": "fetch-failed",
+  "reason": "HTTPError"
+ },
+ "Atlanta": {
+  "city": "Atlanta",
+  "operator": "marta",
+  "url": "https://itsmarta.com/google_transit_feed/google_transit.zip",
+  "at": "2026-12-01T14:29:54Z",
+  "status": "accepted",
+  "gate": {
+   "stops": 7055,
+   "routes": 86,
+   "metro_routes": 4,
+   "location_types": {
+    "0": 7011,
+    "1": 44
+   },
+   "route_types": {
+    "0": 1,
+    "1": 4,
+    "3": 81
+   },
+   "stations": 44,
+   "entrances": 0,
+   "entrances_resolved": 0,
+   "exits_usable": false
+  },
+  "extracted": 38,
+  "official": 38,
+  "stats": {
+   "stations": 38,
+   "stations_with_exits": 0,
+   "exits": 0,
+   "lines": 4
+  },
+  "provenance": {
+   "station_source": "gtfs:marta",
+   "exit_source": "",
+   "osm_exits_matched": 0,
+   "official_stations": 38
+  },
+  "seconds": 11
+ },
+ "Los Angeles": {
+  "city": "Los Angeles",
+  "operator": "lametro",
+  "url": "https://gitlab.com/LACMTA/gtfs_bus/raw/master/gtfs_bus.zip",
+  "at": "2026-12-01T14:30:06Z",
+  "status": "rejected",
+  "reason": "G2 no route_type=1 metro routes (feed has {'3': 114})"
+ },
+ "Miami": {
+  "city": "Miami",
+  "operator": "miamidade",
+  "url": "https://www.miamidade.gov/transit/googletransit/current/google_transit.zip",
+  "at": "2026-12-01T14:30:06Z",
+  "status": "rejected",
+  "reason": "G2 no route_type=1 metro routes (feed has {'3': 123, '2': 1, '0': 3})"
+ },
+ "Baltimore": {
+  "city": "Baltimore",
+  "operator": "mdot",
+  "url": "https://feeds.mta.maryland.gov/gtfs/metro",
+  "at": "2026-12-01T14:30:06Z",
+  "status": "accepted",
+  "gate": {
+   "stops": 239,
+   "routes": 1,
+   "metro_routes": 1,
+   "location_types": {
+    "0": 26,
+    "1": 14,
+    "2": 38,
+    "3": 161
+   },
+   "route_types": {
+    "1": 1
+   },
+   "stations": 14,
+   "entrances": 38,
+   "entrances_resolved": 38,
+   "exits_usable": true
+  },
+  "extracted": 14,
+  "official": 14,
+  "stats": {
+   "stations": 14,
+   "stations_with_exits": 1,
+   "exits": 1,
+   "lines": 1
+  },
+  "provenance": {
+   "station_source": "gtfs:mdot",
+   "exit_source": "gtfs:mdot",
+   "osm_exits_matched": 0,
+   "official_stations": 14
+  },
+  "seconds": 0
+ },
+ "Cleveland": {
+  "city": "Cleveland",
+  "operator": "rta",
+  "url": "https://www.riderta.com/sites/default/files/gtfs/latest/google_transit.zip",
+  "at": "2026-12-01T14:30:06Z",
+  "status": "accepted",
+  "gate": {
+   "stops": 5552,
+   "routes": 48,
+   "metro_routes": 1,
+   "location_types": {
+    "0": 5517,
+    "1": 35
+   },
+   "route_types": {
+    "0": 3,
+    "1": 1,
+    "3": 44
+   },
+   "stations": 35,
+   "entrances": 0,
+   "entrances_resolved": 0,
+   "exits_usable": false
+  },
+  "extracted": 18,
+  "official": 18,
+  "stats": {
+   "stations": 18,
+   "stations_with_exits": 0,
+   "exits": 0,
+   "lines": 4
+  },
+  "provenance": {
+   "station_source": "gtfs:rta",
+   "exit_source": "",
+   "osm_exits_matched": 0,
+   "official_stations": 18
+  },
+  "seconds": 7
+ },
+ "Pittsburgh": {
+  "city": "Pittsburgh",
+  "operator": "prt",
+  "url": "https://www.rideprt.org/PatPortletWar/GTFS",
+  "at": "2026-12-01T14:30:12Z",
+  "status": "fetch-failed",
+  "reason": "HTTPError"
+ },
+ "Toronto": {
+  "city": "Toronto",
+  "operator": "ttc",
+  "url": "https://open.toronto.ca/dataset/ttc-gtfs/ttc-gtfs.zip",
+  "at": "2026-12-01T14:30:13Z",
+  "status": "rejected",
+  "reason": "G1 unreadable zip (BadZipFile)"
+ },
+ "Vancouver": {
+  "city": "Vancouver",
+  "operator": "translink",
+  "url": "https://www.translink.ca/-/media/translink/files/travelling/transit-compass/gtfs/gtfs.zip",
+  "at": "2026-12-01T14:30:13Z",
+  "status": "rejected",
+  "reason": "G1 unreadable zip (BadZipFile)"
+ },
+ "Madrid": {
+  "city": "Madrid",
+  "operator": "crtm",
+  "url": "https://crtm.maps.arcgis.com/sharing/rest/content/items/a9cf8f6b1c6b4e2d9f0a5c3f1e8b7d6a/data",
+  "at": "2026-12-01T14:30:13Z",
+  "status": "fetch-failed",
+  "reason": "HTTPError"
+ },
+ "Barcelona": {
+  "city": "Barcelona",
+  "operator": "tmb",
+  "url": "https://www.tmb.cat/documents/20182/199156/GTFS_TMB.zip",
+  "at": "2026-12-01T14:30:13Z",
+  "status": "fetch-failed",
+  "reason": "HTTPError"
+ },
+ "Paris": {
+  "city": "Paris",
+  "operator": "idfm",
+  "url": "https://eu.ftp.opendatasoft.com/stif/gtfs/IDFM-gtfs.zip",
+  "at": "2026-12-01T14:30:13Z",
+  "status": "fetch-failed",
+  "reason": "HTTPError"
+ },
+ "Berlin": {
+  "city": "Berlin",
+  "operator": "vbb",
+  "url": "https://www.vbb.de/media/download/2029",
+  "at": "2026-12-01T14:30:13Z",
+  "status": "fetch-failed",
+  "reason": "HTTPError"
+ },
+ "Munich": {
+  "city": "Munich",
+  "operator": "mvv",
+  "url": "https://www.mvv-muenchen.de/fileadmin/mediapool/fahrplaene/mvv_entpackt/gtfs.zip",
+  "at": "2026-12-01T14:30:14Z",
+  "status": "fetch-failed",
+  "reason": "HTTPError"
+ },
+ "Stockholm": {
+  "city": "Stockholm",
+  "operator": "sl",
+  "url": "https://opendata.samtrafiken.se/gtfs/sl/sl.zip",
+  "at": "2026-12-01T14:30:14Z",
+  "status": "fetch-failed",
+  "reason": "HTTPError"
+ },
+ "Oslo": {
+  "city": "Oslo",
+  "operator": "ruter",
+  "url": "https://storage.googleapis.com/marduk-production/outbound/gtfs/rb_norway-aggregated-gtfs.zip",
+  "at": "2026-12-01T14:30:15Z",
+  "status": "rejected",
+  "reason": "G0 feed too large (3421 MB uncompressed)"
+ },
+ "Helsinki": {
+  "city": "Helsinki",
+  "operator": "hsl",
+  "url": "https://infopalvelut.storage.hsldev.com/gtfs/hsl.zip",
+  "at": "2026-12-01T14:30:15Z",
+  "status": "rejected",
+  "reason": "G0 feed too large (1364 MB uncompressed)"
+ },
+ "Copenhagen": {
+  "city": "Copenhagen",
+  "operator": "rejseplanen",
+  "url": "https://www.rejseplanen.dk/api/GTFS.zip",
+  "at": "2026-12-01T14:30:15Z",
+  "status": "fetch-failed",
+  "reason": "HTTPError"
+ },
+ "Warsaw": {
+  "city": "Warsaw",
+  "operator": "ztm",
+  "url": "https://mkuran.pl/gtfs/warsaw.zip",
+  "at": "2026-12-01T14:30:15Z",
+  "status": "rejected",
+  "reason": "G0 feed too large (625 MB uncompressed)"
+ },
+ "Prague": {
+  "city": "Prague",
+  "operator": "pid",
+  "url": "https://data.pid.cz/PID_GTFS.zip",
+  "at": "2026-12-01T14:30:17Z",
+  "status": "rejected",
+  "gate": {
+   "stops": 20005,
+   "routes": 865,
+   "metro_routes": 3,
+   "location_types": {
+    "0": 18529,
+    "1": 260,
+    "2": 338,
+    "3": 629,
+    "4": 249
+   },
+   "route_types": {
+    "0": 37,
+    "1": 3,
+    "11": 5,
+    "2": 86,
+    "3": 731,
+    "4": 2,
+    "7": 1
+   },
+   "stations": 260,
+   "entrances": 338,
+   "entrances_resolved": 338,
+   "exits_usable": true
+  },
+  "reason": "G5 57 stations vs official 61 (allowed 58-64)",
+  "extracted": 57,
+  "official": 61
+ },
+ "Budapest": {
+  "city": "Budapest",
+  "operator": "bkk",
+  "url": "https://opendata.hu/dataset/bkk-gtfs/resource/bkk-gtfs/download",
+  "at": "2026-12-01T14:30:31Z",
+  "status": "fetch-failed",
+  "reason": "HTTPError"
+ },
+ "Lisbon": {
+  "city": "Lisbon",
+  "operator": "carris",
+  "url": "https://www.transporlis.pt/Portals/0/OpenData/gtfs/zip/1/gtfs.zip",
+  "at": "2026-12-01T14:30:32Z",
+  "status": "fetch-failed",
+  "reason": "URLError"
+ },
+ "Brussels": {
+  "city": "Brussels",
+  "operator": "stib",
+  "url": "https://opendata.stib-mivb.be/odt/download/gtfs",
+  "at": "2026-12-01T14:32:45Z",
+  "status": "rejected",
+  "reason": "G1 unreadable zip (BadZipFile)"
+ },
+ "Amsterdam": {
+  "city": "Amsterdam",
+  "operator": "gvb",
+  "url": "https://gtfs.ovapi.nl/gvb/gvb.gtfs.zip",
+  "at": "2026-12-01T14:32:48Z",
+  "status": "fetch-failed",
+  "reason": "HTTPError"
+ },
+ "Rotterdam": {
+  "city": "Rotterdam",
+  "operator": "ret",
+  "url": "https://gtfs.ovapi.nl/ret/ret.gtfs.zip",
+  "at": "2026-12-01T14:32:48Z",
+  "status": "fetch-failed",
+  "reason": "HTTPError"
+ },
+ "Vienna": {
+  "city": "Vienna",
+  "operator": "wl",
+  "url": "https://www.wienerlinien.at/ogd_realtime/doku/ogd/gtfs/gtfs.zip",
+  "at": "2026-12-01T14:32:49Z",
+  "status": "rejected",
+  "reason": "G0 feed too large (904 MB uncompressed)"
+ },
+ "London": {
+  "city": "London",
+  "operator": "tfl",
+  "url": "https://tfl.gov.uk/tfl/syndication/feeds/gtfs.zip",
+  "at": "2026-12-01T14:32:49Z",
+  "status": "fetch-failed",
+  "reason": "HTTPError"
+ },
+ "Sydney": {
+  "city": "Sydney",
+  "operator": "tfnsw",
+  "url": "https://opendata.transport.nsw.gov.au/dataset/gtfs-feed-tfnsw",
+  "at": "2026-12-01T14:32:49Z",
+  "status": "rejected",
+  "reason": "G1 unreadable zip (BadZipFile)"
+ },
+ "Singapore": {
+  "city": "Singapore",
+  "operator": "lta",
+  "url": "https://datamall.lta.gov.sg/content/dam/datamall/datasets/GTFSTransitData.zip",
+  "at": "2026-12-01T14:32:49Z",
+  "status": "fetch-failed",
+  "reason": "HTTPError"
+ },
+ "São Paulo": {
+  "city": "São Paulo",
+  "operator": "metro-sp",
+  "url": "https://www.metro.sp.gov.br/metro/arquivos/GTFS-V4/metro-gtfs-v4.zip",
+  "at": "2026-12-01T14:32:50Z",
+  "status": "fetch-failed",
+  "reason": "HTTPError"
+ },
+ "Santiago": {
+  "city": "Santiago",
+  "operator": "dtpm",
+  "url": "https://www.dtpm.cl/descargas/gtfs/GTFS.zip",
+  "at": "2026-12-01T14:32:51Z",
+  "status": "rejected",
+  "reason": "G3 no location_type=1 station rows (flat feed: {'0': 11411})"
+ },
+ "Buenos Aires": {
+  "city": "Buenos Aires",
+  "operator": "gcba",
+  "url": "https://data.buenosaires.gob.ar/dataset/gtfs",
+  "at": "2026-12-01T14:32:58Z",
+  "status": "fetch-failed",
+  "reason": "HTTPError"
+ }
+}

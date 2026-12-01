@@ -1,8 +1,8 @@
 {
  "country": "China",
  "city": "Harbin",
- "scope": "area",
- "area_id": 3602755608,
+ "scope": "bbox",
+ "area_id": null,
  "stations": [
   {
    "name": "Beima Road",
@@ -703,6 +703,7 @@
   "stations": 73,
   "stations_with_exits": 32,
   "exits": 110,
+  "exits_known": true,
   "lines": 4,
   "routes": 6,
   "stations_with_line": 73

@@ -1143,6 +1143,7 @@
   "stations": 145,
   "stations_with_exits": 41,
   "exits": 64,
+  "exits_known": true,
   "lines": 6,
   "routes": 12,
   "stations_with_line": 145

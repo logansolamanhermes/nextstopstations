@@ -1,8 +1,8 @@
 {
  "country": "China",
  "city": "Changchun",
- "scope": "area",
- "area_id": 3602763992,
+ "scope": "bbox",
+ "area_id": null,
  "stations": [
   {
    "name": "Agricultural Expo Garden",
@@ -176,13 +176,6 @@
    "exits": []
   },
   {
-   "name": "Doujiagou",
-   "lines": [
-    "Line 2"
-   ],
-   "exits": []
-  },
-  {
    "name": "East Ring Road",
    "lines": [
     "Line 2"
@@ -244,13 +237,6 @@
   },
   {
    "name": "Guangji Road",
-   "lines": [
-    "Line 8"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Guangtong Road",
    "lines": [
     "Line 8"
    ],
@@ -447,13 +433,6 @@
    "name": "Lanraohu Gongyuan",
    "lines": [
     "Line 6"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Linxi Dajie",
-   "lines": [
-    "Line 2"
    ],
    "exits": []
   },
@@ -861,13 +840,6 @@
    ]
   },
   {
-   "name": "Wukaihe Dajie",
-   "lines": [
-    "Line 2"
-   ],
-   "exits": []
-  },
-  {
    "name": "Xi'an Bridge",
    "lines": [
     "Line 3"
@@ -927,20 +899,6 @@
    "name": "Yinghua Jie",
    "lines": [
     "Line 6"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Yingjun Dajie",
-   "lines": [
-    "Line 2"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Yingkai Dajie",
-   "lines": [
-    "Line 2"
    ],
    "exits": []
   },
@@ -1146,12 +1104,12 @@
   }
  ],
  "stats": {
-  "stations": 151,
+  "stations": 145,
   "stations_with_exits": 19,
   "exits": 43,
   "exits_known": true,
   "lines": 8,
   "routes": 16,
-  "stations_with_line": 151
+  "stations_with_line": 145
  }
 }

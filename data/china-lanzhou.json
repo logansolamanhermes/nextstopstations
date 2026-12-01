@@ -244,6 +244,7 @@
   "stations": 26,
   "stations_with_exits": 15,
   "exits": 36,
+  "exits_known": true,
   "lines": 2,
   "routes": 4,
   "stations_with_line": 26

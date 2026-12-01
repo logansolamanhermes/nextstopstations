@@ -1,8 +1,8 @@
 {
  "country": "China",
  "city": "Nanning",
- "scope": "area",
- "area_id": 3602775778,
+ "scope": "bbox",
+ "area_id": null,
  "stations": [
   {
    "name": "Advanced Business Park",
@@ -392,17 +392,6 @@
    ]
   },
   {
-   "name": "Longgang",
-   "lines": [
-    "Line 4"
-   ],
-   "exits": [
-    "B",
-    "C",
-    "D"
-   ]
-  },
-  {
    "name": "Luban Lu",
    "lines": [
     "Line 1, Nanning"
@@ -568,18 +557,6 @@
     "B",
     "C1",
     "C2",
-    "D"
-   ]
-  },
-  {
-   "name": "Qingpingpo",
-   "lines": [
-    "Line 4"
-   ],
-   "exits": [
-    "A",
-    "B",
-    "C",
     "D"
    ]
   },
@@ -816,11 +793,12 @@
   }
  ],
  "stats": {
-  "stations": 95,
-  "stations_with_exits": 37,
-  "exits": 97,
+  "stations": 93,
+  "stations_with_exits": 35,
+  "exits": 90,
+  "exits_known": true,
   "lines": 5,
   "routes": 10,
-  "stations_with_line": 95
+  "stations_with_line": 93
  }
 }

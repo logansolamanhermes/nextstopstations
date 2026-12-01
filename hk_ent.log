@@ -1,3 +1,0 @@
-QUERY: [out:json][timeout:200]; area(3620044132)->.a; node["railway"="subway_entrance"](area.a); out body qt; 
-  attempt 1: 648 entrances (36s)
-   sample: ['D', 'C', 'B', 'A', 'G']
