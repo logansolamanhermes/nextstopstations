@@ -5,13 +5,6 @@
  "area_id": 3604430941,
  "stations": [
   {
-   "name": "Anting",
-   "lines": [
-    "Line 11"
-   ],
-   "exits": []
-  },
-  {
    "name": "Baidang North",
    "lines": [
     "Line 8"
@@ -108,13 +101,6 @@
    "exits": []
   },
   {
-   "name": "Caoyang Road",
-   "lines": [
-    "Line 11"
-   ],
-   "exits": []
-  },
-  {
    "name": "Central Park",
    "lines": [
     "Line 1"
@@ -150,13 +136,6 @@
    "exits": []
   },
   {
-   "name": "Chenxiang Highway",
-   "lines": [
-    "Line 11"
-   ],
-   "exits": []
-  },
-  {
    "name": "Dawan",
    "lines": [
     "Line 2"
@@ -167,13 +146,6 @@
    "name": "Dazhiqiao",
    "lines": [
     "Line 5"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Disney Resort",
-   "lines": [
-    "Line 11"
    ],
    "exits": []
   },
@@ -236,20 +208,6 @@
    "exits": []
   },
   {
-   "name": "East Changji Road",
-   "lines": [
-    "Line 11"
-   ],
-   "exits": []
-  },
-  {
-   "name": "East Sanlin",
-   "lines": [
-    "Line 11"
-   ],
-   "exits": []
-  },
-  {
    "name": "Fangwanjie",
    "lines": [
     "Line 3",
@@ -268,13 +226,6 @@
    "name": "Fenghelu",
    "lines": [
     "Line 3",
-    "Line 11"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Fengqiao Road",
-   "lines": [
     "Line 11"
    ],
    "exits": []
@@ -515,13 +466,6 @@
    "exits": []
   },
   {
-   "name": "Jiading Xincheng",
-   "lines": [
-    "Line 11"
-   ],
-   "exits": []
-  },
-  {
    "name": "Jiangling Xilu",
    "lines": [
     "Line 4"
@@ -530,13 +474,6 @@
   },
   {
    "name": "Jiangpu",
-   "lines": [
-    "Line 11"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Jiangsu Road",
    "lines": [
     "Line 11"
    ],
@@ -553,13 +490,6 @@
    "name": "Jiangxingqiao South",
    "lines": [
     "Line 6"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Jiao Tong University",
-   "lines": [
-    "Line 11"
    ],
    "exits": []
   },
@@ -635,20 +565,6 @@
   },
   {
    "name": "Jishan",
-   "lines": [
-    "Line 11"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Kangheng Road",
-   "lines": [
-    "Line 11"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Kangxin Highway",
    "lines": [
     "Line 11"
    ],
@@ -772,13 +688,6 @@
    "exits": []
   },
   {
-   "name": "Liziyuan",
-   "lines": [
-    "Line 11"
-   ],
-   "exits": []
-  },
-  {
    "name": "Longdaobang",
    "lines": [
     "Line 4"
@@ -789,30 +698,9 @@
    ]
   },
   {
-   "name": "Longde Road",
-   "lines": [
-    "Line 11"
-   ],
-   "exits": []
-  },
-  {
    "name": "Longdun",
    "lines": [
     "Line 5"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Longhua",
-   "lines": [
-    "Line 11"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Longyao Road",
-   "lines": [
-    "Line 11"
    ],
    "exits": []
   },
@@ -838,23 +726,9 @@
    "exits": []
   },
   {
-   "name": "Luoshan Road",
-   "lines": [
-    "Line 11"
-   ],
-   "exits": []
-  },
-  {
    "name": "Luoxingqiao",
    "lines": [
     "Line 5"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Malu",
-   "lines": [
-    "Line 11"
    ],
    "exits": []
   },
@@ -924,13 +798,6 @@
    "exits": []
   },
   {
-   "name": "Nanxiang",
-   "lines": [
-    "Line 11"
-   ],
-   "exits": []
-  },
-  {
    "name": "Nanxiebu",
    "lines": [
     "Line 6"
@@ -955,13 +822,6 @@
    "name": "Nibang",
    "lines": [
     "Line 3",
-    "Line 11"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Oriental Sports Center",
-   "lines": [
     "Line 11"
    ],
    "exits": []
@@ -1014,23 +874,9 @@
    "exits": []
   },
   {
-   "name": "Pusan Road",
-   "lines": [
-    "Line 11"
-   ],
-   "exits": []
-  },
-  {
    "name": "Qihe",
    "lines": [
     "Line 2"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Qilianshan Road",
-   "lines": [
-    "Line 11"
    ],
    "exits": []
   },
@@ -1082,13 +928,6 @@
    "exits": []
   },
   {
-   "name": "Sanlin",
-   "lines": [
-    "Line 11"
-   ],
-   "exits": []
-  },
-  {
    "name": "Sanxiang Square",
    "lines": [
     "Line 2"
@@ -1115,34 +954,6 @@
    "name": "Shajinqiao",
    "lines": [
     "Line 3"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Shanghai Automobile City",
-   "lines": [
-    "Line 11"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Shanghai Circuit",
-   "lines": [
-    "Line 11"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Shanghai Swimming Center",
-   "lines": [
-    "Line 11"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Shanghai West Railway Station",
-   "lines": [
-    "Line 11"
    ],
    "exits": []
   },
@@ -1427,13 +1238,6 @@
    "exits": []
   },
   {
-   "name": "Taopu Xincun",
-   "lines": [
-    "Line 11"
-   ],
-   "exits": []
-  },
-  {
    "name": "Tayuan Road",
    "lines": [
     "Line 1"
@@ -1548,13 +1352,6 @@
    "name": "Wujiang Renmin Guangchang",
    "lines": [
     "Line 4"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Wuwei Road",
-   "lines": [
-    "Line 11"
    ],
    "exits": []
   },
@@ -1684,13 +1481,6 @@
    "exits": []
   },
   {
-   "name": "Xiuyan Road",
-   "lines": [
-    "Line 11"
-   ],
-   "exits": []
-  },
-  {
    "name": "Xiuyi",
    "lines": [
     "Line 11"
@@ -1701,13 +1491,6 @@
    "name": "Xujiabang",
    "lines": [
     "Line 6"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Xujiahui",
-   "lines": [
-    "Line 11"
    ],
    "exits": []
   },
@@ -1824,20 +1607,6 @@
    "exits": []
   },
   {
-   "name": "Yunjin Road",
-   "lines": [
-    "Line 11"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Yuqiao",
-   "lines": [
-    "Line 11"
-   ],
-   "exits": []
-  },
-  {
    "name": "Yushan Road",
    "lines": [
     "Line 1"
@@ -1891,13 +1660,6 @@
   },
   {
    "name": "Zhengyi",
-   "lines": [
-    "Line 11"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Zhenru",
    "lines": [
     "Line 11"
    ],
@@ -2330,11 +2092,12 @@
   }
  ],
  "stats": {
-  "stations": 286,
+  "stations": 252,
   "stations_with_exits": 53,
   "exits": 219,
+  "exits_known": true,
   "lines": 9,
   "routes": 26,
-  "stations_with_line": 286
+  "stations_with_line": 252
  }
 }

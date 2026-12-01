@@ -362,13 +362,6 @@
    "exits": []
   },
   {
-   "name": "Gedian South Railway Station",
-   "lines": [
-    "Line 11"
-   ],
-   "exits": []
-  },
-  {
    "name": "Gongye 4th Road",
    "lines": [
     "Line 4"
@@ -2348,11 +2341,12 @@
   }
  ],
  "stats": {
-  "stations": 296,
+  "stations": 295,
   "stations_with_exits": 59,
   "exits": 157,
+  "exits_known": true,
   "lines": 13,
   "routes": 28,
-  "stations_with_line": 296
+  "stations_with_line": 295
  }
 }

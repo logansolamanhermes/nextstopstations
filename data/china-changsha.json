@@ -171,14 +171,6 @@
    "exits": []
   },
   {
-   "name": "Chuanxingshan",
-   "lines": [
-    "Line 3",
-    "Xihuan Line (Changsha Metro)"
-   ],
-   "exits": []
-  },
-  {
    "name": "Culture and Arts Center",
    "lines": [
     "Line 2"
@@ -495,14 +487,6 @@
    "lines": [
     "Line 6",
     "Line 6 (Changsha Metro) Huanghua Airport T1 & T2"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Huangjiawan",
-   "lines": [
-    "Line 3",
-    "Xihuan Line (Changsha Metro)"
    ],
    "exits": []
   },
@@ -1358,14 +1342,6 @@
    ]
   },
   {
-   "name": "Xiangtan North Railway Station",
-   "lines": [
-    "Line 3",
-    "Xihuan Line (Changsha Metro)"
-   ],
-   "exits": []
-  },
-  {
    "name": "Xiangya Hospital",
    "lines": [
     "Line 6",
@@ -1809,11 +1785,12 @@
   }
  ],
  "stats": {
-  "stations": 160,
+  "stations": 157,
   "stations_with_exits": 116,
   "exits": 438,
+  "exits_known": true,
   "lines": 12,
   "routes": 18,
-  "stations_with_line": 160
+  "stations_with_line": 157
  }
 }

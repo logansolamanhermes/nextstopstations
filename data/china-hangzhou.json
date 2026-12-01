@@ -107,13 +107,6 @@
    ]
   },
   {
-   "name": "Changan(Dongfang College)",
-   "lines": [
-    "杭海城际"
-   ],
-   "exits": []
-  },
-  {
    "name": "Changhe",
    "lines": [
     "Line 5",
@@ -135,13 +128,6 @@
     "B",
     "E"
    ]
-  },
-  {
-   "name": "Chengnan Avenue",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
   },
   {
    "name": "Chengxing Road",
@@ -186,13 +172,6 @@
    ]
   },
   {
-   "name": "China Textile City",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
-  },
-  {
    "name": "Chuangjing Road",
    "lines": [
     "Line 5"
@@ -226,13 +205,6 @@
     "N3",
     "N3a"
    ]
-  },
-  {
-   "name": "City Square",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
   },
   {
    "name": "Coach Center",
@@ -269,13 +241,6 @@
     "D1",
     "D2"
    ]
-  },
-  {
-   "name": "Datan",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
   },
   {
    "name": "Datieguan",
@@ -399,13 +364,6 @@
    ]
   },
   {
-   "name": "Fangquan",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
-  },
-  {
    "name": "Feihong Road",
    "lines": [
     "Line 2"
@@ -428,20 +386,6 @@
     "C",
     "D"
    ]
-  },
-  {
-   "name": "Fenghuangshan",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Fenglin",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
   },
   {
    "name": "Fengqi Road",
@@ -538,13 +482,6 @@
    ]
   },
   {
-   "name": "Guazhuhu",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
-  },
-  {
    "name": "Gucui Road",
    "lines": [
     "Line 2"
@@ -582,13 +519,6 @@
     "C",
     "D"
    ]
-  },
-  {
-   "name": "Haichang Road",
-   "lines": [
-    "杭海城际"
-   ],
-   "exits": []
   },
   {
    "name": "Haichuangyuan",
@@ -688,13 +618,6 @@
     "B",
     "D"
    ]
-  },
-  {
-   "name": "Huangjiu Town",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
   },
   {
    "name": "Huanglong Sports Center",
@@ -830,13 +753,6 @@
    ]
   },
   {
-   "name": "Jianshui Road",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
-  },
-  {
    "name": "Jinchang Road",
    "lines": [
     "Line 19"
@@ -856,13 +772,6 @@
     "C",
     "垂梯"
    ]
-  },
-  {
-   "name": "Jingshui Road",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
   },
   {
    "name": "Jinji Road",
@@ -996,13 +905,6 @@
    ]
   },
   {
-   "name": "Laojiafeng",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
-  },
-  {
    "name": "Liangmu Road",
    "lines": [
     "Line 5"
@@ -1036,13 +938,6 @@
    "name": "Lin'an Square",
    "lines": [
     "Line 16"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Linhang Avenue",
-   "lines": [
-    "Line 1"
    ],
    "exits": []
   },
@@ -1090,13 +985,6 @@
    ]
   },
   {
-   "name": "Luxun Native Place",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
-  },
-  {
    "name": "Lvting Road",
    "lines": [
     "Line 3",
@@ -1111,13 +999,6 @@
     "D1",
     "D2"
    ]
-  },
-  {
-   "name": "Meishan Square",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
   },
   {
    "name": "Middle Qingliu Road",
@@ -1150,13 +1031,6 @@
    ]
   },
   {
-   "name": "Mingzhu Square",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
-  },
-  {
    "name": "Moyetang",
    "lines": [
     "Line 7"
@@ -1165,13 +1039,6 @@
     "B",
     "C"
    ]
-  },
-  {
-   "name": "Nanchi",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
   },
   {
    "name": "Nanfeng",
@@ -1267,7 +1134,6 @@
   {
    "name": "Olympic Sports Center",
    "lines": [
-    "Line 1",
     "Line 6",
     "Line 7"
    ],
@@ -1388,20 +1254,6 @@
    ]
   },
   {
-   "name": "Qianmei",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Qianqing",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
-  },
-  {
    "name": "Qiaosi",
    "lines": [
     "Line 9"
@@ -1439,13 +1291,6 @@
    "exits": [
     "B"
    ]
-  },
-  {
-   "name": "Qihu",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
   },
   {
    "name": "Qingchun Square",
@@ -1495,13 +1340,6 @@
     "B",
     "D"
    ]
-  },
-  {
-   "name": "Railway Station",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
   },
   {
    "name": "Renmin Road",
@@ -2048,13 +1886,6 @@
    ]
   },
   {
-   "name": "Xisha Road",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
-  },
-  {
    "name": "Xiwen Street",
    "lines": [
     "Line 5"
@@ -2075,13 +1906,6 @@
     "B",
     "D"
    ]
-  },
-  {
-   "name": "Xucun",
-   "lines": [
-    "杭海城际"
-   ],
-   "exits": []
   },
   {
    "name": "Xueyuan Road",
@@ -2105,13 +1929,6 @@
     "B",
     "C"
    ]
-  },
-  {
-   "name": "Yangxunqiao",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
   },
   {
    "name": "Yaqian",
@@ -2240,13 +2057,6 @@
    ]
   },
   {
-   "name": "Yuezhou Avenue",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
-  },
-  {
    "name": "Yuhang Road",
    "lines": [
     "Line 16"
@@ -2279,13 +2089,6 @@
     "B",
     "D"
    ]
-  },
-  {
-   "name": "Zhangshu",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
   },
   {
    "name": "Zhejiang A & F University",
@@ -2613,13 +2416,6 @@
    ]
   },
   {
-   "name": "周王庙",
-   "lines": [
-    "杭海城际"
-   ],
-   "exits": []
-  },
-  {
    "name": "善贤",
    "lines": [
     "Line 3"
@@ -2755,13 +2551,6 @@
     "F",
     "G"
    ]
-  },
-  {
-   "name": "斜桥",
-   "lines": [
-    "杭海城际"
-   ],
-   "exits": []
   },
   {
    "name": "新天地街",
@@ -2908,13 +2697,6 @@
    ]
   },
   {
-   "name": "桐九公路",
-   "lines": [
-    "杭海城际"
-   ],
-   "exits": []
-  },
-  {
    "name": "江城路",
    "lines": [
     "Line 7"
@@ -2986,20 +2768,6 @@
    ]
   },
   {
-   "name": "浙大国际校区",
-   "lines": [
-    "杭海城际"
-   ],
-   "exits": []
-  },
-  {
-   "name": "海宁高铁西站",
-   "lines": [
-    "杭海城际"
-   ],
-   "exits": []
-  },
-  {
    "name": "港城大道",
    "lines": [
     "Line 1"
@@ -3060,20 +2828,6 @@
     "D",
     "垂梯"
    ]
-  },
-  {
-   "name": "皮革城",
-   "lines": [
-    "杭海城际"
-   ],
-   "exits": []
-  },
-  {
-   "name": "盐官",
-   "lines": [
-    "杭海城际"
-   ],
-   "exits": []
   },
   {
    "name": "知行路",
@@ -3194,13 +2948,6 @@
    ]
   },
   {
-   "name": "长安东",
-   "lines": [
-    "杭海城际"
-   ],
-   "exits": []
-  },
-  {
    "name": "阳陂湖",
    "lines": [
     "Line 6"
@@ -3305,11 +3052,12 @@
   }
  ],
  "stats": {
-  "stations": 306,
+  "stations": 270,
   "stations_with_exits": 258,
   "exits": 856,
+  "exits_known": true,
   "lines": 13,
   "routes": 34,
-  "stations_with_line": 306
+  "stations_with_line": 270
  }
 }

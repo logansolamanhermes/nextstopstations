@@ -77,13 +77,6 @@
    ]
   },
   {
-   "name": "Baotai",
-   "lines": [
-    "Chengdu Intercity Railway Line S3 (Ziyang Line)"
-   ],
-   "exits": []
-  },
-  {
    "name": "Beibu Shopping Mall",
    "lines": [
     "Line 5"
@@ -146,13 +139,6 @@
    "name": "Changgongyan",
    "lines": [
     "Line 6"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Changhong Square",
-   "lines": [
-    "Chengdu Intercity Railway Line S3 (Ziyang Line)"
    ],
    "exits": []
   },
@@ -2837,13 +2823,6 @@
    "exits": []
   },
   {
-   "name": "Xingfu Avenue",
-   "lines": [
-    "Chengdu Intercity Railway Line S3 (Ziyang Line)"
-   ],
-   "exits": []
-  },
-  {
    "name": "Xingfu Meilin",
    "lines": [
     "Line 13"
@@ -3186,20 +3165,6 @@
    "exits": []
   },
   {
-   "name": "Ziyang Airport Economic Zone",
-   "lines": [
-    "Chengdu Intercity Railway Line S3 (Ziyang Line)"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Ziyang North Railway Station",
-   "lines": [
-    "Chengdu Intercity Railway Line S3 (Ziyang Line)"
-   ],
-   "exits": []
-  },
-  {
    "name": "天府商务区",
    "lines": [
     "Line 19"
@@ -3275,11 +3240,12 @@
   }
  ],
  "stats": {
-  "stations": 369,
+  "stations": 364,
   "stations_with_exits": 143,
   "exits": 451,
+  "exits_known": true,
   "lines": 19,
   "routes": 49,
-  "stations_with_line": 369
+  "stations_with_line": 364
  }
 }

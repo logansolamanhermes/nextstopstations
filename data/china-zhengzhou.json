@@ -238,20 +238,6 @@
    "exits": []
   },
   {
-   "name": "Dazhou",
-   "lines": [
-    "Zhengxu Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Dianqigu",
-   "lines": [
-    "Zhengxu Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "Dong Dajie",
    "lines": [
     "Line 2",
@@ -443,13 +429,6 @@
    ]
   },
   {
-   "name": "Furonghu",
-   "lines": [
-    "Zhengxu Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "Futa Dong",
    "lines": [
     "Line 5 (Clockwise)",
@@ -489,13 +468,6 @@
    "lines": [
     "Line 8",
     "Line 12"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Getianyuan",
-   "lines": [
-    "Zhengxu Line"
    ],
    "exits": []
   },
@@ -696,7 +668,7 @@
     "Line 2"
    ],
    "exits": [
-    "b",
+    "B",
     "C"
    ]
   },
@@ -1083,13 +1055,6 @@
    "exits": []
   },
   {
-   "name": "Luminghu",
-   "lines": [
-    "Zhengxu Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "Maozhuang",
    "lines": [
     "Line 2"
@@ -1201,13 +1166,6 @@
     "B",
     "D"
    ]
-  },
-  {
-   "name": "Nongda Lu",
-   "lines": [
-    "Zhengxu Line"
-   ],
-   "exits": []
   },
   {
    "name": "Nongye Daxue",
@@ -1462,13 +1420,6 @@
    "exits": []
   },
   {
-   "name": "Shuangmiaoli",
-   "lines": [
-    "Zhengxu Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "Sizhao",
    "lines": [
     "Line 3"
@@ -1691,20 +1642,6 @@
    "exits": []
   },
   {
-   "name": "Xuchang Sports Center",
-   "lines": [
-    "Zhengxu Line"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Xuchangdong",
-   "lines": [
-    "Zhengxu Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "Xunmei Lu",
    "lines": [
     "Zhengxu Line"
@@ -1748,13 +1685,6 @@
    "exits": []
   },
   {
-   "name": "Yingchuan Lu",
-   "lines": [
-    "Zhengxu Line"
-   ],
-   "exits": []
-  },
-  {
    "name": "Yinggang",
    "lines": [
     "Line 3"
@@ -1780,13 +1710,6 @@
     "Line 1",
     "Line 7",
     "Line 10"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Yonghe Lu",
-   "lines": [
-    "Zhengxu Line"
    ],
    "exits": []
   },
@@ -2047,11 +1970,12 @@
   }
  ],
  "stats": {
-  "stations": 232,
+  "stations": 221,
   "stations_with_exits": 87,
   "exits": 248,
+  "exits_known": true,
   "lines": 14,
   "routes": 26,
-  "stations_with_line": 232
+  "stations_with_line": 221
  }
 }

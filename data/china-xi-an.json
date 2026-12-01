@@ -27,20 +27,6 @@
    ]
   },
   {
-   "name": "Airport (T5)",
-   "lines": [
-    "Line 14"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Airport West (T1, T2, T3)",
-   "lines": [
-    "Line 14"
-   ],
-   "exits": []
-  },
-  {
    "name": "Andingmen",
    "lines": [
     "Line 6"
@@ -48,13 +34,6 @@
    "exits": [
     "B"
    ]
-  },
-  {
-   "name": "Angu",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
   },
   {
    "name": "Anhuamen",
@@ -77,13 +56,6 @@
     "C",
     "D"
    ]
-  },
-  {
-   "name": "Aoxiangxiaozhen",
-   "lines": [
-    "Line 5"
-   ],
-   "exits": []
   },
   {
    "name": "Bachengmen",
@@ -114,20 +86,6 @@
    ]
   },
   {
-   "name": "Baimahe",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Baiqizhai",
-   "lines": [
-    "Line 14"
-   ],
-   "exits": []
-  },
-  {
    "name": "Balicun",
    "lines": [
     "Line 2"
@@ -154,13 +112,6 @@
     "C",
     "D"
    ]
-  },
-  {
-   "name": "BaoquanRoad",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
   },
   {
    "name": "Baoshuiqu",
@@ -213,13 +164,6 @@
     "C1",
     "C2"
    ]
-  },
-  {
-   "name": "Beihuai",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
   },
   {
    "name": "Beiyuan",
@@ -333,13 +277,6 @@
    ]
   },
   {
-   "name": "Changling",
-   "lines": [
-    "Line 14"
-   ],
-   "exits": []
-  },
-  {
    "name": "Changninggong",
    "lines": [
     "Line 2"
@@ -378,13 +315,6 @@
    ]
   },
   {
-   "name": "Chenyangzhai",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
-  },
-  {
    "name": "Chonghuang",
    "lines": [
     "Line 10"
@@ -404,13 +334,6 @@
    "exits": [
     "B"
    ]
-  },
-  {
-   "name": "Chuangxingang East",
-   "lines": [
-    "Line 5"
-   ],
-   "exits": []
   },
   {
    "name": "Dachaishi",
@@ -490,13 +413,6 @@
     "E2",
     "F"
    ]
-  },
-  {
-   "name": "Diaotai",
-   "lines": [
-    "Line 5"
-   ],
-   "exits": []
   },
   {
    "name": "Dongmafang",
@@ -676,13 +592,6 @@
     "C1",
     "C2"
    ]
-  },
-  {
-   "name": "Fenghe­ Forest Park",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
   },
   {
    "name": "Fenghuangchi",
@@ -1262,13 +1171,6 @@
    ]
   },
   {
-   "name": "Konggangxincheng",
-   "lines": [
-    "Line 14"
-   ],
-   "exits": []
-  },
-  {
    "name": "Laodonglu",
    "lines": [
     "Line 1"
@@ -1396,13 +1298,6 @@
    ]
   },
   {
-   "name": "North Fuxing Avenue",
-   "lines": [
-    "Line 16"
-   ],
-   "exits": []
-  },
-  {
    "name": "Northwestern Polytechnical University",
    "lines": [
     "Line 5",
@@ -1468,13 +1363,6 @@
    ]
   },
   {
-   "name": "Qinchuangyuanzhongxin",
-   "lines": [
-    "Line 16"
-   ],
-   "exits": []
-  },
-  {
    "name": "Qinglong Temple",
    "lines": [
     "Line 3",
@@ -1487,20 +1375,6 @@
     "F",
     "H"
    ]
-  },
-  {
-   "name": "Qingong",
-   "lines": [
-    "Line 14"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Qinhanxincheng",
-   "lines": [
-    "Line 14"
-   ],
-   "exits": []
   },
   {
    "name": "Qinling West",
@@ -1573,21 +1447,6 @@
     "B",
     "D"
    ]
-  },
-  {
-   "name": "Shaanxi University of Chinese Medicine",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
-  },
-  {
-   "name": "Shanglin Road",
-   "lines": [
-    "Line 1",
-    "Line 16"
-   ],
-   "exits": []
   },
   {
    "name": "Shanmenkou",
@@ -1955,13 +1814,6 @@
    ]
   },
   {
-   "name": "West Zhonghua Road",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
-  },
-  {
    "name": "Wulukou",
    "lines": [
     "Line 1",
@@ -2171,13 +2023,6 @@
    ]
   },
   {
-   "name": "Xianyang West Raliway Station",
-   "lines": [
-    "Line 1"
-   ],
-   "exits": []
-  },
-  {
    "name": "Xiaozhai",
    "lines": [
     "Line 2",
@@ -2331,13 +2176,6 @@
    "exits": []
   },
   {
-   "name": "Xixiandasha",
-   "lines": [
-    "Line 16"
-   ],
-   "exits": []
-  },
-  {
    "name": "Xiyaotou",
    "lines": [
     "Line 5"
@@ -2446,13 +2284,6 @@
     "C",
     "D"
    ]
-  },
-  {
-   "name": "Yishuzhongxin",
-   "lines": [
-    "Line 14"
-   ],
-   "exits": []
   },
   {
    "name": "Yongningmen",
@@ -2718,12 +2549,12 @@
   }
  ],
  "stats": {
-  "stations": 262,
+  "stations": 238,
   "stations_with_exits": 220,
   "exits": 591,
   "exits_known": true,
   "lines": 14,
   "routes": 26,
-  "stations_with_line": 262
+  "stations_with_line": 238
  }
 }
