@@ -1,0 +1,7 @@
+Country,City,Stations,StationsWithExits,Exits,Rows
+Bangladesh,Dhaka,16,1,1,16
+China,Beijing,426,222,621,1183
+China,Guangzhou,325,273,754,1206
+China,Shanghai,419,367,1408,2150
+China,Shenzhen,380,326,1177,1892
+Macau,Macau,15,13,17,22

@@ -1,0 +1,904 @@
+{
+ "country": "China",
+ "city": "Fuzhou",
+ "scope": "area",
+ "area_id": 3603263977,
+ "stations": [
+  {
+   "name": "Agriculture and Forestry University",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Airport",
+   "lines": [
+    "Intercity Binhai Express (Direct Train)",
+    "Intercity Binhai Express (Express Train)",
+    "Intercity Binhai Express (Local Train)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ancient Luozhou Town",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Anping",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Aofengzhou",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Baihuting",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Banzhou",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Binhai CBD",
+   "lines": [
+    "Intercity Binhai Express (Local Train)",
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Chating",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Chengmen",
+   "lines": [
+    "Line 1",
+    "Line 4"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Dadao",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dashuju",
+   "lines": [
+    "Intercity Binhai Express (Express Train)",
+    "Intercity Binhai Express (Local Train)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Difengjiang",
+   "lines": [
+    "Intercity Binhai Express (Express Train)",
+    "Intercity Binhai Express (Local Train)",
+    "Line 4",
+    "Line 5"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dongjiekou",
+   "lines": [
+    "Line 1",
+    "Line 4"
+   ],
+   "exits": [
+    "C"
+   ]
+  },
+  {
+   "name": "Dongling",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dongmen",
+   "lines": [
+    "Intercity Binhai Express (Express Train)",
+    "Intercity Binhai Express (Local Train)",
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dongyu/Fujian Normal University Station",
+   "lines": [
+    "Line 2, Fuzhou"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Doumen",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Exhibition Center",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fenggangli",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fenghuangchi",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fuzhou Railway Station",
+   "lines": [
+    "Intercity Binhai Express (Direct Train)",
+    "Intercity Binhai Express (Express Train)",
+    "Intercity Binhai Express (Local Train)",
+    "Line 1"
+   ],
+   "exits": [
+    "A2",
+    "B",
+    "D2",
+    "E"
+   ]
+  },
+  {
+   "name": "Fuzhou South Railway Station",
+   "lines": [
+    "Line 1",
+    "Line 5"
+   ],
+   "exits": [
+    "A1",
+    "B",
+    "C",
+    "D1",
+    "D2",
+    "E"
+   ]
+  },
+  {
+   "name": "Gaishan Zhulan",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Guangminggang",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gushan",
+   "lines": [
+    "Line 2, Fuzhou"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Hangcheng",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hengyu",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Heshang",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hongtang",
+   "lines": [
+    "Line 4",
+    "Line 5"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hongwan",
+   "lines": [
+    "Line 2, Fuzhou"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Houting",
+   "lines": [
+    "Line 2, Fuzhou"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Houyu",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Huahai Park",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Huangshan",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Huluzhen",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Jianxin",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "B",
+    "C1",
+    "C2",
+    "E"
+   ]
+  },
+  {
+   "name": "Jingxi Houyu",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jinniushan",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jinshan",
+   "lines": [
+    "Line 2, Fuzhou",
+    "Line 5"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D",
+    "E",
+    "J1",
+    "J2"
+   ]
+  },
+  {
+   "name": "Jinxiang",
+   "lines": [
+    "Line 2, Fuzhou"
+   ],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Jinyu",
+   "lines": [
+    "Line 2, Fuzhou"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Juyuanzhou",
+   "lines": [
+    "Line 2, Fuzhou"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Liangcuo",
+   "lines": [
+    "Line 1",
+    "Line 6"
+   ],
+   "exits": [
+    "A1",
+    "B1",
+    "D1",
+    "E"
+   ]
+  },
+  {
+   "name": "Linpu",
+   "lines": [
+    "Line 4",
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Longjiang",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Lulei",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "A1",
+    "A2",
+    "A3",
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Luohanshan",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Luozhou Hot Spring",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "A",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Luzhaung",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Marong",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mindu",
+   "lines": [
+    "Intercity Binhai Express (Local Train)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nangongyuan",
+   "lines": [
+    "Intercity Binhai Express (Local Train)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nanmendou",
+   "lines": [
+    "Line 1",
+    "Line 2, Fuzhou"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ninghua",
+   "lines": [
+    "Line 2, Fuzhou"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Paixia",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Pandun",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Panyu",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pingshan",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Provincial Hospital",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pushang Dadao",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Qianjin",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Qianyu",
+   "lines": [
+    "Line 2, Fuzhou",
+    "Line 4"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Sanchajie",
+   "lines": [
+    "Intercity Binhai Express (Express Train)",
+    "Intercity Binhai Express (Local Train)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sanjiangkou",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Sanjiaocheng",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Sanjiaochi",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shadi",
+   "lines": [
+    "Line 2, Fuzhou"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shajing",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shangjie",
+   "lines": [
+    "Line 2, Fuzhou"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shangteng",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Shangyang",
+   "lines": [
+    "Line 2, Fuzhou"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D",
+    "E1"
+   ]
+  },
+  {
+   "name": "Shawei",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shibakongzha",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shiyang",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shouzhan",
+   "lines": [
+    "Intercity Binhai Express (Local Train)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shudou",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shuibu",
+   "lines": [
+    "Line 2, Fuzhou"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Suyang",
+   "lines": [
+    "Line 2, Fuzhou"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Taiyu",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wansha/Sanzhong Binhai",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wanshou",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wenling",
+   "lines": [
+    "Intercity Binhai Express (Direct Train)",
+    "Intercity Binhai Express (Express Train)",
+    "Intercity Binhai Express (Local Train)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wenwusha/International School",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wuhang",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wuliting",
+   "lines": [
+    "Line 2, Fuzhou"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Wushan",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xiajing",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xiangban",
+   "lines": [
+    "Line 2, Fuzhou"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xiangfeng",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "D",
+    "E1"
+   ]
+  },
+  {
+   "name": "Xiangqian",
+   "lines": [
+    "Intercity Binhai Express (Local Train)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xiawu",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xiayang",
+   "lines": [
+    "Line 1",
+    "Line 6"
+   ],
+   "exits": [
+    "B",
+    "D",
+    "E"
+   ]
+  },
+  {
+   "name": "Ximen",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xiushan",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xiyang",
+   "lines": [
+    "Line 2, Fuzhou"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yangli Station",
+   "lines": [
+    "Line 2, Fuzhou"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Yingqian",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yixu",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhanglan",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhenban",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhenghe",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhuyu",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ziyang",
+   "lines": [
+    "Line 2, Fuzhou"
+   ],
+   "exits": []
+  },
+  {
+   "name": "三叉街",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "A",
+    "B",
+    "C",
+    "D1"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 105,
+  "stations_with_exits": 31,
+  "exits": 96,
+  "exits_known": true,
+  "lines": 8,
+  "routes": 18,
+  "stations_with_line": 105
+ }
+}

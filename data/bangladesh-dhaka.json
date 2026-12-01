@@ -1,0 +1,131 @@
+{
+ "country": "Bangladesh",
+ "city": "Dhaka",
+ "scope": "area",
+ "area_id": 3603921322,
+ "stations": [
+  {
+   "name": "Agargaon",
+   "lines": [
+    "Dhaka Metro Rail Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bangladesh Secretariat",
+   "lines": [
+    "Dhaka Metro Rail Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bijoy Shoroni",
+   "lines": [
+    "Dhaka Metro Rail Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dhaka University",
+   "lines": [
+    "Dhaka Metro Rail Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Farmgate",
+   "lines": [
+    "Dhaka Metro Rail Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Karwan Bazar",
+   "lines": [
+    "Dhaka Metro Rail Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kazipara",
+   "lines": [
+    "Dhaka Metro Rail Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mirpur 10",
+   "lines": [
+    "Dhaka Metro Rail Line 6"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Mirpur 11",
+   "lines": [
+    "Dhaka Metro Rail Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Motijheel",
+   "lines": [
+    "Dhaka Metro Rail Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pallabi",
+   "lines": [
+    "Dhaka Metro Rail Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shahbagh",
+   "lines": [
+    "Dhaka Metro Rail Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shewrapara",
+   "lines": [
+    "Dhaka Metro Rail Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Uttara Center",
+   "lines": [
+    "Dhaka Metro Rail Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Uttara North",
+   "lines": [
+    "Dhaka Metro Rail Line 6"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Uttara South",
+   "lines": [
+    "Dhaka Metro Rail Line 6"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 16,
+  "stations_with_exits": 1,
+  "exits": 1,
+  "exits_known": true,
+  "lines": 1,
+  "routes": 3,
+  "stations_with_line": 16
+ }
+}

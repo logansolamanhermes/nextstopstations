@@ -1,0 +1,22 @@
+GTFS queue: 38 cities, box 240 min
+San Francisco    ACCEPT   50st   6ln    68ex  stations=gtfs:bart exits=gtfs:bart
+New York         ACCEPT  475st  28ln     0ex  stations=gtfs:mta exits=-
+Chicago          ACCEPT  143st   8ln     1ex  stations=gtfs:cta exits=gtfs:cta
+Boston           REJECT G5 124 stations vs official 153 (allowed 145-161)
+Philadelphia     REJECT G1 missing stops.txt
+Washington DC    FETCH FAIL HTTPError
+Atlanta          ACCEPT   38st   4ln     0ex  stations=gtfs:marta exits=-
+Los Angeles      REJECT G2 no route_type=1 metro routes (feed has {'3': 114})
+Miami            REJECT G2 no route_type=1 metro routes (feed has {'3': 123, '2': 1, '0': 3})
+Baltimore        ACCEPT   14st   1ln     1ex  stations=gtfs:mdot exits=gtfs:mdot
+Cleveland        ACCEPT   18st   4ln     0ex  stations=gtfs:rta exits=-
+Pittsburgh       FETCH FAIL HTTPError
+Toronto          REJECT G1 unreadable zip (BadZipFile)
+Vancouver        REJECT G1 unreadable zip (BadZipFile)
+Madrid           FETCH FAIL HTTPError
+Barcelona        FETCH FAIL HTTPError
+Paris            FETCH FAIL HTTPError
+Berlin           FETCH FAIL HTTPError
+Munich           FETCH FAIL HTTPError
+Stockholm        FETCH FAIL HTTPError
+Oslo             REJECT G2 no route_type=1 metro routes (feed has {'701': 238, '704': 1914, '712': 1294, '1014': 62, '1004': 136, '705': 62, '700': 30, '1013': 2, '902': 7, '1102': 103, '201': 6, '202': 43, '1008': 41, '702': 30, '1001': 8, '101': 2, '100': 40, '200': 1, '1002': 2, '711': 10, '710': 1, '401': 5, '106': 3, '714': 1, '105': 3, '102': 2, '901': 2, '1300': 2, '1015': 1})

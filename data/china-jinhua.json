@@ -1,0 +1,218 @@
+{
+ "country": "China",
+ "city": "Jinhua",
+ "scope": "area",
+ "area_id": 3603411720,
+ "stations": [
+  {
+   "name": "Choujiang",
+   "lines": [
+    "Jinyi line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Chunhan",
+   "lines": [
+    "Yidong line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Conference & Exhibition Center",
+   "lines": [
+    "Yidong line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dayanhe Street",
+   "lines": [
+    "Jinyi line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Donghua Street",
+   "lines": [
+    "Jinyi line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Geshan Road",
+   "lines": [
+    "Yidong line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Guantang",
+   "lines": [
+    "Jinyi line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hengdian Railway Station",
+   "lines": [
+    "Yidong line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "International Trade Center",
+   "lines": [
+    "Yidong line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jiangdong",
+   "lines": [
+    "Yidong line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jinhua Railway Station",
+   "lines": [
+    "Jinyi line"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Jinhuanan Railway Station",
+   "lines": [
+    "Jinyi line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Lingyun",
+   "lines": [
+    "Yidong line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ming & Qing Dynasty Palace",
+   "lines": [
+    "Yidong line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Qintang",
+   "lines": [
+    "Jinyi line",
+    "Yidong line"
+   ],
+   "exits": [
+    "D"
+   ]
+  },
+  {
+   "name": "Railway Building",
+   "lines": [
+    "Jinyi line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Renmin Road",
+   "lines": [
+    "Yidong line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "South Bayi Street",
+   "lines": [
+    "Jinyi line"
+   ],
+   "exits": [
+    "C"
+   ]
+  },
+  {
+   "name": "Sports Center",
+   "lines": [
+    "Yidong line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tangya",
+   "lines": [
+    "Jinyi line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "The Fourth Affiliated Hospital Zhejiang University School of Medicine",
+   "lines": [
+    "Yidong line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wanda Square",
+   "lines": [
+    "Jinyi line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "West Shuangxi Road",
+   "lines": [
+    "Jinyi line"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Woodcarvings Center",
+   "lines": [
+    "Yidong line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xinqu",
+   "lines": [
+    "Jinyi line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xiuhu",
+   "lines": [
+    "Jinyi line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yiting",
+   "lines": [
+    "Jinyi line"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 27,
+  "stations_with_exits": 4,
+  "exits": 7,
+  "exits_known": true,
+  "lines": 2,
+  "routes": 4,
+  "stations_with_line": 27
+ }
+}

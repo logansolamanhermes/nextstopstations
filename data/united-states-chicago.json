@@ -1,0 +1,1358 @@
+{
+ "country": "United States",
+ "city": "Chicago",
+ "scope": "gtfs",
+ "feed": {
+  "type": "gtfs",
+  "url": "https://www.transitchicago.com/downloads/sch_data/google_transit.zip",
+  "retrieved": "2026-12-01"
+ },
+ "gate_note": "gtfs ok, 143 vs 146",
+ "official_stations": 146,
+ "stations": [
+  {
+   "name": "18th",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "35th-Bronzeville-IIT",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "35th/Archer",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "43rd",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "47th (Green)",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "47th (Red)",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "51st",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "54th/Cermak",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "63rd",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "69th",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "79th",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "87th",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "95th/Dan Ryan",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Adams/Wabash",
+   "lines": [
+    "Brown Line",
+    "Green Line",
+    "Orange Line",
+    "Pink Line",
+    "Purple Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Addison (Blue)",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Addison (Brown)",
+   "lines": [
+    "Brown Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Addison (Red)",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Argyle",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Armitage (Brown/Purple)",
+   "lines": [
+    "Brown Line",
+    "Purple Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Ashland (Green/Pink)",
+   "lines": [
+    "Green Line",
+    "Pink Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Ashland (Orange)",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Ashland/63rd",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Austin (Blue)",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Austin (Green)",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Belmont (Blue)",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Belmont (Red/Brown/Purple)",
+   "lines": [
+    "Brown Line",
+    "Purple Line",
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Berwyn",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Bryn Mawr",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "California (Blue)",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "California (Green)",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "California (Pink)",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Central (Green)",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Central (Purple)",
+   "lines": [
+    "Purple Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Central Park",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Cermak-Chinatown",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Cermak-McCormick Place",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Chicago (Blue)",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Chicago (Brown/Purple)",
+   "lines": [
+    "Brown Line",
+    "Purple Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Chicago (Red)",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Cicero (Blue)",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Cicero (Green)",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Cicero (Pink)",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Clark/Division",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Clark/Lake",
+   "lines": [
+    "Blue Line",
+    "Brown Line",
+    "Green Line",
+    "Orange Line",
+    "Pink Line",
+    "Purple Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Clinton (Blue)",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Clinton (Green/Pink)",
+   "lines": [
+    "Green Line",
+    "Pink Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Conservatory-Central Park Drive",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Cottage Grove",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Cumberland",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Damen (Blue)",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Damen (Brown)",
+   "lines": [
+    "Brown Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Damen (Green)",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Damen (Pink)",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Davis",
+   "lines": [
+    "Purple Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Dempster",
+   "lines": [
+    "Purple Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Dempster-Skokie",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Diversey (Brown/Purple)",
+   "lines": [
+    "Brown Line",
+    "Purple Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Division",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Forest Park",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Foster",
+   "lines": [
+    "Purple Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Francisco",
+   "lines": [
+    "Brown Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Fullerton",
+   "lines": [
+    "Brown Line",
+    "Purple Line",
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Garfield (Green)",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Garfield (Red)",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Grand (Blue)",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Grand (Red)",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Granville",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Halsted (Green)",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Halsted (Orange)",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Harlem (Blue - Forest Park Branch)",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Harlem (Blue - O'Hare Branch)",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Harlem/Lake",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Harold Washington Library-State/Van Buren",
+   "lines": [
+    "Brown Line",
+    "Orange Line",
+    "Pink Line",
+    "Purple Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Harrison",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Howard",
+   "lines": [
+    "Purple Line",
+    "Red Line",
+    "Yellow Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Illinois Medical District",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Indiana",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Irving Park (Blue)",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Irving Park (Brown)",
+   "lines": [
+    "Brown Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Jackson (Blue)",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Jackson (Red)",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Jarvis",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Jefferson Park Transit Center",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Kedzie (Brown)",
+   "lines": [
+    "Brown Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Kedzie (Green)",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Kedzie (Orange)",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Kedzie (Pink)",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Kedzie-Homan",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Kimball",
+   "lines": [
+    "Brown Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "King Drive",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Kostner",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Lake (Subway)",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Laramie",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "LaSalle",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "LaSalle/Van Buren",
+   "lines": [
+    "Brown Line",
+    "Orange Line",
+    "Pink Line",
+    "Purple Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Lawrence",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Linden",
+   "lines": [
+    "Purple Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Logan Square",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Loyola",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Main",
+   "lines": [
+    "Purple Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Merchandise Mart (Brown/Purple)",
+   "lines": [
+    "Brown Line",
+    "Purple Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Midway",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Monroe (Blue)",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Monroe (Red)",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Montrose (Blue)",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Montrose (Brown)",
+   "lines": [
+    "Brown Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Morgan (Green/Pink)",
+   "lines": [
+    "Green Line",
+    "Pink Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Morse",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "North/Clybourn",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Noyes",
+   "lines": [
+    "Purple Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "O'Hare",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Oak Park (Blue)",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Oak Park (Green)",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Oakton-Skokie",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Paulina",
+   "lines": [
+    "Brown Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Polk",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Pulaski (Blue)",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Pulaski (Green)",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Pulaski (Orange)",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Pulaski (Pink)",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Quincy",
+   "lines": [
+    "Brown Line",
+    "Orange Line",
+    "Pink Line",
+    "Purple Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Racine",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Ridgeland",
+   "lines": [
+    "Green Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Rockwell",
+   "lines": [
+    "Brown Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Roosevelt",
+   "lines": [
+    "Green Line",
+    "Orange Line",
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Rosemont",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Sedgwick (Brown/Purple)",
+   "lines": [
+    "Brown Line",
+    "Purple Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Sheridan",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "South Boulevard",
+   "lines": [
+    "Purple Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Southport",
+   "lines": [
+    "Brown Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Sox-35th",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [
+    "SOX"
+   ],
+   "station_source": "gtfs:cta",
+   "exit_source": "gtfs:cta"
+  },
+  {
+   "name": "Thorndale",
+   "lines": [
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "UIC-Halsted",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Washington",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Washington/Wabash",
+   "lines": [
+    "Brown Line",
+    "Green Line",
+    "Orange Line",
+    "Pink Line",
+    "Purple Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Washington/Wells",
+   "lines": [
+    "Brown Line",
+    "Orange Line",
+    "Pink Line",
+    "Purple Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Wellington (Brown/Purple)",
+   "lines": [
+    "Brown Line",
+    "Purple Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Western (Blue - Forest Park Branch)",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Western (Blue - O'Hare Branch)",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Western (Brown)",
+   "lines": [
+    "Brown Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Western (Orange)",
+   "lines": [
+    "Orange Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Western (Pink)",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  },
+  {
+   "name": "Wilson",
+   "lines": [
+    "Purple Line",
+    "Red Line"
+   ],
+   "exits": [],
+   "station_source": "gtfs:cta",
+   "exit_source": ""
+  }
+ ],
+ "stats": {
+  "stations": 143,
+  "stations_with_exits": 1,
+  "exits": 1,
+  "lines": 8
+ },
+ "provenance": {
+  "station_source": "gtfs:cta",
+  "exit_source": "gtfs:cta",
+  "osm_exits_matched": 0,
+  "official_stations": 146
+ }
+}

@@ -1,0 +1,73 @@
+GTFS queue: 38 cities, box 240 min
+San Francisco    ACCEPT   50st   6ln    68ex  stations=gtfs:bart exits=gtfs:bart
+New York         ACCEPT  475st  28ln     0ex  stations=gtfs:mta exits=-
+Chicago          ACCEPT  143st   8ln     1ex  stations=gtfs:cta exits=gtfs:cta
+Boston           REJECT G5 124 stations vs official 153 (allowed 145-161)
+Philadelphia     REJECT G1 missing stops.txt
+Washington DC    FETCH FAIL HTTPError
+Atlanta          ACCEPT   38st   4ln     0ex  stations=gtfs:marta exits=-
+Los Angeles      REJECT G2 no route_type=1 metro routes (feed has {'3': 114})
+Miami            REJECT G2 no route_type=1 metro routes (feed has {'3': 123, '2': 1, '0': 3})
+Baltimore        ACCEPT   14st   1ln     1ex  stations=gtfs:mdot exits=gtfs:mdot
+Cleveland        ACCEPT   18st   4ln     0ex  stations=gtfs:rta exits=-
+Pittsburgh       FETCH FAIL HTTPError
+Toronto          REJECT G1 unreadable zip (BadZipFile)
+Vancouver        REJECT G1 unreadable zip (BadZipFile)
+Madrid           FETCH FAIL HTTPError
+Barcelona        FETCH FAIL HTTPError
+Paris            FETCH FAIL HTTPError
+Berlin           FETCH FAIL HTTPError
+Munich           FETCH FAIL HTTPError
+Stockholm        FETCH FAIL HTTPError
+Oslo             REJECT G0 feed too large (3421 MB uncompressed)
+Helsinki         REJECT G0 feed too large (1364 MB uncompressed)
+Copenhagen       FETCH FAIL HTTPError
+Warsaw           REJECT G0 feed too large (625 MB uncompressed)
+Prague           REJECT G5 57 stations vs official 61 (allowed 58-64)
+Budapest         FETCH FAIL HTTPError
+Lisbon           FETCH FAIL URLError
+Brussels         REJECT G1 unreadable zip (BadZipFile)
+Amsterdam        FETCH FAIL HTTPError
+Rotterdam        FETCH FAIL HTTPError
+Vienna           REJECT G0 feed too large (904 MB uncompressed)
+Zurich           skip: not in cities.py
+London           FETCH FAIL HTTPError
+Sydney           REJECT G1 unreadable zip (BadZipFile)
+Singapore        FETCH FAIL HTTPError
+São Paulo        FETCH FAIL HTTPError
+Santiago         REJECT G3 no location_type=1 station rows (flat feed: {'0': 11411})
+Buenos Aires     FETCH FAIL HTTPError
+
+accepted 6: ['Atlanta', 'Baltimore', 'Chicago', 'Cleveland', 'New York', 'San Francisco']
+rejected 31
+   Amsterdam        HTTPError
+   Barcelona        HTTPError
+   Berlin           HTTPError
+   Boston           G5 124 stations vs official 153 (allowed 145-161)
+   Brussels         G1 unreadable zip (BadZipFile)
+   Budapest         HTTPError
+   Buenos Aires     HTTPError
+   Copenhagen       HTTPError
+   Helsinki         G0 feed too large (1364 MB uncompressed)
+   Lisbon           URLError
+   London           HTTPError
+   Los Angeles      G2 no route_type=1 metro routes (feed has {'3': 114})
+   Madrid           HTTPError
+   Miami            G2 no route_type=1 metro routes (feed has {'3': 123, '2': 1, '0': 3})
+   Munich           HTTPError
+   Oslo             G0 feed too large (3421 MB uncompressed)
+   Paris            HTTPError
+   Philadelphia     G1 missing stops.txt
+   Pittsburgh       HTTPError
+   Prague           G5 57 stations vs official 61 (allowed 58-64)
+   Rotterdam        HTTPError
+   Santiago         G3 no location_type=1 station rows (flat feed: {'0': 11411})
+   Singapore        HTTPError
+   Stockholm        HTTPError
+   Sydney           G1 unreadable zip (BadZipFile)
+   São Paulo        HTTPError
+   Toronto          G1 unreadable zip (BadZipFile)
+   Vancouver        G1 unreadable zip (BadZipFile)
+   Vienna           G0 feed too large (904 MB uncompressed)
+   Warsaw           G0 feed too large (625 MB uncompressed)
+   Washington DC    HTTPError

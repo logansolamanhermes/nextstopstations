@@ -1,0 +1,380 @@
+{
+ "country": "India",
+ "city": "Gurugram",
+ "scope": "area",
+ "area_id": 3610398244,
+ "stations": [
+  {
+   "name": "A.I.I.M.S.",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Adarsh Nagar",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Arjan Garh",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Azadpur (Yellow Line)",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Belvedere Towers",
+   "lines": [
+    "Rapid MetroRail Gurgaon"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Central Secretariat",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Chandni Chowk",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Chawri Bazaar",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Chhatarpur",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Civil Lines",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Cyber City",
+   "lines": [
+    "Rapid MetroRail Gurgaon"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Dilli Haat - INA",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "DLF Phase 1",
+   "lines": [
+    "Rapid MetroRail Gurgaon"
+   ],
+   "exits": [
+    "1B",
+    "2A",
+    "2B"
+   ]
+  },
+  {
+   "name": "DLF Phase 2",
+   "lines": [
+    "Rapid MetroRail Gurgaon"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Ghitorni",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Green Park",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "GTB Nagar",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Guru Dronacharya",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Haiderpur Badli Mor",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hauz Khas (Yellow Line)",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "IFFCO Chowk",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Jahangirpuri",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jor Bagh",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kashmere Gate",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Lok Kalyan Marg",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "M G Road",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Malviya Nagar",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Millennium City Centre Gurugram",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "3",
+    "4",
+    "Millennium City Centre Gurugram Metro Station Gate #1",
+    "Millennium City Centre Gurugram Metro Station Gate #3"
+   ]
+  },
+  {
+   "name": "Model Town",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Moulsari Avenue Station",
+   "lines": [
+    "Rapid MetroRail Gurgaon"
+   ],
+   "exits": []
+  },
+  {
+   "name": "New Delhi",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Patel Chowk",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Phase 3 Station",
+   "lines": [
+    "Rapid MetroRail Gurgaon"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Qutab Minar",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rajiv Chowk",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Rohini Sector 18, 19",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Saket",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Samaypur Badli",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sector 42-43",
+   "lines": [
+    "Rapid MetroRail Gurgaon"
+   ],
+   "exits": [
+    "1A",
+    "2A",
+    "2B"
+   ]
+  },
+  {
+   "name": "Sector 53-54",
+   "lines": [
+    "Rapid MetroRail Gurgaon"
+   ],
+   "exits": [
+    "2A",
+    "2B"
+   ]
+  },
+  {
+   "name": "Sector 54 Chowk",
+   "lines": [
+    "Rapid MetroRail Gurgaon"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sector 55–56",
+   "lines": [
+    "Rapid MetroRail Gurgaon"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Seva Teerth",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sikanderpur",
+   "lines": [
+    "Rapid MetroRail Gurgaon",
+    "Yellow Line"
+   ],
+   "exits": [
+    "3"
+   ]
+  },
+  {
+   "name": "Sultanpur",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Vidhan Sabha",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Vishwa Vidyalaya",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 47,
+  "stations_with_exits": 10,
+  "exits": 23,
+  "exits_known": true,
+  "lines": 2,
+  "routes": 4,
+  "stations_with_line": 47
+ }
+}

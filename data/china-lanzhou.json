@@ -1,0 +1,252 @@
+{
+ "country": "China",
+ "city": "Lanzhou",
+ "scope": "area",
+ "area_id": 3602701949,
+ "stations": [
+  {
+   "name": "Chenguanying",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Cultural Palace",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dongfanghong Square",
+   "lines": [
+    "Line 1",
+    "Line 2"
+   ],
+   "exits": [
+    "C",
+    "D1",
+    "D5",
+    "D6",
+    "X3"
+   ]
+  },
+  {
+   "name": "Donggang",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "C"
+   ]
+  },
+  {
+   "name": "Gansu Meteorological Bureau",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gongxingdun",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "A"
+   ]
+  },
+  {
+   "name": "Jiaojiawan",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Junjiatan",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Lanzhou City University (Gansu Science & Technology Museum)",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "D"
+   ]
+  },
+  {
+   "name": "Lanzhou Railway Station",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Lanzhou University",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Matan",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "North Square of Lanzhou West Railway Station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Olympic Sports Center",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Postal Building",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Qilihe",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Tumendun",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "A",
+    "C"
+   ]
+  },
+  {
+   "name": "Wulipu",
+   "lines": [
+    "Line 1",
+    "Line 2"
+   ],
+   "exits": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Xiaoxihu Park",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xiguan",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C1",
+    "C2",
+    "D"
+   ]
+  },
+  {
+   "name": "Xizhanshizi",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Yanbai Bridge",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yingmentan",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "name": "Zhangsutan",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "团结新村",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "红星巷",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "A",
+    "D"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 26,
+  "stations_with_exits": 15,
+  "exits": 36,
+  "exits_known": true,
+  "lines": 2,
+  "routes": 4,
+  "stations_with_line": 26
+ }
+}

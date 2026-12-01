@@ -1,0 +1,202 @@
+{
+ "country": "India",
+ "city": "Kochi",
+ "scope": "bbox",
+ "area_id": null,
+ "stations": [
+  {
+   "name": "Aluva",
+   "lines": [
+    "Kochi Metro Phase I"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ambattukavu",
+   "lines": [
+    "Kochi Metro Phase I"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Changampuzha Park",
+   "lines": [
+    "Kochi Metro Phase I"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Cochin University",
+   "lines": [
+    "Kochi Metro Phase I"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Companypady",
+   "lines": [
+    "Kochi Metro Phase I"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Edappally",
+   "lines": [
+    "Kochi Metro Phase I"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Elamkulam",
+   "lines": [
+    "Kochi Metro Phase I"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ernakulam South",
+   "lines": [
+    "Kochi Metro Phase I"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "JLN Stadium",
+   "lines": [
+    "Kochi Metro Phase I"
+   ],
+   "exits": [
+    "JLSD"
+   ]
+  },
+  {
+   "name": "Kadavanthra",
+   "lines": [
+    "Kochi Metro Phase I"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kalamassery Town",
+   "lines": [
+    "Kochi Metro Phase I"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kaloor",
+   "lines": [
+    "Kochi Metro Phase I"
+   ],
+   "exits": [
+    "KALR"
+   ]
+  },
+  {
+   "name": "M. G. Road",
+   "lines": [
+    "Kochi Metro Phase I"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Maharaja's College",
+   "lines": [
+    "Kochi Metro Phase I"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Muttom",
+   "lines": [
+    "Kochi Metro Phase I"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Palarivattom",
+   "lines": [
+    "Kochi Metro Phase I"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pathadipalam",
+   "lines": [
+    "Kochi Metro Phase I"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Petta",
+   "lines": [
+    "Kochi Metro Phase I"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pulinchodu",
+   "lines": [
+    "Kochi Metro Phase I"
+   ],
+   "exits": []
+  },
+  {
+   "name": "SN Junction",
+   "lines": [
+    "Kochi Metro Phase I"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Thrippunithura Terminal",
+   "lines": [
+    "Kochi Metro Phase I"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Thykoodam",
+   "lines": [
+    "Kochi Metro Phase I"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Town Hall",
+   "lines": [
+    "Kochi Metro Phase I"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Vadakkekotta",
+   "lines": [
+    "Kochi Metro Phase I"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Vyttila",
+   "lines": [
+    "Kochi Metro Phase I"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 25,
+  "stations_with_exits": 5,
+  "exits": 5,
+  "exits_known": true,
+  "lines": 1,
+  "routes": 2,
+  "stations_with_line": 25
+ }
+}

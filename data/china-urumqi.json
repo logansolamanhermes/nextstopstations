@@ -1,0 +1,186 @@
+{
+ "country": "China",
+ "city": "Urumqi",
+ "scope": "bbox",
+ "area_id": null,
+ "stations": [
+  {
+   "name": "Balou",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Beimen",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "A"
+   ]
+  },
+  {
+   "name": "Botanical Garden",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dadiwopu",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "C"
+   ]
+  },
+  {
+   "name": "East International Airport",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Erdaoqiao",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "International Airport",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nanhu North Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nanhu Square",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Nanmen",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "North International Airport",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sangong",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Santunbei",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sports Center",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tieluju",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Wangjialiang",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xiaoxigou",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xinjiang Library",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "D"
+   ]
+  },
+  {
+   "name": "Xinjiang University",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xinxing Street",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xuanrendun",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yingbin Road Crossing",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhongyinggong",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 23,
+  "stations_with_exits": 4,
+  "exits": 4,
+  "exits_known": true,
+  "lines": 1,
+  "routes": 4,
+  "stations_with_line": 23
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "country": "India",
+ "city": "Agra",
+ "scope": "area",
+ "area_id": 3610001144,
+ "stations": [
+  {
+   "name": "Agra Fort",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Basai",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fatehabad Road",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Mankameshwar",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Taj East Gate",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Taj Mahal",
+   "lines": [
+    "Yellow Line"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 6,
+  "stations_with_exits": 2,
+  "exits": 3,
+  "exits_known": true,
+  "lines": 1,
+  "routes": 2,
+  "stations_with_line": 6
+ }
+}

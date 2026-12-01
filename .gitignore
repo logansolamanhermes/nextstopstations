@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+
+# Downloaded GTFS archives: fetched on demand by gtfs_ingest.fetch().
+# Never versioned — one feed is 500 MB.
+gtfs-cache/

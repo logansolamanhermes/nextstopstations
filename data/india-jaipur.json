@@ -1,0 +1,103 @@
+{
+ "country": "India",
+ "city": "Jaipur",
+ "scope": "bbox",
+ "area_id": null,
+ "stations": [
+  {
+   "name": "Badi Chaupar",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "1",
+    "Metro Station Gate (Entry & Exit)",
+    "Metro Station Gate No.4 (Entry & Exit)"
+   ]
+  },
+  {
+   "name": "Chandpole",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Choti Chaupar",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Civil Lines",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Manasarovar",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "New Aatish Market",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Railway Station",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Ram Nagar",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shyam Nagar",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sindhi Camp",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Vivek Vihar",
+   "lines": [
+    "Pink Line"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 11,
+  "stations_with_exits": 3,
+  "exits": 6,
+  "exits_known": true,
+  "lines": 1,
+  "routes": 2,
+  "stations_with_line": 11
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "country": "India",
+ "city": "Patna",
+ "scope": "area",
+ "area_id": 3621860173,
+ "stations": [
+  {
+   "name": "Bhootnath",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Khemnichak",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Malahi Pakri",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Patliputra Bus Terminal",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zero Mile",
+   "lines": [
+    "Blue Line"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 5,
+  "stations_with_exits": 1,
+  "exits": 1,
+  "exits_known": true,
+  "lines": 1,
+  "routes": 2,
+  "stations_with_line": 5
+ }
+}

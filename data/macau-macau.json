@@ -1,0 +1,154 @@
+{
+ "country": "Macau",
+ "city": "Macau",
+ "scope": "area",
+ "area_id": 3601867188,
+ "stations": [
+  {
+   "name": "Airport",
+   "lines": [
+    "Taipa Line"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Barra",
+   "lines": [
+    "Taipa Line"
+   ],
+   "exits": [
+    "C",
+    "D1",
+    "D2"
+   ]
+  },
+  {
+   "name": "Cotai East",
+   "lines": [
+    "Taipa Line"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Cotai West",
+   "lines": [
+    "Taipa Line"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "East Asian Games",
+   "lines": [
+    "Taipa Line"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Hengqin",
+   "lines": [
+    "Hengqin line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jockey Club",
+   "lines": [
+    "Taipa Line"
+   ],
+   "exits": [
+    "A"
+   ]
+  },
+  {
+   "name": "Lotus",
+   "lines": [
+    "Hengqin line",
+    "Taipa Line"
+   ],
+   "exits": [
+    "A"
+   ]
+  },
+  {
+   "name": "MUST",
+   "lines": [
+    "Taipa Line"
+   ],
+   "exits": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "name": "Ocean",
+   "lines": [
+    "Taipa Line"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Pai Kok",
+   "lines": [
+    "Taipa Line"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Seac Pai Van",
+   "lines": [
+    "Seac Pai Van Line"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Stadium Station",
+   "lines": [
+    "Taipa Line"
+   ],
+   "exits": [
+    "B"
+   ]
+  },
+  {
+   "name": "Taipa Ferry Terminal",
+   "lines": [
+    "Taipa Line"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Union Hospital",
+   "lines": [
+    "Seac Pai Van Line",
+    "Taipa Line"
+   ],
+   "exits": [
+    "B",
+    "C"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 15,
+  "stations_with_exits": 13,
+  "exits": 17,
+  "exits_known": true,
+  "lines": 3,
+  "routes": 6,
+  "stations_with_line": 15
+ }
+}

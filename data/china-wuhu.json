@@ -1,0 +1,267 @@
+{
+ "country": "China",
+ "city": "Wuhu",
+ "scope": "area",
+ "area_id": 3603262036,
+ "stations": [
+  {
+   "name": "Anshanlu",
+   "lines": [
+    "Wuhu Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Aotizhongxin",
+   "lines": [
+    "Wuhu Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Baimashan",
+   "lines": [
+    "Wuhu Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Baoshunlu",
+   "lines": [
+    "Wuhu Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Bolanzhongxin",
+   "lines": [
+    "Wuhu Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Chizhushanlu",
+   "lines": [
+    "Wuhu Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gangwanlu",
+   "lines": [
+    "Wuhu Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gangyilu",
+   "lines": [
+    "Wuhu Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Haiyanlu",
+   "lines": [
+    "Wuhu Rail Transit Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Henglangshanlu",
+   "lines": [
+    "Wuhu Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hengshanlu",
+   "lines": [
+    "Wuhu Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Honghuashanlu",
+   "lines": [
+    "Wuhu Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Huanchengbeilu",
+   "lines": [
+    "Wuhu Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Huashanlu",
+   "lines": [
+    "Wuhu Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Huizhoulu",
+   "lines": [
+    "Wuhu Rail Transit Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jiuziguangchang",
+   "lines": [
+    "Wuhu Rail Transit Line 1",
+    "Wuhu Rail Transit Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Longshanlu",
+   "lines": [
+    "Wuhu Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Mengxilu",
+   "lines": [
+    "Wuhu Rail Transit Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shenshangongyuan",
+   "lines": [
+    "Wuhu Rail Transit Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shenshankou",
+   "lines": [
+    "Wuhu Rail Transit Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Taishanlu",
+   "lines": [
+    "Wuhu Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tianmenshan Road",
+   "lines": [
+    "Wuhu Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Tianzhushanlu",
+   "lines": [
+    "Wuhu Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wanchunhulu",
+   "lines": [
+    "Wuhu Rail Transit Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wenhualu",
+   "lines": [
+    "Wuhu Rail Transit Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wenjindonglu",
+   "lines": [
+    "Wuhu Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wuhu Railway Station",
+   "lines": [
+    "Wuhu Rail Transit Line 2"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Wuhunan Railway Station",
+   "lines": [
+    "Wuhu Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wuyishanlu",
+   "lines": [
+    "Wuhu Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yu'anlu",
+   "lines": [
+    "Wuhu Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yunconglu",
+   "lines": [
+    "Wuhu Rail Transit Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhengwuzhongxin",
+   "lines": [
+    "Wuhu Rail Transit Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zheshangongyuan",
+   "lines": [
+    "Wuhu Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zheshanlu",
+   "lines": [
+    "Wuhu Rail Transit Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhongshanbeilu",
+   "lines": [
+    "Wuhu Rail Transit Line 1"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 35,
+  "stations_with_exits": 1,
+  "exits": 3,
+  "exits_known": true,
+  "lines": 2,
+  "routes": 4,
+  "stations_with_line": 35
+ }
+}

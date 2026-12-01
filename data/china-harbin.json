@@ -1,0 +1,711 @@
+{
+ "country": "China",
+ "city": "Harbin",
+ "scope": "bbox",
+ "area_id": null,
+ "stations": [
+  {
+   "name": "Beima Road",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Bohai Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Chengxiang Road",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Chinese-baroque Block",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Conference and Exhibition Center",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dagengjia",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dayoufang Street",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Friendship Palace Hotel",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gongbin Road",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gongnong Street",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hada",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Haihe East Road",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Harbin East Railway Station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Harbin Engineering University",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Harbin Institute of Technology",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Harbin Medical University Cancer Hospital",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Harbin Mosque",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Harbin North Railway Station",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Harbin Railway CO., Ltd",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Harbin Railway Station",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Harbin South Railway Station",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Harbin University of Science and Technology",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Haxi Street",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3A",
+    "3B"
+   ]
+  },
+  {
+   "name": "Haxizhan",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Heilongjiang University",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Heshan Street",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hesong Street",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hexing Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1a",
+    "1b",
+    "2a",
+    "2b",
+    "3"
+   ]
+  },
+  {
+   "name": "Highway Bridge",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Huashu Street",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Ice and Snow World",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1",
+    "2a",
+    "2b",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Jiangbei University Town",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jiaotongxueyuan",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Jingpo Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jingyu Park",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jinxiang Street",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Kaishengyuan Plaza",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Labor Park",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Lilac Park",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Longchuan Road",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Meteorological Observatory",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Museum of Heilongjiang Province",
+   "lines": [
+    "Line 1",
+    "Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3a",
+    "3b"
+   ]
+  },
+  {
+   "name": "Nanzhi Road",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Northeast Agricultural University",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "People's Square",
+   "lines": [
+    "Line 2",
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Provincial Hospital",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Qunli Hospital",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Second Hospital of Harbin City",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shanghai Street",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shangzhi Street",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shimao Avenue",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Sports Park",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sun Island",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Taipingqiao",
+   "lines": [
+    "Line 1",
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "The First Affiliated Hospital of Harbin Medical University",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "The People's Government of Heilongjiang Province",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "The Second Affiliated Hospital of Harbin Medical University",
+   "lines": [
+    "Line 1",
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Tobacco Manufacturer",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Tongjiang Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Turbine Co., Ltd",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wapenyao",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Workers' Cultural Palace",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "Xiangjiang Road",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xidaqiao",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1a",
+    "1b",
+    "2a",
+    "2b",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Xinjiang Street",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "Xuefu Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3a",
+    "3b"
+   ]
+  },
+  {
+   "name": "Xusheng Street",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Youfang Street",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhaolin Park",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhengyi Road",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Zhongyang Street",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhujiang Road",
+   "lines": [
+    "Line 2",
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": []
+  },
+  {
+   "name": "群力第五大道",
+   "lines": [
+    "Line 3 (Inner)",
+    "Line 3 (Outer)"
+   ],
+   "exits": [
+    "1",
+    "3"
+   ]
+  }
+ ],
+ "stats": {
+  "stations": 73,
+  "stations_with_exits": 32,
+  "exits": 110,
+  "exits_known": true,
+  "lines": 4,
+  "routes": 6,
+  "stations_with_line": 73
+ }
+}

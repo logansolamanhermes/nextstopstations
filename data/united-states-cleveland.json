@@ -1,0 +1,196 @@
+{
+ "country": "United States",
+ "city": "Cleveland",
+ "scope": "gtfs",
+ "feed": {
+  "type": "gtfs",
+  "url": "https://www.riderta.com/sites/default/files/gtfs/latest/google_transit.zip",
+  "retrieved": "2026-12-01"
+ },
+ "gate_note": "gtfs ok, 18 vs 18",
+ "official_stations": 18,
+ "stations": [
+  {
+   "name": "Airport",
+   "lines": [
+    "RL"
+   ],
+   "exits": [],
+   "station_source": "gtfs:rta",
+   "exit_source": ""
+  },
+  {
+   "name": "Brookpark",
+   "lines": [
+    "RL"
+   ],
+   "exits": [],
+   "station_source": "gtfs:rta",
+   "exit_source": ""
+  },
+  {
+   "name": "Cedar-University",
+   "lines": [
+    "RL"
+   ],
+   "exits": [],
+   "station_source": "gtfs:rta",
+   "exit_source": ""
+  },
+  {
+   "name": "E. 105th-Quincy",
+   "lines": [
+    "RL"
+   ],
+   "exits": [],
+   "station_source": "gtfs:rta",
+   "exit_source": ""
+  },
+  {
+   "name": "E. 79 St - Grand Ave",
+   "lines": [
+    "RL"
+   ],
+   "exits": [],
+   "station_source": "gtfs:rta",
+   "exit_source": ""
+  },
+  {
+   "name": "E.55",
+   "lines": [
+    "BL",
+    "GL",
+    "RL"
+   ],
+   "exits": [],
+   "station_source": "gtfs:rta",
+   "exit_source": ""
+  },
+  {
+   "name": "Puritas",
+   "lines": [
+    "RL"
+   ],
+   "exits": [],
+   "station_source": "gtfs:rta",
+   "exit_source": ""
+  },
+  {
+   "name": "Shaker Square (ref.)",
+   "lines": [
+    "BL",
+    "GL"
+   ],
+   "exits": [],
+   "station_source": "gtfs:rta",
+   "exit_source": ""
+  },
+  {
+   "name": "Stokes-Windermere",
+   "lines": [
+    "RL"
+   ],
+   "exits": [],
+   "station_source": "gtfs:rta",
+   "exit_source": ""
+  },
+  {
+   "name": "Superior",
+   "lines": [
+    "RL"
+   ],
+   "exits": [],
+   "station_source": "gtfs:rta",
+   "exit_source": ""
+  },
+  {
+   "name": "Tower City-Public Sq Stn",
+   "lines": [
+    "BL",
+    "GL",
+    "RL",
+    "WL"
+   ],
+   "exits": [],
+   "station_source": "gtfs:rta",
+   "exit_source": ""
+  },
+  {
+   "name": "Tri-C Campus District (E. 34th)",
+   "lines": [
+    "BL",
+    "GL",
+    "RL"
+   ],
+   "exits": [],
+   "station_source": "gtfs:rta",
+   "exit_source": ""
+  },
+  {
+   "name": "Triskett",
+   "lines": [
+    "RL"
+   ],
+   "exits": [],
+   "station_source": "gtfs:rta",
+   "exit_source": ""
+  },
+  {
+   "name": "W.117-Madison",
+   "lines": [
+    "RL"
+   ],
+   "exits": [],
+   "station_source": "gtfs:rta",
+   "exit_source": ""
+  },
+  {
+   "name": "W.25-Ohio City",
+   "lines": [
+    "RL"
+   ],
+   "exits": [],
+   "station_source": "gtfs:rta",
+   "exit_source": ""
+  },
+  {
+   "name": "W.65-Lorain",
+   "lines": [
+    "RL"
+   ],
+   "exits": [],
+   "station_source": "gtfs:rta",
+   "exit_source": ""
+  },
+  {
+   "name": "West Blvd-Cudell",
+   "lines": [
+    "RL"
+   ],
+   "exits": [],
+   "station_source": "gtfs:rta",
+   "exit_source": ""
+  },
+  {
+   "name": "West Park",
+   "lines": [
+    "RL"
+   ],
+   "exits": [],
+   "station_source": "gtfs:rta",
+   "exit_source": ""
+  }
+ ],
+ "stats": {
+  "stations": 18,
+  "stations_with_exits": 0,
+  "exits": 0,
+  "lines": 4
+ },
+ "provenance": {
+  "station_source": "gtfs:rta",
+  "exit_source": "",
+  "osm_exits_matched": 0,
+  "official_stations": 18
+ }
+}

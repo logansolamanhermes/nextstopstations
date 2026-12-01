@@ -1,0 +1,1070 @@
+{
+ "Bangladesh|Dhaka": {
+  "area_id": 3603921322,
+  "name": "ঢাকা বিভাগ, বাংলাদেশ",
+  "query": "Dhaka, Bangladesh"
+ },
+ "China|Beijing": {
+  "area_id": 3600912940,
+  "name": "北京市, 中国",
+  "query": "Beijing, China"
+ },
+ "China|Shanghai": {
+  "area_id": 3600913067,
+  "name": "上海市, 中国",
+  "query": "Shanghai, China"
+ },
+ "China|Guangzhou": {
+  "area_id": 3603287346,
+  "name": "广州市, 广东省, 中国",
+  "query": "Guangzhou, China"
+ },
+ "China|Shenzhen": {
+  "area_id": 3603464353,
+  "name": "深圳市, 广东省, 中国",
+  "query": "Shenzhen, China"
+ },
+ "China|Hong Kong": {
+  "area_id": 3620044132,
+  "name": "香港 Hong Kong, 中国",
+  "query": "Hong Kong, China"
+ },
+ "Macau|Macau": {
+  "area_id": 3601867188,
+  "name": "澳門 Macau, 中国",
+  "query": "Macau, China"
+ },
+ "China|Tianjin": {
+  "area_id": 3600912999,
+  "name": "天津市, 中国",
+  "query": "Tianjin, China"
+ },
+ "China|Chongqing": {
+  "area_id": 3600913069,
+  "name": "重庆市, 中国",
+  "query": "Chongqing, China"
+ },
+ "China|Chengdu": {
+  "area_id": 3602110264,
+  "name": "成都市, 四川省, 中国",
+  "query": "Chengdu, China"
+ },
+ "China|Wuhan": {
+  "area_id": 3603076268,
+  "name": "武汉市, 湖北省, 中国",
+  "query": "Wuhan, China"
+ },
+ "China|Nanjing": {
+  "area_id": 3602131524,
+  "name": "南京市, 江苏省, 中国",
+  "query": "Nanjing, China"
+ },
+ "China|Hangzhou": {
+  "area_id": 3603221112,
+  "name": "杭州市, 浙江省, 中国",
+  "query": "Hangzhou, China"
+ },
+ "China|Suzhou": {
+  "area_id": 3604430941,
+  "name": "苏州市, 江苏省, 中国",
+  "query": "Suzhou, China"
+ },
+ "China|Xi'an": {
+  "area_id": 3603226004,
+  "name": "西安市, 陕西省, 中国",
+  "query": "Xi'an, China"
+ },
+ "China|Zhengzhou": {
+  "area_id": 3603283765,
+  "name": "郑州市, 河南省, 中国",
+  "query": "Zhengzhou, China"
+ },
+ "China|Changsha": {
+  "area_id": 3603202711,
+  "name": "长沙市, 湖南省, 中国",
+  "query": "Changsha, China"
+ },
+ "China|Shenyang": {
+  "area_id": 3602769604,
+  "name": "沈阳市, 辽宁省, 中国",
+  "query": "Shenyang, China"
+ },
+ "China|Harbin": {
+  "area_id": 3602755608,
+  "name": "哈尔滨市, 香坊区, 黑龙江省, 中国",
+  "query": "Harbin, China"
+ },
+ "China|Dalian": {
+  "area_id": 3602764565,
+  "name": "大连市, 甘井子区, 辽宁省, 中国",
+  "query": "Dalian, China"
+ },
+ "China|Qingdao": {
+  "area_id": 3603469133,
+  "name": "青岛市, 山东省, 266000, 中国",
+  "query": "Qingdao, China"
+ },
+ "China|Jinan": {
+  "area_id": 3603486449,
+  "name": "济南市, 山东省, 中国",
+  "query": "Jinan, China"
+ },
+ "China|Fuzhou": {
+  "area_id": 3603263977,
+  "name": "福州市, 福建省, 中国",
+  "query": "Fuzhou, China"
+ },
+ "China|Xiamen": {
+  "area_id": 3603242930,
+  "name": "厦门市, 福建省, 中国",
+  "query": "Xiamen, China"
+ },
+ "China|Kunming": {
+  "area_id": 3602723597,
+  "name": "昆明市, 云南省, 中国",
+  "query": "Kunming, China"
+ },
+ "China|Nanning": {
+  "area_id": 3602775778,
+  "name": "南宁市, 广西壮族自治区, 中国",
+  "query": "Nanning, China"
+ },
+ "China|Guiyang": {
+  "area_id": 3602782246,
+  "name": "贵阳市, 贵州省, 中国",
+  "query": "Guiyang, China"
+ },
+ "China|Lanzhou": {
+  "area_id": 3602701949,
+  "name": "兰州市, 甘肃省, 中国",
+  "query": "Lanzhou, China"
+ },
+ "China|Urumqi": {
+  "area_id": 3602752472,
+  "name": "乌鲁木齐市 ئۈرۈمچى, 新疆维吾尔自治区 شىنجاڭ ئۇيغۇر ئاپتونوم رايونی, 中国",
+  "query": "Urumqi, China"
+ },
+ "China|Hefei": {
+  "area_id": 3603288965,
+  "name": "合肥市, 安徽省, 中国",
+  "query": "Hefei, China"
+ },
+ "China|Changchun": {
+  "area_id": 3602763992,
+  "name": "长春市, 绿园区, 吉林省, 130000, 中国",
+  "query": "Changchun, China"
+ },
+ "China|Changzhou": {
+  "area_id": 3603429666,
+  "name": "常州市, 江苏省, 213000, 中国",
+  "query": "Changzhou, China"
+ },
+ "China|Dongguan": {
+  "area_id": 3603464319,
+  "name": "东莞市, 广东省, 中国",
+  "query": "Dongguan, China"
+ },
+ "China|Foshan": {
+  "area_id": 3603464719,
+  "name": "佛山市, 南海区, 广东省, 中国",
+  "query": "Foshan, China"
+ },
+ "China|Ningbo": {
+  "area_id": 3603478607,
+  "name": "宁波市, 浙江省, 中国",
+  "query": "Ningbo, China"
+ },
+ "China|Wuxi": {
+  "area_id": 3604430942,
+  "name": "无锡市, 江苏省, 214000, 中国",
+  "query": "Wuxi, China"
+ },
+ "China|Nanchang": {
+  "area_id": 3603169865,
+  "name": "南昌市, 江西省, 中国",
+  "query": "Nanchang, China"
+ },
+ "China|Shijiazhuang": {
+  "area_id": 3603009732,
+  "name": "石家庄市, 河北省, 中国",
+  "query": "Shijiazhuang, China"
+ },
+ "China|Hohhot": {
+  "area_id": 3602752851,
+  "name": "呼和浩特市, 玉泉区 ᠢᠤᠢ ᠴᠢᠤᠸᠠᠨ ᠲᠣᠭᠣᠷᠢᠭ, 内蒙古自治区 ᠦᠪᠦᠷ ᠮᠣᠩᠭᠤᠯ ᠤᠨ ᠥᠪᠡᠷᠲᠡᠭᠡᠨ ᠵᠠᠰᠠᠬᠣ ᠣᠷᠣᠨ, 中国",
+  "query": "Hohhot, China"
+ },
+ "China|Taiyuan": {
+  "area_id": 3603296588,
+  "name": "太原市, 山西省, 中国",
+  "query": "Taiyuan, China"
+ },
+ "China|Luoyang": {
+  "area_id": 3603246491,
+  "name": "洛阳市, 河南省, 中国",
+  "query": "Luoyang, China"
+ },
+ "China|Xuzhou": {
+  "area_id": 3603218572,
+  "name": "徐州市, 江苏省, 221000, 中国",
+  "query": "Xuzhou, China"
+ },
+ "China|Jinhua": {
+  "area_id": 3603411720,
+  "name": "金华市, 浙江省, 中国",
+  "query": "Jinhua, China"
+ },
+ "China|Nantong": {
+  "area_id": 3604430899,
+  "name": "南通市, 江苏省, 中国",
+  "query": "Nantong, China"
+ },
+ "China|Shaoxing": {
+  "area_id": 3603316522,
+  "name": "绍兴市, 浙江省, 中国",
+  "query": "Shaoxing, China"
+ },
+ "China|Taizhou": {
+  "area_id": 3603477550,
+  "name": "台州市, 浙江省, 中国",
+  "query": "台州市, Zhejiang, China"
+ },
+ "China|Wenzhou": {
+  "area_id": 3603289341,
+  "name": "温州市, 浙江省, 中国",
+  "query": "温州市, Zhejiang, China"
+ },
+ "China|Wuhu": {
+  "area_id": 3603262036,
+  "name": "芜湖市, 安徽省, 中国",
+  "query": "芜湖市, Anhui, China"
+ },
+ "India|Agra": {
+  "area_id": 3610001144,
+  "name": "Agra, Uttar Pradesh, India",
+  "query": "Agra, India"
+ },
+ "India|Ahmedabad": {
+  "area_id": 3601953566,
+  "name": "Ahmedabad, Gujarat, India",
+  "query": "Ahmedabad, India"
+ },
+ "India|Bengaluru": {
+  "area_id": 3607902476,
+  "name": "Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",
+  "query": "Bengaluru, India"
+ },
+ "India|Bhopal": {
+  "area_id": 3601976080,
+  "name": "Bhopal, Madhya Pradesh, India",
+  "query": "Bhopal, India"
+ },
+ "India|Chennai": {
+  "area_id": 3601766358,
+  "name": "Chennai, Chennai Metropolitan Area, Chennai District, Tamil Nadu, India",
+  "query": "Chennai, India"
+ },
+ "India|Delhi": {
+  "area_id": 3601942586,
+  "name": "Delhi, India",
+  "query": "Delhi, India"
+ },
+ "India|Gurugram": {
+  "area_id": 3610398244,
+  "name": "Gurugram, Haryana, India",
+  "query": "Gurugram, India"
+ },
+ "India|Hyderabad": {
+  "area_id": 3607868535,
+  "name": "Hyderabad, Bahadurpura mandal, Hyderabad, Telangana, India",
+  "query": "Hyderabad, India"
+ },
+ "India|Indore": {
+  "area_id": 3601976160,
+  "name": "Indore, Madhya Pradesh, India",
+  "query": "Indore, India"
+ },
+ "India|Jaipur": {
+  "area_id": 3610370455,
+  "name": "Jaipur, Purulia, West Bengal, India",
+  "query": "Jaipur, India"
+ },
+ "India|Kanpur": {
+  "area_id": 3610019384,
+  "name": "Kanpur, Kanpur Nagar, Uttar Pradesh, India",
+  "query": "Kanpur, India"
+ },
+ "India|Kochi": {
+  "area_id": 3610123746,
+  "name": "Kochi, Ernakulam, Kerala, India",
+  "query": "Kochi, India"
+ },
+ "India|Kolkata": {
+  "area_id": 3609381363,
+  "name": "Kolkata, Greater Kolkata, Kolkata, West Bengal, India",
+  "query": "Kolkata, India"
+ },
+ "India|Lucknow": {
+  "area_id": 3610020494,
+  "name": "Lucknow, Uttar Pradesh, India",
+  "query": "Lucknow, India"
+ },
+ "India|Mumbai": {
+  "error": "no relation"
+ },
+ "India|Meerut": {
+  "area_id": 3617749398,
+  "name": "Meerut, Uttar Pradesh, India",
+  "query": "Meerut, India"
+ },
+ "India|Nagpur": {
+  "area_id": 3612969115,
+  "name": "Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, India",
+  "query": "Nagpur, India"
+ },
+ "India|Navi Mumbai": {
+  "area_id": 3613180880,
+  "name": "Navi Mumbai, Thane Subdistrict, Thane, Maharashtra, India",
+  "query": "Navi Mumbai, India"
+ },
+ "India|Noida": {
+  "area_id": 3618814682,
+  "name": "Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, India",
+  "query": "Noida, India"
+ },
+ "India|Patna": {
+  "area_id": 3621860173,
+  "name": "Patna, Patna Rural, Patna, Bihar, India",
+  "query": "Patna, India"
+ },
+ "India|Pune": {
+  "area_id": 3601986140,
+  "name": "Pune, Maharashtra, India",
+  "query": "Pune, India"
+ },
+ "Indonesia|Jakarta": {
+  "area_id": 3606362934,
+  "name": "Daerah Khusus Ibukota Jakarta, Indonesia",
+  "query": "Jakarta, Indonesia"
+ },
+ "Indonesia|Palembang": {
+  "area_id": 3610713145,
+  "name": "Palembang, Sumatera Selatan, Indonesia",
+  "query": "Palembang, Indonesia"
+ },
+ "Iran|Tehran": {
+  "area_id": 3606663864,
+  "name": "شهر تهران, بخش مرکزی شهرستان تهران, شهرستان تهران, استان تهران, ایران",
+  "query": "Tehran, Iran"
+ },
+ "Iran|Mashhad": {
+  "area_id": 3605725142,
+  "name": "شهر مشهد, بخش مرکزی شهرستان مشهد, شهرستان مشهد, استان خراسان رضوی, ایران",
+  "query": "Mashhad, Iran"
+ },
+ "Iran|Isfahan": {
+  "area_id": 3606566419,
+  "name": "اصفهان, بخش مرکزی شهرستان اصفهان, شهرستان اصفهان, استان اصفهان, ایران",
+  "query": "Isfahan, Iran"
+ },
+ "Iran|Shiraz": {
+  "area_id": 3608167754,
+  "name": "شیراز, بخش مرکزی شیراز, شهرستان شیراز, استان فارس, ایران",
+  "query": "Shiraz, Iran"
+ },
+ "Iran|Karaj": {
+  "area_id": 3608200747,
+  "name": "کرج, بخش مرکزی کرج, شهرستان کرج, استان البرز, ایران",
+  "query": "Karaj, Iran"
+ },
+ "Iran|Tabriz": {
+  "area_id": 3606564175,
+  "name": "شهر تبریز, بخش مرکزی شهرستان تبریز, شهرستان تبریز, استان آذربایجان شرقی, ایران",
+  "query": "Tabriz, Iran"
+ },
+ "Japan|Tokyo": {
+  "area_id": 3601543125,
+  "name": "東京都, 日本",
+  "query": "Tokyo, Japan"
+ },
+ "Japan|Osaka": {
+  "area_id": 3600358674,
+  "name": "大阪市, 大阪府, 日本",
+  "query": "Osaka, Japan"
+ },
+ "Japan|Kyoto": {
+  "area_id": 3600357794,
+  "name": "京都市, 京都府, 日本",
+  "query": "Kyoto, Japan"
+ },
+ "Japan|Kobe": {
+  "area_id": 3600900329,
+  "name": "神戸市, 兵庫県, 日本",
+  "query": "Kobe, Japan"
+ },
+ "Japan|Nagoya": {
+  "area_id": 3604576938,
+  "name": "名古屋市, 愛知県, 日本",
+  "query": "Nagoya, Japan"
+ },
+ "Japan|Fukuoka": {
+  "area_id": 3601553735,
+  "name": "福岡県, 日本",
+  "query": "Fukuoka, Japan"
+ },
+ "Japan|Sapporo": {
+  "area_id": 3604085749,
+  "name": "札幌市, 石狩振興局, 北海道, 北海道地方, 日本",
+  "query": "Sapporo, Japan"
+ },
+ "Japan|Sendai": {
+  "area_id": 3604135014,
+  "name": "仙台市, 宮城県, 日本",
+  "query": "Sendai, Japan"
+ },
+ "Japan|Yokohama": {
+  "area_id": 3602689482,
+  "name": "横浜市, 神奈川県, 231-0017, 日本",
+  "query": "Yokohama, Japan"
+ },
+ "Japan|Hiroshima": {
+  "area_id": 3604097196,
+  "name": "広島市, 広島県, 日本",
+  "query": "Hiroshima, Japan"
+ },
+ "Kazakhstan|Almaty": {
+  "area_id": 3602465058,
+  "name": "Алматы, Қазақстан",
+  "query": "Almaty, Kazakhstan"
+ },
+ "Kazakhstan|Astana": {
+  "area_id": 3603087155,
+  "name": "Астана, Қазақстан",
+  "query": "Astana, Kazakhstan"
+ },
+ "Malaysia|Kuala Lumpur": {
+  "area_id": 3602939672,
+  "name": "Kuala Lumpur, Malaysia",
+  "query": "Kuala Lumpur, Malaysia"
+ },
+ "North Korea|Pyongyang": {
+  "area_id": 3600356443,
+  "name": "평양시, 조선민주주의인민공화국",
+  "query": "Pyongyang, North Korea"
+ },
+ "Pakistan|Lahore": {
+  "area_id": 3616117666,
+  "name": "ضلع لاہور, لاہور ڈویژن, پنجاب, پاکستان",
+  "query": "Lahore, Pakistan"
+ },
+ "Philippines|Manila": {
+  "area_id": 3600103703,
+  "name": "Manila, Capital District, Metro Manila, Philippines",
+  "query": "Manila, Philippines"
+ },
+ "Singapore|Singapore": {
+  "area_id": 3617140517,
+  "name": "Singapore",
+  "query": "Singapore, Singapore"
+ },
+ "South Korea|Seoul": {
+  "area_id": 3602297418,
+  "name": "서울특별시, 대한민국",
+  "query": "Seoul, South Korea"
+ },
+ "South Korea|Busan": {
+  "area_id": 3602396450,
+  "name": "부산광역시, 대한민국",
+  "query": "Busan, South Korea"
+ },
+ "South Korea|Daegu": {
+  "area_id": 3602395674,
+  "name": "대구광역시, 대한민국",
+  "query": "Daegu, South Korea"
+ },
+ "South Korea|Daejeon": {
+  "area_id": 3602349984,
+  "name": "대전광역시, 대한민국",
+  "query": "Daejeon, South Korea"
+ },
+ "South Korea|Gwangju": {
+  "area_id": 3602409170,
+  "name": "광주시, 경기도, 대한민국",
+  "query": "Gwangju, South Korea"
+ },
+ "South Korea|Incheon": {
+  "area_id": 3602297419,
+  "name": "인천광역시, 대한민국",
+  "query": "Incheon, South Korea"
+ },
+ "South Korea|Gimpo": {
+  "area_id": 3602409165,
+  "name": "김포시, 경기도, 대한민국",
+  "query": "김포시, 경기도, South Korea"
+ },
+ "Taiwan|Taipei": {
+  "area_id": 3601293250,
+  "name": "臺北市, 臺灣",
+  "query": "Taipei, Taiwan"
+ },
+ "Taiwan|New Taipei": {
+  "error": "no relation"
+ },
+ "Taiwan|Taoyuan": {
+  "area_id": 3602770986,
+  "name": "桃園市, 臺灣",
+  "query": "Taoyuan City, Taiwan"
+ },
+ "Taiwan|Taichung": {
+  "area_id": 3602921154,
+  "name": "臺中市, 臺灣",
+  "query": "Taichung, Taiwan"
+ },
+ "Taiwan|Kaohsiung": {
+  "area_id": 3602127079,
+  "name": "高雄市, 臺灣",
+  "query": "Kaohsiung, Taiwan"
+ },
+ "Thailand|Bangkok": {
+  "area_id": 3600092277,
+  "name": "กรุงเทพมหานคร, ประเทศไทย",
+  "query": "Bangkok, Thailand"
+ },
+ "Turkey|Istanbul": {
+  "area_id": 3600223474,
+  "name": "İstanbul, Marmara Bölgesi, Türkiye",
+  "query": "İstanbul, Turkey"
+ },
+ "Turkey|Ankara": {
+  "area_id": 3600223422,
+  "name": "Ankara, İç Anadolu Bölgesi, Türkiye",
+  "query": "Ankara, Turkey"
+ },
+ "Turkey|Izmir": {
+  "area_id": 3600223167,
+  "name": "İzmir, Ege Bölgesi, Türkiye",
+  "query": "İzmir, Turkey"
+ },
+ "Turkey|Bursa": {
+  "area_id": 3600223463,
+  "name": "Bursa, Marmara Bölgesi, Türkiye",
+  "query": "Bursa, Turkey"
+ },
+ "Turkey|Adana": {
+  "area_id": 3600167216,
+  "name": "Adana, Akdeniz Bölgesi, Türkiye",
+  "query": "Adana, Turkey"
+ },
+ "United Arab Emirates|Dubai": {
+  "area_id": 3604479752,
+  "name": "دبي, الإمارات العربية المتحدة",
+  "query": "Dubai, United Arab Emirates"
+ },
+ "Uzbekistan|Tashkent": {
+  "area_id": 3602216724,
+  "name": "Toshkent, 100000, Oʻzbekiston",
+  "query": "Tashkent, Uzbekistan"
+ },
+ "Vietnam|Hanoi": {
+  "area_id": 3601903516,
+  "name": "Thành phố Hà Nội, Việt Nam",
+  "query": "Hanoi, Vietnam"
+ },
+ "Vietnam|Ho Chi Minh City": {
+  "area_id": 3601973756,
+  "name": "Thành phố Hồ Chí Minh, Việt Nam",
+  "query": "Ho Chi Minh City, Vietnam"
+ },
+ "Armenia|Yerevan": {
+  "area_id": 3600364087,
+  "name": "Երևան, Հայաստան",
+  "query": "Yerevan, Armenia"
+ },
+ "Austria|Vienna": {
+  "area_id": 3600109166,
+  "name": "Wien, Österreich",
+  "query": "Wien, Austria"
+ },
+ "Azerbaijan|Baku": {
+  "area_id": 3602415335,
+  "name": "Bakı, Azərbaycan",
+  "query": "Baku, Azerbaijan"
+ },
+ "Belarus|Minsk": {
+  "area_id": 3600059195,
+  "name": "Мінск, Беларусь",
+  "query": "Minsk, Belarus"
+ },
+ "Belgium|Brussels": {
+  "area_id": 3620113191,
+  "name": "Bruxelles - Brussel, Brussel-Hoofdstad - Bruxelles-Capitale, Région de Bruxelles-Capitale - Brussels Hoofdstedelijk Gewe",
+  "query": "Bruxelles, Belgium"
+ },
+ "Bulgaria|Sofia": {
+  "area_id": 3604283101,
+  "name": "София, Район Средец, Столична, София-град, България",
+  "query": "Sofia, Bulgaria"
+ },
+ "Czech Republic|Prague": {
+  "area_id": 3600435514,
+  "name": "Praha, Česko",
+  "query": "Praha, Czechia"
+ },
+ "Denmark|Copenhagen": {
+  "area_id": 3602192363,
+  "name": "Københavns Kommune, Region Hovedstaden, Danmark",
+  "query": "Københavns Kommune, Denmark"
+ },
+ "Finland|Helsinki": {
+  "area_id": 3600034914,
+  "name": "Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, Suomi / Finland",
+  "query": "Helsinki, Finland"
+ },
+ "France|Paris": {
+  "area_id": 3600071525,
+  "name": "Paris, Île-de-France, France métropolitaine, France",
+  "query": "Paris, France"
+ },
+ "France|Lyon": {
+  "area_id": 3600120965,
+  "name": "Lyon, Métropole de Lyon, Rhône, Auvergne-Rhône-Alpes, France métropolitaine, France",
+  "query": "Lyon, France"
+ },
+ "France|Marseille": {
+  "area_id": 3600076469,
+  "name": "Marseille, Bouches-du-Rhône, Provence-Alpes-Côte d'Azur, France métropolitaine, France",
+  "query": "Marseille, France"
+ },
+ "France|Lille": {
+  "area_id": 3600058404,
+  "name": "Lille, Nord, Hauts-de-France, France métropolitaine, France",
+  "query": "Lille, France"
+ },
+ "France|Rennes": {
+  "area_id": 3600054517,
+  "name": "Rennes, Ille-et-Vilaine, Bretagne, France métropolitaine, France",
+  "query": "Rennes, France"
+ },
+ "France|Toulouse": {
+  "area_id": 3600035738,
+  "name": "Toulouse, Haute-Garonne, Occitanie, France métropolitaine, France",
+  "query": "Toulouse, France"
+ },
+ "Georgia|Tbilisi": {
+  "area_id": 3601996871,
+  "name": "თბილისი, საქართველო",
+  "query": "Tbilisi, Georgia"
+ },
+ "Germany|Berlin": {
+  "area_id": 3600062422,
+  "name": "Berlin, Deutschland",
+  "query": "Berlin, Germany"
+ },
+ "Germany|Hamburg": {
+  "area_id": 3600062782,
+  "name": "Hamburg, Deutschland",
+  "query": "Hamburg, Germany"
+ },
+ "Germany|Munich": {
+  "area_id": 3600062428,
+  "name": "München, Bayern, Deutschland",
+  "query": "München, Germany"
+ },
+ "Germany|Nuremberg": {
+  "area_id": 3600062780,
+  "name": "Nürnberg, Bayern, Deutschland",
+  "query": "Nürnberg, Germany"
+ },
+ "Greece|Athens": {
+  "error": "no relation"
+ },
+ "Greece|Thessaloniki": {
+  "area_id": 3600563230,
+  "name": "Μητροπολιτική Ενότητα Θεσσαλονίκης, Περιφέρεια Κεντρικής Μακεδονίας, Αποκεντρωμένη Διοίκηση Μακεδονίας - Θράκης, Ελλάς",
+  "query": "Thessaloniki, Greece"
+ },
+ "Hungary|Budapest": {
+  "area_id": 3601244004,
+  "name": "Budapest, Magyarország",
+  "query": "Budapest, Hungary"
+ },
+ "Italy|Rome": {
+  "area_id": 3600041485,
+  "name": "Roma, Roma Capitale, Lazio, Italia",
+  "query": "Roma, Italy"
+ },
+ "Italy|Milan": {
+  "area_id": 3600044915,
+  "name": "Milano, Rodano, Milano, Lombardia, Italia",
+  "query": "Milano, Italy"
+ },
+ "Italy|Naples": {
+  "area_id": 3600040767,
+  "name": "Napoli, Campania, Italia",
+  "query": "Napoli, Italy"
+ },
+ "Italy|Turin": {
+  "area_id": 3600043992,
+  "name": "Torino, Piemonte, Italia",
+  "query": "Torino, Italy"
+ },
+ "Italy|Genoa": {
+  "area_id": 3600044875,
+  "name": "Genova, Liguria, Italia",
+  "query": "Genova, Italy"
+ },
+ "Italy|Brescia": {
+  "area_id": 3600044882,
+  "name": "Brescia, Lombardia, Italia",
+  "query": "Brescia, Italy"
+ },
+ "Italy|Catania": {
+  "area_id": 3600039230,
+  "name": "Catania, Sicilia, Italia",
+  "query": "Catania, Italy"
+ },
+ "Netherlands|Amsterdam": {
+  "area_id": 3600271110,
+  "name": "Amsterdam, Noord-Holland, Nederland",
+  "query": "Amsterdam, Netherlands"
+ },
+ "Netherlands|Rotterdam": {
+  "area_id": 3601411101,
+  "name": "Rotterdam, Zuid-Holland, Nederland",
+  "query": "Rotterdam, Netherlands"
+ },
+ "Norway|Oslo": {
+  "area_id": 3600406091,
+  "name": "Oslo, Norge",
+  "query": "Oslo, Norway"
+ },
+ "Poland|Warsaw": {
+  "area_id": 3600336074,
+  "name": "Warszawa, województwo mazowieckie, Polska",
+  "query": "Warszawa, Poland"
+ },
+ "Portugal|Lisbon": {
+  "area_id": 3605400890,
+  "name": "Lisboa, Portugal",
+  "query": "Lisboa, Portugal"
+ },
+ "Romania|Bucharest": {
+  "area_id": 3600377733,
+  "name": "București, România",
+  "query": "Bucharest, Romania"
+ },
+ "Russia|Moscow": {
+  "area_id": 3600102269,
+  "name": "Москва, Центральный федеральный округ, Россия",
+  "query": "Moscow, Russia"
+ },
+ "Russia|Saint Petersburg": {
+  "area_id": 3600337422,
+  "name": "Санкт-Петербург, Северо-Западный федеральный округ, Россия",
+  "query": "Saint Petersburg, Russia"
+ },
+ "Russia|Nizhny Novgorod": {
+  "area_id": 3601752948,
+  "name": "Нижний Новгород, городской округ Нижний Новгород, Нижегородская область, Приволжский федеральный округ, Россия",
+  "query": "Nizhny Novgorod, Russia"
+ },
+ "Russia|Novosibirsk": {
+  "area_id": 3601751445,
+  "name": "городской округ Новосибирск, Новосибирская область, Сибирский федеральный округ, Россия",
+  "query": "Novosibirsk, Russia"
+ },
+ "Russia|Kazan": {
+  "area_id": 3603437391,
+  "name": "Казань, городской округ Казань, Татарстан, Приволжский федеральный округ, Россия",
+  "query": "Kazan, Russia"
+ },
+ "Russia|Samara": {
+  "area_id": 3603368701,
+  "name": "Самара, городской округ Самара, Самарская область, Приволжский федеральный округ, Россия",
+  "query": "Samara, Russia"
+ },
+ "Russia|Yekaterinburg": {
+  "area_id": 3606564910,
+  "name": "Екатеринбург, городской округ Екатеринбург, Свердловская область, Уральский федеральный округ, Россия",
+  "query": "Yekaterinburg, Russia"
+ },
+ "Spain|Madrid": {
+  "area_id": 3605326784,
+  "name": "Madrid, Comunidad de Madrid, España",
+  "query": "Madrid, Spain"
+ },
+ "Spain|Barcelona": {
+  "area_id": 3600347950,
+  "name": "Barcelona, Barcelonès, Barcelona, Catalunya, España",
+  "query": "Barcelona, Spain"
+ },
+ "Spain|Valencia": {
+  "area_id": 3600344953,
+  "name": "València, Comarca de València, València / Valencia, Comunitat Valenciana, España",
+  "query": "València, Spain"
+ },
+ "Spain|Bilbao": {
+  "area_id": 3600339549,
+  "name": "Bilbao, Bizkaia, Euskadi, España",
+  "query": "Bilbao, Spain"
+ },
+ "Sweden|Stockholm": {
+  "area_id": 3600398021,
+  "name": "Stockholms kommun, Stockholms län, Sverige",
+  "query": "Stockholm, Sweden"
+ },
+ "Switzerland|Lausanne": {
+  "area_id": 3601685018,
+  "name": "Lausanne, District de Lausanne, Vaud, Schweiz / Suisse / Svizzera / Svizra",
+  "query": "Lausanne, Switzerland"
+ },
+ "Ukraine|Kyiv": {
+  "area_id": 3600421866,
+  "name": "Київ, Україна",
+  "query": "Kyiv, Ukraine"
+ },
+ "Ukraine|Kharkiv": {
+  "area_id": 3603154746,
+  "name": "Харків, Харківська міська громада, Харківський район, Харківська область, Україна",
+  "query": "Kharkiv, Ukraine"
+ },
+ "Ukraine|Dnipro": {
+  "area_id": 3601017311,
+  "name": "Дніпро, Дніпровська міська громада, Дніпровський район, Дніпропетровська область, 49000, Україна",
+  "query": "Dnipro, Ukraine"
+ },
+ "United Kingdom|London": {
+  "area_id": 3600175342,
+  "name": "Greater London, England, United Kingdom",
+  "query": "Greater London, England, United Kingdom"
+ },
+ "United Kingdom|Glasgow": {
+  "error": "no relation"
+ },
+ "United Kingdom|Newcastle": {
+  "area_id": 3600142282,
+  "name": "Newcastle upon Tyne, Tyne and Wear, North East, England, United Kingdom",
+  "query": "Newcastle upon Tyne, England, United Kingdom"
+ },
+ "Egypt|Cairo": {
+  "area_id": 3605466227,
+  "name": "القاهرة, مصر",
+  "query": "Cairo, Egypt"
+ },
+ "Qatar|Doha": {
+  "area_id": 3600027332,
+  "name": "الدوحة, قطر",
+  "query": "Doha, Qatar"
+ },
+ "Saudi Arabia|Riyadh": {
+  "area_id": 3603678409,
+  "name": "منطقة الرياض, السعودية",
+  "query": "Riyadh, Saudi Arabia"
+ },
+ "Saudi Arabia|Mecca": {
+  "area_id": 3612429517,
+  "name": "محافظة مكة المكرمة, منطقة مكة المكرمة, السعودية",
+  "query": "Mecca, Saudi Arabia"
+ },
+ "Algeria|Algiers": {
+  "area_id": 3600157062,
+  "name": "الجزائر ⴷⵣⴰⵢⴻⵔ, 16000, ⵍⵣⵣⴰⵢⴻⵔ الجزائر",
+  "query": "Alger, Algeria"
+ },
+ "Nigeria|Lagos": {
+  "area_id": 3603718182,
+  "name": "Lagos, Nigeria",
+  "query": "Lagos, Nigeria"
+ },
+ "Canada|Toronto": {
+  "area_id": 3600324211,
+  "name": "Toronto, Ontario, Canada",
+  "query": "Toronto, Ontario, Canada"
+ },
+ "Canada|Montreal": {
+  "area_id": 3601634158,
+  "name": "Montréal, Agglomération de Montréal, Montréal (région administrative), Québec, Canada",
+  "query": "Montréal, Quebec, Canada"
+ },
+ "Canada|Vancouver": {
+  "area_id": 3601852574,
+  "name": "Vancouver, Metro Vancouver Regional District, British Columbia, Canada",
+  "query": "Vancouver, British Columbia, Canada"
+ },
+ "Mexico|Mexico City": {
+  "area_id": 3601376330,
+  "name": "Ciudad de México, México",
+  "query": "Ciudad de México, Mexico"
+ },
+ "Mexico|Guadalajara": {
+  "area_id": 3605605820,
+  "name": "Guadalajara, Región Centro, Jalisco, México",
+  "query": "Guadalajara, Jalisco, Mexico"
+ },
+ "Mexico|Monterrey": {
+  "area_id": 3605606060,
+  "name": "Monterrey, Nuevo León, México",
+  "query": "Monterrey, Nuevo León, Mexico"
+ },
+ "United States|New York": {
+  "area_id": 3600175905,
+  "name": "New York, United States",
+  "query": "New York City, New York, United States"
+ },
+ "United States|Washington DC": {
+  "area_id": 3605396194,
+  "name": "Washington, District of Columbia, United States",
+  "query": "Washington, District of Columbia, United States"
+ },
+ "United States|Chicago": {
+  "area_id": 3600122604,
+  "name": "Chicago, South Chicago Township, Cook County, Illinois, United States",
+  "query": "Chicago, Illinois, United States"
+ },
+ "United States|Boston": {
+  "area_id": 3602315704,
+  "name": "Boston, Suffolk County, Massachusetts, United States",
+  "query": "Boston, Massachusetts, United States"
+ },
+ "United States|Philadelphia": {
+  "area_id": 3600188022,
+  "name": "Philadelphia, Philadelphia County, Pennsylvania, United States",
+  "query": "Philadelphia, Pennsylvania, United States"
+ },
+ "United States|San Francisco": {
+  "area_id": 3600111968,
+  "name": "San Francisco, California, United States",
+  "query": "San Francisco, California, United States"
+ },
+ "United States|Los Angeles": {
+  "area_id": 3600207359,
+  "name": "Los Angeles, Los Angeles County, California, United States",
+  "query": "Los Angeles, California, United States"
+ },
+ "United States|Atlanta": {
+  "area_id": 3600119557,
+  "name": "Atlanta, Fulton County, Georgia, United States",
+  "query": "Atlanta, Georgia, United States"
+ },
+ "United States|Baltimore": {
+  "area_id": 3600133345,
+  "name": "Baltimore, Maryland, United States",
+  "query": "Baltimore, Maryland, United States"
+ },
+ "United States|Miami": {
+  "area_id": 3601216769,
+  "name": "Miami, Miami-Dade County, Florida, United States",
+  "query": "Miami, Florida, United States"
+ },
+ "United States|Cleveland": {
+  "area_id": 3600182130,
+  "name": "Cleveland, Cuyahoga County, Ohio, United States",
+  "query": "Cleveland, Ohio, United States"
+ },
+ "United States|Pittsburgh": {
+  "area_id": 3600188553,
+  "name": "Pittsburgh, Allegheny County, Pennsylvania, United States",
+  "query": "Pittsburgh, Pennsylvania, United States"
+ },
+ "United States|Buffalo": {
+  "area_id": 3600175031,
+  "name": "Buffalo, Erie County, New York, United States",
+  "query": "Buffalo, New York, United States"
+ },
+ "United States|Honolulu": {
+  "area_id": 3600119231,
+  "name": "Honolulu, Honolulu County, Hawaii, United States",
+  "query": "Honolulu, Hawaii, United States"
+ },
+ "Argentina|Buenos Aires": {
+  "area_id": 3601224652,
+  "name": "Buenos Aires, Comuna 1, Ciudad Autónoma de Buenos Aires, Argentina",
+  "query": "Buenos Aires, Argentina"
+ },
+ "Brazil|São Paulo": {
+  "area_id": 3600298285,
+  "name": "São Paulo, Região Sudeste, Brasil",
+  "query": "São Paulo, Brazil"
+ },
+ "Brazil|Rio de Janeiro": {
+  "area_id": 3602697338,
+  "name": "Rio de Janeiro, Região Sudeste, Brasil",
+  "query": "Rio de Janeiro, Brazil"
+ },
+ "Brazil|Brasília": {
+  "area_id": 3600421151,
+  "name": "Distrito Federal, Região Centro-Oeste, Brasil",
+  "query": "Brasília, Brazil"
+ },
+ "Brazil|Recife": {
+  "area_id": 3600303585,
+  "name": "Recife, Pernambuco, Região Nordeste, Brasil",
+  "query": "Recife, Brazil"
+ },
+ "Brazil|Porto Alegre": {
+  "area_id": 3600242397,
+  "name": "Porto Alegre, Rio Grande do Sul, Região Sul, Brasil",
+  "query": "Porto Alegre, Brazil"
+ },
+ "Brazil|Belo Horizonte": {
+  "area_id": 3600368782,
+  "name": "Belo Horizonte, Minas Gerais, Região Sudeste, Brasil",
+  "query": "Belo Horizonte, Brazil"
+ },
+ "Brazil|Salvador": {
+  "area_id": 3600362362,
+  "name": "Salvador, Bahia, Região Nordeste, Brasil",
+  "query": "Salvador, Brazil"
+ },
+ "Brazil|Fortaleza": {
+  "area_id": 3600302588,
+  "name": "Fortaleza, Ceará, Região Nordeste, Brasil",
+  "query": "Fortaleza, Brazil"
+ },
+ "Chile|Santiago": {
+  "area_id": 3600164609,
+  "name": "Santiago, Provincia de Santiago, Región Metropolitana de Santiago, 8320000, Chile",
+  "query": "Santiago, Chile"
+ },
+ "Colombia|Medellín": {
+  "area_id": 3601343264,
+  "name": "Medellín, Valle de Aburrá, Antioquia, RAP del Agua y la Montaña, 0500, Colombia",
+  "query": "Medellín, Colombia"
+ },
+ "Dominican Republic|Santo Domingo": {
+  "area_id": 3607407678,
+  "name": "Santo Domingo de Guzmán, Distrito Nacional, 03201, República Dominicana",
+  "query": "Santo Domingo, Dominican Republic"
+ },
+ "Ecuador|Quito": {
+  "area_id": 3600113714,
+  "name": "Quito, Pichincha, Ecuador",
+  "query": "Quito, Ecuador"
+ },
+ "Panama|Panama City": {
+  "area_id": 3605740665,
+  "name": "Provincia de Panamá, Panamá",
+  "query": "Panamá, Panama"
+ },
+ "Peru|Lima": {
+  "area_id": 3601944659,
+  "name": "Lima, Perú",
+  "query": "Lima, Peru"
+ },
+ "Venezuela|Caracas": {
+  "area_id": 3611219583,
+  "name": "Caracas, Parroquia Catedral, Municipio Libertador, Distrito Metropolitano de Caracas, Distrito Capital, Venezuela",
+  "query": "Caracas, Venezuela"
+ },
+ "Venezuela|Maracaibo": {
+  "error": "no relation"
+ },
+ "Venezuela|Valencia": {
+  "error": "no relation"
+ },
+ "Australia|Sydney": {
+  "area_id": 3605750005,
+  "name": "Sydney, New South Wales, Australia",
+  "query": "Sydney, New South Wales, Australia"
+ }
+}

@@ -1,0 +1,4813 @@
+{
+ "country": "China",
+ "city": "Shanghai",
+ "scope": "area",
+ "area_id": 3600913067,
+ "stations": [
+  {
+   "name": "Aiguo Road",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Anshan Xincun",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Anting",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Baiyin Road",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Bao'an Highway",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Baoshan Road",
+   "lines": [
+    "Line 3",
+    "Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Baoyang Road",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Beicai",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Beiqiao",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Beixinjing",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Beiyangjing Road",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Beizhong Road",
+   "lines": [
+    "Line 18"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Boxing Road",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "Caobao Road",
+   "lines": [
+    "Line 1",
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "name": "Caohejing Hi-Tech Park",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Caolu",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2A",
+    "2B",
+    "3A",
+    "3B",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Caoxi Road",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Caoyang Road",
+   "lines": [
+    "Line 3",
+    "Line 4",
+    "Line 11",
+    "Line 14"
+   ],
+   "exits": [
+    "2",
+    "4",
+    "5",
+    "6",
+    "7",
+    "12",
+    "13"
+   ]
+  },
+  {
+   "name": "Caoying Road",
+   "lines": [
+    "Line 17"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Century Avenue",
+   "lines": [
+    "Line 2",
+    "Line 4",
+    "Line 6",
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "5",
+    "6",
+    "7",
+    "8",
+    "11",
+    "12"
+   ]
+  },
+  {
+   "name": "Century Park",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Changfeng Park",
+   "lines": [
+    "Line 15"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Changping Road",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Changqing Road",
+   "lines": [
+    "Line 7",
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Changshou Road",
+   "lines": [
+    "Line 7",
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "7"
+   ]
+  },
+  {
+   "name": "Changshu Road",
+   "lines": [
+    "Line 1",
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Changyi Road",
+   "lines": [
+    "Line 14",
+    "Line 18"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Changzhong Road",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Chenchun Road",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Chengshan Road",
+   "lines": [
+    "Line 8",
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Chenxiang Highway",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Chifeng Road",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "China Art Museum",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Chuansha",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Chunshen Road",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Dabaishu",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Dachang Town",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Daduhe Road",
+   "lines": [
+    "Line 13",
+    "Line 15"
+   ],
+   "exits": [
+    "1",
+    "4",
+    "9"
+   ]
+  },
+  {
+   "name": "Dahuasan Road",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Dalian Road",
+   "lines": [
+    "Line 4",
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Damuqiao Road",
+   "lines": [
+    "Line 4",
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Danyang Road",
+   "lines": [
+    "Line 18"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dapuqiao",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Dashijie",
+   "lines": [
+    "Line 8",
+    "Line 14"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Deping Road",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Dianshanhu Avenue",
+   "lines": [
+    "Line 17"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Dingbian Road",
+   "lines": [
+    "Line 14"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Dishui Lake",
+   "lines": [
+    "Line 16"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Disney Resort",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Dong'an Road",
+   "lines": [
+    "Line 4",
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Dongbaoxing Road",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Dongchengyi Road",
+   "lines": [
+    "Pujiang Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Dongchuan Road",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Dongjing",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Dongjing Road",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Donglan Road",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Donglu Road",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Dongming Road",
+   "lines": [
+    "Line 6",
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "East Changji Road",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "East China University of Science & Technology",
+   "lines": [
+    "Line 15"
+   ],
+   "exits": []
+  },
+  {
+   "name": "East Hangtou",
+   "lines": [
+    "Line 16"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "East Huaxia Road",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "East Huinan",
+   "lines": [
+    "Line 16"
+   ],
+   "exits": [
+    "1",
+    "4"
+   ]
+  },
+  {
+   "name": "East Nanjing Road",
+   "lines": [
+    "Line 2",
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "East Sanlin",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4"
+   ]
+  },
+  {
+   "name": "East Wuwei Road",
+   "lines": [
+    "Line 15"
+   ],
+   "exits": []
+  },
+  {
+   "name": "East Yingao Road",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "East Zhoupu",
+   "lines": [
+    "Line 16"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Fangdian Road",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Fanghua Road",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Fangxin Road",
+   "lines": [
+    "Line 18"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fanrong Road",
+   "lines": [
+    "Line 18"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4"
+   ]
+  },
+  {
+   "name": "Fengbang",
+   "lines": [
+    "Line 14"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fengpu Avenue",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Fengqiao Road",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Fengxian Xincheng",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Fengxiang Road",
+   "lines": [
+    "Line 15"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fengzhuang",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Fudan University",
+   "lines": [
+    "Line 18"
+   ],
+   "exits": [
+    "2"
+   ]
+  },
+  {
+   "name": "Fujin Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Fushun Road",
+   "lines": [
+    "Line 18"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Fuxing Island",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Gangcheng Road",
+   "lines": [
+    "Line 6",
+    "Line 10"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Gaoqiao",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Gaoqing Road",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Gongfu Xincun",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Gongkang Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Guanglan Road",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Gucun Park",
+   "lines": [
+    "Line 7",
+    "Line 15"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Gudai Road",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Guilin Park",
+   "lines": [
+    "Line 12",
+    "Line 15"
+   ],
+   "exits": [
+    "1",
+    "4"
+   ]
+  },
+  {
+   "name": "Guilin Road",
+   "lines": [
+    "Line 9",
+    "Line 15"
+   ],
+   "exits": [
+    "1",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "13"
+   ]
+  },
+  {
+   "name": "Guiqiao Road",
+   "lines": [
+    "Line 14"
+   ],
+   "exits": [
+    "1",
+    "3"
+   ]
+  },
+  {
+   "name": "Gulang Road",
+   "lines": [
+    "Line 15"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Guofan Road",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Guoquan Road",
+   "lines": [
+    "Line 10",
+    "Line 18"
+   ],
+   "exits": [
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Gutang Road",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Hailun Road",
+   "lines": [
+    "Line 4",
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "7"
+   ]
+  },
+  {
+   "name": "Haitiansan Road",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Hangjin Road",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Hangtou",
+   "lines": [
+    "Line 18"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Hangzhong Road",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "4"
+   ]
+  },
+  {
+   "name": "Hanzhong Road",
+   "lines": [
+    "Line 1",
+    "Line 12",
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "name": "Hechuan Road",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Hengshan Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Heshahangcheng",
+   "lines": [
+    "Line 16"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Hetao Road",
+   "lines": [
+    "Line 18"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Hongbaoshi Road",
+   "lines": [
+    "Line 15"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hongcao Road",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "3"
+   ]
+  },
+  {
+   "name": "Hongkou Football Stadium",
+   "lines": [
+    "Line 3",
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Hongmei Road",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Hongqiao Airport Terminal 1",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "3"
+   ]
+  },
+  {
+   "name": "Hongqiao Airport Terminal 2",
+   "lines": [
+    "Line 2",
+    "Line 10"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hongqiao Railway Station",
+   "lines": [
+    "Line 2",
+    "Line 10",
+    "Line 17"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Hongqiao Road",
+   "lines": [
+    "Line 3",
+    "Line 4",
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "6"
+   ]
+  },
+  {
+   "name": "Hongxin Road",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4"
+   ]
+  },
+  {
+   "name": "Houtan",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "4"
+   ]
+  },
+  {
+   "name": "Huamu Road",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Huanchengdong Road",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Huangxing Park",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Huangxing Road",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Huangyang Road",
+   "lines": [
+    "Line 14"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Huaning Road",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Huapeng Road",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Huijin Road",
+   "lines": [
+    "Line 17"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Huinan",
+   "lines": [
+    "Line 16"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Huizhen Road",
+   "lines": [
+    "Pujiang Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Hulan Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "International Cruise Terminal",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Jiading Xincheng",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Jianchuan Road",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Jiangchuan Road",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Jiangning Road",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Jiangpu Park",
+   "lines": [
+    "Line 12",
+    "Line 18"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Jiangpu Road",
+   "lines": [
+    "Line 8",
+    "Line 18"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Jiangsu Road",
+   "lines": [
+    "Line 2",
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Jiangwan Stadium",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "7",
+    "13"
+   ]
+  },
+  {
+   "name": "Jiangwan Town",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Jiangyue Road",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Jiao Tong University",
+   "lines": [
+    "Line 10",
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Jiashan Road",
+   "lines": [
+    "Line 9",
+    "Line 12"
+   ],
+   "exits": [
+    "2",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Jiayi Road",
+   "lines": [
+    "Line 14"
+   ],
+   "exits": [
+    "1",
+    "4"
+   ]
+  },
+  {
+   "name": "Jilong Road",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jing'an Temple",
+   "lines": [
+    "Line 2",
+    "Line 7",
+    "Line 14"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "name": "Jinghong Road",
+   "lines": [
+    "Line 15"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jingxi Road",
+   "lines": [
+    "Line 15"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jinhai Lake",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Jinhai Road",
+   "lines": [
+    "Line 9",
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Jinjiang Park",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Jinjing Road",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Jinke Road",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Jinping Road",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Jinqiao",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Jinqiao Road",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Jinqiu Road",
+   "lines": [
+    "Line 15"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jinshajiang Road",
+   "lines": [
+    "Line 3",
+    "Line 4",
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Jinxiu Road",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4"
+   ]
+  },
+  {
+   "name": "Jinyue Road",
+   "lines": [
+    "Line 14"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Jinyun Road",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Jiuting",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Jufeng Road",
+   "lines": [
+    "Line 6",
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Kangheng Road",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Kangqiao",
+   "lines": [
+    "Line 18"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4"
+   ]
+  },
+  {
+   "name": "Kangwen Road",
+   "lines": [
+    "Line 18"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Kangxin Highway",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Lan'gao Road",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Lancun Road",
+   "lines": [
+    "Line 4",
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Lantian Road",
+   "lines": [
+    "Line 9",
+    "Line 14"
+   ],
+   "exits": [
+    "2",
+    "5"
+   ]
+  },
+  {
+   "name": "Laoximen",
+   "lines": [
+    "Line 8",
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Lexiu Road",
+   "lines": [
+    "Line 14"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Lianhang Road",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Lianhua Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "北2",
+    "北3",
+    "南1",
+    "南2",
+    "南3"
+   ]
+  },
+  {
+   "name": "Lianxi Road",
+   "lines": [
+    "Line 13",
+    "Line 18"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Lingang Avenue",
+   "lines": [
+    "Line 16"
+   ],
+   "exits": [
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Lingkong Road",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Lingzhao Xincun",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Linping Road",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Lintao Road",
+   "lines": [
+    "Line 14"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Linyi Xincun",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Liuhang",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Liziyuan",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Longbai Xincun",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Longcao Road",
+   "lines": [
+    "Line 3",
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Longchang Road",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Longde Road",
+   "lines": [
+    "Line 11",
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Longhua",
+   "lines": [
+    "Line 11",
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Longju Road",
+   "lines": [
+    "Line 14"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Longxi Road",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Longyang Road",
+   "lines": [
+    "Line 2",
+    "Line 7",
+    "Line 16",
+    "Line 18"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "4",
+    "5",
+    "6;4",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "17"
+   ]
+  },
+  {
+   "name": "Longyao Road",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Loushanguan Road",
+   "lines": [
+    "Line 2",
+    "Line 15"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Luban Road",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Luheng Road",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "5"
+   ]
+  },
+  {
+   "name": "Lujiabang Road",
+   "lines": [
+    "Line 8",
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Lujiazui",
+   "lines": [
+    "Line 2",
+    "Line 14"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Luonan Xincun",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Luoshan Road",
+   "lines": [
+    "Line 11",
+    "Line 16"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Luoxiu Road",
+   "lines": [
+    "Line 15"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Madang Road",
+   "lines": [
+    "Line 9",
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Malu",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Meilan Lake",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Middle Chuangxin Road",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Middle Huaihai Road",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Middle Huaxia Road",
+   "lines": [
+    "Line 13",
+    "Line 16"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "6"
+   ]
+  },
+  {
+   "name": "Middle Jiasong Road",
+   "lines": [
+    "Line 17"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Middle Longhua Road",
+   "lines": [
+    "Line 7",
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ]
+  },
+  {
+   "name": "Middle Yanggao Road",
+   "lines": [
+    "Line 9",
+    "Line 18"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Middle Yanji Road",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "3",
+    "4",
+    "5",
+    "7"
+   ]
+  },
+  {
+   "name": "Minhang Development Zone",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Minlei Road",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Minrui Road",
+   "lines": [
+    "Pujiang Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Minsheng Road",
+   "lines": [
+    "Line 6",
+    "Line 18"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Nanchen Road",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Nanda Road",
+   "lines": [
+    "Line 15"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4"
+   ]
+  },
+  {
+   "name": "Nanpu Bridge",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Nanxiang",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "National Exhibiation and Convention Center",
+   "lines": [
+    "Line 2",
+    "Line 17"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "15"
+   ]
+  },
+  {
+   "name": "National Exhibition and Convention Center",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "15"
+   ]
+  },
+  {
+   "name": "Nenjiang Road",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Ningguo Road",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "North Jiading",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "North Jiangyang Road",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "North Meiling Road",
+   "lines": [
+    "Line 15"
+   ],
+   "exits": []
+  },
+  {
+   "name": "North Sichuan Road",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "North Waigaoqiao Free Trade Zone",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "North Xizang Road",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "North Yanggao Road",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "North Zhongshan Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Oriental Land",
+   "lines": [
+    "Line 17"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Oriental Sports Center",
+   "lines": [
+    "Line 6",
+    "Line 8",
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Panguang Road",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Panlong Road",
+   "lines": [
+    "Line 17"
+   ],
+   "exits": [
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Panxiang Road · Shanghai National Accounting Institute",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pengpu Xincun",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "People's Square",
+   "lines": [
+    "Line 1",
+    "Line 2",
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "12",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "Elevator"
+   ]
+  },
+  {
+   "name": "Pingliang Road",
+   "lines": [
+    "Line 18"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pudian Road",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Pudong Airport Terminal 1&2",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Pudong Avenue",
+   "lines": [
+    "Line 4",
+    "Line 14"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7A",
+    "7B",
+    "8"
+   ]
+  },
+  {
+   "name": "Pudong Football Stadium",
+   "lines": [
+    "Line 14"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Puhang Road",
+   "lines": [
+    "Pujiang Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Pujiang Town",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Pusan Road",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Qi'an Road",
+   "lines": [
+    "Line 15"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Qibao",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Qihua Road",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "3"
+   ]
+  },
+  {
+   "name": "Qilianshan Road",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Qingpu Xincheng",
+   "lines": [
+    "Line 17"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Qixin Road",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Qufu Road",
+   "lines": [
+    "Line 8",
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Quyang Road",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "S1",
+   "lines": [
+    "浦东机场捷运西线"
+   ],
+   "exits": []
+  },
+  {
+   "name": "S2",
+   "lines": [
+    "浦东机场捷运东线"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Sanlin",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "6"
+   ]
+  },
+  {
+   "name": "Sanlu Highway",
+   "lines": [
+    "Pujiang Line"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Sanmen Road",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "3",
+    "6"
+   ]
+  },
+  {
+   "name": "Shangcheng Road",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Shangda Road",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Shanghai Automobile City",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Shanghai Children's Medical Center",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Shanghai Circuit",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Shanghai Circus World",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Shanghai Indoor Stadium",
+   "lines": [
+    "Line 1",
+    "Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Shanghai Library",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Shanghai Natural History Museum",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Shanghai Railway Station",
+   "lines": [
+    "Line 1",
+    "Line 3",
+    "Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "name": "Shanghai Science and Technology Museum",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "name": "Shanghai Songjiang Railway Station",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Shanghai South Railway Station",
+   "lines": [
+    "Line 1",
+    "Line 3",
+    "Line 15"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Shanghai Stadium",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Shanghai Swimming Center",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Shanghai University",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Shanghai University of Finance and Economics",
+   "lines": [
+    "Line 18"
+   ],
+   "exits": [
+    "1",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Shanghai West Railway Station",
+   "lines": [
+    "Line 11",
+    "Line 15"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Shanghai Zoo",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4"
+   ]
+  },
+  {
+   "name": "Shangnan Road",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Shendu Highway",
+   "lines": [
+    "Line 8",
+    "Pujiang Line"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Shenjiang Road",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "3"
+   ]
+  },
+  {
+   "name": "Shenmei Road",
+   "lines": [
+    "Line 18"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Sheshan",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Shibo Avenue",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Shiguang Road",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Shilong Road",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "北 North",
+    "南 South"
+   ]
+  },
+  {
+   "name": "Shuangbai Road",
+   "lines": [
+    "Line 15"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shuangjiang Road",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Shuichan Road",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Shuicheng Road",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Shujian Road",
+   "lines": [
+    "Line 15"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Shuyuan",
+   "lines": [
+    "Line 16"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Sijing",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Siping Road",
+   "lines": [
+    "Line 8",
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Site of the First CPC National Congress·South Huangpi Road",
+   "lines": [
+    "Line 1",
+    "Line 14"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Site of the First CPC National Congress·Xintiandi",
+   "lines": [
+    "Line 10",
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Songbin Road",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Songfa Road",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Songhong Road",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Songjiang Sports Center",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Songjiang University Town",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Songjiang Xincheng",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Songyuan Road",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "South Changjiang Road",
+   "lines": [
+    "Line 3",
+    "Line 18"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "South Hongmei Road",
+   "lines": [
+    "Line 15"
+   ],
+   "exits": []
+  },
+  {
+   "name": "South Lingyan Road",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "South Pudong Road",
+   "lines": [
+    "Line 2",
+    "Line 14"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "South Qilianshan Road",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "South Shaanxi Road",
+   "lines": [
+    "Line 1",
+    "Line 10",
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "name": "South Waigaoqiao Free Trade Zone",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "South Xizang Road",
+   "lines": [
+    "Line 4",
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "South Yanggao Road",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "T1",
+   "lines": [
+    "浦东机场捷运西线"
+   ],
+   "exits": []
+  },
+  {
+   "name": "T2",
+   "lines": [
+    "浦东机场捷运东线"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Taierzhuang Road",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Tangqiao",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Tangzhen",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Taopu Xincun",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4"
+   ]
+  },
+  {
+   "name": "Tiantong Road",
+   "lines": [
+    "Line 10",
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Tieli Road",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Tilanqiao",
+   "lines": [
+    "Line 12"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Tongchuan Road",
+   "lines": [
+    "Line 14",
+    "Line 15"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Tonghe Xincun",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Tongji University",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Waihuanlu",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "北1",
+    "北2",
+    "南1",
+    "南2"
+   ]
+  },
+  {
+   "name": "Wangyuan Road",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Weining Road",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Wenjing Road",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Wenshui Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "West Gaoke Road",
+   "lines": [
+    "Line 6",
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "West Gaoqiao",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": []
+  },
+  {
+   "name": "West Huaxia Road",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "West Jiading",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "West Jinshajiang Road",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "West Nanjing Road",
+   "lines": [
+    "Line 2",
+    "Line 12",
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14"
+   ]
+  },
+  {
+   "name": "West Yan'an Road",
+   "lines": [
+    "Line 3",
+    "Line 4"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "West Yingao Road",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "West Youyi Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Wild Animal Park",
+   "lines": [
+    "Line 16"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "World Expo Museum",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Wuding Road",
+   "lines": [
+    "Line 14"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Wujiaochang",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Wulian Road",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Wuning Road",
+   "lines": [
+    "Line 13",
+    "Line 14"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Wuwei Road",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4"
+   ]
+  },
+  {
+   "name": "Wuzhong Road",
+   "lines": [
+    "Line 15"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Wuzhou Avenue",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Xianan Road",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Xiangcheng Road",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Xiangyin Road",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Xiaonanmen",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Xiaotang",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Xiasha",
+   "lines": [
+    "Line 18"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4"
+   ]
+  },
+  {
+   "name": "Xicen",
+   "lines": [
+    "Line 17"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Xidu",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Xiepu Road",
+   "lines": [
+    "Line 14"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4"
+   ]
+  },
+  {
+   "name": "Xinchang",
+   "lines": [
+    "Line 16"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Xincun Road",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Xingzhi Road",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Xingzhong Road",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Xinjiangwancheng",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Xinzha Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "1",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Xinzhuang",
+   "lines": [
+    "Line 1",
+    "Line 5"
+   ],
+   "exits": [
+    "北"
+   ]
+  },
+  {
+   "name": "Xiuyan Road",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Xuelin Road",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Xujiahui",
+   "lines": [
+    "Line 1",
+    "Line 9",
+    "Line 11"
+   ],
+   "exits": [
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20"
+   ]
+  },
+  {
+   "name": "Xujingbeicheng",
+   "lines": [
+    "Line 17"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Xuying Road",
+   "lines": [
+    "Line 17"
+   ],
+   "exits": [
+    "1",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Yanchang Road",
+   "lines": [
+    "Line 1"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Yangshupu Road",
+   "lines": [
+    "Line 4"
+   ],
+   "exits": [
+    "2",
+    "4"
+   ]
+  },
+  {
+   "name": "Yangsi",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Yaohong Road",
+   "lines": [
+    "Line 15"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Yaohua Road",
+   "lines": [
+    "Line 7",
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Yili Road",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Yindu Road",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Yingao Road",
+   "lines": [
+    "Line 18"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yingchun Road",
+   "lines": [
+    "Line 18"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Yishan Road",
+   "lines": [
+    "Line 3",
+    "Line 4",
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Yongde Road",
+   "lines": [
+    "Line 15"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Youdian Xincun",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4"
+   ]
+  },
+  {
+   "name": "Youyi Road",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Yuandong Avenue",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Yuanjiang Road",
+   "lines": [
+    "Line 15"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Yuanshen Road",
+   "lines": [
+    "Line 14"
+   ],
+   "exits": [
+    "1A",
+    "1B",
+    "2",
+    "3A",
+    "3B",
+    "4"
+   ]
+  },
+  {
+   "name": "Yuanshen Sports Centre",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Yunjin Road",
+   "lines": [
+    "Line 11"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Yunshan Road",
+   "lines": [
+    "Line 6",
+    "Line 14"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Yunshun Road",
+   "lines": [
+    "Line 14"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Yuntai Road",
+   "lines": [
+    "Line 7"
+   ],
+   "exits": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Yuqiao",
+   "lines": [
+    "Line 11",
+    "Line 18"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "7",
+    "8",
+    "9"
+   ]
+  },
+  {
+   "name": "Yuyuan Garden",
+   "lines": [
+    "Line 10",
+    "Line 14"
+   ],
+   "exits": [
+    "1",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Zhanghuabang",
+   "lines": [
+    "Line 3"
+   ],
+   "exits": [
+    "1"
+   ]
+  },
+  {
+   "name": "Zhangjiang Hi-Tech Park",
+   "lines": [
+    "Line 2"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "5"
+   ]
+  },
+  {
+   "name": "Zhangjiang Road",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Zhaojiabang Road",
+   "lines": [
+    "Line 7",
+    "Line 9"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Zhaoxiang",
+   "lines": [
+    "Line 17"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Zhenbei Road",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "Zhenguang Road",
+   "lines": [
+    "Line 14"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zhenping Road",
+   "lines": [
+    "Line 3",
+    "Line 4",
+    "Line 7"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Zhenru",
+   "lines": [
+    "Line 11",
+    "Line 14"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "5",
+    "7"
+   ]
+  },
+  {
+   "name": "Zhenxin Xincun",
+   "lines": [
+    "Line 14"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "4",
+    "6"
+   ]
+  },
+  {
+   "name": "Zhongchun Road",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Zhongke Road",
+   "lines": [
+    "Line 13"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Zhongning Road",
+   "lines": [
+    "Line 14"
+   ],
+   "exits": [
+    "4"
+   ]
+  },
+  {
+   "name": "Zhongshan Park",
+   "lines": [
+    "Line 2",
+    "Line 3",
+    "Line 4"
+   ],
+   "exits": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "name": "Zhongtan Road",
+   "lines": [
+    "Line 3",
+    "Line 4"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "name": "Zhongxing Road",
+   "lines": [
+    "Line 8"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Zhouhai Road",
+   "lines": [
+    "Line 6"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Zhoupu",
+   "lines": [
+    "Line 18"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "name": "Zhuanqiao",
+   "lines": [
+    "Line 5"
+   ],
+   "exits": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "name": "Zhujiajiao",
+   "lines": [
+    "Line 17"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "5"
+   ]
+  },
+  {
+   "name": "Zhumei Road",
+   "lines": [
+    "Line 15"
+   ],
+   "exits": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "name": "Ziteng Road",
+   "lines": [
+    "Line 10"
+   ],
+   "exits": [
+    "1",
+    "3"
+   ]
+  },
+  {
+   "name": "Zizhu Hi-tech Park",
+   "lines": [
+    "Line 15"
+   ],
+   "exits": []
+  },
+  {
+   "name": "Zuibaichi Park",
+   "lines": [
+    "Line 9"
+   ],
+   "exits": [
+    "2",
+    "3"
+   ]
+  },
+  {
+   "name": "呼兰路",
+   "lines": [
+    "Line 18"
+   ],
+   "exits": []
+  },
+  {
+   "name": "爱辉路",
+   "lines": [
+    "Line 18"
+   ],
+   "exits": []
+  },
+  {
+   "name": "通南路",
+   "lines": [
+    "Line 18"
+   ],
+   "exits": []
+  },
+  {
+   "name": "长江西路",
+   "lines": [
+    "Line 18"
+   ],
+   "exits": []
+  }
+ ],
+ "stats": {
+  "stations": 416,
+  "stations_with_exits": 367,
+  "exits": 1408,
+  "exits_known": true,
+  "lines": 21,
+  "routes": 56,
+  "stations_with_line": 416
+ }
+}
