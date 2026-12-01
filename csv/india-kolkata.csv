@@ -1,5 +1,4 @@
 Country,City,Line,Station,Exit
-India,Kolkata,Blue Line,Baranagar,
 India,Kolkata,Orange Line,Barun Sengupta,Barun Sengupta Gate 1
 India,Kolkata,Orange Line,Barun Sengupta,Barun Sengupta Gate 2
 India,Kolkata,Orange Line,Barun Sengupta,Barun Sengupta Gate 3
@@ -34,12 +33,9 @@ India,Kolkata,Blue Line,Central,2
 India,Kolkata,Blue Line,Central,3
 India,Kolkata,Blue Line,Central,5
 India,Kolkata,Blue Line,Central,6
-India,Kolkata,Green Line,Central Park,
 India,Kolkata,Blue Line,Chandni Chowk,1
 India,Kolkata,Blue Line,Chandni Chowk,2
 India,Kolkata,Blue Line,Chandni Chowk,3
-India,Kolkata,Green Line,City Centre,
-India,Kolkata,Blue Line,Dakshineshwar,
 India,Kolkata,Blue Line,Dum Dum,Dum Dum Gate 1
 India,Kolkata,Blue Line,Dum Dum,Dum Dum Gate 2
 India,Kolkata,Blue Line,Dum Dum,Dum Dum Gate 3
@@ -50,7 +46,6 @@ India,Kolkata,Blue Line,Esplanade (Line 1),5
 India,Kolkata,Blue Line,Esplanade (Line 1),6
 India,Kolkata,Blue Line,Esplanade (Line 1),7
 India,Kolkata,Green Line,Esplanade (Line 2),1
-India,Kolkata,Green Line,Esplanade (Line 2),7
 India,Kolkata,Blue Line,Girish Park,1
 India,Kolkata,Blue Line,Girish Park,2
 India,Kolkata,Blue Line,Girish Park,3
@@ -60,8 +55,6 @@ India,Kolkata,Orange Line,Hemanta Mukhopadhyay,Hemanta Mukhopadhyay Gate 1
 India,Kolkata,Orange Line,Hemanta Mukhopadhyay,Hemanta Mukhopadhyay Gate 2
 India,Kolkata,Orange Line,Hemanta Mukhopadhyay,Hemanta Mukhopadhyay Gate 3
 India,Kolkata,Orange Line,Hemanta Mukhopadhyay,Hemanta Mukhopadhyay Gate 4
-India,Kolkata,Green Line,Howrah,
-India,Kolkata,Green Line,Howrah Maidan,
 India,Kolkata,Blue Line,Jatin Das Park,Jatin Das Park Gate 1
 India,Kolkata,Blue Line,Jatin Das Park,Jatin Das Park Gate 2
 India,Kolkata,Blue Line,Jatin Das Park,Jatin Das Park Gate 3
@@ -86,10 +79,6 @@ India,Kolkata,Blue Line,Kalighat,Kalighat Gate 7
 India,Kolkata,Blue Line,Kalighat,Kalighat Gate 8
 India,Kolkata,Blue Line,Kalighat,Kalighat Gate 9
 India,Kolkata,Blue Line,Kalighat,Kalighat Gate 10
-India,Kolkata,Green Line,Karunamoyee,
-India,Kolkata,Blue Line,Kavi Nazrul,
-India,Kolkata,Blue Line,Kavi Subhash (Blue Line),
-India,Kolkata,Orange Line,Kavi Subhash (Orange Line),
 India,Kolkata,Orange Line,Kavi Sukanta,Kavi Sukanta Gate 1
 India,Kolkata,Orange Line,Kavi Sukanta,Kavi Sukanta Gate 2
 India,Kolkata,Orange Line,Kavi Sukanta,Kavi Sukanta Gate 3
@@ -116,7 +105,6 @@ India,Kolkata,Blue Line,Netaji Bhavan,Netaji Bhavan Gate 1
 India,Kolkata,Blue Line,Netaji Bhavan,Netaji Bhavan Gate 2
 India,Kolkata,Blue Line,Netaji Bhavan,Netaji Bhavan Gate 3
 India,Kolkata,Blue Line,Netaji Bhavan,Netaji Bhavan Gate 4
-India,Kolkata,Blue Line,Noapara (Blue Line),
 India,Kolkata,Blue Line,Park Street,1
 India,Kolkata,Blue Line,Park Street,Park Street Gate 2
 India,Kolkata,Blue Line,Park Street,Park Street Gate 3
@@ -142,14 +130,12 @@ India,Kolkata,Purple Line,Sakherbazar,Sakher Bazar Gate C
 India,Kolkata,Purple Line,Sakherbazar,Sakher Bazar Gate D
 India,Kolkata,Purple Line,Sakherbazar,Sakher Bazar Gate E
 India,Kolkata,Purple Line,Sakherbazar,Sakher Bazar Gate F
-India,Kolkata,Green Line,Salt Lake Sector V,
 India,Kolkata,Green Line,Salt Lake Stadium,Bengal Chemical Gate B
 India,Kolkata,Orange Line,Satyajit Roy,Satyajit Ray Gate 1
 India,Kolkata,Orange Line,Satyajit Roy,Satyajit Ray Gate 2
 India,Kolkata,Orange Line,Satyajit Roy,Satyajit Ray Gate 3
 India,Kolkata,Orange Line,Satyajit Roy,Satyajit Ray Gate 4
 India,Kolkata,Green Line,Sealdah,C
-India,Kolkata,Blue Line,Shahid Khudiram,
 India,Kolkata,Blue Line,Shobhabazar Sutanuti,1
 India,Kolkata,Blue Line,Shobhabazar Sutanuti,2
 India,Kolkata,Blue Line,Shobhabazar Sutanuti,3
